@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Paczki skilli budowane lokalnie
+dist/
+*.zip
+*.skill
+
+# Edytory i system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Sekrety
+.env
+.env.*
