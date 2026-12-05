@@ -116,6 +116,16 @@ class Kontrola(unittest.TestCase):
         przesuniete = re.sub(r"<(/?)h([1-5])>", lambda m: f"<{m[1]}h{int(m[2]) + 1}>", self.html)
         self.assertEqual(bledy(przesuniete), [])
 
+    def test_tresc_poza_pusta_sekcja(self):
+        html = re.sub(r'(<section id="a11y-architektura">\s*<h\d>[^<]*</h\d>)(.*?)(</section>)',
+                      r"\1\3\2", self.html, count=1, flags=re.S)
+        html = re.sub(r'(<section id="a11y-komunikacja">\s*<h\d>[^<]*</h\d>)\s*(<p>[^<]*migow[^<]*</p>)',
+                      r"\2\1", html, count=1)
+        b, u = kontrola.sprawdz(html, DZIS)
+        self.ma(b, "a11y-architektura: sekcja ma tylko nagłówek")
+        self.ma(b, "tłumaczu języka migowego jest poza sekcją")
+        self.ma(u, "tekst poza nimi")
+
     def test_duplikat_daje_jeden_blad(self):
         html = self.html + '<p id="a11y-status">inna treść</p>'
         self.assertEqual(len(bledy(html)), 1, bledy(html))

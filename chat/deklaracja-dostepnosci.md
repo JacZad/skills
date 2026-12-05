@@ -415,7 +415,7 @@ Art. 6 określa, co podmiot ma zapewnić, a nie, co ma się znaleźć w deklarac
 | A3.2 | Czy jest winda? Czy jej przyciski są oznaczone alfabetem Braille'a? Czy ma komunikaty głosowe? | WT-pytanie |
 | A3.3 | Czy schody mają poręcze? Czy stopnie są oznaczone kontrastowymi pasami? | WT-pytanie |
 | A3.4 | Czy szklane drzwi i ściany są oznaczone kontrastową taśmą? | WT-pytanie |
-| A3.5 | Czy przestrzenie komunikacyjne (korytarze, przejścia) są wolne od barier poziomych i pionowych, a urządzenia pozwalają dotrzeć do wszystkich pomieszczeń poza technicznymi? Gdy nie, czy opis mówi, gdzie i jak obsłużono klienta (np. w sali na parterze)? | Art. 6 pkt 1 lit. a–b |
+| A3.5 | Czy ciągi komunikacyjne poziome (korytarze, przejścia, hole) i pionowe (schody, windy, podnośniki, pochylnie) są wolne od barier? Czy pozwalają dotrzeć do wszystkich pomieszczeń poza technicznymi? Gdy nie, czy opis mówi, gdzie i jak obsłużono klienta (np. w sali na parterze)? | Art. 6 pkt 1 lit. a–b |
 | A3.6 | Czy jest toaleta dla osób z niepełnosprawnościami? Gdzie? | WT-pytanie |
 | A3.7 | Gdzie jest obsługa klientów (recepcja, kancelaria, biuro obsługi) względem wejścia? | Jakość |
 
@@ -474,6 +474,7 @@ Warunki techniczne każą prezentować treść nagłówkami, akapitami i listami
 | D5 | Czy treść nie jest obrazem tekstu, tabelą układu ani wyłącznie plikiem PDF? | przepisz do HTML |
 | D6 | Czy zdjęcie budynku lub tyflomapa mają tekst alternatywny? | `alt` z tym, co z obrazu wynika dla dotarcia |
 | D7 | Czy nie ma ukrytych lub zdublowanych sekcji (stara wersja w kodzie, druga sekcja z tym samym `id`)? | usuń starą wersję |
+| D8 | Czy treść jest wewnątrz `section` lub `div` z identyfikatorem? CMS często zamyka sekcję zaraz po nagłówku, a tekst wklejony pod blokiem stoi poza nią. Wtedy sekcja jest formalnie pusta. | przenieś treść do środka sekcji |
 
 ### E. Wynik
 

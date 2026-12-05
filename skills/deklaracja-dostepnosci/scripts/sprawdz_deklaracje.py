@@ -330,9 +330,28 @@ def sprawdz(html: str, dzis: dt.date) -> tuple[list[str], list[str]]:
         bledy.append("brak terminu 7 dni na zapewnienie dostępności (art. 18 ust. 3)")
     if not re.search(r"\b(2|dwa|dwóch) miesi", calosc):
         bledy.append("brak maksymalnego terminu 2 miesięcy (art. 18 ust. 4)")
-    komunikacja = po_id.get("a11y-komunikacja")
+    for ident in ("a11y-architektura", "a11y-komunikacja"):
+        w = po_id.get(ident)
+        if w and not any(norm(d if isinstance(d, str) else d.tekst()) for d in w.dzieci
+                         if not (isinstance(d, Wezel) and re.fullmatch(r"h[1-6]", d.tag))):
+            bledy.append(f"{ident}: sekcja ma tylko nagłówek, bez treści (sprawdź, czy CMS nie zamknął "
+                         f"sekcji przed tekstem)")
+    rodzic = {id(d): w for w in wezly for d in w.dzieci if isinstance(d, Wezel)}
+    architektura, komunikacja = po_id.get("a11y-architektura"), po_id.get("a11y-komunikacja")
+    poza = ""
+    if architektura and komunikacja and rodzic.get(id(architektura)) is rodzic.get(id(komunikacja)):
+        dzieci = rodzic[id(architektura)].dzieci
+        i, j = dzieci.index(architektura), dzieci.index(komunikacja)
+        poza = norm("".join(d if isinstance(d, str) else d.tekst() for d in dzieci[i + 1:j]))
+        if poza:
+            uwagi.append(f"między sekcjami a11y-architektura i a11y-komunikacja jest tekst poza nimi: "
+                         f"'{poza[:80]}…'; przenieś go do właściwej sekcji")
     if komunikacja and "migow" not in komunikacja.tekst():
-        uwagi.append("a11y-komunikacja: brak informacji o tłumaczu języka migowego lub link wymaga ręcznego sprawdzenia")
+        if "migow" in poza:
+            bledy.append("a11y-komunikacja: informacja o tłumaczu języka migowego jest poza sekcją; przenieś ją do środka")
+        else:
+            uwagi.append("a11y-komunikacja: brak informacji o tłumaczu języka migowego "
+                         "lub link wymaga ręcznego sprawdzenia")
     if "UZUPEŁNIJ" in calosc.upper():
         bledy.append("w treści zostały pola UZUPEŁNIJ")
     return bledy, uwagi
