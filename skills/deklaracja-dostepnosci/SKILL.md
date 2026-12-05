@@ -92,6 +92,13 @@ Bez `uv` zapisz dane jako JSON o tych samych kluczach co w przykładzie YAML (da
 2. Jeśli możesz, zapisz HTML do pliku i uruchom `sprawdz_deklaracje.py`; inaczej sprawdź ręcznie.
 3. Oceń ręcznie to, czego skrypt nie widzi: czy stan pasuje do opisanych błędów, czy opisy wskazują element, miejsce, problem i alternatywę, czy wyłączenia mają właściwą podstawę z art. 3, czy opis architektury i tłumacza języka migowego jest konkretny, czy link do deklaracji jest dostępny z nawigacji.
 4. Zgłoś błędy z propozycją poprawki. Poprawioną deklarację generuj tylko na prośbę, trybem B.
+5. Na prośbę o poprawki w samym HTML popraw sam tylko formę, której brzmienie wynika z przepisów lub z kodu:
+   - oświadczenie wstępne i zdanie o stanie: przywróć obowiązkowe brzmienie, zachowując nazwę podmiotu, zakres i stan;
+   - powód w zdaniu o stanie: dobierz do grup obecnych w „Niedostępne treści”;
+   - poziomy nagłówków: ustaw względem poziomu tytułu, nie zmieniaj ich brzmienia ani kolejności treści;
+   - identyfikatory `a11y-`: dodaj brakujące na istniejącej treści, usuń duplikaty i nieznane (te ostatnie tylko za zgodą).
+
+   Nie poprawiaj sam faktów: dat (także gdy tekst różni się od `datetime` albo brakuje dnia), stanu zgodności, opisów błędów, kontaktów, opisu budynku, tłumacza języka migowego, daty przeglądu. Wstaw `UZUPEŁNIJ: ...` i zapytaj. Wyjątek: gdy użytkownik potwierdzi, która wersja daty jest prawdziwa, ujednolij tekst i `datetime`. Po poprawkach uruchom kontrolę ponownie i wypisz każdą zmianę.
 
 ## Format wyniku
 
