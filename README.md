@@ -17,6 +17,8 @@ a11y-skills/
 │       ├── scripts/        # opcjonalnie: skrypty wykonywalne
 │       └── assets/         # opcjonalnie: szablony, dane
 ├── templates/SKILL.md      # szablon nowego skilla
+├── LICENSE                 # MIT (kod)
+├── LICENSE-CONTENT         # CC BY-SA 4.0 (treści)
 ├── scripts/validate_skills.py
 ├── AGENTS.md               # zasady pracy w repo (dla ludzi i agentów)
 └── .github/workflows/      # walidacja w CI
@@ -26,7 +28,15 @@ a11y-skills/
 
 | Skill | Opis |
 | --- | --- |
-| _(jeszcze brak)_ | |
+| [deklaracja-dostepnosci](skills/deklaracja-dostepnosci/SKILL.md) | Tworzenie, przegląd i sprawdzanie deklaracji dostępności (Warunki techniczne 2.0). Działa w terminalu i w czacie; Python opcjonalny. |
+
+## Czat bez instalacji
+
+Dla ChatGPT, Gemini, Copilota, Claude i innych czatów: pobierz [chat/deklaracja-dostepnosci.md](chat/deklaracja-dostepnosci.md), załącz go do rozmowy (albo wklej całą treść) i napisz np. „Przygotuj deklarację dostępności dla strony mojej biblioteki”.
+
+Wynik przed publikacją musi sprawdzić człowiek. W bezpłatnych czatach nie wpisuj danych, których nie chcesz przekazywać dostawcy; pola można uzupełnić samodzielnie po otrzymaniu HTML.
+
+Plik i wzorce HTML w skillu są budowane z jego źródeł. Po zmianie szablonu lub `references/warunki.md` uruchom `uv run scripts/zbuduj_czat.py`.
 
 ## Instalacja
 
@@ -40,6 +50,13 @@ Skopiuj (lub podlinkuj) wybrany katalog z `skills/` do miejsca, w którym Twój 
 | Aplikacja Claude | Ustawienia → Skills → wgraj spakowany katalog (.zip) | |
 
 Ścieżki dla poszczególnych agentów warto sprawdzić w ich aktualnej dokumentacji, bo się zmieniają.
+
+## Licencje
+
+- Kod (pliki w `scripts/`, także w skillach): [MIT](LICENSE).
+- Treści (pozostałe pliki, m.in. `SKILL.md`, `references/`, `assets/`, szablony i dokumentacja): [CC BY-SA 4.0](LICENSE-CONTENT).
+
+Autor: Jacek Zadrożny, 2026. Skill może zawierać materiały osób trzecich; źródła i szczegóły są w jego katalogu (`LICENSE.txt`, `references/`). Każdy skill ma własny `LICENSE.txt`, bo bywa kopiowany bez reszty repozytorium.
 
 ## Walidacja
 

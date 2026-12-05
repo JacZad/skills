@@ -1,0 +1,76 @@
+# Dane FIKCYJNE. Skopiuj plik i zastąp wszystkie wartości prawdziwymi.
+# Nieznaną wartość zapisz jako "UZUPEŁNIJ: czego brakuje" (generator się zatrzyma).
+# Usuń sekcje opcjonalne, które nie dotyczą podmiotu.
+
+typ: strona              # strona | aplikacja
+poziom_tytulu: 1         # 1 lub 2, zgodnie z szablonem serwisu
+podmiot: Przykładowy Urząd
+adres:
+  nazwa: przyklad.gov.pl # dla aplikacji: nazwa i numer wersji
+  url: https://przyklad.gov.pl
+
+daty:                    # format RRRR-MM-DD, bez cudzysłowu
+  publikacja: 2020-02-05
+  aktualizacja: 2024-10-23
+  sporzadzenie: 2020-02-05
+  przeglad: 2026-03-20   # opcjonalne, wymagane od pierwszego przeglądu
+
+stan: czesciowa          # pelna | czesciowa | niezgodna
+
+niedostepne:             # tylko dla czesciowa i niezgodna
+  niezgodnosci:
+    - opis: Pola formularza kontaktowego nie mają etykiet odczytywanych przez czytniki ekranu.
+      adres: https://przyklad.gov.pl/kontakt   # opcjonalne
+      alternatywa: Możesz też napisać do nas e-mail lub zadzwonić.   # opcjonalne
+  wylaczenia:
+    - opis: Dokumenty opublikowane przed 23 września 2018 r., niepotrzebne do bieżących zadań, nie są dostępne cyfrowo.
+      podstawa: art. 3 ust. 2 pkt 3
+  nadmierne_koszty:
+    elementy:
+      - Wirtualny spacer po urzędzie nie jest dostępny cyfrowo.
+    ocena:               # tytul + url albo tekst z wynikami oceny
+      tytul: Ocena kosztów zapewnienia dostępności wirtualnego spaceru
+      url: https://przyklad.gov.pl/ocena-kosztow
+
+ocena:                   # podstawa sporządzenia deklaracji
+  opis: Deklarację sporządziliśmy na podstawie samooceny z użyciem listy kontrolnej Ministerstwa Cyfryzacji.
+  raport:                # opcjonalne, ale oczekiwane
+    tytul: Raport z samooceny
+    url: https://przyklad.gov.pl/raport
+
+udogodnienia:            # opcjonalne
+  - tytul: Tłumaczenia na język migowy
+    tekst: Wszystkie nowe materiały wideo mają tłumaczenie na polski język migowy.
+
+skroty:                  # opcjonalne, tylko niestandardowe skróty
+  - Alt+W przenosi do wyszukiwarki.
+
+kontakt:
+  do_kogo: Jana Kowalskiego   # w dopełniaczu, po słowach "możesz zgłosić do"
+  email: dostepnosc@przyklad.gov.pl
+  telefon: 22 100 10 10
+
+skargi:
+  adresat: Dyrektor Przykładowego Urzędu
+  adres: ul. Przykładowa 12, 00-111 Przykład
+  email: sekretariat@przyklad.gov.pl
+
+aplikacje:               # opcjonalne, tylko dla typ: strona
+  - nazwa: Mój Urząd dla systemu Android
+    url: https://przyklad.gov.pl/aplikacja
+    deklaracja_url: https://przyklad.gov.pl/aplikacja/deklaracja
+
+architektura:
+  siedziba: Przykładowy Urząd, ul. Przykładowa 10, Przykład
+  opis:                  # akapity; można zostawić [] i podać tylko link
+    - Do wejścia A prowadzi podjazd dla wózków. W budynku nie ma windy.
+    - Toaleta dla osób z niepełnosprawnościami jest na parterze.
+    - Do budynku można wejść z psem asystującym.
+  link:                  # opcjonalne
+    tytul: Szczegółowy opis dostępności siedziby
+    url: https://przyklad.gov.pl/dostepnosc-architektoniczna
+
+komunikacja:
+  tlumacz: Z tłumaczem polskiego języka migowego można połączyć się online w godzinach pracy urzędu.   # obowiązkowo: czy jest i jak skorzystać, albo że go nie ma
+  inne:                  # opcjonalne
+    - W budynku nie ma pętli indukcyjnych.

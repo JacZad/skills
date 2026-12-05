@@ -1,0 +1,257 @@
+# /// script
+# requires-python = ">=3.10"
+# ///
+"""Sprawdza formę deklaracji dostępności w pliku HTML (Warunki techniczne 2.0).
+
+Użycie:
+    uv run scripts/sprawdz_deklaracje.py deklaracja.html
+
+Kod wyjścia 1 oznacza błędy. Skrypt nie ocenia prawdziwości treści
+ani dostępności całej strony.
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+import re
+import sys
+from collections import Counter
+from html.parser import HTMLParser
+from pathlib import Path
+
+PUSTE = set("area base br col embed hr img input link meta source track wbr".split())
+MIESIACE = ("stycznia lutego marca kwietnia maja czerwca lipca sierpnia "
+            "września października listopada grudnia").split()
+WYMAGANE_ID = ("wstep podmiot zakres url data-publikacja data-aktualizacja status kontakt "
+               "email telefon procedura data-sporzadzenie architektura komunikacja").split()
+INNE_ID = ("ocena data-przeglad aplikacje architektura-url").split()
+USTAWA = "o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych"
+STATUS = re.compile(
+    r"^Ta (strona internetowa|aplikacja mobilna) jest "
+    r"(?:(?P<pelna>w pełni zgodna z załącznikiem do ustawy o dostępności cyfrowej z dnia 4 kwietnia 2019 r\. "
+    + USTAWA + r"\.)"
+    r"|(?P<czesciowa>częściowo zgodna z załącznikiem do ustawy o dostępności cyfrowej z dnia 4 kwietnia 2019 r\. "
+    + USTAWA + r" z powodu (?:niezgodności i wyłączeń|niezgodności|wyłączeń) wymienionych poniżej\.)"
+    r"|(?P<niezgodna>niezgodna z załącznikiem do ustawy z dnia 4 kwietnia 2019 r\. "
+    + USTAWA + r" z powodu (?:niezgodności i wyłączeń|niezgodności|wyłączeń) wymienionych poniżej\.))$"
+)
+GRUPY = ("Niezgodność z załącznikiem", "Treści nieobjęte przepisami", "Nadmierne koszty")
+
+
+def norm(tekst: str) -> str:
+    return " ".join(tekst.split())
+
+
+class Wezel:
+    def __init__(self, tag: str, atrybuty: dict):
+        self.tag, self.atr, self.dzieci = tag, atrybuty, []
+
+    def tekst(self) -> str:
+        return "".join(d if isinstance(d, str) else d.tekst() for d in self.dzieci)
+
+    def wszystkie(self):
+        yield self
+        for d in self.dzieci:
+            if isinstance(d, Wezel):
+                yield from d.wszystkie()
+
+
+class Drzewo(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.korzen = Wezel("", {})
+        self.stos = [self.korzen]
+
+    def handle_starttag(self, tag, attrs):
+        w = Wezel(tag, {k: v or "" for k, v in attrs})
+        self.stos[-1].dzieci.append(w)
+        if tag not in PUSTE:
+            self.stos.append(w)
+
+    def handle_startendtag(self, tag, attrs):
+        self.stos[-1].dzieci.append(Wezel(tag, {k: v or "" for k, v in attrs}))
+
+    def handle_endtag(self, tag):
+        for i in range(len(self.stos) - 1, 0, -1):
+            if self.stos[i].tag == tag:
+                del self.stos[i:]
+                return
+
+    def handle_data(self, data):
+        if self.stos[-1].tag not in ("script", "style"):
+            self.stos[-1].dzieci.append(data)
+
+
+def sprawdz(html: str, dzis: dt.date) -> tuple[list[str], list[str]]:
+    p = Drzewo()
+    p.feed(html)
+    p.close()
+    wezly = list(p.korzen.wszystkie())
+    bledy: list[str] = []
+    uwagi: list[str] = []
+
+    licznik = Counter(w.atr["id"] for w in wezly if w.atr.get("id", "").startswith("a11y-"))
+    po_id = {w.atr["id"]: w for w in wezly if w.atr.get("id", "").startswith("a11y-")}
+    for nazwa in WYMAGANE_ID:
+        if f"a11y-{nazwa}" not in po_id:
+            bledy.append(f"brak identyfikatora a11y-{nazwa}")
+    znane = {f"a11y-{n}" for n in WYMAGANE_ID + INNE_ID}
+    for ident, ile in licznik.items():
+        if ile > 1:
+            bledy.append(f"identyfikator {ident} użyty {ile} razy")
+        if ident not in znane:
+            uwagi.append(f"identyfikator {ident} spoza tabeli (literówka?)")
+
+    naglowki = [(int(w.tag[1]), norm(w.tekst())) for w in wezly if re.fullmatch(r"h[1-6]", w.tag)]
+    start = next((i for i, (_, t) in enumerate(naglowki) if t == "Deklaracja dostępności"), None)
+    if start is None:
+        bledy.append("brak nagłówka o treści dokładnie 'Deklaracja dostępności'")
+        poziom, dalsze = 1, naglowki
+    else:
+        poziom, dalsze = naglowki[start][0], naglowki[start + 1:]
+        if poziom > 2:
+            bledy.append(f"tytuł deklaracji to h{poziom}, dozwolone h1 lub h2")
+
+    def znajdz(*warianty: str):
+        for i, (lvl, t) in enumerate(dalsze):
+            if re.sub(r"\s*-\s*", "-", t) in warianty:
+                return i, lvl, t
+        return None
+
+    def wymagaj(przesuniecie: int, *warianty: str):
+        trafienie = znajdz(*warianty)
+        if not trafienie:
+            bledy.append(f"brak nagłówka '{warianty[0]}'")
+            return None
+        i, lvl, t = trafienie
+        if lvl != poziom + przesuniecie:
+            bledy.append(f"nagłówek '{t}' to h{lvl}, powinien być h{poziom + przesuniecie}")
+        if t not in warianty:
+            uwagi.append(f"nagłówek '{t}': zalecana pisownia '{warianty[0]}'")
+        return i
+
+    status = po_id.get("a11y-status")
+    stan = None
+    if status:
+        m = STATUS.match(norm(status.tekst()))
+        if m:
+            stan = m.lastgroup
+        else:
+            bledy.append("a11y-status: treść nie odpowiada obowiązkowemu wzorcowi")
+
+    kolejnosc = [wymagaj(1, "Stan dostępności cyfrowej")]
+    niedostepne = znajdz("Niedostępne treści")
+    grupy = [(g, znajdz(g)) for g in GRUPY]
+    if stan in ("czesciowa", "niezgodna"):
+        kolejnosc.append(wymagaj(1, "Niedostępne treści"))
+        if not any(t for _, t in grupy):
+            bledy.append("sekcja 'Niedostępne treści' nie ma żadnej z grup: " + ", ".join(GRUPY))
+    elif stan == "pelna" and niedostepne:
+        bledy.append("stan 'w pełni zgodna', a jest sekcja 'Niedostępne treści'")
+    pozycje = [wymagaj(2, g) for g, t in grupy if t]
+    if pozycje != sorted(pozycje):
+        uwagi.append("grupy niedostępnych treści są w innej kolejności niż w tabeli struktury")
+    if znajdz("Nadmierne koszty") and "a11y-ocena" not in po_id:
+        bledy.append("nadmierne koszty bez wyników oceny lub linku (a11y-ocena), art. 8 ust. 3-4")
+
+    kolejnosc.append(wymagaj(1, "Przygotowanie deklaracji dostępności",
+                             "Przygotowanie deklaracji dostępności i jej aktualizacja"))
+    for tytul in ("Udogodnienia, ograniczenia i inne informacje", "Skróty klawiszowe"):
+        if znajdz(tytul):
+            kolejnosc.append(wymagaj(1, tytul))
+    kolejnosc.append(wymagaj(1, "Informacje zwrotne i dane kontaktowe"))
+    skargi = znajdz("Obsługa wniosków i skarg związanych z dostępnością")
+    if skargi and skargi[1] == poziom + 2:
+        uwagi.append("'Obsługa wniosków i skarg' o poziom niżej niż w tabeli struktury (tak jest we wzorcu kodu)")
+        kolejnosc.append(skargi[0])
+    else:
+        kolejnosc.append(wymagaj(1, "Obsługa wniosków i skarg związanych z dostępnością"))
+    kolejnosc.append(wymagaj(1, "Pozostałe informacje"))
+    if znajdz("Aplikacje mobilne"):
+        kolejnosc.append(wymagaj(2, "Aplikacje mobilne"))
+        if "a11y-aplikacje" not in po_id:
+            bledy.append("sekcja 'Aplikacje mobilne' bez identyfikatora a11y-aplikacje")
+    kolejnosc.append(wymagaj(2, "Dostępność architektoniczna"))
+    kolejnosc.append(wymagaj(2, "Dostępność komunikacyjno-informacyjna"))
+    obecne = [i for i in kolejnosc if i is not None]
+    if obecne != sorted(obecne):
+        bledy.append("sekcje są w innej kolejności niż w tabeli struktury")
+
+    wstep = po_id.get("a11y-wstep")
+    if wstep and not re.search(r"zobowiązuje się zapewnić dostępność swojej (strony internetowej|aplikacji mobilnej) "
+                               r"zgodnie z ustawą z dnia 4 kwietnia 2019 r\. " + USTAWA, norm(wstep.tekst())):
+        bledy.append("a11y-wstep: oświadczenie wstępne nie odpowiada obowiązkowemu wzorcowi")
+
+    daty = {}
+    for nazwa in ("data-publikacja", "data-aktualizacja", "data-sporzadzenie", "data-przeglad"):
+        w = po_id.get(f"a11y-{nazwa}")
+        if not w:
+            continue
+        if w.tag != "time":
+            bledy.append(f"a11y-{nazwa}: identyfikator musi być na znaczniku time, jest na {w.tag}")
+        iso = w.atr.get("datetime", "")
+        try:
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", iso):
+                raise ValueError
+            d = dt.date.fromisoformat(iso)
+        except ValueError:
+            bledy.append(f"a11y-{nazwa}: datetime='{iso}' nie jest datą RRRR-MM-DD")
+            continue
+        daty[nazwa] = d
+        widoczna = f"{d.day} {MIESIACE[d.month - 1]} {d.year}"
+        if not re.fullmatch(re.escape(widoczna) + r"( r\.| roku\.?)?", norm(w.tekst())):
+            bledy.append(f"a11y-{nazwa}: tekst '{norm(w.tekst())}' nie odpowiada zapisowi '{widoczna} r.'")
+        if d > dzis:
+            bledy.append(f"a11y-{nazwa}: data z przyszłości")
+    ostatni = daty.get("data-przeglad") or daty.get("data-sporzadzenie")
+    termin = dzis.year if dzis > dt.date(dzis.year, 3, 31) else dzis.year - 1
+    if ostatni and ostatni.year < termin:
+        bledy.append(f"brak przeglądu przed terminem 31 marca {termin} r. (art. 11)")
+
+    for ident, schemat in (("a11y-url", r"https?://"), ("a11y-email", r"mailto:.+@"),
+                           ("a11y-architektura-url", r"https?://")):
+        w = po_id.get(ident)
+        if w and not re.match(schemat, w.atr.get("href", "")):
+            bledy.append(f"{ident}: brak poprawnego atrybutu href")
+    tel = po_id.get("a11y-telefon")
+    if tel and len(re.sub(r"\D", "", tel.tekst())) < 9:
+        bledy.append("a11y-telefon: brak numeru telefonu")
+
+    if not any(re.match(r"https?://(www\.|bip\.)?(b)?rpo\.gov\.pl", w.atr.get("href", ""))
+               for w in wezly if w.tag == "a"):
+        bledy.append("brak linku do strony Rzecznika Praw Obywatelskich (art. 10 ust. 4 pkt 10)")
+    calosc = norm(p.korzen.tekst())
+    if not re.search(r"\b7 dni\b", calosc):
+        bledy.append("brak terminu 7 dni na zapewnienie dostępności (art. 18 ust. 3)")
+    if not re.search(r"\b(2|dwa|dwóch) miesi", calosc):
+        bledy.append("brak maksymalnego terminu 2 miesięcy (art. 18 ust. 4)")
+    komunikacja = po_id.get("a11y-komunikacja")
+    if komunikacja and "migow" not in komunikacja.tekst():
+        uwagi.append("a11y-komunikacja: brak informacji o tłumaczu języka migowego lub link wymaga ręcznego sprawdzenia")
+    if "UZUPEŁNIJ" in calosc.upper():
+        bledy.append("w treści zostały pola UZUPEŁNIJ")
+    return bledy, uwagi
+
+
+def main() -> int:
+    for strumien in (sys.stdout, sys.stderr):
+        strumien.reconfigure(encoding="utf-8")
+    if len(sys.argv) != 2:
+        print("Użycie: uv run scripts/sprawdz_deklaracje.py deklaracja.html", file=sys.stderr)
+        return 1
+    try:
+        html = Path(sys.argv[1]).read_text(encoding="utf-8-sig")
+    except (OSError, UnicodeError) as exc:
+        print(f"Nie można odczytać pliku (wymagane UTF-8): {exc}", file=sys.stderr)
+        return 1
+    bledy, uwagi = sprawdz(html, dt.date.today())
+    for b in bledy:
+        print(f"błąd: {b}")
+    for u in uwagi:
+        print(f"uwaga: {u}")
+    print(f"\nBłędy: {len(bledy)}, uwagi: {len(uwagi)}")
+    return 1 if bledy else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
