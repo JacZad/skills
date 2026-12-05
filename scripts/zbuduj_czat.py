@@ -8,7 +8,8 @@ Użycie:
     uv run scripts/zbuduj_czat.py            # zapisuje pliki
     uv run scripts/zbuduj_czat.py --sprawdz  # kod 1, gdy pliki są nieaktualne
 
-Źródła: szablon Jinja i references/warunki.md w skillu deklaracja-dostepnosci.
+Źródła: szablon Jinja i references/warunki.md w skillu deklaracja-dostepnosci
+oraz wszystkie pliki skilla nadmierne-koszty.
 """
 
 from __future__ import annotations
@@ -172,12 +173,36 @@ Na końcu napisz, że to kontrola przez model, a nie automatyczna, więc człowi
 {warunki}"""
 
 
+def czat_koszty() -> str:
+    """Plik czatu składany z SKILL.md, wzorca i referencji, bez osobnych instrukcji."""
+    skill = REPO / "skills" / "nadmierne-koszty"
+    tresc = (skill / "SKILL.md").read_text(encoding="utf-8").split("\n---\n", 1)[1].strip()
+    podstawy = (skill / "references" / "podstawy.md").read_text(encoding="utf-8")
+    wzorzec = (skill / "assets" / "wzor-oceny.html").read_text(encoding="utf-8")
+    tresc = (tresc.replace("[podstawy](references/podstawy.md)", "część „Podstawy” niżej")
+             .replace("[wzorzec](assets/wzor-oceny.html)", "wzorzec niżej"))
+    return f"""<!-- Plik tworzony przez scripts/zbuduj_czat.py. Nie edytuj ręcznie. -->
+Samodzielna instrukcja dla czatu AI. Jeśli użytkownik tylko ją przesłał, zapytaj, czy chce przygotować nową ocenę, czy sprawdzić istniejącą.
+
+Licencja: CC BY-SA 4.0. Opracowanie: Jacek Zadrożny, 2026, na podstawie materiałów z gov.pl i przepisów wymienionych w części „Podstawy”. Autor nie wymaga podawania autorstwa w ocenach utworzonych z pomocą tego pliku (w zakresie własnego wkładu).
+
+{tresc}
+
+## Wzorzec dokumentu
+
+```html
+{wzorzec}```
+
+## {podstawy.removeprefix("# ").replace(chr(10) + "## ", chr(10) + "### ")}"""
+
+
 def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     pliki = {
         SKILL / "assets" / "wzor-strona.html": wzor("strona"),
         SKILL / "assets" / "wzor-aplikacja.html": wzor("aplikacja"),
         REPO / "chat" / "deklaracja-dostepnosci.md": plik_czatu(),
+        REPO / "chat" / "nadmierne-koszty.md": czat_koszty(),
     }
     nieaktualne = [p for p, t in pliki.items() if not p.is_file() or p.read_text(encoding="utf-8") != t]
     if "--sprawdz" in sys.argv:

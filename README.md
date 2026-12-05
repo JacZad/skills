@@ -29,14 +29,15 @@ a11y-skills/
 | Skill | Opis |
 | --- | --- |
 | [deklaracja-dostepnosci](skills/deklaracja-dostepnosci/SKILL.md) | Tworzenie, przegląd i sprawdzanie deklaracji dostępności (Warunki techniczne 2.0). Działa w terminalu i w czacie; Python opcjonalny. |
+| [nadmierne-koszty](skills/nadmierne-koszty/SKILL.md) | Ocena nadmiernych kosztów z art. 8: przygotowanie i sprawdzenie. Bez skryptów. |
 
 ## Czat bez instalacji
 
-Dla ChatGPT, Gemini, Copilota, Claude i innych czatów: pobierz [chat/deklaracja-dostepnosci.md](chat/deklaracja-dostepnosci.md), załącz go do rozmowy (albo wklej całą treść) i napisz np. „Przygotuj deklarację dostępności dla strony mojej biblioteki”.
+Dla ChatGPT, Gemini, Copilota, Claude i innych czatów: pobierz plik [deklaracja-dostepnosci](chat/deklaracja-dostepnosci.md) albo [nadmierne-koszty](chat/nadmierne-koszty.md), załącz go do rozmowy (albo wklej całą treść) i napisz np. „Przygotuj deklarację dostępności dla strony mojej biblioteki”.
 
 Wynik przed publikacją musi sprawdzić człowiek. W bezpłatnych czatach nie wpisuj danych, których nie chcesz przekazywać dostawcy; pola można uzupełnić samodzielnie po otrzymaniu HTML.
 
-Plik i wzorce HTML w skillu są budowane z jego źródeł. Po zmianie szablonu lub `references/warunki.md` uruchom `uv run scripts/zbuduj_czat.py`.
+Pliki czatu i wzorce HTML deklaracji są budowane ze źródeł skilli. Po zmianie skilla uruchom `uv run scripts/zbuduj_czat.py`.
 
 ## Instalacja
 
