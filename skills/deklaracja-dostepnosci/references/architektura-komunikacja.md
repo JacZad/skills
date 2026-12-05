@@ -128,7 +128,15 @@ Podaj wynik w tej kolejności:
 4. **Znaczniki** z proponowanym fragmentem HTML.
 5. Na prośbę: **poprawiony tekst** sekcji. Fakty bierz tylko z obecnego tekstu i odpowiedzi użytkownika. Każdy brak oznacz `UZUPEŁNIJ: …`.
 
-Zbierając dane do nowej deklaracji, pytaj grupami A1–A5 i B, nie po jednym pytaniu.
+## F. Wywiad
+
+Zbierając dane o budynku i komunikacji, pytaj po jednym pytaniu w wiadomości. Każda odpowiedź może zmienić kolejne pytania:
+
+- Pomijaj pytania, na które odpowiedź już padła lub które straciły sens. Przykład: gdy w budynku nie ma windy, nie pytaj o alfabet Braille'a w windzie.
+- Dopytuj o skutki odpowiedzi przeczącej. Przykład: „osoba na wózku nie wejdzie do budynku” → „Jak szkoła może obsłużyć taką osobę: przed wejściem, e-mailem, telefonicznie?”
+- Gdy odpowiedź jest częściowa, dopytaj o brakującą część, zanim przejdziesz dalej.
+- Zaczynaj od pytań, które rozgałęziają wywiad: wejście, kondygnacje i winda, tłumacz PJM.
+- Pytaj zwykłym językiem, bez numerów pytań i źródeł. Co kilka odpowiedzi pokaż krótko, co już zapisałeś.
 
 ## Przykład
 

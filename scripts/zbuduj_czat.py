@@ -119,7 +119,7 @@ Pytaj zwykłym językiem, w jednej wiadomości najwyżej o jedną grupę:
 2. Data publikacji, ostatniej istotnej aktualizacji i sporządzenia deklaracji.
 3. Jak oceniono dostępność, link do raportu, wykryte problemy (co, gdzie, jak obejść), wyłączenia, nadmierne koszty z wynikami oceny.
 4. Kontakt w sprawie dostępności (osoba lub komórka, e-mail, telefon) i adresat skarg (nazwa, adres, e-mail).
-5. Budynek siedziby i tłumacz języka migowego online. Pytaj grupami według części „Pytania do sekcji o dostępności architektonicznej i komunikacyjno-informacyjnej”.
+5. Budynek siedziby i tłumacz języka migowego online. Tu pytaj po jednym pytaniu, według części „Pytania do sekcji o dostępności architektonicznej i komunikacyjno-informacyjnej”, punkt „F. Wywiad”.
 6. Niestandardowe skróty klawiszowe, aplikacje mobilne, inne informacje.
 
 Potem zaproponuj stan zgodności z uzasadnieniem i oddaj cały HTML w jednym bloku kodu.

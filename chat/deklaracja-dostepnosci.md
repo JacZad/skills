@@ -24,7 +24,7 @@ Pytaj zwykłym językiem, w jednej wiadomości najwyżej o jedną grupę:
 2. Data publikacji, ostatniej istotnej aktualizacji i sporządzenia deklaracji.
 3. Jak oceniono dostępność, link do raportu, wykryte problemy (co, gdzie, jak obejść), wyłączenia, nadmierne koszty z wynikami oceny.
 4. Kontakt w sprawie dostępności (osoba lub komórka, e-mail, telefon) i adresat skarg (nazwa, adres, e-mail).
-5. Budynek siedziby i tłumacz języka migowego online. Pytaj grupami według części „Pytania do sekcji o dostępności architektonicznej i komunikacyjno-informacyjnej”.
+5. Budynek siedziby i tłumacz języka migowego online. Tu pytaj po jednym pytaniu, według części „Pytania do sekcji o dostępności architektonicznej i komunikacyjno-informacyjnej”, punkt „F. Wywiad”.
 6. Niestandardowe skróty klawiszowe, aplikacje mobilne, inne informacje.
 
 Potem zaproponuj stan zgodności z uzasadnieniem i oddaj cały HTML w jednym bloku kodu.
@@ -486,7 +486,15 @@ Podaj wynik w tej kolejności:
 4. **Znaczniki** z proponowanym fragmentem HTML.
 5. Na prośbę: **poprawiony tekst** sekcji. Fakty bierz tylko z obecnego tekstu i odpowiedzi użytkownika. Każdy brak oznacz `UZUPEŁNIJ: …`.
 
-Zbierając dane do nowej deklaracji, pytaj grupami A1–A5 i B, nie po jednym pytaniu.
+### F. Wywiad
+
+Zbierając dane o budynku i komunikacji, pytaj po jednym pytaniu w wiadomości. Każda odpowiedź może zmienić kolejne pytania:
+
+- Pomijaj pytania, na które odpowiedź już padła lub które straciły sens. Przykład: gdy w budynku nie ma windy, nie pytaj o alfabet Braille'a w windzie.
+- Dopytuj o skutki odpowiedzi przeczącej. Przykład: „osoba na wózku nie wejdzie do budynku” → „Jak szkoła może obsłużyć taką osobę: przed wejściem, e-mailem, telefonicznie?”
+- Gdy odpowiedź jest częściowa, dopytaj o brakującą część, zanim przejdziesz dalej.
+- Zaczynaj od pytań, które rozgałęziają wywiad: wejście, kondygnacje i winda, tłumacz PJM.
+- Pytaj zwykłym językiem, bez numerów pytań i źródeł. Co kilka odpowiedzi pokaż krótko, co już zapisałeś.
 
 ### Przykład
 

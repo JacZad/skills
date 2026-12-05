@@ -59,7 +59,7 @@ Bez `uv` zapisz dane jako JSON o tych samych kluczach co w przykładzie YAML (da
 
 ## Tryb A: nowa deklaracja
 
-1. Zbierz dane. Pytaj o brakujące w kilku grupach, nie po jednym polu:
+1. Zbierz dane. Pytaj o brakujące w kilku grupach, nie po jednym polu (wyjątek: budynek i komunikację zbieraj wywiadem po jednym pytaniu, zob. lista pytań, część F):
    - strona czy aplikacja, nazwa podmiotu, adres (dla aplikacji nazwa, wersja i adres pobrania), osobna deklaracja dla każdej wersji językowej;
    - daty publikacji i ostatniej istotnej aktualizacji, data sporządzenia deklaracji;
    - sposób i wyniki oceny, link do raportu;
