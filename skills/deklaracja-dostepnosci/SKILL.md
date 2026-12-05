@@ -4,7 +4,7 @@ description: Tworzy, przegląda i sprawdza deklarację dostępności strony inte
 license: MIT (scripts/), CC-BY-SA-4.0 (pozostałe pliki); zob. LICENSE.txt
 compatibility: Działa także w czacie bez uruchamiania kodu. Opcjonalnie Python 3.10+; kontrola nie ma zależności, generator wymaga Jinja2, a dla danych YAML także PyYAML (uv instaluje je sam).
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Deklaracja dostępności
@@ -24,7 +24,7 @@ metadata:
 ## Twarde reguły
 
 1. Nie wymyślaj faktów: dat, błędów, danych kontaktowych, opisu budynku, tłumacza języka migowego. Brakującą wartość zapisz jako `UZUPEŁNIJ: ...` i zapytaj.
-2. Nie przypisuj stanu zgodności bez oceny (samoocena, audyt, oświadczenie wykonawcy). Jeśli jej nie było, powiedz, że najpierw trzeba ją wykonać.
+2. Nie przypisuj stanu zgodności bez oceny (samoocena, audyt, oświadczenie wykonawcy). Jeśli jej nie było, powiedz, że najpierw trzeba ją wykonać. Stan „pełna” bez linku do raportu wymaga `ocena.potwierdzona: true`; ustaw to tylko po wyraźnym potwierdzeniu użytkownika.
 3. Stan odnosi się do **załącznika do ustawy** (oparty na WCAG 2.1, poziom AA). Błędy dotyczące kryteriów dodanych w WCAG 2.2 same nie obniżają stanu; możesz je opisać w „Udogodnienia, ograniczenia i inne informacje”.
 4. Nie przeredagowuj tytułu, śródtytułów, oświadczenia wstępnego, zdania o stanie ani dat. Opisy błędów pisz prostym, nietechnicznym językiem.
 

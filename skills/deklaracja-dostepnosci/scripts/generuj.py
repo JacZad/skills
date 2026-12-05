@@ -48,7 +48,7 @@ SCHEMAT = {
         "nadmierne_koszty?": {"elementy": [str],
                               "ocena": {"tytul?": str, "url?": str, "tekst?": str}},
     },
-    "ocena": {"opis": str, "raport?": LINK},
+    "ocena": {"opis": str, "raport?": LINK, "potwierdzona?": bool},
     "udogodnienia?": [{"tytul": str, "tekst": str}],
     "skroty?": [str],
     "kontakt": {"do_kogo": str, "email": str, "telefon": str},
@@ -68,7 +68,8 @@ def sprawdz(wartosc, wzor, sciezka: str, bledy: list[str]):
         znane = {k.rstrip("?") for k in wzor}
         for k in wartosc:
             if k not in znane:
-                bledy.append(f"{sciezka}.{k}: nieznane pole (literówka?)")
+                bledy.append(f"{sciezka}.{k}: nieznane pole (literówka? w zapisie {{...}} "
+                             "wartość z przecinkiem ujmij w cudzysłów)")
         wynik = {}
         for klucz, podwzor in wzor.items():
             k = klucz.rstrip("?")
@@ -89,7 +90,7 @@ def sprawdz(wartosc, wzor, sciezka: str, bledy: list[str]):
         bledy.append(f"{sciezka}: {wartosc}")
         return wartosc
     if type(wartosc) is not wzor:
-        nazwy = {str: "tekst", int: "liczba", dt.date: "data RRRR-MM-DD bez cudzysłowu"}
+        nazwy = {str: "tekst", int: "liczba", bool: "true albo false", dt.date: "data RRRR-MM-DD bez cudzysłowu"}
         bledy.append(f"{sciezka}: oczekiwany typ: {nazwy[wzor]}")
         return wartosc
     klucz = sciezka.rsplit(".", 1)[-1]
@@ -142,12 +143,16 @@ def reguly(d: dict, dzis: dt.date) -> tuple[list[str], list[str]]:
         bledy.append("daty.przeglad: wcześniejsza niż sporządzenie deklaracji")
     ostatni_termin = dzis.year if dzis > dt.date(dzis.year, 3, 31) else dzis.year - 1
     if (daty["przeglad"] or daty["sporzadzenie"]).year < ostatni_termin:
-        uwagi.append(f"brak przeglądu deklaracji przed terminem 31 marca {ostatni_termin} r.")
+        bledy.append(f"daty.przeglad: brak przeglądu deklaracji przed terminem 31 marca {ostatni_termin} r.; "
+                     "wykonaj przegląd i wpisz jego datę")
 
     if d["typ"] == "aplikacja" and d["aplikacje"]:
         bledy.append("aplikacje: sekcja występuje tylko w deklaracji strony internetowej")
     if not (d["architektura"]["opis"] or d["architektura"]["link"]):
         bledy.append("architektura: podaj opis albo link")
+    if d["stan"] == "pelna" and not (d["ocena"]["raport"] or d["ocena"]["potwierdzona"]):
+        bledy.append("stan 'pelna' wymaga ocena.raport albo ocena.potwierdzona: true "
+                     "(użytkownik potwierdził, że ocenę faktycznie wykonano)")
     if not d["ocena"]["raport"]:
         uwagi.append("ocena.raport: brak linku do raportu lub oświadczenia, będącego podstawą deklaracji")
     return bledy, uwagi

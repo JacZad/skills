@@ -34,6 +34,7 @@ niedostepne:             # tylko dla czesciowa i niezgodna
 
 ocena:                   # podstawa sporządzenia deklaracji
   opis: Deklarację sporządziliśmy na podstawie samooceny z użyciem listy kontrolnej Ministerstwa Cyfryzacji.
+  # potwierdzona: true    # tylko gdy brak raportu przy stanie "pelna": ocenę faktycznie wykonano
   raport:                # opcjonalne, ale oczekiwane
     tytul: Raport z samooceny
     url: https://przyklad.gov.pl/raport

@@ -82,16 +82,52 @@ class Drzewo(HTMLParser):
             self.stos[-1].dzieci.append(data)
 
 
+def ukryty(w: Wezel) -> bool:
+    styl = w.atr.get("style", "").replace(" ", "").lower()
+    return "hidden" in w.atr or w.atr.get("aria-hidden", "").lower() == "true" or "display:none" in styl
+
+
+def usun_ukryte(w: Wezel) -> int:
+    """Usuwa z drzewa ukryte elementy; zwraca ich liczbę."""
+    ile = 0
+    widoczne = []
+    for d in w.dzieci:
+        if isinstance(d, Wezel) and ukryty(d):
+            ile += 1
+            continue
+        if isinstance(d, Wezel):
+            ile += usun_ukryte(d)
+        widoczne.append(d)
+    w.dzieci = widoczne
+    return ile
+
+
+def data_z_tekstu(tekst: str) -> dt.date | None:
+    m = re.search(r"\b(\d{1,2}) (" + "|".join(MIESIACE) + r") (\d{4})\b", norm(tekst))
+    if not m:
+        return None
+    try:
+        return dt.date(int(m[3]), MIESIACE.index(m[2]) + 1, int(m[1]))
+    except ValueError:
+        return None
+
+
 def sprawdz(html: str, dzis: dt.date) -> tuple[list[str], list[str]]:
     p = Drzewo()
     p.feed(html)
     p.close()
+    ukryte = usun_ukryte(p.korzen)
     wezly = list(p.korzen.wszystkie())
     bledy: list[str] = []
     uwagi: list[str] = []
+    if ukryte:
+        uwagi.append(f"pominięto ukryte elementy (hidden, aria-hidden, display:none): {ukryte}")
 
     licznik = Counter(w.atr["id"] for w in wezly if w.atr.get("id", "").startswith("a11y-"))
-    po_id = {w.atr["id"]: w for w in wezly if w.atr.get("id", "").startswith("a11y-")}
+    po_id: dict[str, Wezel] = {}
+    for w in wezly:
+        if w.atr.get("id", "").startswith("a11y-"):
+            po_id.setdefault(w.atr["id"], w)  # przy duplikacie oceniamy pierwsze wystąpienie
     for nazwa in WYMAGANE_ID:
         if f"a11y-{nazwa}" not in po_id:
             bledy.append(f"brak identyfikatora a11y-{nazwa}")
@@ -146,8 +182,20 @@ def sprawdz(html: str, dzis: dt.date) -> tuple[list[str], list[str]]:
         kolejnosc.append(wymagaj(1, "Niedostępne treści"))
         if not any(t for _, t in grupy):
             bledy.append("sekcja 'Niedostępne treści' nie ma żadnej z grup: " + ", ".join(GRUPY))
-    elif stan == "pelna" and niedostepne:
-        bledy.append("stan 'w pełni zgodna', a jest sekcja 'Niedostępne treści'")
+    elif stan == "pelna":
+        obecne_sekcje = ["Niedostępne treści"] if niedostepne else []
+        obecne_sekcje += [g for g, t in grupy if t]
+        if obecne_sekcje:
+            bledy.append("stan 'w pełni zgodna', a są sekcje: " + ", ".join(obecne_sekcje))
+    jest_niezgodnosc = bool(grupy[0][1])
+    jest_wylaczenie = bool(grupy[1][1] or grupy[2][1])
+    if stan in ("czesciowa", "niezgodna") and (jest_niezgodnosc or jest_wylaczenie):
+        oczekiwany = " i ".join(x for x, jest in (("niezgodności", jest_niezgodnosc),
+                                                  ("wyłączeń", jest_wylaczenie)) if jest)
+        podany = re.search(r"z powodu (.+) wymienionych poniżej", norm(status.tekst()))[1]
+        if podany != oczekiwany:
+            bledy.append(f"a11y-status: powód '{podany}' nie odpowiada grupom niedostępnych treści, "
+                         f"powinno być '{oczekiwany}'")
     pozycje = [wymagaj(2, g) for g, t in grupy if t]
     if pozycje != sorted(pozycje):
         uwagi.append("grupy niedostępnych treści są w innej kolejności niż w tabeli struktury")
@@ -196,6 +244,11 @@ def sprawdz(html: str, dzis: dt.date) -> tuple[list[str], list[str]]:
             d = dt.date.fromisoformat(iso)
         except ValueError:
             bledy.append(f"a11y-{nazwa}: datetime='{iso}' nie jest datą RRRR-MM-DD")
+            d = data_z_tekstu(w.tekst())  # CMS często gubi znacznik; termin i tak sprawdzamy
+            if d:
+                daty[nazwa] = d
+            elif nazwa in ("data-sporzadzenie", "data-przeglad"):
+                bledy.append(f"a11y-{nazwa}: nie można odczytać daty, sprawdź ręcznie termin 31 marca")
             continue
         daty[nazwa] = d
         widoczna = f"{d.day} {MIESIACE[d.month - 1]} {d.year}"

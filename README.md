@@ -67,6 +67,8 @@ uv run scripts/validate_skills.py
 
 Skrypt sprawdza frontmatter każdego `SKILL.md` według specyfikacji (nazwa, opis, długości, zgodność nazwy z katalogiem) oraz zalecany limit 500 linii.
 
+Testy skryptów: `uv run tests/test_deklaracja.py`.
+
 ## Tworzenie nowego skilla
 
 1. Skopiuj `templates/SKILL.md` do `skills/<nazwa-skilla>/SKILL.md`.
