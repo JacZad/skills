@@ -5,6 +5,7 @@
 - Ministerstwo Cyfryzacji, Centrum Rozwoju Kompetencji Cyfrowych, „Warunki techniczne publikacji i struktura dokumentu elektronicznego deklaracji dostępności”, wersja 2.0 z 16.07.2024 r.: <https://www.gov.pl/web/cyfryzacja/warunki-techniczne-publikacji-oraz-struktura-dokumentu-elektronicznego-deklaracji-dostepnosci>
 - Przykładowa deklaracja: <https://www.gov.pl/web/dostepnosc-cyfrowa/deklaracja-dostepnosci-przyklad>
 - Ustawa, Dz.U. 2023 poz. 1440: <https://api.sejm.gov.pl/eli/acts/DU/2023/1440/text.html>
+- Ustawa z 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami, Dz.U. 2024 poz. 1411, art. 6 (w `architektura-komunikacja.md`): <https://api.sejm.gov.pl/eli/acts/DU/2024/1411/text.html>
 
 Stan sprawdzony 5 grudnia 2026 r. Przy ważnych decyzjach sprawdź, czy nie ma nowszej wersji.
 

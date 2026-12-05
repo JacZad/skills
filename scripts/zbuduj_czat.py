@@ -8,7 +8,7 @@ Użycie:
     uv run scripts/zbuduj_czat.py            # zapisuje pliki
     uv run scripts/zbuduj_czat.py --sprawdz  # kod 1, gdy pliki są nieaktualne
 
-Źródła: szablon Jinja i references/warunki.md w skillu deklaracja-dostepnosci
+Źródła: szablon Jinja, references/warunki.md i references/architektura-komunikacja.md w skillu deklaracja-dostepnosci
 oraz wszystkie pliki skilla nadmierne-koszty.
 """
 
@@ -91,6 +91,8 @@ def zdania_o_stanie() -> str:
 def plik_czatu() -> str:
     warunki = (SKILL / "references" / "warunki.md").read_text(encoding="utf-8")
     warunki = warunki[warunki.index("## Struktura"):].replace("\n## ", "\n### ").replace("## ", "### ", 1)
+    pytania = (SKILL / "references" / "architektura-komunikacja.md").read_text(encoding="utf-8")
+    pytania = re.sub(r"^(#+) ", r"#\1 ", pytania, flags=re.M)
     return f"""<!-- Plik tworzony przez scripts/zbuduj_czat.py. Nie edytuj ręcznie. -->
 # Deklaracja dostępności: instrukcja dla czatu
 
@@ -117,7 +119,7 @@ Pytaj zwykłym językiem, w jednej wiadomości najwyżej o jedną grupę:
 2. Data publikacji, ostatniej istotnej aktualizacji i sporządzenia deklaracji.
 3. Jak oceniono dostępność, link do raportu, wykryte problemy (co, gdzie, jak obejść), wyłączenia, nadmierne koszty z wynikami oceny.
 4. Kontakt w sprawie dostępności (osoba lub komórka, e-mail, telefon) i adresat skarg (nazwa, adres, e-mail).
-5. Budynek siedziby (adres, wejścia, winda, toaleta, parking, pies asystujący) i tłumacz języka migowego online.
+5. Budynek siedziby i tłumacz języka migowego online. Pytaj grupami według części „Pytania do sekcji o dostępności architektonicznej i komunikacyjno-informacyjnej”.
 6. Niestandardowe skróty klawiszowe, aplikacje mobilne, inne informacje.
 
 Potem zaproponuj stan zgodności z uzasadnieniem i oddaj cały HTML w jednym bloku kodu.
@@ -137,7 +139,7 @@ Poproś o obecny kod HTML. Zapytaj o zmiany. Dodaj lub zmień datę ostatniego p
 
 ### Sprawdzenie istniejącej deklaracji
 
-Poproś o kod źródłowy HTML. Mając sam tekst, oceń treść i napisz, że kodu nie sprawdzono. Zgłoś każdy błąd z poprawką.
+Poproś o kod źródłowy HTML. Mając sam tekst, oceń treść i napisz, że kodu nie sprawdzono. Sekcje o architekturze i komunikacji oceń według części „Pytania do sekcji…”. Zgłoś każdy błąd z poprawką.
 
 ### Kontrola przed oddaniem
 
@@ -170,7 +172,9 @@ Na końcu napisz, że to kontrola przez model, a nie automatyczna, więc człowi
 
 ## Warunki i podstawy prawne
 
-{warunki}"""
+{warunki}
+
+{pytania}"""
 
 
 def czat_koszty() -> str:

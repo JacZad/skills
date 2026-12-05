@@ -64,7 +64,7 @@ Bez `uv` zapisz dane jako JSON o tych samych kluczach co w przykładzie YAML (da
    - daty publikacji i ostatniej istotnej aktualizacji, data sporządzenia deklaracji;
    - sposób i wyniki oceny, link do raportu;
    - osoba lub komórka od dostępności (imię i nazwisko lub nazwa, e-mail, telefon) i adresat skarg;
-   - dostępność architektoniczna siedziby (z adresem), tłumacz języka migowego online;
+   - dostępność architektoniczna siedziby (z adresem), tłumacz języka migowego online; pytaj według [listy pytań](references/architektura-komunikacja.md);
    - niestandardowe skróty klawiszowe, aplikacje mobilne, wyniki oceny nadmiernych kosztów.
 2. Ustal stan zgodności i przypisz każdy problem do jednej grupy: niezgodność, treści nieobjęte przepisami, nadmierne koszty. Uzasadnij wybór użytkownikowi.
 3. Skopiuj [dane przykładowe](assets/dane-przyklad.yaml) do katalogu roboczego użytkownika i zastąp **wszystkie** wartości. Dane z przykładu są fikcyjne.
@@ -90,7 +90,7 @@ Bez `uv` zapisz dane jako JSON o tych samych kluczach co w przykładzie YAML (da
 
 1. Poproś o źródło HTML (nie sam tekst, bo potrzebne są znaczniki i identyfikatory). Mając tylko tekst lub zrzut ekranu, oceń treść i zaznacz, że kodu nie sprawdzono.
 2. Jeśli możesz, zapisz HTML do pliku i uruchom `sprawdz_deklaracje.py`; inaczej sprawdź ręcznie.
-3. Oceń ręcznie to, czego skrypt nie widzi: czy stan pasuje do opisanych błędów, czy opisy wskazują element, miejsce, problem i alternatywę, czy wyłączenia mają właściwą podstawę z art. 3, czy opis architektury i tłumacza języka migowego jest konkretny, czy link do deklaracji jest dostępny z nawigacji.
+3. Treść sekcji o architekturze i komunikacji oceń według [listy pytań](references/architektura-komunikacja.md). Oceń ręcznie też to, czego skrypt nie widzi: czy stan pasuje do opisanych błędów, czy opisy wskazują element, miejsce, problem i alternatywę, czy wyłączenia mają właściwą podstawę z art. 3, czy opis architektury i tłumacza języka migowego jest konkretny, czy link do deklaracji jest dostępny z nawigacji.
 4. Zgłoś błędy z propozycją poprawki. Poprawioną deklarację generuj tylko na prośbę, trybem B.
 5. Na prośbę o poprawki w samym HTML popraw sam tylko formę, której brzmienie wynika z przepisów lub z kodu:
    - oświadczenie wstępne i zdanie o stanie: przywróć obowiązkowe brzmienie, zachowując nazwę podmiotu, zakres i stan;
