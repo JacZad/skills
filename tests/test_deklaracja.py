@@ -90,6 +90,32 @@ class Kontrola(unittest.TestCase):
         html = self.html.replace("w ciągu 7 dni", "w terminie") + "<p hidden>7 dni</p>"
         self.ma(bledy(html), "7 dni")
 
+    def test_komunikaty_wskazuja_roznice(self):
+        html = self.html.replace("zgodnie z ustawą z dnia", "zgodnie z przepisami ustawy z dnia")
+        html = html.replace("z powodu niezgodności i wyłączeń", "z powodu niezgodności lub wyłączeń")
+        b = bledy(html)
+        self.ma(b, "'przepisami ustawy' zamiast 'ustawą'")
+        self.ma(b, "'lub' zamiast 'i'")
+
+    def test_dodatkowe_zdanie_wstepu_nie_jest_roznica(self):
+        html = self.html.replace("zgodnie z ustawą z dnia", "zgodnie z przepisami ustawy z dnia")
+        html = re.sub(r"(podmiotów publicznych\.)(</p>)", r"\1 Dotyczy strony x.pl.\2", html, count=1)
+        self.assertFalse(any("zbędne" in x for x in bledy(html) if "a11y-wstep" in x), bledy(html))
+
+    def test_niepelna_i_inna_data(self):
+        niepelna = re.sub(r'(id="a11y-data-publikacja"[^>]*>)\d+ ', r"\1", self.html)
+        self.ma(bledy(niepelna), "niepełna")
+        inna = re.sub(r'(id="a11y-data-publikacja"[^>]*>[^<]*?)\d{4}', r"\g<1>2017", self.html)
+        self.ma(bledy(inna), "różni się od datetime")
+
+    def test_poziom_naglowka_wzgledem_tytulu(self):
+        html = self.html.replace("<h2>Skróty klawiszowe</h2>", "<h3>Skróty klawiszowe</h3>")
+        if html == self.html:
+            self.skipTest("przykład nie ma skrótów klawiszowych")
+        self.ma(bledy(html), "tytuł deklaracji jest w h1")
+        przesuniete = re.sub(r"<(/?)h([1-5])>", lambda m: f"<{m[1]}h{int(m[2]) + 1}>", self.html)
+        self.assertEqual(bledy(przesuniete), [])
+
     def test_duplikat_daje_jeden_blad(self):
         html = self.html + '<p id="a11y-status">inna treść</p>'
         self.assertEqual(len(bledy(html)), 1, bledy(html))

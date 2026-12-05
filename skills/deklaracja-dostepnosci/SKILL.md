@@ -4,7 +4,7 @@ description: Tworzy, przegląda i sprawdza deklarację dostępności strony inte
 license: MIT (scripts/), CC-BY-SA-4.0 (pozostałe pliki); zob. LICENSE.txt
 compatibility: Działa także w czacie bez uruchamiania kodu. Opcjonalnie Python 3.10+; kontrola nie ma zależności, generator wymaga Jinja2, a dla danych YAML także PyYAML (uv instaluje je sam).
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
 ---
 
 # Deklaracja dostępności

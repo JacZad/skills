@@ -13,6 +13,7 @@ ani dostępności całej strony.
 from __future__ import annotations
 
 import datetime as dt
+import difflib
 import re
 import sys
 from collections import Counter
@@ -102,6 +103,34 @@ def usun_ukryte(w: Wezel) -> int:
     return ile
 
 
+def roznica(jest: str, ma_byc: str) -> str:
+    """Opisuje różnice słowo po słowie, najwyżej trzy."""
+    a, b = jest.split(), ma_byc.split()
+    opisy = []
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        x, y = " ".join(a[i1:i2]), " ".join(b[j1:j2])
+        if op == "replace":
+            opisy.append(f"'{x}' zamiast '{y}'")
+        elif op == "delete":
+            opisy.append(f"zbędne '{x}'")
+        elif op == "insert":
+            opisy.append(f"brak '{y}'")
+    reszta = f" (i {len(opisy) - 3} więcej)" if len(opisy) > 3 else ""
+    return "; ".join(opisy[:3]) + reszta
+
+
+def oczekiwany_status(tekst: str, powod: str) -> str:
+    zakres = "aplikacja mobilna" if "aplikacja mobilna" in tekst else "strona internetowa"
+    if "w pełni" in tekst:
+        return (f"Ta {zakres} jest w pełni zgodna z załącznikiem do ustawy o dostępności cyfrowej "
+                f"z dnia 4 kwietnia 2019 r. {USTAWA}.")
+    if "częściowo" in tekst:
+        return (f"Ta {zakres} jest częściowo zgodna z załącznikiem do ustawy o dostępności cyfrowej "
+                f"z dnia 4 kwietnia 2019 r. {USTAWA} z powodu {powod} wymienionych poniżej.")
+    return (f"Ta {zakres} jest niezgodna z załącznikiem do ustawy z dnia 4 kwietnia 2019 r. "
+            f"{USTAWA} z powodu {powod} wymienionych poniżej.")
+
+
 def data_z_tekstu(tekst: str) -> dt.date | None:
     m = re.search(r"\b(\d{1,2}) (" + "|".join(MIESIACE) + r") (\d{4})\b", norm(tekst))
     if not m:
@@ -161,7 +190,8 @@ def sprawdz(html: str, dzis: dt.date) -> tuple[list[str], list[str]]:
             return None
         i, lvl, t = trafienie
         if lvl != poziom + przesuniecie:
-            bledy.append(f"nagłówek '{t}' to h{lvl}, powinien być h{poziom + przesuniecie}")
+            bledy.append(f"nagłówek '{t}' to h{lvl}, powinien być h{poziom + przesuniecie}: tytuł deklaracji "
+                         f"jest w h{poziom}, a to nagłówek {przesuniecie + 1}. poziomu struktury")
         if t not in warianty:
             uwagi.append(f"nagłówek '{t}': zalecana pisownia '{warianty[0]}'")
         return i
@@ -172,8 +202,7 @@ def sprawdz(html: str, dzis: dt.date) -> tuple[list[str], list[str]]:
         m = STATUS.match(norm(status.tekst()))
         if m:
             stan = m.lastgroup
-        else:
-            bledy.append("a11y-status: treść nie odpowiada obowiązkowemu wzorcowi")
+
 
     kolejnosc = [wymagaj(1, "Stan dostępności cyfrowej")]
     niedostepne = znajdz("Niedostępne treści")
@@ -196,6 +225,12 @@ def sprawdz(html: str, dzis: dt.date) -> tuple[list[str], list[str]]:
         if podany != oczekiwany:
             bledy.append(f"a11y-status: powód '{podany}' nie odpowiada grupom niedostępnych treści, "
                          f"powinno być '{oczekiwany}'")
+    if status and stan is None:
+        powod = " i ".join(x for x, jest in (("niezgodności", jest_niezgodnosc),
+                                             ("wyłączeń", jest_wylaczenie)) if jest) or "niezgodności"
+        tekst = norm(status.tekst())
+        bledy.append("a11y-status: treść nie odpowiada obowiązkowemu wzorcowi: "
+                     + roznica(tekst, oczekiwany_status(tekst, powod)))
     pozycje = [wymagaj(2, g) for g, t in grupy if t]
     if pozycje != sorted(pozycje):
         uwagi.append("grupy niedostępnych treści są w innej kolejności niż w tabeli struktury")
@@ -210,7 +245,8 @@ def sprawdz(html: str, dzis: dt.date) -> tuple[list[str], list[str]]:
     kolejnosc.append(wymagaj(1, "Informacje zwrotne i dane kontaktowe"))
     skargi = znajdz("Obsługa wniosków i skarg związanych z dostępnością")
     if skargi and skargi[1] == poziom + 2:
-        uwagi.append("'Obsługa wniosków i skarg' o poziom niżej niż w tabeli struktury (tak jest we wzorcu kodu)")
+        uwagi.append("'Obsługa wniosków i skarg' jest podsekcją 'Informacji zwrotnych': to dozwolone, "
+                     "tak układa ją wzorzec kodu w Warunkach technicznych; nic nie trzeba zmieniać")
         kolejnosc.append(skargi[0])
     else:
         kolejnosc.append(wymagaj(1, "Obsługa wniosków i skarg związanych z dostępnością"))
@@ -228,7 +264,16 @@ def sprawdz(html: str, dzis: dt.date) -> tuple[list[str], list[str]]:
     wstep = po_id.get("a11y-wstep")
     if wstep and not re.search(r"zobowiązuje się zapewnić dostępność swojej (strony internetowej|aplikacji mobilnej) "
                                r"zgodnie z ustawą z dnia 4 kwietnia 2019 r\. " + USTAWA, norm(wstep.tekst())):
-        bledy.append("a11y-wstep: oświadczenie wstępne nie odpowiada obowiązkowemu wzorcowi")
+        tekst = norm(wstep.tekst())
+        koniec = tekst.find("publicznych.")
+        if koniec != -1:  # dalsze zdania oświadczenia są dozwolone
+            tekst = tekst[:koniec + len("publicznych.")]
+        podmiot = norm(po_id["a11y-podmiot"].tekst()) if "a11y-podmiot" in po_id else "[podmiot]"
+        zakres = "aplikacji mobilnej" if "aplikacji mobilnej" in tekst else "strony internetowej"
+        wzor = (f"{podmiot} zobowiązuje się zapewnić dostępność swojej {zakres} zgodnie z ustawą "
+                f"z dnia 4 kwietnia 2019 r. {USTAWA}.")
+        bledy.append("a11y-wstep: oświadczenie wstępne nie odpowiada obowiązkowemu wzorcowi: "
+                     + roznica(tekst, wzor))
 
     daty = {}
     for nazwa in ("data-publikacja", "data-aktualizacja", "data-sporzadzenie", "data-przeglad"):
@@ -253,7 +298,14 @@ def sprawdz(html: str, dzis: dt.date) -> tuple[list[str], list[str]]:
         daty[nazwa] = d
         widoczna = f"{d.day} {MIESIACE[d.month - 1]} {d.year}"
         if not re.fullmatch(re.escape(widoczna) + r"( r\.| roku\.?)?", norm(w.tekst())):
-            bledy.append(f"a11y-{nazwa}: tekst '{norm(w.tekst())}' nie odpowiada zapisowi '{widoczna} r.'")
+            tekst = norm(w.tekst())
+            z_tekstu = data_z_tekstu(tekst)
+            if z_tekstu is None:
+                bledy.append(f"a11y-{nazwa}: widoczna data '{tekst}' jest niepełna lub w złym formacie, "
+                             f"powinno być '{widoczna} r.' (zgodnie z datetime='{iso}')")
+            else:
+                bledy.append(f"a11y-{nazwa}: widoczna data '{tekst}' różni się od datetime='{iso}'; "
+                             f"ustal, która jest prawdziwa, i popraw drugą")
         if d > dzis:
             bledy.append(f"a11y-{nazwa}: data z przyszłości")
     ostatni = daty.get("data-przeglad") or daty.get("data-sporzadzenie")
