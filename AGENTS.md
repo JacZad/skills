@@ -13,6 +13,9 @@ Repozytorium zawiera skille dla agentów AI wspierające dostępność cyfrową.
 - `description`: 1–1024 znaki. Mówi, co skill robi i kiedy go użyć. Zawiera słowa kluczowe, po których agent rozpozna zadanie (np. „WCAG”, „audyt”, „kontrast”, „ARIA”, „deklaracja dostępności”).
 - Opcjonalnie: `license`, `compatibility` (tylko gdy skill ma realne wymagania środowiskowe), `metadata` (mapa string → string, np. `version`, `author`).
 - Nie używamy pól specyficznych dla jednego agenta. `allowed-tools` jest eksperymentalne, dodajemy je tylko z uzasadnieniem.
+- Skill jest samowystarczalny: dane, których potrzebuje (akty, grafiki, wzorce), leżą w skillu (`assets/` lub własny katalog danych). Dane z zewnętrznego źródła mają skrypt odświeżania w `scripts/`. Nie dzielimy funkcji na skille zależne od siebie, bo specyfikacja nie przewiduje zależności.
+- Licencja: `license: MIT (scripts/), CC-BY-SA-4.0 (pozostałe pliki); zob. LICENSE.txt` i plik `LICENSE.txt` w skillu. Materiały cudzego autorstwa opisujemy w nim osobno (autor, licencja, źródło).
+- Skill, który ma działać tylko na wyraźną prośbę, mówi to w `description` (np. „Użyj tylko wtedy, gdy użytkownik wprost prosi o …”).
 
 ## Pisanie treści
 
@@ -29,7 +32,13 @@ Repozytorium zawiera skille dla agentów AI wspierające dostępność cyfrową.
 uv run scripts/validate_skills.py
 ```
 
-Po dodaniu skilla zaktualizuj tabelę w README.md i listy skilli w `.github/ISSUE_TEMPLATE/*.yml`.
+Po dodaniu skilla zaktualizuj tabelę w README.md i listy skilli w `.github/ISSUE_TEMPLATE/*.yml`. Plugin `a11y` (`.claude-plugin/`) i paczki .zip znajdują nowe skille same.
+
+## Wydanie
+
+1. Podnieś wersję w `.claude-plugin/plugin.json` i zrób commit.
+2. `git tag vX.Y.Z && git push origin vX.Y.Z`.
+3. GitHub Actions (`.github/workflows/wydanie.yml`) buduje paczki i tworzy wydanie. Lokalnie paczki zbudujesz przez `uv run scripts/zbuduj_paczki.py`.
 
 ## Konwencje
 
