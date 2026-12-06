@@ -1,0 +1,112 @@
+[
+  {
+    "plik": "svg/audiodeskrypcja.svg",
+    "nazwa": "Audiodeskrypcja",
+    "opis": "Litery AD, a po ich prawej stronie trzy łuki oznaczające fale dźwięku."
+  },
+  {
+    "plik": "svg/audioprzewodnik.svg",
+    "nazwa": "Audioprzewodnik",
+    "opis": "Słuchawki z mikrofonem na pałąku. Kabel prowadzi do prostokątnego urządzenia z przyciskami."
+  },
+  {
+    "plik": "svg/ciche-godziny.svg",
+    "nazwa": "Ciche godziny",
+    "opis": "Tarcza zegara z zaczernionym trójkątnym wycinkiem. Pod nią przekreślony głośnik."
+  },
+  {
+    "plik": "svg/dostepnosc-dla-osob-w-spektrum-autyzmu.svg",
+    "nazwa": "Dostępność dla osób w spektrum autyzmu",
+    "opis": "Głowa w profilu, zwrócona w prawo, z literą A w środku."
+  },
+  {
+    "plik": "svg/dostepnosc-dla-osob-z-niepelnosprawnoscia-intelektualna.svg",
+    "nazwa": "Dostępność dla osób z niepełnosprawnością intelektualną",
+    "opis": "Głowa w profilu, zwrócona w prawo, z literami NI w środku."
+  },
+  {
+    "plik": "svg/dostepnosc-dla-osob-z-niepelnosprawnoscia-ruchowa.svg",
+    "nazwa": "Dostępność dla osób z niepełnosprawnością ruchową",
+    "opis": "Osoba na wózku w dynamicznej pozie, pochylona do przodu, z dużym kołem wózka."
+  },
+  {
+    "plik": "svg/dostepnosc.svg",
+    "nazwa": "Dostępność",
+    "opis": "Okrąg, a w nim postać człowieka z rozłożonymi ramionami i nogami. Uniwersalny symbol dostępności."
+  },
+  {
+    "plik": "svg/etr.svg",
+    "nazwa": "ETR",
+    "opis": "Uśmiechnięta postać trzymająca otwartą książkę, z uniesionym kciukiem jednej dłoni."
+  },
+  {
+    "plik": "svg/lektor-polski.svg",
+    "nazwa": "Lektor polski",
+    "opis": "Głowa w profilu, zwrócona w prawo, a obok niej dymek z napisem PL."
+  },
+  {
+    "plik": "svg/materialy-dotykowe.svg",
+    "nazwa": "Materiały dotykowe",
+    "opis": "Dłoń z rozstawionymi palcami, nad którą znajdują się trzy kropki oznaczające wypukłe elementy."
+  },
+  {
+    "plik": "svg/miejsce-wyciszenia.svg",
+    "nazwa": "Miejsce wyciszenia",
+    "opis": "Kwadrat z zaokrąglonymi rogami, a w nim głowa w profilu i dłoń z uniesionym palcem wskazującym przed twarzą."
+  },
+  {
+    "plik": "svg/napisy-angielskie.svg",
+    "nazwa": "Napisy angielskie",
+    "opis": "Prostokątny dymek napisów z napisem ENG i dwiema liniami tekstu pod nim."
+  },
+  {
+    "plik": "svg/napisy-dla-nieslyszacych.svg",
+    "nazwa": "Napisy dla niesłyszących",
+    "opis": "Prostokątny dymek napisów z dwiema liniami tekstu."
+  },
+  {
+    "plik": "svg/napisy-na-zywo.svg",
+    "nazwa": "Napisy na żywo",
+    "opis": "Prostokątny dymek napisów z napisem LIVE i dwiema liniami tekstu pod nim."
+  },
+  {
+    "plik": "svg/napisy-polskie.svg",
+    "nazwa": "Napisy polskie",
+    "opis": "Prostokątny dymek napisów z napisem PL i dwiema liniami tekstu pod nim."
+  },
+  {
+    "plik": "svg/petla-indukcyjna.svg",
+    "nazwa": "Pętla indukcyjna",
+    "opis": "Ucho przekreślone ukośną linią, a obok niego litera T."
+  },
+  {
+    "plik": "svg/prowadzenie-w-pjm.svg",
+    "nazwa": "Prowadzenie w PJM",
+    "opis": "Głowa w profilu, a pod nią dwie dłonie ułożone w geście języka migowego."
+  },
+  {
+    "plik": "svg/przedprzewodnik.svg",
+    "nazwa": "Przedprzewodnik",
+    "opis": "Otwarta książka, a nad nią okrąg ze strzałką skierowaną w prawo."
+  },
+  {
+    "plik": "svg/sluchawki-wyciszajace.svg",
+    "nazwa": "Słuchawki wyciszające",
+    "opis": "Słuchawki nauszne, a pod nimi przekreślony głośnik."
+  },
+  {
+    "plik": "svg/system-fm.svg",
+    "nazwa": "System FM",
+    "opis": "Ucho przekreślone ukośną linią, z łukami fal dźwięku po lewej stronie i napisem FM po prawej."
+  },
+  {
+    "plik": "svg/tlumaczenie-na-jezyk-obcy.svg",
+    "nazwa": "Tłumaczenie na język obcy",
+    "opis": "Dwa nakładające się kwadratowe pola: w lewym znak japońskiego pisma, w prawym litera A."
+  },
+  {
+    "plik": "svg/tlumaczenie-na-pjm.svg",
+    "nazwa": "Tłumaczenie na PJM",
+    "opis": "Dwie dłonie ułożone w geście języka migowego."
+  }
+]

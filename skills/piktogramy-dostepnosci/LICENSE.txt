@@ -1,0 +1,14 @@
+Licencje skilla piktogramy-dostepnosci
+======================================
+
+1. Kod w katalogu scripts/: licencja MIT, Copyright (c) 2026 Jacek Zadrożny.
+   Pełny tekst: plik LICENSE w korzeniu repozytorium.
+2. SKILL.md: Creative Commons Uznanie autorstwa - Na tych samych warunkach 4.0
+   Międzynarodowe (CC BY-SA 4.0). Autor opracowania: Jacek Zadrożny, 2026.
+3. Piktogramy w assets/svg/: autor Tomasz Grabowski, prawa autorskie Fundacja
+   Kultury Bez Barier (https://kulturabezbarier.org/), licencja CC BY-SA 4.0.
+   Źródło i opis zmian względem oryginału:
+   https://github.com/JacZad/piktogramy-dostepnosci
+   Pełny tekst licencji: assets/LICENSE.
+   assets/piktogramy.json zawiera nazwy i opisy wyjęte z tych plików
+   i obowiązuje go ta sama licencja.
