@@ -4,8 +4,6 @@ Zestaw skilli dla agentów AI, które pomagają projektować, tworzyć i audytow
 
 Skille są zgodne z otwartą specyfikacją [Agent Skills](https://agentskills.io/specification), więc działają w agentach, które ją obsługują: Claude (Claude Code, aplikacja Claude), GitHub Copilot, OpenAI Codex, Hermes i innych.
 
-> Status: wersja robocza, repozytorium prywatne.
-
 ## Struktura
 
 ```
@@ -19,9 +17,10 @@ a11y-skills/
 ├── templates/SKILL.md      # szablon nowego skilla
 ├── LICENSE                 # MIT (kod)
 ├── LICENSE-CONTENT         # CC BY-SA 4.0 (treści)
-├── scripts/validate_skills.py
+├── scripts/               # validate_skills.py, zbuduj_paczki.py, zbuduj_czat.py
+├── .claude-plugin/         # marketplace i plugin Claude Code
 ├── AGENTS.md               # zasady pracy w repo (dla ludzi i agentów)
-└── .github/workflows/      # walidacja w CI
+└── .github/workflows/      # wydania z paczkami .zip
 ```
 
 ## Lista skilli
@@ -43,16 +42,47 @@ Pliki czatu i wzorce HTML deklaracji są budowane ze źródeł skilli. Po zmiani
 
 ## Instalacja
 
-Skopiuj (lub podlinkuj) wybrany katalog z `skills/` do miejsca, w którym Twój agent szuka skilli:
+Wszystkie skille instalujesz razem. Jeśli korzystasz z agenta AI, możesz mu po prostu napisać: „Zainstaluj skille z https://github.com/JacZad/skills według README”.
+
+### Claude Code
+
+```
+/plugin marketplace add JacZad/skills
+/plugin install a11y@a11y-skills
+```
+
+Skille pojawią się z prefiksem `a11y:` (np. `a11y:deklaracja-dostepnosci`). Aktualizacja: `/plugin marketplace update a11y-skills`.
+
+### Aplikacja Claude (claude.ai, desktop)
+
+Pobierz paczki `.zip` z [najnowszego wydania](https://github.com/JacZad/skills/releases/latest) i wgraj każdą w Ustawienia → Skills. Aplikacja przyjmuje jeden skill na plik, dlatego każdy skill ma osobną paczkę.
+
+### GitHub Copilot, OpenAI Codex i inne agenty
+
+Skopiuj katalogi z `skills/` do katalogu skilli agenta. Najprościej z pełnej paczki [a11y-skills.zip](https://github.com/JacZad/skills/releases/latest/download/a11y-skills.zip), w której każdy skill leży w osobnym katalogu.
 
 | Agent | Skille projektu | Skille użytkownika |
 | --- | --- | --- |
-| Claude Code | `.claude/skills/` | `~/.claude/skills/` |
+| Claude Code (bez pluginu) | `.claude/skills/` | `~/.claude/skills/` |
 | GitHub Copilot | `.github/skills/` | `~/.copilot/skills/` |
 | OpenAI Codex | `.agents/skills/` | `~/.agents/skills/` |
-| Aplikacja Claude | Ustawienia → Skills → wgraj spakowany katalog (.zip) | |
 
 Ścieżki dla poszczególnych agentów warto sprawdzić w ich aktualnej dokumentacji, bo się zmieniają.
+
+### Instrukcja dla agenta AI
+
+Jeśli jesteś agentem i masz zainstalować te skille:
+
+1. Ustal, w jakim agencie działasz. W Claude Code użyj dwóch poleceń `/plugin` z sekcji wyżej (albo poproś użytkownika, żeby je wpisał) i zakończ.
+2. W pozostałych agentach pobierz `https://github.com/JacZad/skills/releases/latest/download/a11y-skills.zip` (albo sklonuj repozytorium) i rozpakuj każdy katalog skilla do katalogu skilli użytkownika z tabeli wyżej. Zapytaj, czy instalować dla użytkownika, czy tylko dla bieżącego projektu.
+3. Każdy skill musi leżeć bezpośrednio w katalogu skilli: `<katalog-skilli>/<nazwa>/SKILL.md`, bez dodatkowego poziomu.
+4. Zachowaj podkatalogi `scripts/`, `references/`, `assets/` i `akty-prawne/`: skille z nich korzystają.
+5. Skrypty uruchamia się przez `uv run`. Jeśli nie ma `uv`, powiedz o tym użytkownikowi; skille działają też bez skryptów, ale z mniejszą kontrolą.
+6. Na koniec wypisz zainstalowane skille i ich ścieżki.
+
+### Wydania (dla autora)
+
+Paczki buduje `uv run scripts/zbuduj_paczki.py` (wynik w `dist/`). Wydanie z paczkami i plikami czatu tworzy GitHub Actions po wypchnięciu tagu, np. `git tag v0.1.0 && git push origin v0.1.0`. Przed tagiem podnieś wersję w `.claude-plugin/plugin.json`.
 
 ## Licencje
 

@@ -1,0 +1,17 @@
+{
+  "name": "a11y-skills",
+  "owner": { "name": "Jacek Zadrożny" },
+  "metadata": {
+    "description": "Skille dostępności cyfrowej: deklaracja dostępności, nadmierne koszty, akty prawne, piktogramy dostępności."
+  },
+  "plugins": [
+    {
+      "name": "a11y",
+      "source": "./",
+      "description": "Wszystkie skille z repozytorium a11y-skills: deklaracja dostępności (WT 2.0), ocena nadmiernych kosztów (art. 8), polskie akty prawne z ISAP, piktogramy dostępności.",
+      "license": "MIT, CC-BY-SA-4.0",
+      "keywords": ["dostępność", "accessibility", "a11y", "WCAG", "deklaracja dostępności", "ISAP", "piktogramy"],
+      "category": "productivity"
+    }
+  ]
+}
