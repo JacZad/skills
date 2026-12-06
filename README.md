@@ -86,6 +86,10 @@ Jeśli jesteś agentem i masz zainstalować te skille:
 
 Paczki buduje `uv run scripts/zbuduj_paczki.py` (wynik w `dist/`). Wydanie z paczkami i plikami czatu tworzy GitHub Actions po wypchnięciu tagu, np. `git tag v0.1.0 && git push origin v0.1.0`. Przed tagiem podnieś wersję w `.claude-plugin/plugin.json`.
 
+## Zgłaszanie problemów i pomysłów
+
+Błędy, nieaktualne przepisy, propozycje nowych skilli i inne pomysły zgłaszaj w zakładce [Issues](https://github.com/JacZad/skills/issues). Napisz, którego skilla dotyczy zgłoszenie, w jakim agencie go używasz i co się stało (najlepiej z przykładem). Nie wklejaj danych osobowych ani poufnych dokumentów.
+
 ## Licencje
 
 - Kod (pliki w `scripts/`, także w skillach): [MIT](LICENSE).
