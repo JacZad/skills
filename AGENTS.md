@@ -11,6 +11,7 @@ Repozytorium zawiera skille dla agentów AI wspierające dostępność cyfrową.
 - Katalog: `skills/<nazwa>/`, plik `SKILL.md` w środku.
 - `name`: 1–64 znaki, tylko `a-z`, `0-9` i `-`, bez myślnika na początku/końcu i bez `--`. Identyczny z nazwą katalogu.
 - `description`: 1–1024 znaki. Mówi, co skill robi i kiedy go użyć. Zawiera słowa kluczowe, po których agent rozpozna zadanie (np. „WCAG”, „audyt”, „kontrast”, „ARIA”, „deklaracja dostępności”).
+- Wersja: `metadata.version` w formacie `X.Y.Z` w cudzysłowie (np. `"0.1.0"`), wymagana przez walidator. Przy zmianie skilla podnieś ją: poprawka → Z, nowa funkcja lub zmiana zachowania → Y, zmiana niezgodna wstecz (np. inny format danych wejściowych) → X.
 - Opcjonalnie: `license`, `compatibility` (tylko gdy skill ma realne wymagania środowiskowe), `metadata` (mapa string → string, np. `version`, `author`).
 - Nie używamy pól specyficznych dla jednego agenta. `allowed-tools` jest eksperymentalne, dodajemy je tylko z uzasadnieniem.
 - Skill jest samowystarczalny: dane, których potrzebuje (akty, grafiki, wzorce), leżą w skillu (`assets/` lub własny katalog danych). Dane z zewnętrznego źródła mają skrypt odświeżania w `scripts/`. Nie dzielimy funkcji na skille zależne od siebie, bo specyfikacja nie przewiduje zależności.
@@ -36,7 +37,7 @@ Po dodaniu skilla zaktualizuj tabelę w README.md i listy skilli w `.github/ISSU
 
 ## Wydanie
 
-1. Podnieś wersję w `.claude-plugin/plugin.json` i zrób commit.
+1. Sprawdź, czy zmienione skille mają podniesione `metadata.version`. Podnieś wersję w `.claude-plugin/plugin.json` (wersja całego zestawu) i zrób commit.
 2. `git tag vX.Y.Z && git push origin vX.Y.Z`.
 3. GitHub Actions (`.github/workflows/wydanie.yml`) buduje paczki i tworzy wydanie. Lokalnie paczki zbudujesz przez `uv run scripts/zbuduj_paczki.py`.
 

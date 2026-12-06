@@ -3,6 +3,7 @@ name: piktogramy-dostepnosci
 description: Dodaje piktogramy dostępności Fundacji Kultury Bez Barier (audiodeskrypcja, napisy, PJM, pętla indukcyjna, ETR, miejsce wyciszenia i inne) do materiałów - stron HTML, Markdown, dokumentów Word, prezentacji, plakatów i PDF - z poprawnym tekstem alternatywnym i oznaczeniem licencji CC BY-SA 4.0. Użyj tylko wtedy, gdy użytkownik wprost prosi o piktogramy, ikony lub oznaczenia udogodnień dostępnościowych, albo chce odświeżyć zestaw piktogramów.
 license: MIT (scripts/), CC-BY-SA-4.0 (pozostałe pliki, w tym piktogramy); zob. LICENSE.txt
 metadata:
+  version: "0.1.0"
   zrodlo: https://github.com/JacZad/piktogramy-dostepnosci
 ---
 

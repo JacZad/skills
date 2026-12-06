@@ -1,6 +1,8 @@
 ---
 name: akty-prawne
 description: Odpowiada na pytania o treść polskich aktów prawnych (ustaw, rozporządzeń) na podstawie dołączonej bazy z dosłownym tekstem z ISAP oraz importuje do niej nowe akty. Użyj, gdy użytkownik pyta, co mówi przepis, jaki jest termin, obowiązek, kara, definicja, prosi o zacytowanie lub zinterpretowanie artykułu, albo chce dodać akt z ISAP, odświeżyć go po nowelizacji lub uzupełnić opisy w spisie treści. Nie odpowiadaj o treści przepisów z pamięci, jeśli akt jest w bazie.
+metadata:
+  version: "0.1.0"
 ---
 
 # Korzystanie z aktów prawnych

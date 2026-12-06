@@ -20,6 +20,7 @@ from pathlib import Path
 import yaml
 
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+VERSION_RE = re.compile(r"^\d+\.\d+\.\d+$")
 ALLOWED_FIELDS = {"name", "description", "license", "compatibility", "metadata", "allowed-tools"}
 MAX_LINES = 500
 
@@ -80,6 +81,11 @@ def validate_skill(skill_dir: Path) -> tuple[list[str], list[str]]:
             isinstance(k, str) and isinstance(v, str) for k, v in meta.items()
         ):
             errors.append("'metadata' musi być mapą string → string (wersje w cudzysłowie, np. \"1.0\")")
+    version = meta.get("version") if isinstance(meta, dict) else None
+    if version is None:
+        errors.append("brak 'metadata.version' (np. version: \"0.1.0\")")
+    elif not isinstance(version, str) or not VERSION_RE.match(version):
+        errors.append(f"'metadata.version' = {version!r}: oczekiwano X.Y.Z w cudzysłowie, np. \"0.1.0\"")
 
     tools = data.get("allowed-tools")
     if tools is not None and not isinstance(tools, str):
