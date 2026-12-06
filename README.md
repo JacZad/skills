@@ -1,5 +1,7 @@
 # a11y-skills
 
+> **Język: polski.** Skille, instrukcje i dokumentacja są po polsku i dotyczą głównie polskich przepisów. *Language: Polish. Agent skills for digital accessibility under Polish law.*
+
 Zestaw skilli dla agentów AI, które pomagają projektować, tworzyć i audytować dostępne produkty cyfrowe (WCAG 2.2, EN 301 549, polska ustawa o dostępności cyfrowej).
 
 Skille są zgodne z otwartą specyfikacją [Agent Skills](https://agentskills.io/specification), więc działają w agentach, które ją obsługują: Claude (Claude Code, aplikacja Claude), GitHub Copilot, OpenAI Codex, Hermes i innych.
