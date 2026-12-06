@@ -1,0 +1,46 @@
+name: Błąd w skillu
+description: Skill działa źle, podaje nieaktualne przepisy albo nie da się go zainstalować.
+title: "[Błąd] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Dziękuję za zgłoszenie. Nie wklejaj danych osobowych ani poufnych dokumentów.
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Którego skilla dotyczy zgłoszenie?
+      options:
+        - deklaracja-dostepnosci
+        - nadmierne-koszty
+        - akty-prawne
+        - piktogramy-dostepnosci
+        - instalacja lub cały zestaw
+        - inny / nie wiem
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: W jakim agencie używasz skilla?
+      placeholder: np. Claude Code, aplikacja Claude, GitHub Copilot, Codex
+    validations:
+      required: true
+  - type: textarea
+    id: co-sie-stalo
+    attributes:
+      label: Co się stało?
+      description: Opisz, co zrobił skill, i wklej fragment odpowiedzi lub komunikat błędu.
+    validations:
+      required: true
+  - type: textarea
+    id: oczekiwane
+    attributes:
+      label: Czego się spodziewałeś lub spodziewałaś?
+    validations:
+      required: true
+  - type: textarea
+    id: przyklad
+    attributes:
+      label: Jak to powtórzyć?
+      description: Polecenie lub pytanie, które wpisałeś(-aś), i przykładowe dane (bez danych osobowych).

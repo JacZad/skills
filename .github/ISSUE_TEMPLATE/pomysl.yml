@@ -1,0 +1,30 @@
+name: Pomysł lub nowy skill
+description: Propozycja nowego skilla, nowej funkcji albo zmiany w istniejącym.
+title: "[Pomysł] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Czego dotyczy pomysł?
+      options:
+        - nowy skill
+        - deklaracja-dostepnosci
+        - nadmierne-koszty
+        - akty-prawne
+        - piktogramy-dostepnosci
+        - instalacja lub cały zestaw
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Jaki problem ma rozwiązać?
+      description: Kto i w jakiej sytuacji by z tego skorzystał?
+    validations:
+      required: true
+  - type: textarea
+    id: propozycja
+    attributes:
+      label: Jak to widzisz?
+      description: Przykład polecenia i oczekiwanego wyniku, przepisy lub materiały, na których skill powinien się opierać.

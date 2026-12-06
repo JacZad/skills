@@ -29,7 +29,7 @@ Repozytorium zawiera skille dla agentów AI wspierające dostępność cyfrową.
 uv run scripts/validate_skills.py
 ```
 
-Po dodaniu skilla zaktualizuj tabelę w README.md.
+Po dodaniu skilla zaktualizuj tabelę w README.md i listy skilli w `.github/ISSUE_TEMPLATE/*.yml`.
 
 ## Konwencje
 

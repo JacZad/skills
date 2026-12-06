@@ -88,7 +88,7 @@ Paczki buduje `uv run scripts/zbuduj_paczki.py` (wynik w `dist/`). Wydanie z pac
 
 ## Zgłaszanie problemów i pomysłów
 
-Błędy, nieaktualne przepisy, propozycje nowych skilli i inne pomysły zgłaszaj przez **[nowe zgłoszenie (issue)](https://github.com/JacZad/skills/issues/new)**. Wcześniejsze zgłoszenia znajdziesz w zakładce [Issues](https://github.com/JacZad/skills/issues). Napisz, którego skilla dotyczy zgłoszenie, w jakim agencie go używasz i co się stało (najlepiej z przykładem). Nie wklejaj danych osobowych ani poufnych dokumentów.
+Błędy, nieaktualne przepisy, propozycje nowych skilli i inne pomysły zgłaszaj przez **[nowe zgłoszenie (issue)](https://github.com/JacZad/skills/issues/new)**. Wcześniejsze zgłoszenia znajdziesz w zakładce [Issues](https://github.com/JacZad/skills/issues). Formularz zapyta o skill, agenta i przykład. Nie wklejaj danych osobowych ani poufnych dokumentów.
 
 ## Licencje
 
