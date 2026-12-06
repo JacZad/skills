@@ -1,0 +1,1465 @@
+{
+ "meta": {
+  "slug": "ustawa-o-zapewnianiu-spelniania-wymagan-dostepnosci",
+  "tytul": "Ustawa z dnia 26 kwietnia 2024 r. o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze",
+  "tekst": "Dz.U. 2024 poz. 731",
+  "eli": "DU/2024/731",
+  "akt_bazowy_eli": "DU/2024/731",
+  "stan_na": "2024-04-26",
+  "pobrano": "2026-11-25",
+  "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2024/731/text.html",
+  "format_zrodla": "html",
+  "liczba_artykulow": 88,
+  "tekst_sha256": "4be636a897e1d694c182b8500408e26c715746fb6bdbff735759e7552b9a565f",
+  "ostrzezenia": [],
+  "pominiete": [],
+  "przypisy_tytulu": {},
+  "uwagi_importu": [],
+  "porownanie": null,
+  "sekcje": [
+   {
+    "id": "rozdzial-1",
+    "label": "Rozdział 1",
+    "tytul": "Przepisy ogólne",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-1",
+     "art-2",
+     "art-3",
+     "art-4",
+     "art-5",
+     "art-6"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-2",
+    "label": "Rozdział 2",
+    "tytul": "Zapewnianie spełniania wymagań dostępności produktów i usług",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-7",
+     "art-8",
+     "art-9",
+     "art-10",
+     "art-11",
+     "art-12",
+     "art-13",
+     "art-14",
+     "art-15",
+     "art-16",
+     "art-17",
+     "art-18",
+     "art-19",
+     "art-20",
+     "art-21",
+     "art-22"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-3",
+    "label": "Rozdział 3",
+    "tytul": "Obowiązki podmiotów gospodarczych",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-23",
+     "art-24",
+     "art-25",
+     "art-26",
+     "art-27",
+     "art-28",
+     "art-29",
+     "art-30",
+     "art-31",
+     "art-32",
+     "art-33",
+     "art-34"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-4",
+    "label": "Rozdział 4",
+    "tytul": "Dochodzenie praw przez konsumentów",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-35",
+     "art-36",
+     "art-37"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-5",
+    "label": "Rozdział 5",
+    "tytul": "Nadzór rynku w zakresie spełniania wymagań dostępności produktów i usług",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-38",
+     "art-39",
+     "art-40",
+     "art-41",
+     "art-42",
+     "art-43",
+     "art-44",
+     "art-45",
+     "art-46",
+     "art-47",
+     "art-48",
+     "art-49",
+     "art-50",
+     "art-51",
+     "art-52",
+     "art-53",
+     "art-54",
+     "art-55",
+     "art-56",
+     "art-57",
+     "art-58",
+     "art-59",
+     "art-60",
+     "art-61",
+     "art-62",
+     "art-63",
+     "art-64",
+     "art-65",
+     "art-66",
+     "art-67",
+     "art-68",
+     "art-69",
+     "art-70",
+     "art-71",
+     "art-72"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-6",
+    "label": "Rozdział 6",
+    "tytul": "Przepisy o karach pieniężnych",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-73"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-7",
+    "label": "Rozdział 7",
+    "tytul": "Zmiany w przepisach",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-74",
+     "art-75",
+     "art-76",
+     "art-77",
+     "art-78",
+     "art-79",
+     "art-80",
+     "art-81",
+     "art-82",
+     "art-83"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-8",
+    "label": "Rozdział 8",
+    "tytul": "Przepisy przejściowe i dostosowujące oraz przepis końcowy",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-84",
+     "art-85",
+     "art-86",
+     "art-87",
+     "art-88"
+    ],
+    "przypisy": {}
+   }
+  ]
+ },
+ "articles": [
+  {
+   "id": "art-1",
+   "hash": "dbf80340230da16956d69b904fc439fe3c0232d966edd1ee16c797bfa23d6e97",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-2",
+   "hash": "40ccefef07d5f78a3d60b083b4a66237252ee6800c3b483b23f139003bcb0f10",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-3",
+   "hash": "b73f5d1e09a22ac2c3f91c0f0daaaa0e59dbb14324ee1c521167de00a1f7dd2c",
+   "refs": [],
+   "ext": [
+    "art. 2 pkt 10 ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-4",
+   "hash": "316148d2c6b8595ec65af0e5ab762890e47c216b1c64334de3336fcea5fa0225",
+   "refs": [
+    "art-3"
+   ],
+   "ext": [
+    "art. 4 ust. 1 pkt 3, 5a, 10, 10a i 25 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-5",
+   "hash": "ba1466e5c15c0a6e03bc79e4e6e638f07fd4947ab3a270ecbf73425be68878bf",
+   "refs": [
+    "art-2",
+    "art-69"
+   ],
+   "ext": [
+    "art. 2 pkt 1 lit. c rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1025/2012 z dni",
+    "art. 2 pkt 20 rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 765/2008 z dnia",
+    "art. 2 pkt 21a ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych",
+    "art. 2 pkt 3 ustawy z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami",
+    "art. 2 pkt 33a ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych",
+    "art. 2 pkt 4 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1025/2012 z dni",
+    "art. 2 pkt 7 ustawy z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne",
+    "art. 2 ust. 1 i 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 181/2011 z dnia",
+    "art. 2 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1177/2010 z dni",
+    "art. 3 ust. 1 ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych",
+    "art. 3 ustawy z dnia 12 maja 2011 r. o kredycie konsumenckim",
+    "art. 3 ustawy z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami",
+    "art. 4 pkt 28 ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-6",
+   "hash": "e34f0ec1db333ae5cfc15fd5e217b1cd79b954a89de3e8e0d4602f8d72b874a4",
+   "refs": [
+    "art-72",
+    "art-38"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-7",
+   "hash": "e958e2266b490003573143efb2e8e45b2a835ff82b28d9d3381755c06c9cee7c",
+   "refs": [
+    "art-8",
+    "art-9",
+    "art-10",
+    "art-11"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-8",
+   "hash": "4dd91df43c72741cd9b3faa29bb2a794573e86e066cfab1309feda1848453387",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-9",
+   "hash": "879953a796edf7ce8afd9cfa3b8ad5d6f99eadad80a945c626d6ad38c48a6881",
+   "refs": [
+    "art-7",
+    "art-8"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-10",
+   "hash": "a6f4ea73a2bd8c7396d5d30e5b363b1383c50e4a9286be078b44eba52b404ff8",
+   "refs": [
+    "art-7",
+    "art-8"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-11",
+   "hash": "36c4a46ab09a2357c41e166d103304645c6e44d33956973783a92f68fe1c0444",
+   "refs": [
+    "art-7",
+    "art-8"
+   ],
+   "ext": [
+    "art. 4 pkt 28 ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji dostarczanych przez dostawców audiowizualnych usług medialnych w postaci dos"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-12",
+   "hash": "9b5d904f5800ee905629b60021e06d73d0c937ad630118e3f7a628e623da558c",
+   "refs": [
+    "art-7",
+    "art-8",
+    "art-9",
+    "art-10",
+    "art-11"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-13",
+   "hash": "751f6948d7a0f0610427f43e60f7b6abe88e9cdd0feba41d0ec6a83888b3fdbb",
+   "refs": [
+    "art-12"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-14",
+   "hash": "da0c3832e42358f50ccb50adb2b61cc0a15217d96d28e7ca30d2267d14430fdf",
+   "refs": [
+    "art-12"
+   ],
+   "ext": [
+    "art. 4 pkt 28 ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji",
+    "art. 4 pkt 28 ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji dostarczanych przez dostawcę audiowizualnych usług medialnych"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-15",
+   "hash": "c3e385f73a2b56e3987257bbadb73183108f8f1d280e6b9bc2b405d20d99bb5b",
+   "refs": [
+    "art-12",
+    "art-6",
+    "art-5"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-16",
+   "hash": "83bddd9263ae14751dcb3d896d9a855110bcf9397dc075435467bc4913e9df5b",
+   "refs": [
+    "art-12"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-17",
+   "hash": "00ebaa544b78e0b52398b7d9f081bd6c11ee3cc3bb7fda878ef7600f76de817c",
+   "refs": [
+    "art-12"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-18",
+   "hash": "f45a1a794c35010eac5c2e7b77bbd8ea0af703fbd24b21f16fff02db83808f46",
+   "refs": [
+    "art-12"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-19",
+   "hash": "b7abfee5945482dcf3eb4108e01485b46593cad5b9c7af4542eecf81dd94abc8",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [
+    "art. 7-18"
+   ],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-20",
+   "hash": "f1ad9e15b95b39f95c87f5009a3a0c22bab7a093d051d7c04baed4ebc5ddea7a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-21",
+   "hash": "01393f4dc6a57ff8cc2c1f6eb3df10bec768a3a87f8e33106bed350bd1fe1e3b",
+   "refs": [
+    "art-38"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-22",
+   "hash": "b07380116bba9dc34bacf6bed7c55ec01458fbb94161acf50e3238d7c49e0611",
+   "refs": [
+    "art-12",
+    "art-13"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-23",
+   "hash": "d0f9690a5930b60adf3e412b4de21ecd92d3edf2c5ecccc4e38a01494fa34786",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-24",
+   "hash": "b4834ef7d52880db1d9dc883c8faa37c158665c764f03984f1afd5dd8bab1133",
+   "refs": [
+    "art-21"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-25",
+   "hash": "0341c6a4ba0d80f7bffba53640b9f8baa1dd9681812e4973baf0e3c666fdfeff",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-26",
+   "hash": "2e014e7269f2d75568e67cc932e9c2bbed87aa26b66ee85a725de520f856e7a7",
+   "refs": [
+    "art-7"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-27",
+   "hash": "fc9900ebbd67fb99b740f7993c3a886ecef7c56f20085719e3dc9717fee5d99d",
+   "refs": [
+    "art-38",
+    "art-35"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-28",
+   "hash": "a33dfcd65d4da086acc0e7bfe578b6ad6964fa38bdaf8a5d338d50f76f1fd18d",
+   "refs": [
+    "art-23",
+    "art-26",
+    "art-24",
+    "art-27"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-29",
+   "hash": "5b14c4c628903f25ea8fd61a0cc93587b1f1d677c05ce4441b699ce76f75428a",
+   "refs": [
+    "art-23",
+    "art-26",
+    "art-38",
+    "art-35"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-30",
+   "hash": "d20105e015c7bc28cbcbe745fed5fe6eb6f3105458beb55e9259979b6102f9af",
+   "refs": [
+    "art-26",
+    "art-29",
+    "art-38"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-31",
+   "hash": "3355b2f7a3e2c55e6bf061d3877504bd2a48f0a8c3a67bb825400fc1120d31e0",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-32",
+   "hash": "b1405554bf9c69a9e3458638601837d262c142fbb26eb7a98574921e0e636c52",
+   "refs": [
+    "art-12",
+    "art-38"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-33",
+   "hash": "d63fa6d15bad62bb14df60e04b42fffdeccc61159a0cc9b854f805905c6961b2",
+   "refs": [
+    "art-32",
+    "art-15"
+   ],
+   "ext": [
+    "art. 19 ust. 1 ustawy z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-34",
+   "hash": "3dfa6c4e0a95fed47b61e0bafd2fbb549975d121064c2a296e4b990342ae1e10",
+   "refs": [
+    "art-38"
+   ],
+   "ext": [
+    "art. 109 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-35",
+   "hash": "7deab532f731b901096404ef1a34c049a800e77e79c0e4be5f9415c037ef1c90",
+   "refs": [
+    "art-36"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-36",
+   "hash": "a3662049668f2a4d12740cd5ab2ed70f338ca2a78e3799f148de55f5137861c2",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-37",
+   "hash": "739f078df58abafd96e4d26f127113d13a0caa1f5d7668a9a3fbc1ff3f04f0f1",
+   "refs": [
+    "art-36",
+    "art-67"
+   ],
+   "ext": [
+    "art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych",
+    "art. 25 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (dalej: „tej ustawy”)",
+    "art. 3 pkt 21 ustawy z dnia 23 listopada 2012 r. - Prawo pocztowe"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-38",
+   "hash": "70c97e36a58c582b98754a3331cef026da708f64ab1035f4609b54e238529f94",
+   "refs": [
+    "art-22",
+    "art-23",
+    "art-24",
+    "art-25",
+    "art-26",
+    "art-27",
+    "art-28",
+    "art-29",
+    "art-30",
+    "art-32",
+    "art-33",
+    "art-34"
+   ],
+   "ext": [
+    "art. 25 ust. 3 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/1020 z dnia 2"
+   ],
+   "missing": [],
+   "ranges": [
+    "art. 7-19"
+   ],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-39",
+   "hash": "ed39018f79c268469dcde6729e7583b8ba97722ce25b0ac41b3d8568fec18426",
+   "refs": [
+    "art-43",
+    "art-53",
+    "art-63",
+    "art-67",
+    "art-71",
+    "art-72"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-40",
+   "hash": "690d123097e0189a0d43aa621bd2134c891c1dcc6b6128227439a3fbebcc940b",
+   "refs": [
+    "art-43",
+    "art-53",
+    "art-63",
+    "art-21"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-41",
+   "hash": "aa8a365884b197389e9111d88c039c37ee66d853e553f54e7fd493dff5946d47",
+   "refs": [
+    "art-72"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-42",
+   "hash": "ffd6db5e41c7ec268a119b89c32f9710b2d8a609050a8e0490f3365dfee82602",
+   "refs": [
+    "art-21",
+    "art-23",
+    "art-32"
+   ],
+   "ext": [
+    "art. 6 pkt 3 ustawy z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-43",
+   "hash": "9e4badafdda4dfba1934bc824fba9e9aecbcf78c61871ccc6e483058fa200c63",
+   "refs": [
+    "art-22",
+    "art-23",
+    "art-24",
+    "art-25",
+    "art-26",
+    "art-27",
+    "art-28",
+    "art-29",
+    "art-30",
+    "art-32",
+    "art-33",
+    "art-34"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-44",
+   "hash": "f32aee2b6408dcf204feea4fa3252a10eba8da6c52c1b417e38b12bfc3779012",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-45",
+   "hash": "29ee8bebc04ef47f16de73783be63479f9eda7deb4bd2f25127a2867aa1aa7da",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-46",
+   "hash": "1a257980b9c92a52b0c08966028e796cc1fad57508970faeb5605e93e461fd52",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-47",
+   "hash": "a7ed26b9b4d89c4819402281044c0b45632085965be3b72a7ae827b504733add",
+   "refs": [
+    "art-53"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-48",
+   "hash": "d41fff045ab044879354b2a4b6bfb096e0adf59f6291cbbeed62aa9202462923",
+   "refs": [],
+   "ext": [
+    "art. 35 ust. 1 ustawy z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-49",
+   "hash": "e34348288798e596552646cde4c3dfcf4e183c38bdf4d10054e926ba044c8ead",
+   "refs": [
+    "art-45"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-50",
+   "hash": "d57ad43d6fd467cc2311c3083011d5d28a2fa9ba0afbde0fceffb27770da21b0",
+   "refs": [
+    "art-45"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-51",
+   "hash": "484e287c73f44c33c37932be3fcc59c3a19005d5834ac587c331f31fe8ccc4fa",
+   "refs": [
+    "art-21",
+    "art-53",
+    "art-63"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-52",
+   "hash": "34b36f686cf513bce50636b271c4f0e416467d026ad4d9439f2a449b356cf60d",
+   "refs": [
+    "art-21",
+    "art-22",
+    "art-23",
+    "art-24",
+    "art-25",
+    "art-26",
+    "art-27",
+    "art-28",
+    "art-29",
+    "art-30",
+    "art-34"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-53",
+   "hash": "887241b2794d91a34c6a5587a9ceab6958da2d4e004098d69e7464f92bbc34fb",
+   "refs": [
+    "art-52"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-54",
+   "hash": "c06702129735a8f567479cf0be3df1a5fdecaf071412e7466c0c8369c74e8e80",
+   "refs": [
+    "art-52",
+    "art-53"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-55",
+   "hash": "88862a926cae987ddc77dbc526d264e396bf8ae650f78493b70df192b19d070e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-56",
+   "hash": "6158b473c6036aa507f91800609ce5d059ed5aa84cedab46c13e559de9870c9d",
+   "refs": [
+    "art-22",
+    "art-23",
+    "art-24",
+    "art-25",
+    "art-26",
+    "art-27",
+    "art-28",
+    "art-29",
+    "art-30",
+    "art-34"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-57",
+   "hash": "3633ccf52c2fec8415c99f233b2135e33fa5e53d363d75f6497ed5a0a5ca6522",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-58",
+   "hash": "3943bd92b265937f5c24f8ed65f9b5287d89ab55d2830857bf11de05ad16cc44",
+   "refs": [
+    "art-34",
+    "art-52",
+    "art-56"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-59",
+   "hash": "8b0d723ca707d923e56351af1abd75e6a64dd15fa3fe000a0b259ed1cf6c3931",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-60",
+   "hash": "eb45b52631a29d8314183b1e50b18c5b434274946b20d092106d2205ede48ca3",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-61",
+   "hash": "27bc0c990234b0a5f8830e4a10a99fa3caee012f14c31111f3adff68f63d3f3b",
+   "refs": [],
+   "ext": [
+    "art. 25 ust. 3 rozporządzenia (UE) 2019/1020, organ celny stosuje przepisy art. 25 us",
+    "art. 25 ust. 3 rozporządzenia (UE) 2019/1020, produktów, które mają zostać objęte pro",
+    "art. 25 ust. 4 rozporządzenia (UE) 2019/1020.",
+    "art. 26 ust. 1 rozporządzenia (UE) 2019/1020.",
+    "art. 26 ust. 1, 2 i 4 rozporządzenia (UE) 2019/1020.",
+    "art. 27 rozporządzenia (UE) 2019/1020.",
+    "art. 28 ust. 2 rozporządzenia (UE) 2019/1020."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-62",
+   "hash": "c5ffe521468239847564bbd7d98a379c630bd9a9de74edd11ee6b49259efb5af",
+   "refs": [
+    "art-21",
+    "art-32",
+    "art-33"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-63",
+   "hash": "2c769854597db54d82a9125ce582515ae4e0602661afe4744983aa0d9cfc12fa",
+   "refs": [
+    "art-62"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-64",
+   "hash": "34356473b3e154debcf68394bc4341829772e396940e210a0d7eb9fc8b746f51",
+   "refs": [
+    "art-62",
+    "art-63"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-65",
+   "hash": "c3c470b05a1a34c71dc0318bf68e283719f13a9b1272276d3a042395cf937688",
+   "refs": [
+    "art-32",
+    "art-33"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-66",
+   "hash": "d30548968814f3c91d412ddd68d0e291f52546191ab29ba00072f2e9a11a8bda",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-67",
+   "hash": "b629e7fd215e6e24c5bf41315f612a636321e4e0b503f438377c1a341e7b6dc9",
+   "refs": [
+    "art-68",
+    "art-37"
+   ],
+   "ext": [
+    "art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych",
+    "art. 25 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (dalej: „tej ustawy”)",
+    "art. 3 pkt 21 ustawy z dnia 23 listopada 2012 r. - Prawo pocztowe"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-68",
+   "hash": "8d1754928514d6f4d81ae76f5579b00e914b8670f685bcbc97f4415d42f3bc8f",
+   "refs": [
+    "art-67",
+    "art-53",
+    "art-63"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-69",
+   "hash": "3d52c4ab7dd4e9e27f28b92d933bd435769292143fe54c5ef36479e814e74d9b",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-70",
+   "hash": "c049ed6f87c4805527cf6875f249726ef7c4fdcbfee057e244cf7d5877f1cff2",
+   "refs": [
+    "art-53",
+    "art-63"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-71",
+   "hash": "aa64839bfb86e9a8d9e308d7877ba040a8c3215b60742da146a048d7de8b5d53",
+   "refs": [],
+   "ext": [
+    "art. 13 rozporządzenia (UE) 2019/1020."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-72",
+   "hash": "626196ce410333e51526d6ba5fd2b1625351f4b3da66c56a092f4bc311a26957",
+   "refs": [
+    "art-4",
+    "art-21",
+    "art-3"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-73",
+   "hash": "88fd5d3301c40cd7f635049008bd091a59f80af9321ff246e68197ef21269f62",
+   "refs": [
+    "art-7",
+    "art-8",
+    "art-9",
+    "art-10",
+    "art-11",
+    "art-19",
+    "art-27",
+    "art-52",
+    "art-23",
+    "art-32",
+    "art-62",
+    "art-56",
+    "art-65",
+    "art-29",
+    "art-30"
+   ],
+   "ext": [
+    "art. 35 ust. 1 ustawy z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami."
+   ],
+   "missing": [],
+   "ranges": [
+    "art. 12-19"
+   ],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-74",
+   "hash": "cb97c3857d97fca178cd1e924a37871204d18b0d4a28e89cf9fe967755cfbd6c",
+   "refs": [],
+   "ext": [
+    "art. 42 po ust. 3 dodaje się ust. 3a w brzmieniu:"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-75",
+   "hash": "52fb2eaa2b6c10d18e861bea15e78e38270f678ca818e6f058cf5e40351a659f",
+   "refs": [],
+   "ext": [
+    "art. 9 po ust. 2g dodaje się ust. 2ga w brzmieniu:"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-76",
+   "hash": "cd34089cc1fe57219a217f7c8160906fb4bc94bd60c354ee14b4885fa285ecf1",
+   "refs": [],
+   "ext": [
+    "Art. 54g . Wojewódzcy inspektorzy transportu drogowego wykonują zadania określo",
+    "art. 54f dodaje się art. 54g w brzmieniu:",
+    "art. 54g w brzmieniu:"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-77",
+   "hash": "296fadd7720762501a51699c2bfab171a5a62297eaf52765f8ab7041c5d3a5a7",
+   "refs": [],
+   "ext": [
+    "art. 21 po ust. 2e dodaje się ust. 2f w brzmieniu:"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-78",
+   "hash": "e825f5dff56e532da6c0435c88efc842495d1e2cf1d64d8bb6f1c4d700337994",
+   "refs": [],
+   "ext": [
+    "art. 10 po ust. 3a dodaje się ust. 3b w brzmieniu:"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-79",
+   "hash": "cb6ba6a2035f562dc88155d9b091d25c3563db20267234564fd971ced9a81675",
+   "refs": [],
+   "ext": [
+    "art. 192 w ust. 1 w pkt 2 w lit. b w tiret piątym średnik zastępuje się przecin"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-80",
+   "hash": "05f13378378a964f0939eef1d9e5c7ad86b5b2e934c13d46be0acfd25d23771f",
+   "refs": [],
+   "ext": [
+    "art. 12 w ust. 1 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 9 w"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-81",
+   "hash": "49d9266fe00549ae950d4b8fb4a6f4ef1f9ab9680e8a89fb201f23b41d237574",
+   "refs": [],
+   "ext": [
+    "art. 10 po ust. 1 dodaje się ust. 1a w brzmieniu:",
+    "art. 13 ustawy z dnia 26 kwietnia 2024 r. o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-82",
+   "hash": "2030f561d6a2de62e583668b1e1c46907e92b9f97df591b4224ba2a87ac3fa91",
+   "refs": [],
+   "ext": [
+    "Art. 18a .",
+    "art. 16 dodaje się ust. 3 w brzmieniu:",
+    "art. 17 po ust. 2 dodaje się ust. 2a w brzmieniu:",
+    "art. 17 ust. 2a, posługują się legitymacją służbową. Do legitymacji służbowej podlegają wpisaniu",
+    "art. 17 ust. 2a, termin ważności legitymacji służbowej, okoliczności uzasadniające jej wymianę",
+    "art. 18 dodaje się art. 18a w brzmieniu:",
+    "art. 18a w brzmieniu:",
+    "art. 5 pkt 30 ustawy, o której mowa w art. 17 ust. 2a, posługują się legitymacją słu",
+    "art. 5 pkt 30 ustawy, o której mowa w art. 17 ust. 2a, termin ważności legitymacji s"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-83",
+   "hash": "6c7cbd1ca6b230bbf903ac19914b02da8383e776576447153510ee8a13dafff4",
+   "refs": [],
+   "ext": [
+    "art. 13 po ust. 2 dodaje się ust. 2a w brzmieniu:",
+    "art. 36 w ust. 1 po pkt 7a dodaje się pkt 7b w brzmieniu:",
+    "art. 5 pkt 4 ustawy z dnia 26 kwietnia 2024 r. o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze",
+    "art. 73 ust. 1 i 2 ustawy z dnia 26 kwietnia 2024 r. o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-84",
+   "hash": "84cbf94c647e28bbe51617cf4d140d3e64dc6d308c96d46bf4ec0ccada0aac93",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-85",
+   "hash": "cb74854664109235daa572b8d3d7cca80e2160c63049f271fc3ce566e7eae1cc",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-86",
+   "hash": "3f6f608d731ad669088d724fa1a53c01128cb12e64bfecad9e2b766a4a2f760d",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-87",
+   "hash": "cf104d2011dc1241f46ff73a2e4c5517601953a9c91b80c951175e9826f9a4ac",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-88",
+   "hash": "af85e0b4e18747dadba5ef0cd1eaaac903acfb1966c873e13fbb8db0e32e28d8",
+   "refs": [
+    "art-6",
+    "art-39"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  }
+ ]
+}

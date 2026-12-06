@@ -1,0 +1,114 @@
+{
+ "art-1": {
+  "hash": "363e0f679a6a9f7d829d4e9e7cd5536dfe665de0b7f9f957fe977cced1d050db",
+  "opis": "Przedmiot ustawy: wymagania dostępności cyfrowej, deklaracja dostępności, kompetencje organu, monitorowanie, postępowanie w sprawie zapewnienia dostępności."
+ },
+ "art-2": {
+  "hash": "d8fd391833e7e9fa19a5acf5edbd046ef7eca3daeacd2c0bd8febdd545f7ef5a",
+  "opis": "Zakres podmiotowy: kogo ustawa obejmuje (jednostki sektora finansów publicznych, państwowe jednostki bez osobowości prawnej, osoby prawne użyteczności publicznej, związki, wybrane organizacje pozarządowe) – definicja „podmiotu publicznego”."
+ },
+ "art-3": {
+  "hash": "aff48a825b234ca12699bd8c0f17ca404c7af03ffca7e8c0ee2bd39a6342f2df",
+  "opis": "Wyłączenia: media (dostawcy usług medialnych) oraz lista elementów stron i aplikacji, do których ustawy nie stosuje się (multimedia na żywo, stare dokumenty, mapy, intranet/ekstranet, zabytki i muzealia, treści cudze itd.)."
+ },
+ "art-4": {
+  "hash": "98e5e227c2daff069ab0009df7d3799e5b83d4f3123a0cdd5f12d27e64b719d9",
+  "opis": "Słowniczek: definicje aplikacji mobilnej, strony internetowej, intranetu, ekstranetu, multimediów, nawigacji, funkcjonalności, kompatybilności, postrzegalności, zrozumiałości, elementów strony."
+ },
+ "art-5": {
+  "hash": "69a373bf81930d4d027ccf6e378bb7574e6d555d3bb38dc11155ad90891b18bd",
+  "opis": "Podstawowy obowiązek: podmiot publiczny zapewnia dostępność cyfrową zgodnie z załącznikiem (WCAG); czym jest dostępność cyfrowa; domniemanie spełnienia wymagań przy zgodności z normą ETSI EN 301 549."
+ },
+ "art-5a": {
+  "hash": "5bf83c6e87237fa71e1ca6aa4766d345b3feeb2eccf15b76e59a28d5f581b966",
+  "opis": "Nagrania wcześniej nadawane na żywo: dostosowanie do wymagań w 14 dni od zakończenia transmisji (do 2 miesięcy z informacją o terminie)."
+ },
+ "art-6": {
+  "hash": "0688076cd89b709c8cfcacc342a23b98332649c55f058339cd1a608e86cb1345",
+  "opis": "Informacje publikowane na cudzej stronie lub w cudzej aplikacji, które nie są dostępne: obowiązek opublikowania ich także dostępnie na własnej stronie."
+ },
+ "art-7": {
+  "hash": "7acc7a2b097eef65d7e7e7b92743d1bc6466e1de8c76d9103590b77bc40fd50e",
+  "opis": "Alternatywny sposób dostępu, gdy nie da się zapewnić dostępności elementu (telefon, korespondencja, e-środki, tłumacz języka migowego)."
+ },
+ "art-8": {
+  "hash": "3ece8e7bc025723999692edbea3d832c7aa11f78080ed3012c117ea5227591ae",
+  "opis": "Nadmierne koszty: kiedy podmiot może nie zapewniać dostępności elementu; ocena zapewnienia dostępności (koszty, korzyści, liczba użytkowników) dołączana do deklaracji."
+ },
+ "art-9": {
+  "hash": "2b277f65fa6e00c5e83f5f621afad81f437fd50f69b7055f82f8bdb3b71e5cb6",
+  "opis": "Uchylony."
+ },
+ "art-10": {
+  "hash": "515392a9aea779f73d06f4f7efd85fc57efb0a37d8e717eaf8c3846d14823e0e",
+  "opis": "Deklaracja dostępności: obowiązek sporządzenia, wzór (decyzja 2018/1523), wymagane elementy (daty, kontakt, skróty klawiszowe, dostępność architektoniczna, tłumacz migowy, RPO), miejsce i sposób publikacji, link do deklaracji."
+ },
+ "art-11": {
+  "hash": "56117caf1bf45e2902c7e3f47b288a621df757995f370e64805fe89c57a8e9a5",
+  "opis": "Przegląd i aktualizacja deklaracji dostępności do 31 marca każdego roku oraz po zmianach wpływających na dostępność."
+ },
+ "art-12": {
+  "hash": "9dc272b67bb9f0ec7cfce46af39415d3771a8ef5c66856af797dcc33d718c0bd",
+  "opis": "Zadania ministra właściwego do spraw informatyzacji: nadzór, coroczne monitorowanie, sprawozdanie dla Komisji Europejskiej, działania edukacyjne, strona z informacjami i dobrymi praktykami, warunki techniczne deklaracji w BIP."
+ },
+ "art-13": {
+  "hash": "9b1bfb391136febce2056cc0a05c8ac8e2189e09d522064101fb30baa5029516",
+  "opis": "Nadzór ministra: występowanie do podmiotów z zapytaniami (30 dni na odpowiedź), nakładanie kar pieniężnych decyzją administracyjną."
+ },
+ "art-14": {
+  "hash": "9f536ad231a3d412a1aeb2ffef984ea5c3c52f64da4f8bc2327d89f569dd038d",
+  "opis": "Wykazy stron internetowych i aplikacji mobilnych podmiotów publicznych: kto je sporządza (minister, GUS, NASK), terminy publikacji, weryfikacja przez podmioty."
+ },
+ "art-15": {
+  "hash": "6467b498381cf689cf896a5289507bd2c61143465bdb790a7510ebbf879bfe23",
+  "opis": "Wybór stron i aplikacji do monitorowania na podstawie wykazów i metodyki z decyzji 2018/1524."
+ },
+ "art-16": {
+  "hash": "e04e03406fe41f94fc52479bf9c1786d135a89e768b717bd3c9fe2d53cdbdb57",
+  "opis": "Publikacja wyników monitorowania w BIP w ciągu trzech miesięcy."
+ },
+ "art-17": {
+  "hash": "1ef6ebb62447d045513f185c70b60f42536218de8384e0496bf05d5651607ea3",
+  "opis": "Sprawozdanie dla Komisji Europejskiej co trzy lata: treść, publikacja w BIP w 30 dni."
+ },
+ "art-18": {
+  "hash": "687049bc808b8d3a013025cda57ba7f051611e7e548a8b6a130641a6273d192e",
+  "opis": "Żądanie zapewnienia dostępności (każdy może): treść żądania, termin 7 dni, wydłużenie do 2 miesięcy, odmowa, alternatywny sposób dostępu, skarga i tryb jej rozpatrzenia."
+ },
+ "art-19": {
+  "hash": "b398ea4450acf8a0946ded59340ba34ce3230d7619a7fcd19c6af0baa028de2b",
+  "opis": "Kary pieniężne: za uporczywy brak dostępności (do 10 000 zł) i brak/wadliwą deklarację (do 5000 zł); definicja uporczywości."
+ },
+ "art-20": {
+  "hash": "d407f4657dd3404172417a3c479df34cbec4273c0624ee58e8b486132efe67f0",
+  "opis": "Pominięty (zmiana innej ustawy)."
+ },
+ "art-21": {
+  "hash": "989d1b6338f9bfdb953466a1743115f91c92ff233b311350fd9a9924e03f6825",
+  "opis": "Pominięty (zmiana innej ustawy)."
+ },
+ "art-22": {
+  "hash": "e06b64e628241b6db9c317a85d7033e9dc00b73b3bb0f1186bf363d793def311",
+  "opis": "Przepis przejściowy: termin udostępnienia w BIP warunków technicznych deklaracji (do 23.08.2019)."
+ },
+ "art-23": {
+  "hash": "d2a43b4388d4ed2aa3e9538ad8f89c1a5debd69d433d6bc8dfb91cac4989eff3",
+  "opis": "Przepis przejściowy: terminy pierwszego monitorowania stron (2020) i aplikacji (2021)."
+ },
+ "art-24": {
+  "hash": "3df20e4d494543c0fd2a9a09173d45b22eef32315bc9beba61f74e29ab4cb778",
+  "opis": "Przepis przejściowy: pierwsze sprawozdanie dla Komisji Europejskiej do 23.12.2021."
+ },
+ "art-25": {
+  "hash": "1ef9657af589df7f85816e8ffa5a97dc0f4d02406d4d282f43b66df63a5f0139",
+  "opis": "Limit wydatków budżetu państwa (część 27 – Informatyzacja) w latach 2019–2028 i mechanizm korygujący."
+ },
+ "art-26": {
+  "hash": "c3da312cbc1c9b063fd5ef8c165747a36524f1b315113d4e9cfe90a73ca9e66d",
+  "opis": "Przepis przejściowy: zachowanie mocy dotychczasowych przepisów wykonawczych wydanych na podstawie art. 18 ustawy zmienianej w art. 20 (o informatyzacji)."
+ },
+ "art-27": {
+  "hash": "e7c3520dd308e2e9121af41a8cbba5fa2297ab6efb7d4b35aba058b500c31dcc",
+  "opis": "Wejście w życie: 14 dni po ogłoszeniu; art. 5–11, 12 pkt 2 i 3, 13–19 – od 23.09.2019 (nowe strony), 23.09.2020 (starsze strony), 23.06.2021 (aplikacje mobilne)."
+ }
+}

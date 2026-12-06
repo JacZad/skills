@@ -1,0 +1,330 @@
+{
+ "meta": {
+  "slug": "ustawa-o-dostepnosci-cyfrowej",
+  "tytul": "Ustawa z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych",
+  "tekst": "Dz.U. 2023 poz. 1440",
+  "eli": "DU/2023/1440",
+  "akt_bazowy_eli": "DU/2019/848",
+  "stan_na": "2023-07-07",
+  "pobrano": "2026-11-25",
+  "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2023/1440/text.html",
+  "format_zrodla": "html",
+  "liczba_artykulow": 28,
+  "tekst_sha256": "9961a750e63768b551129f9431eeff078446203cf9272b558f75ab602cc082ec",
+  "ostrzezenia": [
+   "Podano DU/2019/848, użyto najnowszego tekstu jednolitego DU/2023/1440."
+  ],
+  "pominiete": [
+   "Treść obwieszczenia",
+   "Załącznik - Wytyczne dla dostępności treści internetowych 2.1 stosowane do stron internetowych i aplikacji mobilnych w zakresie dostępności dla osób niepełnospr (w ISAP tylko skan/PDF: „patrz oryginał”)"
+  ],
+  "przypisy_tytulu": {
+   "1": "Niniejsza ustawa wdraża dyrektywę Parlamentu Europejskiego i Rady (UE) 2016/2102 z dnia 26 października 2016 r. w sprawie dostępności stron internetowych i mobilnych aplikacji organów sektora publicznego (Dz. Urz. UE L 327 z 02.12.2016, str. 1)."
+  },
+  "uwagi_importu": [],
+  "porownanie": null,
+  "sekcje": []
+ },
+ "articles": [
+  {
+   "id": "art-1",
+   "hash": "363e0f679a6a9f7d829d4e9e7cd5536dfe665de0b7f9f957fe977cced1d050db",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-2",
+   "hash": "d8fd391833e7e9fa19a5acf5edbd046ef7eca3daeacd2c0bd8febdd545f7ef5a",
+   "refs": [],
+   "ext": [
+    "art. 3 ust. 2 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie",
+    "art. 4 ust. 1 pkt 6, 7 lub 10 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (dalej: „tej ustawy”)"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-3",
+   "hash": "aff48a825b234ca12699bd8c0f17ca404c7af03ffca7e8c0ee2bd39a6342f2df",
+   "refs": [],
+   "ext": [
+    "art. 1 ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach",
+    "art. 1a ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji",
+    "art. 21 ust. 1 ustawy z dnia 21 listopada 1996 r. o muzeach",
+    "art. 3 pkt 1 ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami",
+    "art. 5 ustawy z dnia 27 czerwca 1997 r. o bibliotekach"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-4",
+   "hash": "98e5e227c2daff069ab0009df7d3799e5b83d4f3123a0cdd5f12d27e64b719d9",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-5",
+   "hash": "69a373bf81930d4d027ccf6e378bb7574e6d555d3bb38dc11155ad90891b18bd",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-5a",
+   "hash": "5bf83c6e87237fa71e1ca6aa4766d345b3feeb2eccf15b76e59a28d5f581b966",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-6",
+   "hash": "0688076cd89b709c8cfcacc342a23b98332649c55f058339cd1a608e86cb1345",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-7",
+   "hash": "7acc7a2b097eef65d7e7e7b92743d1bc6466e1de8c76d9103590b77bc40fd50e",
+   "refs": [],
+   "ext": [
+    "art. 10 ust. 1 ustawy z dnia 19 sierpnia 2011 r. o języku migowym i innych środkach komunikowania się",
+    "art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-8",
+   "hash": "3ece8e7bc025723999692edbea3d832c7aa11f78080ed3012c117ea5227591ae",
+   "refs": [
+    "art-2"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-9",
+   "hash": "2b277f65fa6e00c5e83f5f621afad81f437fd50f69b7055f82f8bdb3b71e5cb6",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-10",
+   "hash": "515392a9aea779f73d06f4f7efd85fc57efb0a37d8e717eaf8c3846d14823e0e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-11",
+   "hash": "56117caf1bf45e2902c7e3f47b288a621df757995f370e64805fe89c57a8e9a5",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-12",
+   "hash": "9dc272b67bb9f0ec7cfce46af39415d3771a8ef5c66856af797dcc33d718c0bd",
+   "refs": [
+    "art-8"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-13",
+   "hash": "9b1bfb391136febce2056cc0a05c8ac8e2189e09d522064101fb30baa5029516",
+   "refs": [
+    "art-12"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-14",
+   "hash": "9f536ad231a3d412a1aeb2ffef984ea5c3c52f64da4f8bc2327d89f569dd038d",
+   "refs": [
+    "art-12"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-15",
+   "hash": "6467b498381cf689cf896a5289507bd2c61143465bdb790a7510ebbf879bfe23",
+   "refs": [
+    "art-14"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-16",
+   "hash": "e04e03406fe41f94fc52479bf9c1786d135a89e768b717bd3c9fe2d53cdbdb57",
+   "refs": [
+    "art-12"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-17",
+   "hash": "1ef6ebb62447d045513f185c70b60f42536218de8384e0496bf05d5651607ea3",
+   "refs": [],
+   "ext": [
+    "art. 9 ust. 1 lit. a-c decyzji wykonawczej 2018/1524"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-18",
+   "hash": "687049bc808b8d3a013025cda57ba7f051611e7e548a8b6a130641a6273d192e",
+   "refs": [
+    "art-3",
+    "art-8",
+    "art-7"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-19",
+   "hash": "b398ea4450acf8a0946ded59340ba34ce3230d7619a7fcd19c6af0baa028de2b",
+   "refs": [
+    "art-10",
+    "art-12",
+    "art-18"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-20",
+   "hash": "d407f4657dd3404172417a3c479df34cbec4273c0624ee58e8b486132efe67f0",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-21",
+   "hash": "989d1b6338f9bfdb953466a1743115f91c92ff233b311350fd9a9924e03f6825",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-22",
+   "hash": "e06b64e628241b6db9c317a85d7033e9dc00b73b3bb0f1186bf363d793def311",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-23",
+   "hash": "d2a43b4388d4ed2aa3e9538ad8f89c1a5debd69d433d6bc8dfb91cac4989eff3",
+   "refs": [
+    "art-12"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-24",
+   "hash": "3df20e4d494543c0fd2a9a09173d45b22eef32315bc9beba61f74e29ab4cb778",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-25",
+   "hash": "1ef9657af589df7f85816e8ffa5a97dc0f4d02406d4d282f43b66df63a5f0139",
+   "refs": [
+    "art-12"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-26",
+   "hash": "c3da312cbc1c9b063fd5ef8c165747a36524f1b315113d4e9cfe90a73ca9e66d",
+   "refs": [
+    "art-20"
+   ],
+   "ext": [
+    "art. 18 ustawy zmienianej w art. 20[przypis 24] zachowują moc do dnia wejścia",
+    "art. 18 ustawy zmienianej w art. 20[przypis 24], w brzmieniu nadanym niniejszą"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": []
+  },
+  {
+   "id": "art-27",
+   "hash": "e7c3520dd308e2e9121af41a8cbba5fa2297ab6efb7d4b35aba058b500c31dcc",
+   "refs": [
+    "art-12"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [
+    "art. 13-19",
+    "art. 5-11"
+   ],
+   "sciezka": []
+  }
+ ]
+}

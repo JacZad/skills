@@ -1,0 +1,2758 @@
+{
+ "meta": {
+  "slug": "ustawa-o-rehabilitacji",
+  "tytul": "Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych.",
+  "tekst": "Dz.U. 2026 poz. 884",
+  "eli": "DU/2026/884",
+  "akt_bazowy_eli": "DU/1997/776",
+  "stan_na": "2026-06-19",
+  "pobrano": "2026-11-25",
+  "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2026/884/text.pdf",
+  "format_zrodla": "pdf",
+  "liczba_artykulow": 175,
+  "tekst_sha256": "3e170866c247993fa0bdc1f2a424a99998bb859a453092d8f909f9d74d0a8653",
+  "ostrzezenia": [
+   "Podano DU/1997/776, użyto najnowszego tekstu jednolitego DU/2026/884.",
+   "Tekst wyciągnięty z PDF (ISAP nie udostępnia HTML dla tego tekstu jednolitego); kontrola wierności słabsza niż dla HTML.",
+   "UWAGA: zmiany z datą późniejszą niż tekst jednolity (2026-06-19) i niewidoczne w przypisach, więc prawdopodobnie nieuwzględnione: DU/2026/1102 (2029-01-01)",
+   "Zmiany o dacie późniejszej niż tekst jednolity są w nim już uwzględnione (przypisy): DU/2026/26 (wejście w życie 2027-01-01)"
+  ],
+  "pominiete": [],
+  "przypisy_tytulu": {},
+  "uwagi_importu": [
+   "s. 15: odrzucono znacznik „60. roku życia.” (zła kolejność numeracji), potraktowano jako ciąg dalszy",
+   "dywiz: art. 10a: „niepóźniej” -> „nie później” (brak spacji w PDF)",
+   "dywiz: art. 10a: „nierzadziej” -> „nie rzadziej” (brak spacji w PDF)",
+   "dywiz: art. 10a: „niewcześniej” -> „nie wcześniej” (brak spacji w PDF)",
+   "dywiz: art. 10c: „niemniej” -> „nie mniej” (brak spacji w PDF)",
+   "dywiz: art. 10h: „niemniej” -> „nie mniej” (brak spacji w PDF)",
+   "dywiz: art. 12a: „niewyższej” -> „nie wyższej” (brak spacji w PDF)",
+   "dywiz: art. 14: „niepóźniej” -> „nie później” (brak spacji w PDF)",
+   "dywiz: art. 20: „nieczęściej” -> „nie częściej” (brak spacji w PDF)",
+   "dywiz: art. 22: „niedłuższy” -> „nie dłuższy” (brak spacji w PDF)",
+   "dywiz: art. 22: „niepóźniej” -> „nie później” (brak spacji w PDF)",
+   "dywiz: art. 26: „niemniejszej” -> „nie mniejszej” (brak spacji w PDF)",
+   "dywiz: art. 26a: „niedłużej” -> „nie dłużej” (brak spacji w PDF)",
+   "dywiz: art. 26d: „niewięcej” -> „nie więcej” (brak spacji w PDF)",
+   "dywiz: art. 26e: „niemniejszej” -> „nie mniejszej” (brak spacji w PDF)",
+   "dywiz: art. 26g: „niedłuższy” -> „nie dłuższy” (brak spacji w PDF)",
+   "dywiz: art. 26g: „niemniejszej” -> „nie mniejszej” (brak spacji w PDF)",
+   "dywiz: art. 26g: „niewyższej” -> „nie wyższej” (brak spacji w PDF)",
+   "dywiz: art. 28: „nie-mniej” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: art. 28: „niemniej” -> „nie mniej” (brak spacji w PDF)",
+   "dywiz: art. 29: „niedłużej” -> „nie dłużej” (brak spacji w PDF)",
+   "dywiz: art. 2a: „niepóźniej” -> „nie później” (brak spacji w PDF)",
+   "dywiz: art. 2b: „niedłuższy” -> „nie dłuższy” (brak spacji w PDF)",
+   "dywiz: art. 2b: „nierzadziej” -> „nie rzadziej” (brak spacji w PDF)",
+   "dywiz: art. 30: „niedłużej” -> „nie dłużej” (brak spacji w PDF)",
+   "dywiz: art. 30: „niedłuższy” -> „nie dłuższy” (brak spacji w PDF)",
+   "dywiz: art. 30: „nierzadziej” -> „nie rzadziej” (brak spacji w PDF)",
+   "dywiz: art. 33: „niepóźniej” -> „nie później” (brak spacji w PDF)",
+   "dywiz: art. 40: „niedłużej” -> „nie dłużej” (brak spacji w PDF)",
+   "dywiz: art. 41: „niewięcej” -> „nie więcej” (brak spacji w PDF)",
+   "dywiz: art. 42: „niedłużej” -> „nie dłużej” (brak spacji w PDF)",
+   "dywiz: art. 46a: „niewiększej” -> „nie większej” (brak spacji w PDF)",
+   "dywiz: art. 49f: „niedłużej” -> „nie dłużej” (brak spacji w PDF)",
+   "dywiz: art. 49f: „niepóźniej” -> „nie później” (brak spacji w PDF)",
+   "dywiz: art. 53e: „nie-więcej” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: art. 53e: „niewięcej” -> „nie więcej” (brak spacji w PDF)",
+   "dywiz: art. 54: „niewięcej” -> „nie więcej” (brak spacji w PDF)",
+   "dywiz: art. 68e: „niemniejszej” -> „nie mniejszej” (brak spacji w PDF)",
+   "dywiz: art. 68gf: „niedłużej” -> „nie dłużej” (brak spacji w PDF)",
+   "dywiz: art. 6b: „niewięcej” -> „nie więcej” (brak spacji w PDF)",
+   "dywiz: art. 6ba: „niewcześniej” -> „nie wcześniej” (brak spacji w PDF)",
+   "dywiz: art. 6bb: „niedłużej” -> „nie dłużej” (brak spacji w PDF)",
+   "dywiz: art. 6bb: „za-świadczenie” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: art. 6b²: „niepóźniej” -> „nie później” (brak spacji w PDF)",
+   "dywiz: art. 6b³: „niepóź-niej” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: art. 6b³: „niepóźniej” -> „nie później” (brak spacji w PDF)",
+   "dywiz: art. 6b³: „niewcześniej” -> „nie wcześniej” (brak spacji w PDF)",
+   "dywiz: art. 6b⁴: „niedłuższym” -> „nie dłuższym” (brak spacji w PDF)",
+   "dywiz: art. 6b⁵: „nie-dłuższy” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: art. 6b⁵: „niedłużej” -> „nie dłużej” (brak spacji w PDF)",
+   "dywiz: art. 6b⁵: „niedłuższy” -> „nie dłuższy” (brak spacji w PDF)",
+   "dywiz: art. 6c: „niedłuższy” -> „nie dłuższy” (brak spacji w PDF)"
+  ],
+  "porownanie": {
+   "wzorzec": "DU/2024/44",
+   "identyczne": 139,
+   "rozne": [
+    "art-2",
+    "art-2-1",
+    "art-4c",
+    "art-5",
+    "art-6b",
+    "art-6b-2",
+    "art-6b-3",
+    "art-6b-5",
+    "art-6ca",
+    "art-6d",
+    "art-10a",
+    "art-11",
+    "art-22",
+    "art-22b",
+    "art-25a",
+    "art-26a",
+    "art-26b",
+    "art-26g",
+    "art-28",
+    "art-29",
+    "art-30",
+    "art-33",
+    "art-33b",
+    "art-35",
+    "art-35a",
+    "art-45",
+    "art-46a",
+    "art-47",
+    "art-47a",
+    "art-48",
+    "art-48-1",
+    "art-48b",
+    "art-49e",
+    "art-56c"
+   ],
+   "tylko_w_tekscie": [
+    "art-6ba",
+    "art-6bb"
+   ],
+   "tylko_we_wzorcu": []
+  },
+  "sekcje": [
+   {
+    "id": "rozdzial-1",
+    "label": "Rozdział 1",
+    "tytul": "Przepisy ogólne",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-1",
+     "art-2",
+     "art-2-1",
+     "art-2a",
+     "art-2b"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-2",
+    "label": "Rozdział 2",
+    "tytul": "Orzekanie o niepełnosprawności oraz ustalanie poziomu potrzeby wsparcia",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-3",
+     "art-4",
+     "art-4a",
+     "art-4b",
+     "art-4c",
+     "art-5",
+     "art-5a",
+     "art-6",
+     "art-6a",
+     "art-6b",
+     "art-6ba",
+     "art-6bb",
+     "art-6b-1",
+     "art-6b-2",
+     "art-6b-3",
+     "art-6b-4",
+     "art-6b-5",
+     "art-6b-6",
+     "art-6c",
+     "art-6ca",
+     "art-6cb",
+     "art-6cc",
+     "art-6d"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-3",
+    "label": "Rozdział 3",
+    "tytul": "Rehabilitacja osób niepełnosprawnych",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-7",
+     "art-8",
+     "art-9",
+     "art-10",
+     "art-10a",
+     "art-10aa",
+     "art-10b",
+     "art-10c",
+     "art-10d",
+     "art-10e",
+     "art-10f",
+     "art-10g",
+     "art-10h"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-4",
+    "label": "Rozdział 4",
+    "tytul": "Uprawnienia osób niepełnosprawnych",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-11",
+     "art-12",
+     "art-12a",
+     "art-13",
+     "art-14",
+     "art-15",
+     "art-16",
+     "art-17",
+     "art-18",
+     "art-19",
+     "art-20",
+     "art-20a",
+     "art-20b",
+     "art-20c",
+     "art-20d"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-5",
+    "label": "Rozdział 5",
+    "tytul": "Szczególne obowiązki i uprawnienia pracodawców w związku z zatrudnianiem osób niepełnosprawnych",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-21",
+     "art-22",
+     "art-22a",
+     "art-22b",
+     "art-23",
+     "art-23a",
+     "art-24",
+     "art-25",
+     "art-25a",
+     "art-25b",
+     "art-25c",
+     "art-25d",
+     "art-26",
+     "art-26a",
+     "art-26b",
+     "art-26c",
+     "art-26c-1",
+     "art-26d",
+     "art-26e",
+     "art-26f",
+     "art-26g",
+     "art-26h",
+     "art-27"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-6",
+    "label": "Rozdział 6",
+    "tytul": "Zakłady pracy chronionej i zakłady aktywności zawodowej",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-28",
+     "art-29",
+     "art-30",
+     "art-31",
+     "art-32",
+     "art-32a",
+     "art-33",
+     "art-33a",
+     "art-33b"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-7",
+    "label": "Rozdział 7",
+    "tytul": "Zadania i organizacja służb działających na rzecz osób niepełnosprawnych",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-34",
+     "art-35",
+     "art-35a",
+     "art-35b",
+     "art-35c",
+     "art-36"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-8",
+    "label": "Rozdział 8",
+    "tytul": "Szkolenie osób niepełnosprawnych",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-37",
+     "art-38",
+     "art-38a",
+     "art-39",
+     "art-40",
+     "art-41",
+     "art-41a"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-9",
+    "label": "Rozdział 9",
+    "tytul": "Krajowa Rada Konsultacyjna do Spraw Osób Niepełnosprawnych",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-42",
+     "art-43",
+     "art-44",
+     "art-44a",
+     "art-44b",
+     "art-44c",
+     "art-44d"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-10",
+    "label": "Rozdział 10",
+    "tytul": "Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-45",
+     "art-46",
+     "art-46a",
+     "art-47",
+     "art-47a",
+     "art-47b",
+     "art-48",
+     "art-48-1",
+     "art-48a",
+     "art-48b",
+     "art-49",
+     "art-49a",
+     "art-49b",
+     "art-49c",
+     "art-49d",
+     "art-49e",
+     "art-49f",
+     "art-49g",
+     "art-50",
+     "art-51",
+     "art-51a",
+     "art-52",
+     "art-53",
+     "art-53a",
+     "art-53b",
+     "art-53c",
+     "art-53d",
+     "art-53e",
+     "art-53f",
+     "art-53g",
+     "art-54",
+     "art-55",
+     "art-56"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-10a",
+    "label": "Rozdział 10a",
+    "tytul": "Odpowiedzialność za wykroczenia przeciwko przepisom ustawy",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-56a",
+     "art-56b",
+     "art-56c"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-11",
+    "label": "Rozdział 11",
+    "tytul": "Zmiany w przepisach obowiązujących, przepisy przejściowe i końcowe",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-57",
+     "art-58",
+     "art-59",
+     "art-60",
+     "art-61",
+     "art-62",
+     "art-63",
+     "art-64",
+     "art-65",
+     "art-66",
+     "art-67",
+     "art-68",
+     "art-68a",
+     "art-68b",
+     "art-68c",
+     "art-68d",
+     "art-68e",
+     "art-68f",
+     "art-68fa",
+     "art-68g",
+     "art-68ga",
+     "art-68gb",
+     "art-68gc",
+     "art-68gd",
+     "art-68ge",
+     "art-68gf",
+     "art-68gg",
+     "art-68gh",
+     "art-68gi",
+     "art-69",
+     "art-70"
+    ],
+    "przypisy": {}
+   }
+  ]
+ },
+ "articles": [
+  {
+   "id": "art-1",
+   "hash": "b010be4eda25e557b47eac1c98cb3170662dae83b9f534165a1585a5273cf72f",
+   "refs": [
+    "art-3",
+    "art-2"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-2",
+   "hash": "8e536275198caa8502aa6d9e7d2a3c5b52ad03b388627c2cb0e3744aa40328b2",
+   "refs": [
+    "art-28",
+    "art-29"
+   ],
+   "ext": [
+    "art. 20 pkt 2 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych",
+    "art. 3 ust. 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-2-1",
+   "hash": "8779fe21029763c155e1436b16c2195866aa524a7c586fdb01ecb1ac0e82c67b",
+   "refs": [
+    "art-2"
+   ],
+   "ext": [
+    "art. 67²⁴§ 3 i 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-2a",
+   "hash": "bc65808a02a19bb7a57a49d96a5e2f13739219b7d4747545be18d97dfed30e85",
+   "refs": [
+    "art-26a",
+    "art-21"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-2b",
+   "hash": "a1cfae310bc727d1af7f622251f76b8854bc000d81e19ed422ba6c0fe9af89f4",
+   "refs": [
+    "art-5",
+    "art-21",
+    "art-25a",
+    "art-25c",
+    "art-25d",
+    "art-26a",
+    "art-26b",
+    "art-26c",
+    "art-6"
+   ],
+   "ext": [
+    "art. 107 i 108 Traktatu (Dz. Urz. UE L 187 z 26.06.2014, str. 1, z późn. zm.[przypis",
+    "art. 87 i 88 Traktatu (ogólne rozporządzenie w sprawie wyłączeń blokowych) (Dz. Urz"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-3",
+   "hash": "a1f6c4afa0307ffb0e09ff4c14fa8dcfd660365f003aea27f5c1af9d3084fd53",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-4",
+   "hash": "06df3baa0db6353a33fb134b5838e6eb435bc1902a0d0050fdeb0089f15a6ddd",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-4a",
+   "hash": "ddc627829d05c534ae4a3da5d947ba2715c8198c4ef87bb9c319f302e1bcb48c",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-4b",
+   "hash": "bafb1771960135766d7dfa649d56dba488a661294c4696cddb45edb780b04c49",
+   "refs": [
+    "art-1",
+    "art-5",
+    "art-62"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-4c",
+   "hash": "5b1c9e4c8d30223b7bf5bfa84b42065542a5c851cc9dedd1f8b81d5b9d0ed5ed",
+   "refs": [
+    "art-6b-4"
+   ],
+   "ext": [
+    "art. 25 ust. 1 ustawy z dnia 24 września 2010 r. o ewidencji ludności",
+    "art. 6 pkt 1 ustawy z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-5",
+   "hash": "c4cd7d3f4d6ff7d2676ff2aa057d72acc319c4a57e38602e9c5e4bb701831905",
+   "refs": [
+    "art-12"
+   ],
+   "ext": [
+    "art. 119 ust. 2 i 3 ustawy wymienionej w pkt 1, jest traktowane na równi z orzeczeniem o l",
+    "art. 12 ust. 2 ustawy wymienionej w pkt 1, jest traktowane na równi z orzeczeniem o u",
+    "art. 13 ust. 5 ustawy wymienionej w pkt 1, jest traktowane na równi z orzeczeniem o z",
+    "art. 13 ust. 5 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych traktowane jest na równi z orzeczeniem o z",
+    "art. 4 pkt 21 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-5a",
+   "hash": "b959a90dd924c07c8d4d9a6673cf18c311be29c6fce99986b100baf9eee9165d",
+   "refs": [
+    "art-62",
+    "art-5",
+    "art-6b"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-6",
+   "hash": "38c4092ac8dc7c2851cdd5ffce36a2e4605cb5b734ff142dfc77cffd31d1b269",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-6a",
+   "hash": "7306a14559bd80cf8c5be99bd56a688994c056e10c7c7af0161fd6e176fab705",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-6b",
+   "hash": "0fe15d9fbd22eea146e27faafb326741855ee07511428519f715241fef840630",
+   "refs": [],
+   "ext": [
+    "art. 8 ust. 3a pkt 1 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-6ba",
+   "hash": "ec9d902530ed79757c600136f69c86b15c058847586e741ba133c4d9f05f0757",
+   "refs": [
+    "art-6b"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-6bb",
+   "hash": "165622fedab062da01302f4b76c6a469a5b465692b732ee8fb57d61de13eea89",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-6b-1",
+   "hash": "b6cbee5e1846b155847d5ab986ec3faa4c5b1df70b6540bbdf92221b5f6c6651",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-6b-2",
+   "hash": "4b13cee3a1fe30a80b1cf80748b3c7682642637a8470fc5acaac2551a5743c04",
+   "refs": [],
+   "ext": [
+    "art. 32 ust. 1 pkt 1 i 2 ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-6b-3",
+   "hash": "e7cf947ecf6496c5e53564463392949f65fa1288347ab7c025d1a10de2d62040",
+   "refs": [
+    "art-4b",
+    "art-6b",
+    "art-6b-6",
+    "art-1"
+   ],
+   "ext": [
+    "art. 21a ust. 1 pkt 2 lit. a ustawy z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-6b-4",
+   "hash": "413eba53fbdbde82269fe0403be2c49f195fd1cb36fe7a24aa6f7d954b7d46f2",
+   "refs": [
+    "art-4c",
+    "art-5",
+    "art-62",
+    "art-6b-3",
+    "art-6b-5",
+    "art-6b-6"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-6b-5",
+   "hash": "18656145d54c3226b2918dc558bb873d4c7a166da37cb1521cf1ec8446fc3f9a",
+   "refs": [
+    "art-6b-3",
+    "art-4b",
+    "art-5",
+    "art-62",
+    "art-6b-4",
+    "art-6"
+   ],
+   "ext": [
+    "art. 155 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-6b-6",
+   "hash": "a9d57dc06159549b8524340a96c4550dd54b4dbafcf6d0e214bf545980a5656c",
+   "refs": [
+    "art-4b",
+    "art-3",
+    "art-6c"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-6c",
+   "hash": "4daa05a059d636ebd35a0f8e8c32d60f9a4f34038b6ac44cfc976bc3bc85fefd",
+   "refs": [
+    "art-4b",
+    "art-6b-6",
+    "art-4",
+    "art-4a",
+    "art-5a",
+    "art-6a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-6ca",
+   "hash": "e2f3f0a5417c6ce726b9d259ac922df95dc27bb2ffb1c6de64665b8c534889e4",
+   "refs": [
+    "art-6d"
+   ],
+   "ext": [
+    "art. 2 pkt 2 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel",
+    "art. 2 pkt 4 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel.",
+    "art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-6cb",
+   "hash": "466fa88d65e8c2c42c1dd75602a1f0721d7c6e9594b09b149dd7bac920368ec5",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-6cc",
+   "hash": "86b3e873c699553615866def9762fedfacd00470f9cebf83f4340efce7d019b7",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-6d",
+   "hash": "b3039279d0978912f2dce9539f2eeb741f497052f427b509301038a93209eaea",
+   "refs": [
+    "art-6b-2",
+    "art-6b",
+    "art-4b",
+    "art-35",
+    "art-35a",
+    "art-25a",
+    "art-25c",
+    "art-26a",
+    "art-26b",
+    "art-26c",
+    "art-48"
+   ],
+   "ext": [
+    "art. 1 ustawy z dnia 7 lipca 2023 r. o świadczeniu wspierającym",
+    "art. 2 pkt 10 ustawy z dnia 7 września 2007 r. o pomocy osobom uprawnionym do alimentów (dalej: „tej ustawy”)",
+    "art. 2 pkt 9 ustawy z dnia 7 września 2007 r. o pomocy osobom uprawnionym do alimentów",
+    "art. 2 ust. 1 ustawy z dnia 5 grudnia 2014 r. o Karcie Dużej Rodziny",
+    "art. 26 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27",
+    "art. 3 pkt 11 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych",
+    "art. 8 pkt 26 ustawy z dnia 24 września 2010 r. o ewidencji ludności.",
+    "art. 8 ust. 3a pkt 3 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-7",
+   "hash": "fc9f0087988b4de3380055d79a23b628a122b244d26945d28600934b1e3041e1",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-8",
+   "hash": "4a19dd3957a0065e0d106e5d2e18375f82312f517904a98a43fb04065599abb6",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-9",
+   "hash": "6267d548dd338c5a49e01e92a9bec62a6c1e8a9607ff44a36db161a615a1419e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-10",
+   "hash": "43fa1170de67fa1e3f8f27399cf0256fa00564477114b894dd5987a3b8231e5b",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-10a",
+   "hash": "0c25603dcfef1955c5ebb067a36c3503cd85112c3c9870344749874a04f3095e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-10aa",
+   "hash": "e4d0d65a05e696d47dde363b273c4321143e22b975fecf57564cf8a1b3168860",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-10b",
+   "hash": "3d4d79ef9dcfc6f0a70d1e89abebe2dbad5424a7d77c252b61eb3067dbb0624e",
+   "refs": [
+    "art-68c",
+    "art-10a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-10c",
+   "hash": "0e8397f443ccde2a916c5bd73f8d54bb6bb51a75c0806e5f4fc1d08d68d91290",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-10d",
+   "hash": "1dbbffee2f8085abbb7a14bb6ed588252ac2aa7c47e253671d3925ba58c2cc8d",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-10e",
+   "hash": "ddecba2b800b48ee891535ecbcd208d0be75777c8164d1e63adfb240a84ddb52",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-10f",
+   "hash": "8f7fa38e5b1b47c3d468e0226f8f7fee50ec9c51404e5ca88142bcdd14f2afa3",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-10g",
+   "hash": "bb98bb15ad41fa6939b54e2debc953f29652e08871cb6b1e8c4fd3a64083bd36",
+   "refs": [
+    "art-10f"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-10h",
+   "hash": "63eba144270c29d62ad30eb5eed9034d8c06293fc5cf922785e2c7a58f0b2a2a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-11",
+   "hash": "e334fd4f9ba7628718bc40051b4da83f25f1b71f6e5188354da3306d223a5194",
+   "refs": [],
+   "ext": [
+    "art. 101 ustawy o rynku pracy",
+    "art. 102 ustawy o rynku pracy",
+    "art. 107 ustawy o rynku pracy",
+    "art. 114 ustawy o rynku pracy",
+    "art. 119 ustawy o rynku pracy",
+    "art. 135 ustawy o rynku pracy",
+    "art. 136 ustawy o rynku pracy.",
+    "art. 205 ust. 1 ustawy o rynku pracy",
+    "art. 206 ust. 1, 3 i 4 ustawy o rynku pracy",
+    "art. 206 ust. 2 ustawy o rynku pracy",
+    "art. 208 ustawy o rynku pracy",
+    "art. 99 ustawy o rynku pracy"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-12",
+   "hash": "fdd97e5d6c1bcad6b8604d61bae318d7d7b10bbd82ae5c6aa2a2ff7ef1fb9599",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-12a",
+   "hash": "6f49e79be4ce4b048927d60cc148b46b26dba479b2b0a94f7cd1170d50276414",
+   "refs": [
+    "art-11"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-13",
+   "hash": "04aa9fe99b1db00b183815a7e8a08e8ac69451cb7bb60e661ac41d2e613fb053",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-14",
+   "hash": "221805c5c70cbda7bbe96ec320134ffb4ad44d4e27d097edaa80a7b17bfcb603",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-15",
+   "hash": "53fc0810a8c92786d236610c815fc7c21339dd68816dbb83808ea1506538d91a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-16",
+   "hash": "b49b5d9ed21f9b0940c405b3d6108bffa6fc8460365d612cb72b873248586f92",
+   "refs": [
+    "art-15"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-17",
+   "hash": "8ca72840dcc52b594e89fe4d36dead80637bdf009e80d5a16d5f9fc11fcddade",
+   "refs": [],
+   "ext": [
+    "art. 134 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-18",
+   "hash": "4398dde85e80a461242d96b6d14d464ee53a89e58d4eaf0ba19d28221d0fa343",
+   "refs": [
+    "art-15"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-19",
+   "hash": "862ed5190324284b0bd51fcf9586bf475362d3b4e5312070ef500124b9a17bd8",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-20",
+   "hash": "933e76a2ede48c50e795e34f77c39dbefe80a67b1c8fda853330a3f1dff333ee",
+   "refs": [
+    "art-10f",
+    "art-19"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-20a",
+   "hash": "8f6dfb974091c6d1cbb0f6179f48f4fc19ee2376f1c86d9dce0f22640ebc6f8e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-20b",
+   "hash": "b38736d6720d75a5d3ccdceb8a3c56f8ad84b1a478992bf429e26eb93d9223c3",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-20c",
+   "hash": "58f7a34d5022d26376d98b65ac3776e8c05df008ba6b1d2f598d9f0afc66b680",
+   "refs": [
+    "art-2a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-20d",
+   "hash": "fed39326d9f62ccfb7d1ffaef3e92ee5ab0028d5d64bed6b9c66d76422133b66",
+   "refs": [],
+   "ext": [
+    "art. 8 ust. 3a ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-21",
+   "hash": "b220cde58ea9a4635a396c24cebb70de1c60db405967ced62c6e5bdf9aa0e44c",
+   "refs": [
+    "art-22",
+    "art-49",
+    "art-19"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-22",
+   "hash": "c839f1b418996cad47dbf6fb9db0a6a1130cda7cf982ec99808949e700159a5a",
+   "refs": [
+    "art-21",
+    "art-22a",
+    "art-22b"
+   ],
+   "ext": [
+    "art. 2 pkt 1 ustawy z dnia 5 września 2016 r. o szczególnych zasadach rozliczeń podatku od towarów i usług oraz dokonywania zwrotu środków publiczn"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-22a",
+   "hash": "255f5e667d59abe09eebe32f4ef13e2dfee603596a0d658c3ded1d70a45438d0",
+   "refs": [
+    "art-22"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-22b",
+   "hash": "0b0bd5b8e1145336f52aa0a53aa339bba896781fe5809fbd26264e0363b3c7eb",
+   "refs": [
+    "art-22",
+    "art-22a"
+   ],
+   "ext": [
+    "art. 272 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-23",
+   "hash": "7a273c93adfc9bed122b50fcd6567bcaf7bdfb937e9a26692e2a2154a5244d14",
+   "refs": [
+    "art-14"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-23a",
+   "hash": "4e95767d9961419c3d3ac74fd117d69ef2d59d88309ee40801715d7b1494d79d",
+   "refs": [],
+   "ext": [],
+   "missing": [
+    "18³"
+   ],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-24",
+   "hash": "86409a04e9d190115e1e953fb1585a976d133330d8de0caacabcb957a8f729b1",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-25",
+   "hash": "5c342fdcaa9e88e7312de4160b235863bd44ff45930e9246fc59cfbd4299c3f9",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-25a",
+   "hash": "f8a217892ca41a8c65d67b95b94fd89d4e3a90018bfef2f6a244ad70f6d82d75",
+   "refs": [
+    "art-18"
+   ],
+   "ext": [
+    "art. 18a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych",
+    "art. 40 ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników lub art. 47 ustawy z dnia 13 października 1998 r. o systemie ubez",
+    "art. 47 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych przekraczającym 14 dni."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-25b",
+   "hash": "4dcf8c8b14e06920ed51f37e79020a1a19a74b26a828485ce4c86a9128d9e227",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-25c",
+   "hash": "3eba6fa68d768bef08df8118f4f6dc1f6e224feb3e235bf726b3ca1707797e12",
+   "refs": [
+    "art-25a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-25d",
+   "hash": "ab97d2e1a1422628a84e12fc5872629b6db291d267ed9444cf9e239d140db374",
+   "refs": [
+    "art-25c"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-26",
+   "hash": "e5485ef65c4b4027292dfb5a5f6b52238f80da882e64d2eaf10fa4f89e8a75b5",
+   "refs": [
+    "art-26d"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-26a",
+   "hash": "f7d8da396f5540460a4e3be9bf53177aa26a7fbd6f627f807c2b03ce7442f873",
+   "refs": [
+    "art-26b",
+    "art-26c",
+    "art-2",
+    "art-48a",
+    "art-49c"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-26b",
+   "hash": "9e4efadb79269799aff80c25abf382d8105b6f77b7eb5da5f18d02585bd2dd2b",
+   "refs": [
+    "art-26c",
+    "art-26a",
+    "art-21",
+    "art-28",
+    "art-5"
+   ],
+   "ext": [
+    "art. 52 § 1 pkt 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-26c",
+   "hash": "dccadaac562f023b4f197e9cc3efe040e40467265b440192e6dff8512aaa359b",
+   "refs": [
+    "art-26a",
+    "art-26b"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-26c-1",
+   "hash": "8513eccf6a3969f885aa6b7e7ab743eb27dccf31d412c4668265a2b1db491abf",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-26d",
+   "hash": "0312f8b3b8ae210835a9c5d46723e323672399d14a22c01b5937da774760a395",
+   "refs": [
+    "art-26"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-26e",
+   "hash": "9d9d5d51f34e547cac48d5000e6e4a67e4d53bfef559887f5182c57535387b42",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-26f",
+   "hash": "9c253dd2bf26ba0f1761ddfd6185c58d184127011bfdbba9ceb166f723b1cbff",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-26g",
+   "hash": "a22a25b21793ba24e0df1aff51d294ca433b79cae2fbc2ace36a32181b6ede7c",
+   "refs": [
+    "art-11",
+    "art-10a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-26h",
+   "hash": "4a9dffbf51e121e7a1abb8f012ad700c4e59e8341746defa91f3cc3d02de4f09",
+   "refs": [
+    "art-12a",
+    "art-13",
+    "art-26",
+    "art-26e",
+    "art-26g",
+    "art-32"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-27",
+   "hash": "5529d45f8eb33eba6d989673e37bcbf4fd80cc9360c86b4512c2949fd57a80a5",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-28",
+   "hash": "831d7fb15d6b887f798282f7bec416726c8af47e0d2669657f5e6b14ba20ab5d",
+   "refs": [
+    "art-21"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-29",
+   "hash": "be0a44f8290dbcd0ae4f1ee7490cd9172876f4395457d8023d83402f2144acd2",
+   "refs": [
+    "art-10a",
+    "art-28",
+    "art-21",
+    "art-68c"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-30",
+   "hash": "38be5abf572f793a5006e5ea561b0f1b8988b1fe65de7bc3a1538fb7e1137071",
+   "refs": [
+    "art-28",
+    "art-29",
+    "art-26b",
+    "art-33"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-31",
+   "hash": "7bf89dfc2e700d549aceebe9ebe5526795dd4bb98624cbe808edae49d51b3bd2",
+   "refs": [
+    "art-28"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-32",
+   "hash": "0733c3cec45d454ed680b3efa2c6962832eced4f293bb1fb2a6f9d0a04d5c9d4",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-32a",
+   "hash": "aefd0b42cd4e73708b2298c4aebbbeb21e99318774a89c9bf3cc54741370c753",
+   "refs": [
+    "art-32"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-33",
+   "hash": "82359aed6230d15413050a27cd2319a25271807bfae973796995bf4379c10585",
+   "refs": [
+    "art-31",
+    "art-33b",
+    "art-30"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-33a",
+   "hash": "2737045621bab4af1a601e477e6c8e6693a3ca30eca707ca1aed84b8c81af897",
+   "refs": [
+    "art-33"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-33b",
+   "hash": "da510d90506bf36296235b2bfd7e86426cc9dadfc45e214635586b41141dd8f2",
+   "refs": [
+    "art-29",
+    "art-33",
+    "art-21",
+    "art-28"
+   ],
+   "ext": [
+    "art. 38 ust. 2 i 2a ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych"
+   ],
+   "missing": [
+    "272"
+   ],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-34",
+   "hash": "3655074523fde22e8f23b7000dce911e0676fd50b68aa51afe827090506a2376",
+   "refs": [
+    "art-28",
+    "art-29",
+    "art-30",
+    "art-33",
+    "art-6c",
+    "art-22a",
+    "art-25d",
+    "art-26a",
+    "art-33b"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-35",
+   "hash": "5d3559b76ac803b8ab6ec749d2a19ef939fd7e120e4aa8c2e6ef46d2ed54038c",
+   "refs": [
+    "art-10d",
+    "art-48"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-35a",
+   "hash": "ebcadaa70263a1ad61d945988a85b227a53961f992a00aca6a0482c6a4b8cb65",
+   "refs": [
+    "art-12a",
+    "art-26g",
+    "art-26",
+    "art-26d",
+    "art-26e",
+    "art-36",
+    "art-48"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-35b",
+   "hash": "36d9b53813f0bf20c9ff98c20efe25c4606b4dbb1ac71ae2c4d9f222b99b35a7",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-35c",
+   "hash": "d1b155444d287b524890d6aafa65dc0563a428fd772d5931bfeb0b025d55b874",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-36",
+   "hash": "78191cbd64684641e30193438313f7ec0a84cd339282ac28584d62ab8ea40a03",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-37",
+   "hash": "742019554671306c72cc10196ccb7311555d369d875fada888f87be513294608",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-38",
+   "hash": "7a8f56fad3a9843b4845ab7d09b99d8bfbf09a914c699ae812c3944b99b3cee0",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-38a",
+   "hash": "150f60c5086f786ae13e7efcc8f52822d7e71efa2125860e8519649e9a335536",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-39",
+   "hash": "f02ddce6862eba0852fcc2b2bcc5b69813b878e2b59cda7f51480c2b4b9a56ed",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-40",
+   "hash": "849cca41728e82662c6a1148ffdb5d385a6624d3bbbc3eb7727be7ae74b3e5e8",
+   "refs": [
+    "art-38"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-41",
+   "hash": "7aead2c7d411bb93fec5e70accb4d8095d04f3699d1111137709f2c290585afc",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-41a",
+   "hash": "6af665f6f172a5f010cdb01da9d60acd2c0213946a92c974324409d57d28bf47",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-42",
+   "hash": "a7b6ee09f13d7be2e3c7bcbcf92412a4e9d926850f9eb30c447d32e6e728d354",
+   "refs": [
+    "art-43"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-9"
+   ]
+  },
+  {
+   "id": "art-43",
+   "hash": "7b618cb5225937fb414821c56c8d3a9ed0e6351e9fa4a28216f4c8e91b10de18",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-9"
+   ]
+  },
+  {
+   "id": "art-44",
+   "hash": "120c4e9d819b515a194fbf07c5be899e2077c305a126e94dbea6c3aa3e228e30",
+   "refs": [],
+   "ext": [
+    "art. 77⁵§ 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-9"
+   ]
+  },
+  {
+   "id": "art-44a",
+   "hash": "d619925f4852d332ef2501dba1eb2821807d3aeb51f1cd277a971a4e18c72c63",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-9"
+   ]
+  },
+  {
+   "id": "art-44b",
+   "hash": "8b79e8f3f92688eabd1fd34777be771b178593a340fbbea0fb84a177b5334b9f",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-9"
+   ]
+  },
+  {
+   "id": "art-44c",
+   "hash": "25be5f399fce674d9f4ea5f5c0cb76af2928caab9b8d9c5fa592cbc686c30b67",
+   "refs": [],
+   "ext": [
+    "art. 77⁵§ 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy i koszty ekspertyz związanych z realizacją zadań rady wojewódzkiej i powiatowej."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-9"
+   ]
+  },
+  {
+   "id": "art-44d",
+   "hash": "0dbb8e7dd8043cdd81dcafddfc39280860a3f67af5855c5a16134919a174efe7",
+   "refs": [
+    "art-44"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-9"
+   ]
+  },
+  {
+   "id": "art-45",
+   "hash": "880d3c562ad03421aa6c07b8a36f4f90f2915aa6ca33bd92319f22146de20181",
+   "refs": [],
+   "ext": [
+    "art. 2 ust. 1 pkt 1 ustawy z dnia 29 września 1994 r. o rachunkowości",
+    "art. 29 ust. 2 i 3 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-46",
+   "hash": "f57e9df7b7180a847e026b1e6b3127730997769675257c665087d98467fb430d",
+   "refs": [
+    "art-21",
+    "art-23",
+    "art-31",
+    "art-12a",
+    "art-26",
+    "art-26e",
+    "art-26g",
+    "art-48"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-46a",
+   "hash": "81543bc7f8c682dd9711514ce1feb363f4c027463a4be25d647b04d00558da70",
+   "refs": [
+    "art-26a",
+    "art-33b",
+    "art-47",
+    "art-31"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-47",
+   "hash": "df40f1834aa851798b7d81d5f212dc2ca8a86f7d3bb863f5666662774e0d9e6d",
+   "refs": [
+    "art-31",
+    "art-49e"
+   ],
+   "ext": [
+    "art. 18 ustawy z dnia 19 sierpnia 2011 r. o języku migowym i innych środkach komunikowania się"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-47a",
+   "hash": "5deeeca6ac36d933174b6f246f0f965643d041f66429aaff6df93280794d50e5",
+   "refs": [
+    "art-47"
+   ],
+   "ext": [
+    "art. 1 ustawy z dnia 17 grudnia 2020 r. o rezerwach strategicznych"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-47b",
+   "hash": "ce27fde4e0ac9bac01d47cefeebe6a468631d7e05b1257a0e3660dc066963539",
+   "refs": [
+    "art-47a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-48",
+   "hash": "340b0007919ae0eeea2f0c198e87db223e6a02db70691887e3ad46a469f3d1e1",
+   "refs": [
+    "art-49e"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-48-1",
+   "hash": "16270bea5749521063b2d4ed2dae4d3b6801c4765bcb0a2f8fc7df83c1e3e833",
+   "refs": [
+    "art-35",
+    "art-35a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-48a",
+   "hash": "d0ef693b83820bce0b84a46f0af937487fb048d8394e86f89eb52facab659407",
+   "refs": [
+    "art-26",
+    "art-26a",
+    "art-26d",
+    "art-32"
+   ],
+   "ext": [
+    "art. 107 i 108 Traktatu (Dz. Urz. UE L 187 z 26.06.2014, str. 1)."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-48b",
+   "hash": "a49bf64eda8405291a93cc894c477b59dd4573cc0f43d83832b6a08f7ff7cbf5",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-49",
+   "hash": "c106c055eba252b46380e321c8a105b129358ee9bddd15324f6120fcb39af197",
+   "refs": [
+    "art-21",
+    "art-22b",
+    "art-23",
+    "art-29",
+    "art-31",
+    "art-33",
+    "art-33b",
+    "art-38",
+    "art-49a",
+    "art-49b"
+   ],
+   "ext": [],
+   "missing": [
+    "67d"
+   ],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-49a",
+   "hash": "9040cb042282a83d85fd7f86c4253ee3b19da84e71c6ac27ad17230d36edbfd9",
+   "refs": [
+    "art-49"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-49b",
+   "hash": "e8d4e625680e404838cc4f98e716b965c469e1457240306d7e0c2426086e19a4",
+   "refs": [
+    "art-49",
+    "art-43"
+   ],
+   "ext": [],
+   "missing": [
+    "46h"
+   ],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-49c",
+   "hash": "d72d67f2e1cd5b38c2ad721e240de75e57c9f957481750110f57cdaac7756567",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-49d",
+   "hash": "1266374601e0083ac84f297b1a221e61ed313bf2f7cc26832b1d2009eb8cf633",
+   "refs": [
+    "art-21",
+    "art-49"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-49e",
+   "hash": "20eeef2dbe2314fac1ca7c3839147032daf1d4b9ec885168cb9e5302cc2e4f86",
+   "refs": [
+    "art-49f"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-49f",
+   "hash": "051dd9c2fefa01400c435942e108da06211b34ee2ce48edf1c0bb2b6f26de478",
+   "refs": [
+    "art-49",
+    "art-25a",
+    "art-26a",
+    "art-49e",
+    "art-25c"
+   ],
+   "ext": [],
+   "missing": [
+    "67b",
+    "67d"
+   ],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-49g",
+   "hash": "5a3c19c0e81bb10d7e2dfa691e6b7f135eec7d63eaa9faf4c1dd12877c709d72",
+   "refs": [
+    "art-49f"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-50",
+   "hash": "838d8586a9919b1869e8d58b16a147fd4e6e837e83b188cf8a0ce2ded0d9492b",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-51",
+   "hash": "1a4ac429cd0a9d0d5b6107257be14ec81f2d379a7cf030f5660962a0f68726dd",
+   "refs": [
+    "art-48"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-51a",
+   "hash": "99ce256456ccf2b858caca9b1755efcb32ab2427f39cb5ac508c76b46343397f",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-52",
+   "hash": "eb80db8d4898ab77d1f666b02f3fa9484bb7d927810f00e0360e35eb6066929e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-53",
+   "hash": "06dfa74d80619a07c071b22a53f559dc7db78b5acb1b0b11042e2334c6a29161",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-53a",
+   "hash": "c496a9d74d974e4430d8ea8e84123f7d4a28bb3d687f07928aaf796f8ceb5dd3",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-53b",
+   "hash": "6b503252c7d89ffe9308959067322caa363a0e5f9873103dfa8835a4d8983952",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-53c",
+   "hash": "1117c6c3290ae75ce74038546d9e7b9752618988d7866c59992ea7d5a9bf3b89",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-53d",
+   "hash": "a6955b68503c40bf91589b6f61d5320870316c35a7665ab5491243344ad61e48",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-53e",
+   "hash": "d26e61f8589feb89c9cfb17366ffbea093d39eeae73aba82bf3fd478c8bd44a8",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-53f",
+   "hash": "a16d6cf23931eac97ad07f43ba6f0374290f7ff247d15545f02e590a85e86442",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-53g",
+   "hash": "a20c763f29040b854742aceaefa95bfdef0222d70620178c98ff0d774f66d29f",
+   "refs": [
+    "art-53f"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-54",
+   "hash": "5a4e325cb92ac6f2e8ee6da2296ff637be6d85eaba0bcbbc6263d991cffd81a3",
+   "refs": [
+    "art-48"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-55",
+   "hash": "b6c171f9edfc25324b3e8eab642d94cb6167b8b1f12af0d73a5602cb8e2f910e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-56",
+   "hash": "34d5424fb8301b78233318c2c800f28cce1e06a162c4e8ae92e1899286e4dc8c",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10"
+   ]
+  },
+  {
+   "id": "art-56a",
+   "hash": "c6a1eb1f0b45d6dc5491722a13a72d2a25f3dbaad7955bf59c35f90899f9a6a6",
+   "refs": [
+    "art-21",
+    "art-49"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10a"
+   ]
+  },
+  {
+   "id": "art-56b",
+   "hash": "d57eb6e7e8edf71203b7942ff52804772e8e8ecedf1995f10de40f856cb0de82",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10a"
+   ]
+  },
+  {
+   "id": "art-56c",
+   "hash": "6ef50526e76c40d3a2182892a266a8887d01d0132dc0274312a45775f00cb955",
+   "refs": [
+    "art-56a",
+    "art-56b"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-10a"
+   ]
+  },
+  {
+   "id": "art-57",
+   "hash": "180fb8fdef174164bf873358629a0ecb421428db5546302b80612f877d88b3b9",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-58",
+   "hash": "8922ebd01bc20d8c68ee07541c5150403ad07a35c6300263ddf47ef8d2e35b4e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-59",
+   "hash": "6e30c56163217297907cfe08b55fa652d7e055ae5b691890ca9dc50bc284dc97",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-60",
+   "hash": "e626ae8f097b2bc05713705e86e73654679b4a8d8c35023c6f2bd9f3d3a8f4aa",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-61",
+   "hash": "4957981a83612a4fc383662ffa900102cb11ba470ce2b8f903225105922820da",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-62",
+   "hash": "612c29b7c9e321156a105d118e5c5d5f33e88c8062a86e1e6011df9a9a267e04",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-63",
+   "hash": "f033940bfabd614ecdd498f965c7c9f7367e3c2bedaa7e00a8c0cab40952e8ab",
+   "refs": [
+    "art-62"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-64",
+   "hash": "979ae33dff13ba2530b6c0399b404f753a5863eb88ca84a480389560bccb0e8a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-65",
+   "hash": "505955d0aa178de45d5ac463fb26bc90dcf04dd98a6bde6ff51c314a8af6f251",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-66",
+   "hash": "c2243dd92866ce2997ad3e73fc8154575f5c7a930563eb3e73263603d8384149",
+   "refs": [],
+   "ext": [
+    "art. 79a ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-67",
+   "hash": "bfc0629bb27089ad2e905f23c2098cab78cd12fc84fa3825c4a647b432bb15d3",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-68",
+   "hash": "7856813e861b05bdd553a44905897cbb5d510433b3e10ed27ecdb097a5670e22",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-68a",
+   "hash": "4b49d40211ce221572486038dcfa3a650f44c0d637874b8977b28b7cfb5fff3c",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-68b",
+   "hash": "eb2944cb304836db7b8fb32a5f7cf9961fcfb63a3c7985b885e8f47e9463d3de",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-68c",
+   "hash": "f941dee5040a1e2c3e221a42e23e17977214da38aa1ed3b5949d0b84f42657a3",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-68d",
+   "hash": "239e00346a3ee9cd8d68528502cfd5c44cd83fe2ae2c4222860b7e2926a6d3f1",
+   "refs": [
+    "art-26a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-68e",
+   "hash": "8a6e74d508e92918bfb57b5fcd3b85ff928089e2aaafbcf3019f93c17cda0fff",
+   "refs": [
+    "art-26a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-68f",
+   "hash": "af9090e681cb8de2b41ac5d9b1bb22ba483f6c2c96672d94dcef9e2000559d01",
+   "refs": [
+    "art-26a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-68fa",
+   "hash": "5e7a70f718fa12c9648bab64bab66d2da8ca3c60df63ac8c46c39debe844b9ec",
+   "refs": [
+    "art-26a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-68g",
+   "hash": "8d5b507d891ec39093f4b7ac474ffa124b57bcd067eefb8ce579add5217d9a43",
+   "refs": [
+    "art-26a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-68ga",
+   "hash": "986f577345cc33109192f74b47064ae6df9d5abf7d1bfb5c29530c9440e95c93",
+   "refs": [
+    "art-26a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-68gb",
+   "hash": "20e60f10a4f17f47b938cea8e5080bd4b4f533785098eca40cfdbbe123c4678a",
+   "refs": [
+    "art-26a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-68gc",
+   "hash": "bc45e91f4688758c15e79e8de64af48defb3f6e990837f0f4d61586867e140cd",
+   "refs": [
+    "art-26a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-68gd",
+   "hash": "8f6937b87f866ed3b9d2a76f0b3e21ba4ca47b01f5e3d5536663c679423556c7",
+   "refs": [
+    "art-29",
+    "art-33"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-68ge",
+   "hash": "4f13eddc2fa16fd065cfd33542a2e1a38ea99dbcd28740d4afe351c9d03c0dba",
+   "refs": [
+    "art-26",
+    "art-26a",
+    "art-26d",
+    "art-32",
+    "art-41"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-68gf",
+   "hash": "53181fd419055879bf17d969474c90c5e4d36e911905240a02b575580762220f",
+   "refs": [
+    "art-49",
+    "art-49f",
+    "art-56a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-68gg",
+   "hash": "cffe1fa3c158d4a1460d605256f772194837ffbcb9309fc8d3595df3c7c5fbb7",
+   "refs": [
+    "art-33"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-68gh",
+   "hash": "c20bab9b96c3b7cd8d68160e4d6cdb670e1d1563f3a8978c4d048ca5f4e08416",
+   "refs": [
+    "art-48"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-68gi",
+   "hash": "62f441da70b8d0cfd0d150d7b7fd28a2d4d606817270d8f08f1803749af902ec",
+   "refs": [
+    "art-36"
+   ],
+   "ext": [
+    "art. 3 ust. 2 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie",
+    "art. 3 ust. 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (dalej: „tej ustawy”)"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-69",
+   "hash": "33fd3924301ccc8b7385d607ae3600e2c8a4a4e47b023de77d966ef4bf4f67ab",
+   "refs": [
+    "art-4",
+    "art-19"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  },
+  {
+   "id": "art-70",
+   "hash": "e35f9d1b3d0e9ca4271dfed0dc02717f11002f2226b5aad5a243bd7d780f72e0",
+   "refs": [
+    "art-6",
+    "art-21",
+    "art-31",
+    "art-59"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-11"
+   ]
+  }
+ ]
+}

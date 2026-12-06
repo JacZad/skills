@@ -1,0 +1,467 @@
+{
+ "meta": {
+  "slug": "ustawa-o-jezyku-migowym",
+  "tytul": "Ustawa z dnia 19 sierpnia 2011 r. o języku migowym i innych środkach komunikowania się",
+  "tekst": "Dz.U. 2023 poz. 20",
+  "eli": "DU/2023/20",
+  "akt_bazowy_eli": "DU/2011/1243",
+  "stan_na": "2022-12-01",
+  "pobrano": "2026-11-25",
+  "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2023/20/text.html",
+  "format_zrodla": "html",
+  "liczba_artykulow": 29,
+  "tekst_sha256": "24079768380786219484c252276a5fa8c1a58b2b1a01eb5f11baa03f52bb88cc",
+  "ostrzezenia": [
+   "Podano DU/2011/1243, użyto najnowszego tekstu jednolitego DU/2023/20."
+  ],
+  "pominiete": [
+   "Treść obwieszczenia"
+  ],
+  "przypisy_tytulu": {},
+  "uwagi_importu": [],
+  "porownanie": null,
+  "sekcje": [
+   {
+    "id": "rozdzial-1",
+    "label": "Rozdział 1",
+    "tytul": "Przepisy ogólne",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-1",
+     "art-2",
+     "art-3",
+     "art-4",
+     "art-5",
+     "art-6"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-2",
+    "label": "Rozdział 2",
+    "tytul": "Obsługa osób uprawnionych",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-7",
+     "art-8",
+     "art-9",
+     "art-10",
+     "art-11",
+     "art-12",
+     "art-13",
+     "art-14"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-3",
+    "label": "Rozdział 3",
+    "tytul": "Rejestr tłumaczy",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-15",
+     "art-16",
+     "art-17"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-4",
+    "label": "Rozdział 4",
+    "tytul": "Dofinansowanie kosztów szkolenia PJM, SJM, SKOGN lub tłumacza-przewodnika",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-18"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-5",
+    "label": "Rozdział 5",
+    "tytul": "Polska Rada Języka Migowego",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-19",
+     "art-20",
+     "art-21",
+     "art-22",
+     "art-23",
+     "art-24",
+     "art-25"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-6",
+    "label": "Rozdział 6",
+    "tytul": "Zmiany w przepisach obowiązujących, przepisy przejściowe i końcowe",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-26",
+     "art-27",
+     "art-28",
+     "art-29"
+    ],
+    "przypisy": {}
+   }
+  ]
+ },
+ "articles": [
+  {
+   "id": "art-1",
+   "hash": "5d58ceb38918e7abff94d975f984ce1f877e842502c57a1417238c4a74b14775",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-2",
+   "hash": "b459e14f47efd8600e51cf55acafe774a745ce966998ed727f5f6b8e5f9f83b5",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-3",
+   "hash": "b210313f909488c4d5f5ff840407c2059acc7747c19e0503df913d271109246c",
+   "refs": [],
+   "ext": [
+    "art. 11a ust. 1 ustawy z dnia 7 października 1999 r. o języku polskim",
+    "art. 32 ust. 1 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym",
+    "art. 4 ust. 1 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej",
+    "art. 5 § 2 pkt 3 ustawy z dnia 14 czerwca 1960 r. - Kodeks postępowania administracyjnego"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-4",
+   "hash": "3e42e2ab530b79034950c96199dc4a48069a26e9c664b6e6ca088d1392239169",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-5",
+   "hash": "d6031413b6b15632df24ac787194e980d9dc1939d54d259baf6c8e4676536c70",
+   "refs": [
+    "art-9",
+    "art-11",
+    "art-18"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-6",
+   "hash": "d5227ebe4f792a6c0d59136695275802e1e18ba5cd2ff072f91454532405e2ed",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-7",
+   "hash": "8ee382f8f8b93c1665ee9c9cad83e81a937698d198cfb4de486831fdc469a1f2",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-8",
+   "hash": "1445cc70e313fa72202204f9a5432593711f19a479f1a22f4e6dc95ed4b4b3a8",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-9",
+   "hash": "8dc9c8f1cc3652a717c5a7ad751130f28d7421ec75f8dd2318ac21dee822201f",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-10",
+   "hash": "bbd136af1f0feb1390c58d9ce2ee4eadbdcb8c68751d839cf67dc302d1c744b9",
+   "refs": [
+    "art-7",
+    "art-8"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-11",
+   "hash": "1698a197a63368e27700ad37671399d9f1359a035deca7775c45ea0ed30e8ff5",
+   "refs": [
+    "art-12",
+    "art-8"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-12",
+   "hash": "432d5bc0ceff7e5b4894f62382d102c5ecf3ac8b11f4d5ac4a555a1d26a85249",
+   "refs": [
+    "art-11"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-13",
+   "hash": "2f1eb11fdbab436dfe7a20f678619776b0d41ba205e0f9b871aa86364ea476eb",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-14",
+   "hash": "aea03e65b8d93183001f722aba93679d54ef90339f0f8cfd9a1f7febb3c1e942",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-15",
+   "hash": "b2c20ecd128b65a1079a2931cb4af261c0493f55ff55816532dec70b694e7dd0",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-16",
+   "hash": "c3157419f7c48fe07857a3a07b4e5697db7b7d88705abaf530ac7d7d61af4b6e",
+   "refs": [
+    "art-15"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-17",
+   "hash": "4c9f8c242317abceabdd3365b4bb1cdfb4c257a2586a9f3fa3bba609bffc3a81",
+   "refs": [],
+   "ext": [
+    "art. 20 pkt 2 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-18",
+   "hash": "0c154d0c6c1d89665b3984078cceabe112cbc95cf7a9855ab384299a383e819f",
+   "refs": [
+    "art-2",
+    "art-17"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-19",
+   "hash": "3a3aac3f2cdc393540b304b4f95b211e83ef4d54ac33b8e800f4c0eb3fdb7126",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-20",
+   "hash": "8d4521529d81847d08d588afa49cec99be7f3c489d3f833e7af91aaa63b455cc",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-21",
+   "hash": "4b7e67d030a1a7af556da8961eb72c3f2d3a482b30e103de07db12147f9a1429",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-22",
+   "hash": "07a18f042fec31f7fd528fff3710d8b07fcc0beff59712869426e71b917018c8",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-23",
+   "hash": "a9ac7d25fa421ded5617b2912af78542ec786c12b6ac63fe7d2873d14c7dc1c5",
+   "refs": [
+    "art-20"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-24",
+   "hash": "b2ca6ca68a50751871a1268ff59b4092342c1942f588af99c97db6594cab9676",
+   "refs": [
+    "art-20"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-25",
+   "hash": "5c6e4d0a4be89ff4ae09b0e9b1fb1e9281e9da039dda511f974bf873e3bf9ffd",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-26",
+   "hash": "7cc1f8c4df0702bb6b42f8f686d077701f5be4ffeb4ade7dfd4d1dab93708247",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-27",
+   "hash": "b84ee38b35c5ac2f70744125bd4fb85a95aae6310e8f29ea380f97e43d3482a3",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-28",
+   "hash": "fab467eb02e3910b7036ba64b70fcdf2e264f1bd6d77c2f752146e509fe6ddf7",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-29",
+   "hash": "538f5d950dc875150fa7bfc3f47d626f3d02d6200a6a43d60c4189af854829e5",
+   "refs": [
+    "art-7",
+    "art-8"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  }
+ ]
+}

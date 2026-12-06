@@ -30,6 +30,7 @@ a11y-skills/
 | --- | --- |
 | [deklaracja-dostepnosci](skills/deklaracja-dostepnosci/SKILL.md) | Tworzenie, przegląd i sprawdzanie deklaracji dostępności (Warunki techniczne 2.0). Działa w terminalu i w czacie; Python opcjonalny. |
 | [nadmierne-koszty](skills/nadmierne-koszty/SKILL.md) | Ocena nadmiernych kosztów z art. 8: przygotowanie i sprawdzenie. Bez skryptów. |
+| [akty-prawne](skills/akty-prawne/SKILL.md) | Odpowiedzi o treść polskich ustaw na podstawie dosłownego tekstu z ISAP dołączonego do skilla (8 aktów, m.in. ustawa o dostępności cyfrowej, KPA) oraz import nowych aktów. Wyszukiwanie: Python, sama biblioteka standardowa; import: `uv` i dostęp do api.sejm.gov.pl. |
 
 ## Czat bez instalacji
 

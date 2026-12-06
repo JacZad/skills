@@ -1,0 +1,386 @@
+{
+ "sekcja:rozdzial-1": {
+  "hash": "0543d4e7700408e450c904d8e828a720fdf85d5e89cfabe8d9b52ce3535d042f",
+  "opis": "Przepisy ogólne (art. 1–6). Opis z tytułu rozdziału; szczegóły w tekście."
+ },
+ "sekcja:rozdzial-2": {
+  "hash": "3da67c7a233cb970dced90d7102300bfde64d87b8390215d3b1e0331c81ebf41",
+  "opis": "Zapewnianie spełniania wymagań dostępności produktów i usług (art. 7–22). Opis z tytułu rozdziału."
+ },
+ "sekcja:rozdzial-3": {
+  "hash": "01f1fc38244afd6c10bf5eb7fe03e7d414b973bf77b66f803b48db8c8fa156ca",
+  "opis": "Obowiązki podmiotów gospodarczych (art. 23–34). Opis z tytułu rozdziału."
+ },
+ "sekcja:rozdzial-4": {
+  "hash": "72295da9a9064b3f3524af749af0fb12cbbb4a1cfaad71601e4ad45b3607da05",
+  "opis": "Dochodzenie praw przez konsumentów (art. 35–37). Opis z tytułu rozdziału."
+ },
+ "sekcja:rozdzial-5": {
+  "hash": "e6229a152ac5debb494690415002b43ada0e5c55f47599a3889b004da2b12687",
+  "opis": "Nadzór rynku w zakresie spełniania wymagań dostępności produktów i usług (art. 38–72). Opis z tytułu rozdziału."
+ },
+ "sekcja:rozdzial-6": {
+  "hash": "f38923b0aab2cd1224c88f82f7bb76e94908959cc8d1f29c65bc2658f7f0c3b4",
+  "opis": "Przepisy o karach pieniężnych (art. 73)."
+ },
+ "sekcja:rozdzial-7": {
+  "hash": "ec5ab48697354542c3e11cc6863ecdd29bf85809acc43e69523a0675685c425e",
+  "opis": "Zmiany w przepisach obowiązujących (art. 74–83)."
+ },
+ "sekcja:rozdzial-8": {
+  "hash": "f6f5c28e497ef0ba400caf38620972ef24029ebea5392154df7f29a73f1b4f19",
+  "opis": "Przepisy przejściowe i dostosowujące oraz przepis końcowy (art. 84–88)."
+ },
+ "art-1": {
+  "hash": "dbf80340230da16956d69b904fc439fe3c0232d966edd1ee16c797bfa23d6e97",
+  "opis": "Zakres ustawy: wymagania dostępności produktów i usług, obowiązki podmiotów gospodarczych oraz system nadzoru rynku."
+ },
+ "art-2": {
+  "hash": "40ccefef07d5f78a3d60b083b4a66237252ee6800c3b483b23f139003bcb0f10",
+  "opis": "Kto odpowiada za zapewnienie dostępności: producenci, upoważnieni przedstawiciele, importerzy i dystrybutorzy (produkty) oraz usługodawcy (usługi)."
+ },
+ "art-3": {
+  "hash": "b73f5d1e09a22ac2c3f91c0f0daaaa0e59dbb14324ee1c521167de00a1f7dd2c",
+  "opis": "Zakres przedmiotowy: które produkty (komputery, terminale płatnicze, bankomaty, czytniki e-booków) i usługi (telekomunikacyjne, audiowizualne, bankowość detaliczna, handel elektroniczny, transport pasażerski) podlegają ustawie."
+ },
+ "art-4": {
+  "hash": "316148d2c6b8595ec65af0e5ab762890e47c216b1c64334de3336fcea5fa0225",
+  "opis": "Wyłączenia z ustawy: mikroprzedsiębiorcy, niektóre mapy i treści zewnętrzne oraz usługi komunikacji miejskiej i przewozów pasażerskich."
+ },
+ "art-5": {
+  "hash": "ba1466e5c15c0a6e03bc79e4e6e638f07fd4947ab3a270ecbf73425be68878bf",
+  "opis": "Słowniczek ustawy: definicje m.in. dostępności, konsumenta, importera, producenta, dystrybutora, usługodawcy, osoby ze szczególnymi potrzebami, polskiego języka migowego, pełnej konwersacji i komunikacji tekstowej w czasie rzeczywistym."
+ },
+ "art-6": {
+  "hash": "e34f0ec1db333ae5cfc15fd5e217b1cd79b954a89de3e8e0d4602f8d72b874a4",
+  "opis": "Zadania ministra właściwego do spraw rozwoju regionalnego w zakresie dostępności: inicjowanie zmian prawa, współpraca z PFRON i organami nadzoru, działania informacyjne i wytyczne dla mikroprzedsiębiorców."
+ },
+ "art-7": {
+  "hash": "e958e2266b490003573143efb2e8e45b2a835ff82b28d9d3381755c06c9cee7c",
+  "opis": "Wymagania dostępności informacji o produkcie: instrukcje, etykiety i ostrzeżenia udostępniane przez więcej niż jeden kanał sensoryczny, w formatach czytelnych dla narzędzi wspomagających, oraz informacje na opakowaniu."
+ },
+ "art-8": {
+  "hash": "4dd91df43c72741cd9b3faa29bb2a794573e86e066cfab1309feda1848453387",
+  "opis": "Wymagania dostępności samego produktu, w tym interfejsu użytkownika: alternatywy dla mowy, koloru, dźwięku i elementów wizualnych, sterowanie sekwencyjne, ochrona przed atakami padaczki, prywatność i czas na reakcję."
+ },
+ "art-9": {
+  "hash": "879953a796edf7ce8afd9cfa3b8ad5d6f99eadad80a945c626d6ad38c48a6881",
+  "opis": "Dodatkowe wymagania dla terminali (płatniczych, bankomatów itp.): synteza mowy, rozpoznawalne klawisze, sygnalizacja reakcji i kompatybilność z narzędziami wspomagającymi."
+ },
+ "art-10": {
+  "hash": "a6f4ea73a2bd8c7396d5d30e5b363b1383c50e4a9286be078b44eba52b404ff8",
+  "opis": "Dodatkowe wymaganie dla czytników książek elektronicznych: synteza mowy w języku interfejsu."
+ },
+ "art-11": {
+  "hash": "36c4a46ab09a2357c41e166d103304645c6e44d33956973783a92f68fe1c0444",
+  "opis": "Dodatkowe wymagania dla konsumenckich urządzeń końcowych: komunikacja tekstowa w czasie rzeczywistym, pełna konwersacja (wideo, m.in. w PJM), łączność z narzędziami wspomagającymi i udogodnienia w usługach audiowizualnych."
+ },
+ "art-12": {
+  "hash": "9b5d904f5800ee905629b60021e06d73d0c937ad630118e3f7a628e623da558c",
+  "opis": "Wymagania dostępności usług: informacje o usługach i produktach używanych w usłudze przez kilka kanałów sensorycznych, w formatach czytelnych dla narzędzi wspomagających, oraz dostępność stron internetowych i aplikacji."
+ },
+ "art-13": {
+  "hash": "751f6948d7a0f0610427f43e60f7b6abe88e9cdd0feba41d0ec6a83888b3fdbb",
+  "opis": "Dodatkowe wymagania dla usług telekomunikacyjnych: przekazywanie głosu razem z komunikacją tekstową w czasie rzeczywistym i, gdy jest dostępny obraz, pełna konwersacja."
+ },
+ "art-14": {
+  "hash": "da0c3832e42358f50ccb50adb2b61cc0a15217d96d28e7ca30d2267d14430fdf",
+  "opis": "Wymagania dostępności dla usług dostępu do audiowizualnych usług medialnych: dostępność elektronicznych przewodników po programach i informacji o udogodnieniach dla osób z niepełnosprawnościami oraz przekazywanie tych udogodnień z zachowaniem jakości."
+ },
+ "art-15": {
+  "hash": "c3e385f73a2b56e3987257bbadb73183108f8f1d280e6b9bc2b405d20d99bb5b",
+  "opis": "Informowanie w usługach transportu pasażerskiego (autobus, autokar, woda, lotnictwo, kolej): warunki dla osób ze szczególnymi potrzebami w pojazdach i budynkach, pomoc, sprzedaż biletów i podróż w czasie rzeczywistym."
+ },
+ "art-16": {
+  "hash": "83bddd9263ae14751dcb3d896d9a855110bcf9397dc075435467bc4913e9df5b",
+  "opis": "Wymagania dla usług bankowości detalicznej: dostępność identyfikacji konsumenta, podpisów elektronicznych i usług płatniczych oraz język przekazu informacji (polski lub poziom B2 za zgodą konsumenta)."
+ },
+ "art-17": {
+  "hash": "00ebaa544b78e0b52398b7d9f081bd6c11ee3cc3bb7fda878ef7600f76de817c",
+  "opis": "Wymagania dla książek elektronicznych: synchronizacja tekstu z dźwiękiem, dostęp do treści i struktury, nawigacja oraz opis funkcji dostępności w metadanych."
+ },
+ "art-18": {
+  "hash": "f45a1a794c35010eac5c2e7b77bbd8ea0af703fbd24b21f16fff02db83808f46",
+  "opis": "Wymagania dla handlu elektronicznego: informacje o dostępności produktów i usług oraz dostępność funkcji identyfikacji stron i płatności."
+ },
+ "art-19": {
+  "hash": "b7abfee5945482dcf3eb4108e01485b46593cad5b9c7af4542eecf81dd94abc8",
+  "opis": "Kryteria funkcjonalne: dla funkcji nieobjętych wymaganiami art. 7–18 (np. obsługa bez wzroku, słuchu, głosu, ręki, ochrona prywatności), stosowane zamiast wymagań przy zapewnieniu równoważnej dostępności."
+ },
+ "art-20": {
+  "hash": "f1ad9e15b95b39f95c87f5009a3a0c22bab7a093d051d7c04baed4ebc5ddea7a",
+  "opis": "Domniemanie zgodności: produkt lub usługa zgodna z normami zharmonizowanymi lub specyfikacjami technicznymi spełnia wymagania; wykaz unijnych przepisów o prawach pasażerów uznawanych za spełniające wymagania."
+ },
+ "art-21": {
+  "hash": "01393f4dc6a57ff8cc2c1f6eb3df10bec768a3a87f8e33106bed350bd1fe1e3b",
+  "opis": "Zasada proporcjonalności: wymagania nie dotyczą sytuacji, w której wymagałyby zasadniczej zmiany produktu albo usługi lub stanowiły nieproporcjonalne obciążenie. Kryteria oceny, dokumentacja i jej przechowywanie przez 5 lat, obowiązki wobec PFRON i organów nadzoru."
+ },
+ "art-22": {
+  "hash": "b07380116bba9dc34bacf6bed7c55ec01458fbb94161acf50e3238d7c49e0611",
+  "opis": "Usługi wsparcia (pomoc techniczna, centra telefoniczne, usługi przekazu między tekstem, znakami i mową, szkolenia): informacje o dostępności zgodnie z art. 12 i 13."
+ },
+ "art-23": {
+  "hash": "d0f9690a5930b60adf3e412b4de21ecd92d3edf2c5ecccc4e38a01494fa34786",
+  "opis": "Obowiązki producenta: zapewnienie zgodności produktów, ocena zgodności na podstawie wewnętrznej kontroli produkcji, dokumentacja techniczna i jej przechowywanie przez 5 lat, oznakowanie CE."
+ },
+ "art-24": {
+  "hash": "b4834ef7d52880db1d9dc883c8faa37c158665c764f03984f1afd5dd8bab1133",
+  "opis": "Deklaracja zgodności producenta: sporządzenie, zawartość, aktualizacja przy zmianie produktu i przechowywanie przez 5 lat."
+ },
+ "art-25": {
+  "hash": "0341c6a4ba0d80f7bffba53640b9f8baa1dd9681812e4973baf0e3c666fdfeff",
+  "opis": "Obowiązek producenta: procedury utrzymania zgodności produktów w produkcji seryjnej i uwzględnianie zmian w normach."
+ },
+ "art-26": {
+  "hash": "2e014e7269f2d75568e67cc932e9c2bbed87aa26b66ee85a725de520f856e7a7",
+  "opis": "Oznakowanie i dane kontaktowe producenta: nazwa typu, numer partii, dane kontaktowe w języku polskim oraz dołączenie instrukcji i etykiet."
+ },
+ "art-27": {
+  "hash": "fc9900ebbd67fb99b740f7993c3a886ecef7c56f20085719e3dc9717fee5d99d",
+  "opis": "Obowiązki producenta w razie niezgodności: działania naprawcze lub wycofanie produktu, powiadamianie organów nadzoru, ewidencja skarg i współpraca z PFRON."
+ },
+ "art-28": {
+  "hash": "a33dfcd65d4da086acc0e7bfe578b6ad6964fa38bdaf8a5d338d50f76f1fd18d",
+  "opis": "Upoważniony przedstawiciel producenta: jego zakres obowiązków wynikający z pełnomocnictwa."
+ },
+ "art-29": {
+  "hash": "5b14c4c628903f25ea8fd61a0cc93587b1f1d677c05ce4441b699ce76f75428a",
+  "opis": "Obowiązki importera: wprowadzanie do obrotu tylko zgodnych produktów, weryfikacja producenta, dane kontaktowe w języku polskim, instrukcje po polsku, przechowywanie dokumentów i działania naprawcze."
+ },
+ "art-30": {
+  "hash": "d20105e015c7bc28cbcbe745fed5fe6eb6f3105458beb55e9259979b6102f9af",
+  "opis": "Obowiązki dystrybutora: sprawdzenie, czy producent i importer wykonali swoje obowiązki i czy jest oznakowanie CE, działania naprawcze i współpraca z organami nadzoru."
+ },
+ "art-31": {
+  "hash": "3355b2f7a3e2c55e6bf061d3877504bd2a48f0a8c3a67bb825400fc1120d31e0",
+  "opis": "Importer lub dystrybutor odpowiada jak producent, gdy wprowadza produkt pod własną marką lub go modyfikuje."
+ },
+ "art-32": {
+  "hash": "b1405554bf9c69a9e3458638601837d262c142fbb26eb7a98574921e0e636c52",
+  "opis": "Obowiązki usługodawcy: ocena zgodności usługi z wymaganiami dostępności oraz podawanie informacji o spełnianiu wymagań w regulaminie lub innym dokumencie (dalszy zakres w tekście)."
+ },
+ "art-33": {
+  "hash": "d63fa6d15bad62bb14df60e04b42fffdeccc61159a0cc9b854f805905c6961b2",
+  "opis": "Treść informacji dla konsumentów o usłudze: stan zapewnienia warunków w budynkach i certyfikat dostępności."
+ },
+ "art-34": {
+  "hash": "3dfa6c4e0a95fed47b61e0bafd2fbb549975d121064c2a296e4b990342ae1e10",
+  "opis": "Obowiązek przekazania organom danych o dostawcach i odbiorcach produktów (identyfikacja łańcucha dostaw), przechowywanie przez 5 lat i dostęp do danych z ewidencji VAT."
+ },
+ "art-35": {
+  "hash": "7deab532f731b901096404ef1a34c049a800e77e79c0e4be5f9415c037ef1c90",
+  "opis": "Skarga konsumenta na niespełnianie wymagań dostępności: kto ją rozpatruje (importer, producent, przedstawiciel, usługodawca) i jak dystrybutor ją przekazuje dalej."
+ },
+ "art-36": {
+  "hash": "a3662049668f2a4d12740cd5ab2ed70f338ca2a78e3799f148de55f5137861c2",
+  "opis": "Wymagane elementy skargi (dane konsumenta, opis produktu lub usługi, wskazanie wymagania) i konsekwencje braków (pozostawienie bez rozpatrzenia)."
+ },
+ "art-37": {
+  "hash": "739f078df58abafd96e4d26f127113d13a0caa1f5d7668a9a3fbc1ff3f04f0f1",
+  "opis": "Sposób składania skargi (pisemnie, ustnie, elektronicznie), termin rozpatrzenia 30 dni, przedłużenie do 60 dni, skutki przekroczenia terminu i treść odpowiedzi z pouczeniem."
+ },
+ "art-38": {
+  "hash": "70c97e36a58c582b98754a3331cef026da708f64ab1035f4609b54e238529f94",
+  "opis": "System nadzoru rynku: zakres kontroli, podmioty tworzące system (Prezes Zarządu PFRON, organy nadzoru rynku, organy celne) oraz właściwy organ dla każdej kategorii produktów i usług (UKE, Rzecznik Finansowy, UTK, ULC, urzędy morskie, inspektorzy transportu drogowego i inni)."
+ },
+ "art-39": {
+  "hash": "ed39018f79c268469dcde6729e7583b8ba97722ce25b0ac41b3d8568fec18426",
+  "opis": "Zadania Prezesa Zarządu PFRON w nadzorze: monitorowanie systemu, współpraca z organami, publikacja informacji, edukacja, wytyczne dla podmiotów, kontrole i postępowania."
+ },
+ "art-40": {
+  "hash": "690d123097e0189a0d43aa621bd2134c891c1dcc6b6128227439a3fbebcc940b",
+  "opis": "Zadania organów nadzoru rynku: kontrole, prowadzenie stron internetowych z informacjami o wymaganiach, publikacja wykazów norm zharmonizowanych."
+ },
+ "art-41": {
+  "hash": "aa8a365884b197389e9111d88c039c37ee66d853e553f54e7fd493dff5946d47",
+  "opis": "Obowiązek organów nadzoru do przekazywania informacji i danych statystycznych na wniosek Prezesa Zarządu PFRON."
+ },
+ "art-42": {
+  "hash": "ffd6db5e41c7ec268a119b89c32f9710b2d8a609050a8e0490f3365dfee82602",
+  "opis": "Informacje dla konsumenta o zgodności produktu lub usługi z wymaganiami na jego żądanie, w terminie 30 dni, w formie dostępnej."
+ },
+ "art-43": {
+  "hash": "9e4badafdda4dfba1934bc824fba9e9aecbcf78c61871ccc6e483058fa200c63",
+  "opis": "Podstawa kontroli: uzasadniona wątpliwość co do spełniania wymagań przez produkt lub usługę (kontrola przeprowadzana przez PFRON lub organ nadzoru)."
+ },
+ "art-44": {
+  "hash": "f32aee2b6408dcf204feea4fa3252a10eba8da6c52c1b417e38b12bfc3779012",
+  "opis": "Obowiązek współpracy kontrolowanego podmiotu i innych podmiotów z organem kontrolującym; ustalenia na podstawie dostępnych dowodów, gdy podmiot nie współpracuje."
+ },
+ "art-45": {
+  "hash": "29ee8bebc04ef47f16de73783be63479f9eda7deb4bd2f25127a2867aa1aa7da",
+  "opis": "Uprawnienia osoby kontrolującej: żądanie dokumentów, kopii, oględziny, sprawdzanie oznakowania CE, przesłuchania, opinie biegłych, zabezpieczanie dowodów i pobieranie próbek."
+ },
+ "art-46": {
+  "hash": "1a257980b9c92a52b0c08966028e796cc1fad57508970faeb5605e93e461fd52",
+  "opis": "Obowiązek podmiotu, który ma produkty lub dokumenty objęte kontrolą u innego podmiotu, do ich udostępnienia organowi."
+ },
+ "art-47": {
+  "hash": "a7ed26b9b4d89c4819402281044c0b45632085965be3b72a7ae827b504733add",
+  "opis": "Badania produktów zlecane przez organ nadzoru, pobieranie próbek i próbki kontrolne (przechowywanie, koszty badania)."
+ },
+ "art-48": {
+  "hash": "d41fff045ab044879354b2a4b6bfb096e0adf59f6291cbbeed62aa9202462923",
+  "opis": "Kto ponosi opłaty za badania: podmiot, który wprowadził do obrotu niezgodny produkt, lub Skarb Państwa, gdy produkt jest zgodny; dochód dla Funduszu Dostępności."
+ },
+ "art-49": {
+  "hash": "e34348288798e596552646cde4c3dfcf4e183c38bdf4d10054e926ba044c8ead",
+  "opis": "Obowiązki kontrolowanego podmiotu: obecność przy kontroli, udostępnianie dokumentów i miejsc, udzielanie wyjaśnień."
+ },
+ "art-50": {
+  "hash": "d57ad43d6fd467cc2311c3083011d5d28a2fa9ba0afbde0fceffb27770da21b0",
+  "opis": "Protokół kontroli: wymagana zawartość (dane podmiotu, daty, zakres, stan faktyczny) i zasady jego sporządzania."
+ },
+ "art-51": {
+  "hash": "484e287c73f44c33c37932be3fcc59c3a19005d5834ac587c331f31fe8ccc4fa",
+  "opis": "Postępowanie po kontroli produktu: sprawdzenie oceny podmiotu z art. 21 i wezwanie do jej przedstawienia (termin nie krótszy niż 60 dni)."
+ },
+ "art-52": {
+  "hash": "34b36f686cf513bce50636b271c4f0e416467d026ad4d9439f2a449b356cf60d",
+  "opis": "Środki wobec niezgodnego produktu: wezwanie do działań naprawczych lub wycofania (120 dni), zakaz udostępniania na rynku do 180 dni, powiadomienie konsumentów przy zagrożeniu."
+ },
+ "art-53": {
+  "hash": "887241b2794d91a34c6a5587a9ceab6958da2d4e004098d69e7464f92bbc34fb",
+  "opis": "Wszczęcie postępowania z urzędu, gdy podmiot nie przedstawił dowodów naprawy lub zgodności."
+ },
+ "art-54": {
+  "hash": "c06702129735a8f567479cf0be3df1a5fdecaf071412e7466c0c8369c74e8e80",
+  "opis": "Przedłużenie zakazu udostępniania produktu do zakończenia postępowania."
+ },
+ "art-55": {
+  "hash": "88862a926cae987ddc77dbc526d264e396bf8ae650f78493b70df192b19d070e",
+  "opis": "Badanie próbki kontrolnej, także na wniosek podmiotu i na jego koszt."
+ },
+ "art-56": {
+  "hash": "6158b473c6036aa507f91800609ce5d059ed5aa84cedab46c13e559de9870c9d",
+  "opis": "Decyzje wobec produktu: nakaz zapewnienia zgodności, wycofanie z obrotu, zakaz udostępniania, powiadomienie konsumentów; rygor natychmiastowej wykonalności."
+ },
+ "art-57": {
+  "hash": "3633ccf52c2fec8415c99f233b2135e33fa5e53d363d75f6497ed5a0a5ca6522",
+  "opis": "Umorzenie postępowania wobec produktu (zgodność, wycofanie lub bezprzedmiotowość)."
+ },
+ "art-58": {
+  "hash": "3943bd92b265937f5c24f8ed65f9b5287d89ab55d2830857bf11de05ad16cc44",
+  "opis": "Wprowadzanie informacji o kontrolowanych produktach do systemu ICSMS i procedura sprzeciwu Komisji Europejskiej wobec zastosowanych środków."
+ },
+ "art-59": {
+  "hash": "8b0d723ca707d923e56351af1abd75e6a64dd15fa3fe000a0b259ed1cf6c3931",
+  "opis": "Możliwość wniesienia sprzeciwu wobec środków zastosowanych przez organ innego państwa członkowskiego lub EFTA."
+ },
+ "art-60": {
+  "hash": "eb45b52631a29d8314183b1e50b18c5b434274946b20d092106d2205ede48ca3",
+  "opis": "Obowiązek sprawdzenia, czy produkt objęty decyzją organu innego państwa UE/EFTA jest udostępniany w Polsce, i wdrożenie tej decyzji."
+ },
+ "art-61": {
+  "hash": "27bc0c990234b0a5f8830e4a10a99fa3caee012f14c31111f3adff68f63d3f3b",
+  "opis": "Rola organów celnych w kontroli produktów przed dopuszczeniem do obrotu, zawieszanie dopuszczenia i współpraca z PFRON i urzędami skarbowymi."
+ },
+ "art-62": {
+  "hash": "c5ffe521468239847564bbd7d98a379c630bd9a9de74edd11ee6b49259efb5af",
+  "opis": "Środki wobec niezgodnej usługi: wezwanie do działań naprawczych lub zaprzestania (120 dni) i zakaz świadczenia do 180 dni."
+ },
+ "art-63": {
+  "hash": "2c769854597db54d82a9125ce582515ae4e0602661afe4744983aa0d9cfc12fa",
+  "opis": "Wszczęcie postępowania z urzędu wobec usługodawcy, który nie przedstawił dowodów naprawy."
+ },
+ "art-64": {
+  "hash": "34356473b3e154debcf68394bc4341829772e396940e210a0d7eb9fc8b746f51",
+  "opis": "Przedłużenie zakazu świadczenia usługi do zakończenia postępowania."
+ },
+ "art-65": {
+  "hash": "c3c470b05a1a34c71dc0318bf68e283719f13a9b1272276d3a042395cf937688",
+  "opis": "Decyzje wobec usługi: nakaz zapewnienia zgodności, zakaz oferowania lub świadczenia, powiadomienie konsumentów; rygor natychmiastowej wykonalności."
+ },
+ "art-66": {
+  "hash": "d30548968814f3c91d412ddd68d0e291f52546191ab29ba00072f2e9a11a8bda",
+  "opis": "Umorzenie postępowania wobec usługi (zgodność, brak oferty lub bezprzedmiotowość)."
+ },
+ "art-67": {
+  "hash": "b629e7fd215e6e24c5bf41315f612a636321e4e0b503f438377c1a341e7b6dc9",
+  "opis": "Zawiadomienie każdego do Prezesa Zarządu PFRON o niespełnianiu wymagań dostępności: treść, formy składania (w tym w PJM) i załączniki (kopie skargi i odpowiedzi)."
+ },
+ "art-68": {
+  "hash": "8d1754928514d6f4d81ae76f5579b00e914b8670f685bcbc97f4415d42f3bc8f",
+  "opis": "Postępowanie w sprawie zawiadomienia: rozpatrzenie w 30 dni lub przekazanie organowi nadzoru, informowanie zgłaszającego o kontroli i wynikach."
+ },
+ "art-69": {
+  "hash": "3d52c4ab7dd4e9e27f28b92d933bd435769292143fe54c5ef36479e814e74d9b",
+  "opis": "Do kontroli stosuje się, w zakresie nieuregulowanym, przepisy rozdziału 5 Prawa przedsiębiorców."
+ },
+ "art-70": {
+  "hash": "c049ed6f87c4805527cf6875f249726ef7c4fdcbfee057e244cf7d5877f1cff2",
+  "opis": "Do postępowań wszczętych z urzędu i zawiadomień stosuje się w zakresie nieuregulowanym Kodeks postępowania administracyjnego."
+ },
+ "art-71": {
+  "hash": "aa64839bfb86e9a8d9e308d7877ba040a8c3215b60742da146a048d7de8b5d53",
+  "opis": "Krajowa strategia systemu nadzoru rynku, opracowywana przez Prezesa Zarządu PFRON."
+ },
+ "art-72": {
+  "hash": "626196ce410333e51526d6ba5fd2b1625351f4b3da66c56a092f4bc311a26957",
+  "opis": "Sprawozdanie 5-letnie z funkcjonowania systemu nadzoru rynku: zmiany w dostępności, bariery dla innowacji, skutki dla podmiotów i osób z niepełnosprawnościami."
+ },
+ "art-73": {
+  "hash": "88fd5d3301c40cd7f635049008bd091a59f80af9321ff246e68197ef21269f62",
+  "opis": "Kary pieniężne: do 10-krotności przeciętnego wynagrodzenia lub 10% obrotu, za wprowadzenie niezgodnego produktu lub usługi i za niewykonanie obowiązków informacyjnych; dla importerów i dystrybutorów osobny katalog naruszeń; kary wpływają do Funduszu Dostępności."
+ },
+ "art-74": {
+  "hash": "cb97c3857d97fca178cd1e924a37871204d18b0d4a28e89cf9fe967755cfbd6c",
+  "opis": "Zmiana ustawy o obszarach morskich: dyrektorzy urzędów morskich wykonują zadania z tej ustawy."
+ },
+ "art-75": {
+  "hash": "52fb2eaa2b6c10d18e861bea15e78e38270f678ca818e6f058cf5e40351a659f",
+  "opis": "Zmiana ustawy o żegludze śródlądowej: Dyrektor Urzędu Żeglugi Śródlądowej w Bydgoszczy wykonuje zadania z tej ustawy w transporcie wodnym śródlądowym."
+ },
+ "art-76": {
+  "hash": "cd34089cc1fe57219a217f7c8160906fb4bc94bd60c354ee14b4885fa285ecf1",
+  "opis": "Zmiana ustawy o transporcie drogowym: wojewódzcy inspektorzy transportu drogowego jako organy nadzoru (dodany art. 54g)."
+ },
+ "art-77": {
+  "hash": "296fadd7720762501a51699c2bfab171a5a62297eaf52765f8ab7041c5d3a5a7",
+  "opis": "Zmiana Prawa lotniczego: Prezes Urzędu Lotnictwa Cywilnego wykonuje zadania z tej ustawy."
+ },
+ "art-78": {
+  "hash": "e825f5dff56e532da6c0435c88efc842495d1e2cf1d64d8bb6f1c4d700337994",
+  "opis": "Zmiana ustawy o transporcie kolejowym: Prezes UTK wykonuje zadania z tej ustawy."
+ },
+ "art-79": {
+  "hash": "cb6ba6a2035f562dc88155d9b091d25c3563db20267234564fd971ced9a81675",
+  "opis": "Zmiana Prawa telekomunikacyjnego: dodanie ustawy o zapewnianiu spełniania wymagań dostępności do wykazu aktów w art. 192."
+ },
+ "art-80": {
+  "hash": "05f13378378a964f0939eef1d9e5c7ad86b5b2e934c13d46be0acfd25d23771f",
+  "opis": "Zmiana ustawy o usługach płatniczych: Rzecznik Finansowy otrzymuje dostęp do informacji w zakresie niezbędnym do jego zadań."
+ },
+ "art-81": {
+  "hash": "49d9266fe00549ae950d4b8fb4a6f4ef1f9ab9680e8a89fb201f23b41d237574",
+  "opis": "Zmiana ustawy o systemie powiadamiania ratunkowego: system teleinformatyczny ma spełniać wymagania dostępności z art. 13 tej ustawy."
+ },
+ "art-82": {
+  "hash": "2030f561d6a2de62e583668b1e1c46907e92b9f97df591b4224ba2a87ac3fa91",
+  "opis": "Zmiany w ustawie o rozpatrywaniu reklamacji przez podmioty rynku finansowego: Rzecznik Finansowy jako organ nadzoru rynku i uprawnienia pracowników Biura Rzecznika do kontroli (legitymacja służbowa)."
+ },
+ "art-83": {
+  "hash": "6c7cbd1ca6b230bbf903ac19914b02da8383e776576447153510ee8a13dafff4",
+  "opis": "Zmiany w ustawie o zapewnianiu dostępności osobom ze szczególnymi potrzebami: Rada może realizować zadania w zakresie dostępności z tej ustawy (art. 13 ust. 2a) oraz wpływy z kar pieniężnych z art. 73 zasilają Fundusz Dostępności (art. 36 ust. 1 pkt 7b)."
+ },
+ "art-84": {
+  "hash": "84cbf94c647e28bbe51617cf4d140d3e64dc6d308c96d46bf4ec0ccada0aac93",
+  "opis": "Przepisy przejściowe: ustawa nie dotyczy produktów wprowadzonych do obrotu przed jej wejściem w życie."
+ },
+ "art-85": {
+  "hash": "cb74854664109235daa572b8d3d7cca80e2160c63049f271fc3ce566e7eae1cc",
+  "opis": "Przepisy przejściowe dla usług: dotychczasowe umowy i terminale mogą być używane do 28 czerwca 2030 r. (terminale maksymalnie 20 lat od rozpoczęcia użytkowania)."
+ },
+ "art-86": {
+  "hash": "3f6f608d731ad669088d724fa1a53c01128cb12e64bfecad9e2b766a4a2f760d",
+  "opis": "Wyłączenie stron internetowych i aplikacji w odniesieniu do treści opublikowanych przed wejściem w życie ustawy, plików dokumentów i treści zarchiwizowanych."
+ },
+ "art-87": {
+  "hash": "cf104d2011dc1241f46ff73a2e4c5517601953a9c91b80c951175e9826f9a4ac",
+  "opis": "Termin pierwszego sprawozdania Prezesa Zarządu PFRON: do 31 marca 2030 r."
+ },
+ "art-88": {
+  "hash": "af85e0b4e18747dadba5ef0cd1eaaac903acfb1966c873e13fbb8db0e32e28d8",
+  "opis": "Wejście w życie: 28 czerwca 2025 r., z wyjątkiem wskazanych przepisów, które weszły w życie po 14 dniach od ogłoszenia."
+ }
+}

@@ -1,0 +1,91 @@
+Porównanie z DU/2024/1491 (słowa, bez interpunkcji i przypisów)
+identyczne: 94, różne: 22, tylko w nowym: [], tylko we wzorcu: []
+
+art-2:
+   „2023” → „2024”
+   „1270” → „1530”
+   „” → „oraz z 2025 r poz 531”
+art-3:
+   „2023 r poz 2048 oraz z” → „”
+   „1166” → „1488 oraz z 2025 r poz 28 620 i 769”
+art-4:
+   „2024” → „2025”
+   „799” → „450 620 637 i 1211”
+   „” → „oraz z 2025 r poz 1180”
+   „2024” → „2025”
+   „113” → „806”
+art-5:
+   „2024” → „2025”
+   „324 i 862” → „198”
+   „” → „oraz z 2024 r poz 1717”
+art-6:
+   „i 1222” → „z późn zm”
+art-8:
+   „2024” → „2025”
+   „44 858 1089 i 1165” → „913”
+   „2022” → „2025”
+   „2241” → „83 i 620”
+   „2023” → „2025”
+   „802” → „178 i 620”
+art-9:
+   „2024” → „2025”
+   „979” → „869”
+art-10a:
+   „” → „1 uchylony”
+   „” → „4 uchylony”
+   „” → „5 w roku poprzedzającym rok wyboru prowadzenia uproszczonej ewidencji przychodów i kosztów osiągnęły przychody w wysokości nieprzekraczające”
+   „” → „3 o wyborze prowadzenia uproszczonej ewidencji przychodów i kosztów jednostka w terminie do końca trzeciego miesiąca roku podatkowego w któr”
+   „” → „4a jednostka może zrezygnować z prowadzenia uproszczonej ewidencji przychodów i kosztów w ciągu roku podatkowego z konsekwencją prowadzenia ”
+   „” → „5 jednostka zawiadamia naczelnika urzędu skarbowego właściwego w sprawach opodatkowania podatkiem dochodowym o 1 rezygnacji z prowadzenia up”
+   „” → „6 minister właściwy do spraw finansów publicznych w porozumieniu z przewodniczącym komitetu oraz po zasięgnięciu opinii rady działalności po”
+art-11:
+   „” → „z późn zm”
+art-11a:
+   „2017” → „2025”
+   „1897” → „112”
+art-11c:
+   „2024” → „2025”
+   „275 i 1222” → „188”
+art-15:
+   „” → „oraz z 2025 r poz 769”
+art-19h:
+   „2024” → „2025”
+   „1061” → „1071”
+   „1237” → „1172”
+art-22:
+   „2023” → „2025”
+   „2383 i 2760 oraz” → „111”
+   „2024 r poz 879” → „późn zm”
+art-27a:
+   „2024” → „2025”
+   „375” → „237 769 i 820”
+art-33a:
+   „2023” → „2025”
+   „2805 oraz” → „278”
+   „2024 r poz 232 854 i 1222” → „późn zm”
+   „2024” → „2025”
+   „737” → „1043”
+   „854” → „1160”
+   „2023” → „2025”
+   „2505” → „132”
+art-34a:
+   „2024” → „2025”
+   „1050” → „780”
+art-35:
+   „” → „9 przeprowadzanie postępowania konkursowego w celu wyłonienia kandydatów na przedstawiciela organizacji pozarządowych do rady nadzorczej nar”
+art-41-2:
+   „2024” → „2025”
+   „609 i 721” → „1153”
+   „” → „i 1907”
+   „2024” → „2025”
+   „566” → „581”
+   „2023” → „2024”
+   „742” → „1571”
+art-41k:
+   „2023” → „2025”
+   „190” → „428”
+art-46:
+   „858 i 1222” → „z późn zm”
+art-50e:
+   „2024” → „2025”
+   „977” → „860 i 1178”

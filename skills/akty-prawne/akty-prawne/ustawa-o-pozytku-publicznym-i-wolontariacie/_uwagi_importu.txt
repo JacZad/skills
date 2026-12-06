@@ -1,0 +1,8 @@
+s. 8: odrzucono znacznik „1) (uchylony)[przypis 4]” (zła kolejność numeracji), potraktowano jako ciąg dalszy
+s. 8: odrzucono znacznik „4) (uchylony)[przypis 6]” (zła kolejność numeracji), potraktowano jako ciąg dalszy
+s. 9: odrzucono znacznik „5)[przypis 8] w roku popr” (zła kolejność numeracji), potraktowano jako ciąg dalszy
+s. 9: odrzucono znacznik „3.[przypis 10] O wyborze ” (zła kolejność numeracji), potraktowano jako ciąg dalszy
+s. 9: odrzucono znacznik „5.[przypis 13] Jednostka ” (zła kolejność numeracji), potraktowano jako ciąg dalszy
+s. 9: odrzucono znacznik „1) rezygnacji z prowadzen” (zła kolejność numeracji), potraktowano jako ciąg dalszy
+s. 9: odrzucono znacznik „2) niespełnianiu warunków” (zła kolejność numeracji), potraktowano jako ciąg dalszy
+s. 9: odrzucono znacznik „6.[przypis 13] Minister w” (zła kolejność numeracji), potraktowano jako ciąg dalszy

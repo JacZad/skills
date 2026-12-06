@@ -1,0 +1,155 @@
+Porównanie z DU/2024/44 (słowa, bez interpunkcji i przypisów)
+identyczne: 139, różne: 34, tylko w nowym: ['art-6ba', 'art-6bb'], tylko we wzorcu: []
+
+art-2:
+   „” → „ustawy z dnia 20 marca 2025 r”
+   „promocji zatrudnienia i instytucjach” → „”
+   „” → „i służbach zatrudnienia dz u poz 620 1746 i 1794 oraz z 2026 r poz 451 507 i 734”
+   „2023” → „2025”
+   „571” → „1338”
+   „2023” → „2025”
+   „1251 1429” → „1749 oraz z 2026 r poz 26”
+   „1672” → „425”
+art-2-1:
+   „2023” → „2025”
+   „1465” → „277 807 1423 i 1661 oraz z 2026 r poz 25 i 473”
+art-4c:
+   „2022” → „2026”
+   „1191 oraz z 2023 r poz 497 1394 i 1941” → „384”
+   „2022” → „2024”
+   „2240” → „1411”
+art-5:
+   „” → „ubezpieczeń społecznych o orzeczenie wydane przez lekarza orzecznika zakładu ubezpieczeń społecznych albo przez osobę wykonującą samodzielny”
+art-6b:
+   „” → „z 2026 r”
+   „1818” → „165”
+   „2023” → „2024”
+   „1047” → „1251”
+art-6b-2:
+   „” → „straży marszałkowskiej”
+   „2023” → „2026”
+   „1280 1429 i 1834” → „505”
+art-6b-3:
+   „2021” → „2024”
+   „1797” → „1725”
+   „2023” → „2026”
+   „1234” → „252”
+art-6b-5:
+   „” → „3a jeżeli wniosek o wydanie kolejnej decyzji ustalającej poziom potrzeby wsparcia został złożony w okresie ważności decyzji ustalającej pozi”
+   „2023” → „2025”
+   „775 i 803” → „1691”
+art-6ca:
+   „” → „z 2024 r”
+   „1234” → „1275 i 1717 oraz z 2025 r poz 1019”
+art-6d:
+   „2023” → „2025”
+   „390 658 i 1429” → „1208 oraz z 2026 r poz 203”
+   „2023” → „2026”
+   „1993” → „79”
+   „2023” → „2024”
+   „2424” → „1512”
+   „” → „i 2760 oraz z 2025 r poz 619”
+   „” → „10 zakładowi ubezpieczeń społecznych w celu weryfikacji danych dotyczących dziecka na które jest ustalane lub weryfikowane prawo do świadcze”
+art-10a:
+   „2023” → „2025”
+   „1287 i 1429” → „806”
+art-11:
+   „usług lub instrumentów rynku pracy” → „form pomocy”
+   „kwietnia 2004” → „marca 2025”
+   „promocji zatrudnienia i instytucjach” → „”
+   „dz u z 2023 r poz 735 1429 1723” → „”
+   „1737” → „służbach zatrudnienia”
+   „promocji” → „rynku pracy”
+   „usług lub instrumentów” → „form pomocy”
+   „promocji” → „rynku pracy”
+art-22:
+   „wraz z fakturą o której mowa w ust 2 pkt 1 sprzedający który spełnił warunki określone w ust 1 przekazuje nabywcy jednokrotnie w danym roku ” → „uchylony”
+   „” → „2a informacja o której mowa w ust 2 pkt 3 jest wystawiana na wniosek nabywcy złożony w formie pisemnej elektronicznej lub dokumentowej 2b wn”
+   „” → „nabywcy”
+   „” → „a po otrzymaniu wniosku określonego w ust 2a oraz b”
+   „a otrzymaniu odwołania oświadczenia o którym mowa w ust 1a pkt 3 nie później niż do 15 dnia miesiąca następującego po miesiącu w którym przy” → „”
+   „b terminowym uregulowaniu należności w przypadku nieotrzymania oświadczenia o którym mowa w ust 1a pkt 2 do 15 dnia miesiąca następującego p” → „”
+   „lub w przypadku niewykonania obowiązku określonego w ust 1a” → „”
+art-22b:
+   „2023” → „2026”
+   „2383” → „622”
+art-25a:
+   „2023” → „2026”
+   „1230 1429 1672” → „199 252 426 473 507”
+   „1941” → „734”
+   „2023” → „2025”
+   „208 337 641 i 1429” → „1770”
+art-26a:
+   „2400” → „2760”
+   „1350” → „1550”
+   „500” → „575”
+   „1200” → „1380”
+   „900” → „1035”
+   „600” → „690”
+   „pkt2” → „pkt 2”
+art-26b:
+   „2023” → „2025”
+   „1270” → „1483 1844 i 1846 oraz”
+   „późn zm” → „2026 r poz 426 635 i 680”
+art-26g:
+   „2023” → „2025”
+   „1570 1598 i 1852” → „775 z późn zm”
+art-28:
+   „doraźna i” → „”
+   „pracodawca nie ma obowiązku zapewnienia doraźnej opieki medycznej pod adresem zamieszkania lub pobytu osoby niepełnosprawnej wykonującej tam” → „uchylony”
+   „jeżeli pracownik lub wykonawca pracy nakładczej o którym mowa w ust 3 są zatrudnieni w niepełnym wymiarze czasu pracy wymiar określony w ust” → „uchylony”
+art-29:
+   „35” → „55”
+   „trzy miesiące” → „sześć miesięcy”
+   „” → „lub ust 1a”
+   „art 29” → „”
+   „zakładowego funduszu aktywności” → „o których mowa w ust 1 pkt 3”
+   „tego funduszu” → „”
+   „15 lipca” → „31 grudnia”
+   „pkt2” → „pkt 2”
+art-30:
+   „2021” → „2026”
+   „648 oraz z 2023 r poz 1450” → „521”
+art-33:
+   „2023” → „2025”
+   „615” → „1131 1423 1820 i 1863 oraz”
+   „późn zm” → „2026 r poz 415 i 483”
+art-33b:
+   „2022” → „2026”
+   „2647 z późn zm” → „592 i 779”
+art-35:
+   „2023” → „2026”
+   „682 z późn zm” → „524 605 i 646”
+art-35a:
+   „instrumenty lub usługi rynku pracy” → „formy pomocy”
+   „promocji” → „rynku pracy”
+   „2021” → „2026”
+   „1048 oraz z 2023 r poz 1688” → „232”
+art-45:
+   „” → „2 i”
+   „i 4” → „”
+   „2023” → „2026”
+   „120 295” → „522 640”
+   „1598” → „644”
+art-46a:
+   „” → „do”
+art-47:
+   „” → „4b programy zatwierdzone przez radę nadzorczą służące rehabilitacji społecznej i zawodowej osób niepełnosprawnych realizowane przy współfina”
+   „” → „1b w celu realizacji zadań o których mowa w ust 1 pkt 4b fundusz może przekazywać instytucji wdrażającej środki na realizację projektów na r”
+art-47a:
+   „2023” → „2026”
+   „294” → „733”
+art-48:
+   „” → „3a samorząd województwa może zwiększyć maksymalną kwotę zobowiązań samorządu województwa do wypłaty w danym roku z tytułu dofinansowania kos”
+art-48-1:
+   „2023” → „2024”
+   „647 1407 i 1429” → „1848”
+art-48b:
+   „prezes zarządu funduszu może dokonać przesunięć przewidzianych w planie finansowym funduszu kwot na finansowanie poszczególnych zadań oraz f” → „uchylony”
+art-49e:
+   „2023” → „2026”
+   „1640” → „558”
+art-56c:
+   „2022” → „2025”
+   „1124 oraz” → „860”
+   „2023 r poz 1963” → „późn zm”

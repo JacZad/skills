@@ -1,0 +1,72 @@
+Porównanie z DU/2024/572 (słowa, bez interpunkcji i przypisów)
+identyczne: 288, różne: 16, tylko w nowym: ['art-45a', 'art-139a', 'art-189l'], tylko we wzorcu: []
+
+art-3:
+   „2023” → „2025”
+   „2383 i 2760” → „111 z późn zm”
+art-14:
+   „307” → „1557 i 1717 oraz z 2025 r poz 1006 1019 1158 i 1301”
+   „2020” → „2024”
+   „344” → „1513”
+art-35:
+   „2023” → „2024”
+   „285 1860” → „1045”
+   „2699” → „1841”
+art-39:
+   „2023” → „2025”
+   „1640” → „366 820 i 1456”
+art-56:
+   „2023” → „2025”
+   „1144 1532 i 1860” → „1228”
+art-96a:
+   „” → „1a sprawą której charakter pozwala na przeprowadzenie mediacji jest w szczególności sprawa rozstrzygana w ramach uznania administracyjnego l”
+art-96b:
+   „” → „zawiadomienia o możliwości przeprowadzenia mediacji można dokonywać więcej niż raz oraz na każdym etapie postępowania”
+   „prowadzenia” → „korzyściach i kosztach”
+   „ponoszenia jej kosztów” → „możliwości ponawiania zawiadomienia na każdym etapie postępowania 5 organ administracji publicznej odstępuje od zawiadomienia o możliwości p”
+art-97:
+   „2022” → „2025”
+   „2253 oraz z 2023 r poz 825 1705 1784” → „643”
+   „1843” → „1069”
+   „” → „4 jeżeli w okresie trzech lat od daty zawieszenia postępowania wszczętego na żądanie strony nie ustąpią przyczyny uzasadniające zawieszenie ”
+art-109:
+   „” → „3 załączniki do decyzji wydanej w postaci papierowej mogą być doręczone na innym trwałym nośniku informacji za zgodą strony wyrażoną na piśm”
+art-124:
+   „” → „1”
+   „” → „2”
+   „” → „3”
+   „” → „4”
+   „rozstrzygnięcie” → „5 treść rozstrzygnięcia 6”
+   „” → „a”
+   „oraz” → „b od niego sprzeciw 7”
+   „jego” → „”
+art-125:
+   „postanowienia od których” → „postanowienie na które”
+   „stronom” → „”
+   „” → „oraz postanowienie od którego służy sprzeciw”
+   „” → „na”
+   „może być zaskarżone” → „służy skarga”
+   „” → „oraz postanowienie od którego służy sprzeciw”
+   „” → „albo sprzeciwu”
+art-132:
+   „lub zmieni” → „”
+   „” → „w całości albo w części i w tym zakresie orzeka co do istoty sprawy albo uchyli tę decyzję i umorzy postępowanie w całości albo w części”
+   „uchylenie lub zmianę” → „wydanie nowej”
+   „zgodnie z żądaniem odwołania” → „”
+art-145b:
+   „2023” → „2025”
+   „970” → „1452”
+art-189h:
+   „” → „4 wydania postanowienia o zawieszeniu postępowania na podstawie art 97 1 pkt 2 4”
+   „” → „4 podjęcia postępowania w przypadku o którym mowa w art 97 2”
+art-189i:
+   „” → „terminie 14 dni od dnia w którym decyzja w sprawie administracyjnej kary pieniężnej stała się ostateczna a jeżeli przepisy szczególne wskazu”
+art-189k:
+   „wykonania” → „zapłaty lub rozłożenie na raty zapłaty”
+   „lub rozłożenie jej na raty” → „”
+   „wykonania” → „zapłaty lub rozłożenie na raty zapłaty”
+   „lub rozłożenie jej na raty” → „wraz z odsetkami za zwłokę”
+   „” → „2a od zaległej administracyjnej kary pieniężnej której termin zapłaty został odroczony lub zapłata została rozłożona na raty odsetki za zwło”
+   „2022” → „2024”
+   „2309” → „1428”
+   „2023” → „2025”

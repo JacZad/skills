@@ -1,0 +1,974 @@
+{
+ "meta": {
+  "slug": "ustawa-o-zapewnianiu-dostepnosci",
+  "tytul": "Ustawa z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami",
+  "tekst": "Dz.U. 2024 poz. 1411",
+  "eli": "DU/2024/1411",
+  "akt_bazowy_eli": "DU/2019/1696",
+  "stan_na": "2024-09-18",
+  "pobrano": "2026-11-25",
+  "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2024/1411/text.html",
+  "format_zrodla": "html",
+  "liczba_artykulow": 60,
+  "tekst_sha256": "b7921f991f03ed4b086b133095a7424173106df37b30f22a60de42e15a1fa350",
+  "ostrzezenia": [
+   "Podano DU/2019/1696, użyto najnowszego tekstu jednolitego DU/2024/1411.",
+   "Zmiany o dacie późniejszej niż tekst jednolity są w nim już uwzględnione (przypisy): DU/2024/731 (wejście w życie 2025-06-28)"
+  ],
+  "pominiete": [
+   "Treść obwieszczenia"
+  ],
+  "przypisy_tytulu": {},
+  "uwagi_importu": [],
+  "porownanie": null,
+  "sekcje": [
+   {
+    "id": "rozdzial-1",
+    "label": "Rozdział 1",
+    "tytul": "Przepisy ogólne",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-1",
+     "art-2",
+     "art-3",
+     "art-4",
+     "art-5",
+     "art-6",
+     "art-7"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-2",
+    "label": "Rozdział 2",
+    "tytul": "Koordynacja zapewniania dostępności osobom ze szczególnymi potrzebami",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-8",
+     "art-9",
+     "art-10",
+     "art-11",
+     "art-12",
+     "art-13",
+     "art-14"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-3",
+    "label": "Rozdział 3",
+    "tytul": "Certyfikacja dostępności",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-15",
+     "art-16",
+     "art-17",
+     "art-18",
+     "art-19",
+     "art-20",
+     "art-21",
+     "art-22",
+     "art-23",
+     "art-24",
+     "art-25",
+     "art-26",
+     "art-27",
+     "art-28"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-4",
+    "label": "Rozdział 4",
+    "tytul": "Postępowanie skargowe",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-29",
+     "art-30",
+     "art-31",
+     "art-32",
+     "art-33",
+     "art-34"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-5",
+    "label": "Rozdział 5",
+    "tytul": "Fundusz Dostępności",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-35",
+     "art-36",
+     "art-37",
+     "art-38",
+     "art-39",
+     "art-40",
+     "art-41"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-6",
+    "label": "Rozdział 6",
+    "tytul": "Zmiany w przepisach",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-42"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-7",
+    "label": "Rozdział 7",
+    "tytul": "Przepisy przejściowe, dostosowujące i końcowe",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-56",
+     "art-57",
+     "art-58",
+     "art-59",
+     "art-60",
+     "art-61",
+     "art-62",
+     "art-63",
+     "art-64",
+     "art-65",
+     "art-66",
+     "art-67",
+     "art-68",
+     "art-69",
+     "art-70",
+     "art-71",
+     "art-72",
+     "art-73"
+    ],
+    "przypisy": {}
+   }
+  ]
+ },
+ "articles": [
+  {
+   "id": "art-1",
+   "hash": "b2244af1a7efc7efd8e61568b336e536c8a7cba5a07e6c0a2034feaa80d0a79c",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-2",
+   "hash": "b0ecc4824b673de0259204fa5a2f7bab0d2cd943f80dbbafa7fee9c0896c9e3b",
+   "refs": [
+    "art-6"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-3",
+   "hash": "3948bcc1ee731a266a371693fdbc9d5494a503c0f9ae002982afb369d7819883",
+   "refs": [],
+   "ext": [
+    "art. 9 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-4",
+   "hash": "bea9f934c6fddbc31a40110c1aa0ead2dd2ac0aa869245b496b5f7cd7ea5067a",
+   "refs": [
+    "art-6"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-5",
+   "hash": "ce83911a266ac4ce385b316187e48516344daede5076cdcdafa7c640afbf1c95",
+   "refs": [],
+   "ext": [
+    "art. 3 ust. 2 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-6",
+   "hash": "d719026685280d6dd351b2289c5bdce606a952a5ade6517c94ef1f1b7b126553",
+   "refs": [],
+   "ext": [
+    "art. 2 pkt 11 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych",
+    "art. 3 pkt 5 ustawy z dnia 19 sierpnia 2011 r. o języku migowym i innych środkach komunikowania się"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-7",
+   "hash": "bb497c8a3ad61e960e4c9a90fae75a42642d526e8dddd15f9e2bb6890bd413df",
+   "refs": [
+    "art-6"
+   ],
+   "ext": [
+    "art. 7 ustawy z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-8",
+   "hash": "811895ff58d6ee6bc01f74154ef87af6195a03d11f66217388eff8847449fba7",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-9",
+   "hash": "71792e2ffe5f09182bd318fa16b34eb5c931e7f34edc3937c4a1404ce67a2d25",
+   "refs": [
+    "art-8",
+    "art-6"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-10",
+   "hash": "e76fd6554822b66a82f8394d3038d58c2605b581b7b53075c49b5da10183ee23",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-11",
+   "hash": "3a286baed0427d34d2370ac73c597a9607401d8042820d66f708f3d8561a4519",
+   "refs": [
+    "art-6",
+    "art-7",
+    "art-13"
+   ],
+   "ext": [
+    "art. 5 § 2 pkt 4 ustawy z dnia 14 czerwca 1960 r. - Kodeks postępowania administracyjnego"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-12",
+   "hash": "e21e5080462ba61dd7b0f6bde96d8bbca74fc7638933a06062bacf7ba0866b8b",
+   "refs": [
+    "art-11"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-13",
+   "hash": "9286cdeba5596fa3a86f2e39b569b72b68eabda7478fdf9633f714cb884e1791",
+   "refs": [
+    "art-16"
+   ],
+   "ext": [
+    "art. 5 pkt 4 ustawy z dnia 26 kwietnia 2024 r. o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze",
+    "art. 77⁵ § 2 ustawy z dnia 26 czerwca 1974 r. - Kodeks pracy"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-14",
+   "hash": "a78d0abe6f05d4bb1ee9636ee2cca6c864d0e70922e248b8b487ecef1032c7d6",
+   "refs": [
+    "art-6"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-15",
+   "hash": "2d0b51cca15ef1b8611cd5091c3dfc5a1ab39e2cf5aef6a6c790415a4f857e9c",
+   "refs": [
+    "art-5",
+    "art-6"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-16",
+   "hash": "819c0287609a44caf1e2b7197c944757f4e92f94636bb362881ab43f2b4868c4",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-17",
+   "hash": "72896ae06707dc26d7b9796c74437de401f3723a10ceabb8e1aa1f91b010c169",
+   "refs": [
+    "art-16",
+    "art-15"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-18",
+   "hash": "a252c8a933ea13826c694f07d2c691a73b856db101dd14e235131617b9f235b0",
+   "refs": [
+    "art-15",
+    "art-17"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-19",
+   "hash": "7da5bafcee05694eeb46a4149c329e372be254140bc0361c51f3e99cb582798b",
+   "refs": [
+    "art-6"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-20",
+   "hash": "d39280a0a61054b736b48e84a4ec090e61d4bb3033dc132779f0646eb0023ff1",
+   "refs": [
+    "art-15"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-21",
+   "hash": "518f8203e3d2ef0f223b12c4208c7c38e602870a15ba30aa25fecdb84e6af99e",
+   "refs": [
+    "art-28"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-22",
+   "hash": "4bf3886febb694ba28a806fbf70b34e13e4e1fd94b93387b8bb6fe10bb0f440e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-23",
+   "hash": "8cca802a89e3adc25d5cca46b3643c6c69267bf0bfd5219f43f120dd0be1d364",
+   "refs": [
+    "art-6"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-24",
+   "hash": "9f2b6fbf6a2e6f2a17e588fb71958c18486ab614bff4dc605bdf488c8a034079",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-25",
+   "hash": "51cd61bb169b084d4b25236bdf75356f88bb5c83d523d5037dd74d5fd47fe6e7",
+   "refs": [
+    "art-6"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-26",
+   "hash": "327d624b6b793f9069fa603acee84c4e9857b63796fb1a013aa4871190281b0a",
+   "refs": [
+    "art-6"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-27",
+   "hash": "e339cf2285963735f417a0c86f7d02539c6685f65061d200ee9c99a50530531f",
+   "refs": [
+    "art-23",
+    "art-26"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-28",
+   "hash": "634f0b0424c78256b1a4ad99619c71fa0e02c5107f6dcdd3aa9930c557ba6e3e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-29",
+   "hash": "1ecc92ea64630692caf24b0be8bcbc5a5fb84c95a704425f7806ae8f0d5a8b83",
+   "refs": [
+    "art-6"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-30",
+   "hash": "c678fec251320952e9cf9ecdf34b13f502cae6477a971b663fa37f17ab7ff557",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-31",
+   "hash": "c17a00076772200098c560fc7c590c2db09d0c23205a50006195dd509867e375",
+   "refs": [
+    "art-30",
+    "art-7"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-32",
+   "hash": "134cb8079fe0e73d61ca70eef7c84f02e773a1e56a1e330dad49151be429effd",
+   "refs": [
+    "art-30",
+    "art-31",
+    "art-7"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-33",
+   "hash": "1590b3930b23a7bca17c2938dc949a2088c3f6224cbac524ab8b79d23236bbf0",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-34",
+   "hash": "5bf84a27d75d4e14a96c80a2452ae187d71e31b86fed87c20a01b5fd51f626ae",
+   "refs": [
+    "art-32",
+    "art-35"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-35",
+   "hash": "439014aab6e186025577fb75fe669c55bfa38d7be7001b69072cb47e21a524f9",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-36",
+   "hash": "f876e8f84034b3f7ac65c2af2783b45dd3f7cab97db03f5ac72bc78d99a4610a",
+   "refs": [
+    "art-34"
+   ],
+   "ext": [
+    "art. 29 ust. 1 ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2",
+    "art. 29 ust. 4a ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2 (dalej: „tej ustawy”)",
+    "art. 29a ust. 1 ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2 (dalej: „tej ustawy”)",
+    "art. 32 ust. 1 ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021-202",
+    "art. 32 ust. 5 ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021-202 (dalej: „tej ustawy”)",
+    "art. 33 ust. 2 ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021-202 (dalej: „tej ustawy”)",
+    "art. 6a ust. 1 ustawy z dnia 23 października 2018 r. o Funduszu Solidarnościowym",
+    "art. 73 ust. 1 i 2 ustawy z dnia 26 kwietnia 2024 r. o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze",
+    "art. 98 ust. 1 ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2 (dalej: „tej ustawy”)"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-37",
+   "hash": "3d4145cdcd0788c7de313fe4a7e8aee5e8e405e37d9b13aa04e04f3037ded45d",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-38",
+   "hash": "64f5455b2786d2608783d10f4231c3d597f6f5d9506a7510f55537c8f16ac20b",
+   "refs": [
+    "art-37"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-39",
+   "hash": "ab55ab15a29af27d63756124aa8deeda3b4fc8d9abd1ba84550bfbf67889db69",
+   "refs": [
+    "art-37"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-40",
+   "hash": "1bf55f6ef41cc5df0fe422f7bb09c58e43dd5d742467db5f9abdfe98d65521aa",
+   "refs": [
+    "art-37"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-41",
+   "hash": "2e3813de743c01da09d04c72952d8230245978382cd8d2e4aca14e35a1763ebd",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-42",
+   "hash": "98e7d5e767b39d51d385044a651bba2da622d89db4a7dd99b65b419eb8dea80e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-56",
+   "hash": "fda1eda4424fb61fc6f0d044fd3bc116b4a4c3aa97460149b97033480c590d12",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-57",
+   "hash": "6d2b47d99ffc8aefa92ea2cff2a4d948686b29e37d8eeb567bbf88cbb3ef365c",
+   "refs": [
+    "art-10"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-58",
+   "hash": "c7a0eada0bfab4748f49ef0499009b32e15cdc8cfd9d41e1a6b4c2ee7b55098f",
+   "refs": [
+    "art-11"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-59",
+   "hash": "121e8190b4a3fbb4eb7c5f03f0891cd05eec8cd5cc177980ebbd947d70cbaa51",
+   "refs": [
+    "art-14"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-60",
+   "hash": "595efe25311edd357fb1a0a8bf694b131c1c517b40209e7a33d715117eef7818",
+   "refs": [],
+   "ext": [
+    "art. 109 ust. 1 i 2 ustawy zmienianej w art. 46[przypis 5], odpowiednio zawieranych lub op",
+    "art. 109 ust. 3 i 4 ustawy zmienianej w art. 46[przypis 5] w brzmieniu nadanym niniejszą u",
+    "art. 111 ust. 1 i 2 ustawy zmienianej w art. 46[przypis 5], odpowiednio zawieranych lub op",
+    "art. 111 ust. 3 ustawy zmienianej w art. 46[przypis 5] w brzmieniu nadanym niniejszą u"
+   ],
+   "missing": [
+    "46"
+   ],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-61",
+   "hash": "fbe4eb9487c5ffc198e8348bed014468513742b1781815bbccbbb0aac86d3316",
+   "refs": [],
+   "ext": [
+    "art. 10 ust. 1 pkt 5 ustawy zamienianej w art. 48[przypis 6] w brzmieniu nadanym niniejsza",
+    "art. 15 ust. 1 pkt 2 ustawy zamienianej w art. 48[przypis 6] w brzmieniu nadanym niniejsza"
+   ],
+   "missing": [
+    "48"
+   ],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-62",
+   "hash": "dc58d5c25e853b26f7fb44dde5a9c20eea262c2de8a41005d337d89fd0ccd9e0",
+   "refs": [],
+   "ext": [],
+   "missing": [
+    "49"
+   ],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-63",
+   "hash": "61b85541a368d2e7571c31eebc120e1b4a3cce87f7a7628b14de3cce3b4bb70a",
+   "refs": [
+    "art-12",
+    "art-9",
+    "art-10",
+    "art-11"
+   ],
+   "ext": [
+    "art. 12 ust. 2 ustawy zmienianej w art. 51[przypis 8] w brzmieniu nadanym niniejszą u"
+   ],
+   "missing": [
+    "51"
+   ],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-64",
+   "hash": "2cd25344e61ad8ccc99e9a50b7114c0306b18433e9527c5864e912622c6d37d6",
+   "refs": [],
+   "ext": [],
+   "missing": [
+    "52"
+   ],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-65",
+   "hash": "b34a4a6e83b95a59049f46560916fc5d376c038808703e748bb0652379077fc3",
+   "refs": [],
+   "ext": [
+    "art. 15 ust. 1 pkt 5 lit. a ustawy zmienianej w art. 53[przypis 10], w brzmieniu nadanym niniejszą"
+   ],
+   "missing": [
+    "53"
+   ],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-66",
+   "hash": "94fbffe74653dfe33a4557bf1bb5a598b0e5ed43db94a04a2711b0a695403871",
+   "refs": [],
+   "ext": [
+    "art. 34 ust. 6 pkt 1 ustawy zmienianej w art. 44[przypis 12] w brzmieniu nadanym niniejszą",
+    "art. 34 ust. 6 pkt 1 ustawy zmienianej w art. 44[przypis 12] zachowują moc do dnia wejścia",
+    "art. 7 ust. 2 i 3 ustawy zmienianej w art. 44[przypis 12] w brzmieniu nadanym niniejszą",
+    "art. 7 ust. 2 i 3 ustawy zmienianej w art. 44[przypis 12] zachowują moc do dnia wejścia"
+   ],
+   "missing": [
+    "44"
+   ],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-67",
+   "hash": "3a9c1a4ac7906d46c7eb4608eb689e9f94d3b14d797d8d1ffde7fbceef2b73c8",
+   "refs": [],
+   "ext": [],
+   "missing": [
+    "45"
+   ],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-68",
+   "hash": "9d9aa698268b395f5c1449396e18130902e7edabdf9124a341e4c82f4ab6d8f4",
+   "refs": [
+    "art-35"
+   ],
+   "ext": [],
+   "missing": [
+    "55"
+   ],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-69",
+   "hash": "24be39061dcdd38378c6951ff741562ab29ffca39ca50fe1dc02b9891586ff30",
+   "refs": [
+    "art-41"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-70",
+   "hash": "c8f2880c776e0853cc1f92e39dab985ca9a6bf3e435e62bbc1af8f96e288959e",
+   "refs": [
+    "art-7"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-71",
+   "hash": "72d07f5777db5691509617a07e4ee2d9c7c53344b624d06c9840a321a0cc8fd3",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-72",
+   "hash": "edd069508687853293d7c424ac9b3e6bc39dfa736a344b470b97fe89624131b5",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-73",
+   "hash": "e18d6e252a52b6e6ac022e53cc9e269499b2fc5bf81387613de3ec0d7c33b096",
+   "refs": [
+    "art-1",
+    "art-6",
+    "art-7",
+    "art-4",
+    "art-5",
+    "art-29",
+    "art-30",
+    "art-31",
+    "art-32",
+    "art-33",
+    "art-34"
+   ],
+   "ext": [],
+   "missing": [
+    "51"
+   ],
+   "ranges": [
+    "art. 15-28"
+   ],
+   "sciezka": [
+    "rozdzial-7"
+   ]
+  }
+ ]
+}

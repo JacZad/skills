@@ -1,0 +1,2030 @@
+{
+ "meta": {
+  "slug": "ustawa-o-pozytku-publicznym-i-wolontariacie",
+  "tytul": "Ustawa z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie",
+  "tekst": "Dz.U. 2025 poz. 1338",
+  "eli": "DU/2025/1338",
+  "akt_bazowy_eli": "DU/2003/873",
+  "stan_na": "2025-09-26",
+  "pobrano": "2026-11-25",
+  "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2025/1338/text.pdf",
+  "format_zrodla": "pdf",
+  "liczba_artykulow": 116,
+  "tekst_sha256": "ca143c95d76b1a53a1ea20eecf460966a633b5fb418feed2e8e2c0d2b4bd9636",
+  "ostrzezenia": [
+   "Podano DU/2003/873, użyto najnowszego tekstu jednolitego DU/2025/1338.",
+   "Tekst wyciągnięty z PDF (ISAP nie udostępnia HTML dla tego tekstu jednolitego); kontrola wierności słabsza niż dla HTML.",
+   "UWAGA: zmiany z datą późniejszą niż tekst jednolity (2025-09-26) i niewidoczne w przypisach, więc prawdopodobnie nieuwzględnione: DU/2026/1040 (2026-09-01)",
+   "Zmiany o dacie późniejszej niż tekst jednolity są w nim już uwzględnione (przypisy): DU/2024/1761 (wejście w życie 2026-01-01)",
+   "UWAGA: artykuły z dwiema wersjami w jednym tekście (obowiązującą do wejścia w życie zmiany i nową, patrz przypisy); wersje mogą być w treści przemieszane, sprawdź daty z przypisów: Art. 10a"
+  ],
+  "pominiete": [],
+  "przypisy_tytulu": {},
+  "uwagi_importu": [
+   "s. 8: odrzucono znacznik „1) (uchylony)[przypis 4]” (zła kolejność numeracji), potraktowano jako ciąg dalszy",
+   "s. 8: odrzucono znacznik „4) (uchylony)[przypis 6]” (zła kolejność numeracji), potraktowano jako ciąg dalszy",
+   "s. 9: odrzucono znacznik „5)[przypis 8] w roku popr” (zła kolejność numeracji), potraktowano jako ciąg dalszy",
+   "s. 9: odrzucono znacznik „3.[przypis 10] O wyborze ” (zła kolejność numeracji), potraktowano jako ciąg dalszy",
+   "s. 9: odrzucono znacznik „5.[przypis 13] Jednostka ” (zła kolejność numeracji), potraktowano jako ciąg dalszy",
+   "s. 9: odrzucono znacznik „1) rezygnacji z prowadzen” (zła kolejność numeracji), potraktowano jako ciąg dalszy",
+   "s. 9: odrzucono znacznik „2) niespełnianiu warunków” (zła kolejność numeracji), potraktowano jako ciąg dalszy",
+   "s. 9: odrzucono znacznik „6.[przypis 13] Minister w” (zła kolejność numeracji), potraktowano jako ciąg dalszy"
+  ],
+  "porownanie": {
+   "wzorzec": "DU/2024/1491",
+   "identyczne": 94,
+   "rozne": [
+    "art-2",
+    "art-3",
+    "art-4",
+    "art-5",
+    "art-6",
+    "art-8",
+    "art-9",
+    "art-10a",
+    "art-11",
+    "art-11a",
+    "art-11c",
+    "art-15",
+    "art-19h",
+    "art-22",
+    "art-27a",
+    "art-33a",
+    "art-34a",
+    "art-35",
+    "art-41-2",
+    "art-41k",
+    "art-46",
+    "art-50e"
+   ],
+   "tylko_w_tekscie": [],
+   "tylko_we_wzorcu": []
+  },
+  "sekcje": [
+   {
+    "id": "dzial-i",
+    "label": "Dział I",
+    "tytul": "Przepisy ogólne",
+    "poziom": 1,
+    "rodzic": null,
+    "artykuly": [
+     "art-1",
+     "art-1a",
+     "art-2",
+     "art-3",
+     "art-4",
+     "art-4a",
+     "art-4b",
+     "art-4c",
+     "art-4d",
+     "art-5",
+     "art-5a",
+     "art-5b",
+     "art-5c"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii",
+    "label": "Dział II",
+    "tytul": "Działalność pożytku publicznego",
+    "poziom": 1,
+    "rodzic": null,
+    "artykuly": [],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-1",
+    "label": "Rozdział 1",
+    "tytul": "Działalność odpłatna i nieodpłatna pożytku publicznego",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "art-6",
+     "art-7",
+     "art-8",
+     "art-9",
+     "art-10",
+     "art-10a"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-2",
+    "label": "Rozdział 2",
+    "tytul": "Prowadzenie działalności pożytku publicznego na podstawie zlecenia realizacji zadań publicznych",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "art-11",
+     "art-11a",
+     "art-11b",
+     "art-11c",
+     "art-11d",
+     "art-12",
+     "art-13",
+     "art-14",
+     "art-15",
+     "art-16",
+     "art-16a",
+     "art-17",
+     "art-18",
+     "art-18a",
+     "art-19",
+     "art-19a"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-2a",
+    "label": "Rozdział 2a",
+    "tytul": "Inicjatywa lokalna",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "art-19b",
+     "art-19c",
+     "art-19d",
+     "art-19e",
+     "art-19f",
+     "art-19g",
+     "art-19h"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-3",
+    "label": "Rozdział 3",
+    "tytul": "Organizacje pożytku publicznego",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "art-20",
+     "art-21",
+     "art-22",
+     "art-22a",
+     "art-23",
+     "art-24",
+     "art-25",
+     "art-26",
+     "art-27",
+     "art-27a",
+     "art-27aa",
+     "art-27ab",
+     "art-27b",
+     "art-27c"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-4",
+    "label": "Rozdział 4",
+    "tytul": "Nadzór",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "art-28",
+     "art-29",
+     "art-29a",
+     "art-30",
+     "art-31",
+     "art-32",
+     "art-33",
+     "art-33a",
+     "art-33aa",
+     "art-33b",
+     "art-34"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-4a",
+    "label": "Rozdział 4a",
+    "tytul": "Organizacja i tryb działania Komitetu",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "art-34a",
+     "art-34b",
+     "art-34c",
+     "art-34d",
+     "art-34e",
+     "art-34f",
+     "art-34g",
+     "art-34h"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-5",
+    "label": "Rozdział 5",
+    "tytul": "Rada Działalności Pożytku Publicznego",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "art-35",
+     "art-36",
+     "art-37",
+     "art-38",
+     "art-39",
+     "art-40",
+     "art-40a",
+     "art-41"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-5a",
+    "label": "Rozdział 5a",
+    "tytul": "Rada Dialogu z Młodym Pokoleniem",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "art-41-1",
+     "art-41-2",
+     "art-41-3",
+     "art-41-4"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-6",
+    "label": "Rozdział 6",
+    "tytul": "Wojewódzkie, Powiatowe i Gminne Rady Działalności Pożytku Publicznego",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "art-41a",
+     "art-41b",
+     "art-41c",
+     "art-41d",
+     "art-41e",
+     "art-41f",
+     "art-41g",
+     "art-41h",
+     "art-41i",
+     "art-41j"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-7",
+    "label": "Rozdział 7",
+    "tytul": "Pełnomocnicy wojewody do spraw społeczeństwa obywatelskiego",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "art-41k",
+     "art-41l"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iii",
+    "label": "Dział III",
+    "tytul": "Wolontariat",
+    "poziom": 1,
+    "rodzic": null,
+    "artykuly": [],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iii-rozdzial-1",
+    "label": "Rozdział 1",
+    "tytul": "Przepisy ogólne",
+    "poziom": 2,
+    "rodzic": "dzial-iii",
+    "artykuly": [
+     "art-42",
+     "art-43",
+     "art-44"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iii-rozdzial-2",
+    "label": "Rozdział 2",
+    "tytul": "Przepisy szczególne",
+    "poziom": 2,
+    "rodzic": "dzial-iii",
+    "artykuly": [
+     "art-45",
+     "art-46",
+     "art-47",
+     "art-48",
+     "art-49",
+     "art-50",
+     "art-50a",
+     "art-50b",
+     "art-50c",
+     "art-50d",
+     "art-50e",
+     "art-51",
+     "art-52",
+     "art-53"
+    ],
+    "przypisy": {}
+   }
+  ]
+ },
+ "articles": [
+  {
+   "id": "art-1",
+   "hash": "ef80052a012e73e226ad4b088fd86e0762e9625fdf525469df8edc74515bf1a0",
+   "refs": [
+    "art-4d"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "art-1a",
+   "hash": "23456cbfa9e31a09403ef299257864ad568ad26a4b04c4a4b5914edb3080bfc1",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "art-2",
+   "hash": "f35fc4bcb3ec82948e40b76d05c4250333675b986fe352bc8a4a803479f73ad0",
+   "refs": [
+    "art-3",
+    "art-4",
+    "art-16a"
+   ],
+   "ext": [
+    "art. 1 ustawy z dnia 15 września 2017 r. o Narodowym Instytucie Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego",
+    "art. 127 ust. 1 pkt 1 lit. e ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych",
+    "art. 221 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych",
+    "art. 4 pkt 1 ustawy z dnia 15 września 2017 r. o Narodowym Instytucie Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "art-3",
+   "hash": "7e5d5feeafaf70c650cc487130809775ac9d0e976fbcbde69e85efd9c277cb5f",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [
+    "art. 19b–41i"
+   ],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "art-4",
+   "hash": "4f770e4221099abcbad633c3b5feb708b523698182b29c4d474c2b5cfdb392b2",
+   "refs": [
+    "art-3",
+    "art-5"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "art-4a",
+   "hash": "b1bf76ea7b9bdd49a5ec2a613f18a9e4f5875ff9a3863609dc76660075941d7b",
+   "refs": [
+    "art-3"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "art-4b",
+   "hash": "ba7539fb943353814c65627713ffa24fc6ea70ee76df6d15f5bad0790b5cfaef",
+   "refs": [
+    "art-4a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "art-4c",
+   "hash": "d0d91800905845998124b54fe23516bea48ea6dc64bb79e5ff6ce967e65ae72a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "art-4d",
+   "hash": "c467dfc59f356158112802eb61b7795f40362b15c5f3356f458581c1e02e453c",
+   "refs": [
+    "art-4",
+    "art-3"
+   ],
+   "ext": [
+    "art. 127 ust. 1 pkt 1 lit. e ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych",
+    "art. 132 ust. 2 pkt 5 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych",
+    "art. 151 ust. 1 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "art-5",
+   "hash": "23fd81a043e34bc8bd7228eede87ee9ec423b4d86747c0ebf3ca36a720d6c8b6",
+   "refs": [
+    "art-4",
+    "art-3"
+   ],
+   "ext": [
+    "art. 127 ust. 1 pkt 1 lit. e ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych",
+    "art. 151 ust. 1 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych",
+    "art. 221 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych",
+    "art. 28a ust. 1 ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju",
+    "art. 33 ust. 1 ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2",
+    "art. 39 ust. 1 ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–202"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "art-5a",
+   "hash": "4bc8afb5dfe3ef9f168c1178d0b3635740c3714ae03542991345c48dc8f61609",
+   "refs": [
+    "art-3",
+    "art-5"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "art-5b",
+   "hash": "e2ce925fafd3efe026c2a7d16c5f79e325de247e0db4e2714e0649b65a279485",
+   "refs": [
+    "art-3",
+    "art-5a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "art-5c",
+   "hash": "a9734fc9b0f275cefcd2d948b587fc93838a69ca6e11e55c8b352454e251a0ab",
+   "refs": [
+    "art-3",
+    "art-11"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "art-6",
+   "hash": "3bd0d3baf3837a127b500132bd59237addf04ecd4d439f86f266ccafa50fb912",
+   "refs": [
+    "art-9"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-7",
+   "hash": "9a9b339984501e8c906835988b22cf0be46357923fd570a7a05088f0405723c4",
+   "refs": [
+    "art-3",
+    "art-4"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-8",
+   "hash": "4b339ca63b2fbe6a764e245113cb6f1653cdc6dfda37e2269b26aa96925fedf2",
+   "refs": [
+    "art-3",
+    "art-4"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-9",
+   "hash": "bd0acab56b19a80e701495ba1e8dcd42f3c2baa62af376828eee9b3069a9cb32",
+   "refs": [
+    "art-3",
+    "art-8"
+   ],
+   "ext": [
+    "art. 24 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-10",
+   "hash": "4b916436ef9064889cb66fa1895277e9244255a3ff72cc55a678962e04534b81",
+   "refs": [
+    "art-3"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-10a",
+   "hash": "3da8265bdc6f43b0f1da6b88d409c5c402a1672a277767643421610c432281cd",
+   "refs": [
+    "art-3",
+    "art-4",
+    "art-10",
+    "art-16"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-11",
+   "hash": "e950710e6d03ee2b0fca31d503e3105967e1cacbec3b5a2fed358df163f2f1c0",
+   "refs": [
+    "art-4",
+    "art-3",
+    "art-11a",
+    "art-11b",
+    "art-11c",
+    "art-19a",
+    "art-13",
+    "art-15",
+    "art-18a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-11a",
+   "hash": "adb672d966d0d0c2bf9cf2b30586947250977f6d1e53913873167baa633f40ed",
+   "refs": [
+    "art-3"
+   ],
+   "ext": [
+    "art. 151 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych stosuje się odpowiednio.",
+    "art. 221 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych stosuje się odpowiednio.",
+    "art. 3 ust. 1 ustawy z dnia 18 kwietnia 2002 r. o stanie klęski żywiołowej",
+    "art. 43 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych stosuje się odpowiednio.",
+    "art. 47 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych stosuje się odpowiednio."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-11b",
+   "hash": "539dcd428c95b826cc1d16369ae3784cbf088d0069b65697ccdbfb0f27d577ac",
+   "refs": [
+    "art-3"
+   ],
+   "ext": [
+    "art. 151 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych stosuje się odpowiednio.",
+    "art. 43 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych stosuje się odpowiednio.",
+    "art. 47 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych stosuje się odpowiednio."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-11c",
+   "hash": "5886d45f533786fb2e243cf212c745009daea709c82dc1169922cc875d28f4a6",
+   "refs": [],
+   "ext": [
+    "art. 12 ust. 1 ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie osób przebywających na obszarach wodnych",
+    "art. 15 pkt 6 i 7 ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej",
+    "art. 151 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych stosuje się odpowiednio.",
+    "art. 43 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych stosuje się odpowiednio.",
+    "art. 47 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych stosuje się odpowiednio.",
+    "art. 5 ust. 1 ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie i ratownictwie w górach i na zorganizowanych terenach narciarskich"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-11d",
+   "hash": "d218dc0adba5ab7bbb897b1943ab74a96e9d98b01c7ff53e4ed9432122e94f8e",
+   "refs": [
+    "art-11a",
+    "art-11b",
+    "art-11c",
+    "art-15",
+    "art-16",
+    "art-16a",
+    "art-17",
+    "art-18",
+    "art-19"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-12",
+   "hash": "96f2cc0ea8631eba56ace6d728b40198cfefa2475d01d9b01898b27bfe4d1ac3",
+   "refs": [
+    "art-3",
+    "art-11"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-13",
+   "hash": "ada56329ef7c766ff634d48b086f7dcc4849fc2b3dadba6f837608c2e8cda538",
+   "refs": [
+    "art-3",
+    "art-16a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-14",
+   "hash": "1c86ab5e84026bbd17b1996e6841f7fa4277acb6516e88acd907422f06bbad6b",
+   "refs": [
+    "art-11a",
+    "art-11b",
+    "art-11c",
+    "art-3",
+    "art-16a",
+    "art-16"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-15",
+   "hash": "dbc301675e302fb2ecc339a733bbdbe973bf2c1fbb659e81c6282b2edf0de138",
+   "refs": [
+    "art-3",
+    "art-5",
+    "art-13"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-16",
+   "hash": "58c021bc6c38765be0b7c422eb59fb619481a1e194a70909f0fb981ac8277cf6",
+   "refs": [
+    "art-3",
+    "art-11",
+    "art-16a",
+    "art-10"
+   ],
+   "ext": [
+    "art. 151 ust. 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych oraz przepisów niniejszej ustawy",
+    "art. 221 ust. 3 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych oraz przepisów niniejszej ustawy"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-16a",
+   "hash": "391032170cc3664a17904abb0f8cd5fe25344c5d2eaee4bac8f7433d6b517b16",
+   "refs": [
+    "art-14",
+    "art-16"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-17",
+   "hash": "06d3f50edf21a7e0e7c4261e15dba042548ce8ea7063b5503aef2aac9159f4f9",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-18",
+   "hash": "bbba2fe3001d7db4469e8c593c0c8605dbe9e33ea27cb1e480853ecf72243b35",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-18a",
+   "hash": "b28d8d785a716230e11c74ccc53aced53e61ac2bccc801872e4e1a423cffc6ed",
+   "refs": [
+    "art-13"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-19",
+   "hash": "6cb19fc8595bc4442bc9cf6637225a60d56b53fa851b759243bb7063263ec17f",
+   "refs": [
+    "art-14",
+    "art-16",
+    "art-18"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-19a",
+   "hash": "1dbbcde8fb4e1cb6ac0f67652948a5e55aa9a7eab2e5ae1960666cdcd5fcf52e",
+   "refs": [
+    "art-14",
+    "art-3",
+    "art-16",
+    "art-16a",
+    "art-17",
+    "art-18",
+    "art-19"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-19b",
+   "hash": "2eea29949b5575b70860a39f154fb10cbcf1e99a0472ebbfd00a289a5c31b85a",
+   "refs": [
+    "art-3",
+    "art-4"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2a"
+   ]
+  },
+  {
+   "id": "art-19c",
+   "hash": "f98bafed5e5a4eb6b8ff95838ea591945b7e9c7849f6a2ae79f0e6241c9febf8",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2a"
+   ]
+  },
+  {
+   "id": "art-19d",
+   "hash": "bc2c4f455dad5b86836f7095f67a51d5ab63001c6a1c18f34608bb5b8d48dd36",
+   "refs": [
+    "art-19b"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2a"
+   ]
+  },
+  {
+   "id": "art-19e",
+   "hash": "a9f5a004f5e6ccebebf20b5d0ad4fb1cb8164b83a4a75102b38bd21785468d4a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2a"
+   ]
+  },
+  {
+   "id": "art-19f",
+   "hash": "3bad8a41c7f5b3bd2da845389663bc597daec5e0b80535613fb65244079abb20",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2a"
+   ]
+  },
+  {
+   "id": "art-19g",
+   "hash": "722f6e2baddf6b5b24edf11b2d7d4b85a52ed0e710f7ab3b96b3369e2e58f83e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2a"
+   ]
+  },
+  {
+   "id": "art-19h",
+   "hash": "279f66b41d4c7fd797d12c4f2c29dfe82ea0408a4bc38558ea9fa5b9761ae9dc",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2a"
+   ]
+  },
+  {
+   "id": "art-20",
+   "hash": "4a333fe5c94a13e795ba5bf3fa3eddd422b2df8ab2fb579e7a0cc5bb5578973f",
+   "refs": [
+    "art-3",
+    "art-21"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-21",
+   "hash": "549796f4c6bbb8b3322de1361911242d53bfc7b1b65d209de8dc8f87367b7a45",
+   "refs": [
+    "art-3",
+    "art-20"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-22",
+   "hash": "c5906bc75be6d8e8e777af5f26d4337a50ac65e9ff05b94b7e363fe39872f8b3",
+   "refs": [
+    "art-3",
+    "art-20"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-22a",
+   "hash": "2711f4ece2ba6e5781d2b90ff3b0099bf2af051f7d15799b6b385cec608318bc",
+   "refs": [
+    "art-20",
+    "art-3",
+    "art-22"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-23",
+   "hash": "1bdb5419a995bae2828ae2e257453059f35c44fd5a0a67c184ec4cee6bbcc807",
+   "refs": [
+    "art-3",
+    "art-27a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-24",
+   "hash": "fb426565b38f689efde48989e00dc8c02e4363e1ca3b31afb3cacac14d5aebd1",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-25",
+   "hash": "ea86aa0dbaa85cfd98c6adf2025034a3d3c364c52085048f2eb33c2491c5151e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-26",
+   "hash": "66c14c202fbeb181b7625c3c8be283503ed09297fdf2999825ce1e03964337d0",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-27",
+   "hash": "435c7a5d3a317085864bac8ea7167623cf972cb05d324f1c4ca413dec9c210fa",
+   "refs": [
+    "art-29",
+    "art-27c",
+    "art-23"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-27a",
+   "hash": "a12ca62366fca5a7afdb65c1bd7e44c50b5e17a1c1c8639e065a2eb910ac0c17",
+   "refs": [
+    "art-23",
+    "art-22"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-27aa",
+   "hash": "4ff18db81a48401b83955364f4e435a784e324760102d746538089b9932d48d5",
+   "refs": [
+    "art-27a",
+    "art-22"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-27ab",
+   "hash": "8a1249746a28c210edcfd1ebeeeb0ac933532e1c68493e0a5153de4093d77556",
+   "refs": [
+    "art-27",
+    "art-27aa",
+    "art-13"
+   ],
+   "ext": [
+    "art. 78d ust. 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-27b",
+   "hash": "d69b4c806ede26ff43413b3f613e7950b8de85fe6ba33f2484c0e04460284876",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-27c",
+   "hash": "b129111724dcb75e814ac7be3c00d92353f730982e92fe3b85f16e5a32cdee9d",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-28",
+   "hash": "8c28d99e734e29c09ff7b3a43c357c084808ed34c0e11a06bbff9e93549caf33",
+   "refs": [
+    "art-8",
+    "art-9",
+    "art-10",
+    "art-20",
+    "art-21",
+    "art-23",
+    "art-24",
+    "art-25",
+    "art-26",
+    "art-27",
+    "art-27aa",
+    "art-27c"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [
+    "art. 42–48"
+   ],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-29",
+   "hash": "4dd94da7bd39593035cde2ad284503db82411b2032ad9728563fc366671f01df",
+   "refs": [
+    "art-28",
+    "art-3"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-29a",
+   "hash": "8c2de7358dc1f73ba32aee1879ac24b70aa35211d314ac86acad13051a23d87b",
+   "refs": [
+    "art-29"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-30",
+   "hash": "157188d64eb7aef6c93f796f4dc4f64d4e270e68418fd1bf8929a5e02ca0fc1b",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-31",
+   "hash": "d2d22fb1d0c51a1af9e4ce8d469122162e1c6c3e11169b038c8783e3d2404583",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-32",
+   "hash": "0f1fa752e7cda062d383398571ea148401ba5b10a39ff89bbcb2596302d9e442",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-33",
+   "hash": "fb7704af3544864cff9cb066c6866704ff05990f7f86558f5c79165534165c2d",
+   "refs": [
+    "art-29",
+    "art-22",
+    "art-20",
+    "art-21"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-33a",
+   "hash": "37960032f26b7784f459edd4e7064191625330cc4ca685d86133d1df4a4c5423",
+   "refs": [
+    "art-23",
+    "art-22",
+    "art-24"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-33aa",
+   "hash": "34572536ff7e81777b1e8cc9ad1c5c654236fb140e1500809cd0c42d2dc26e28",
+   "refs": [
+    "art-20",
+    "art-22"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-33b",
+   "hash": "542b1668ea374b7aebf19afbf1c3c5cbe17c2bd3e163fea34ad23f3bbf73c91a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-34",
+   "hash": "d71fa111694b923c1064dd1073c391f77ff0e1ccd48e9c36b49b30705fad0988",
+   "refs": [
+    "art-28"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [
+    "art. 30–33b"
+   ],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-34a",
+   "hash": "8612c125891125b5eb2938878c0f52dabb8db97d5724cb157454a43eb4ad5903",
+   "refs": [],
+   "ext": [
+    "art. 33 ust. 1 i 1a ustawy z dnia 8 sierpnia 1996 r. o Radzie Ministrów"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4a"
+   ]
+  },
+  {
+   "id": "art-34b",
+   "hash": "887d876ece10d185f9ad00ccf2a02d6f0b45d3e944293a196bbac632d971fa61",
+   "refs": [
+    "art-3"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4a"
+   ]
+  },
+  {
+   "id": "art-34c",
+   "hash": "8d35dc4bb01ad86c057ef6684f4305caa39bdae7901f4f6e837f9ccaef1fc424",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4a"
+   ]
+  },
+  {
+   "id": "art-34d",
+   "hash": "48320dd3fae2b626c065b4a3d5c6e57dfc0b61d38c36b946aae2b47881198284",
+   "refs": [
+    "art-34a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4a"
+   ]
+  },
+  {
+   "id": "art-34e",
+   "hash": "52ae0b7737b23e708968d09b6e56222a16e0bac70bb344745fa9d181a5341c5d",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4a"
+   ]
+  },
+  {
+   "id": "art-34f",
+   "hash": "79d46a986508ec58411aca9088fb90be7f37b8b48b6ce93965d900a08dd833e2",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4a"
+   ]
+  },
+  {
+   "id": "art-34g",
+   "hash": "c8e4685069d23e8aee60aeef4ae606f076658bb1ee8f5a0084e781e45028176c",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4a"
+   ]
+  },
+  {
+   "id": "art-34h",
+   "hash": "888fa452675081c609091bcadba1e26a14f4b4bff8edf4762ec843fdc81845c9",
+   "refs": [
+    "art-34f"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4a"
+   ]
+  },
+  {
+   "id": "art-35",
+   "hash": "e37ef3c244b6d62404dda35ba18af8bfbf3f42b722b9b6bb185bbaa90becf0e9",
+   "refs": [
+    "art-3"
+   ],
+   "ext": [
+    "art. 14 ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2",
+    "art. 16 ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–202",
+    "art. 400d ust. 3–4b ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-36",
+   "hash": "fbb7ddf88aec4ef277c203455a9fe7661b7758ee5220a7f477f6d435e2c8db5c",
+   "refs": [
+    "art-3"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-37",
+   "hash": "e2faa88004de8e4576cdce29d79fe3ae6160d90c89e7d7fe3de0dad5c4ca1adc",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-38",
+   "hash": "cec90c433a5de350ae891fcf293294bd7dadff632809c065f79e96afcdcb35bf",
+   "refs": [
+    "art-3"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-39",
+   "hash": "6c887fe742d27f70b6e81a5ff2a3b1a09ec915011bdfc3b3a4c543f649205b4d",
+   "refs": [
+    "art-38"
+   ],
+   "ext": [
+    "art. 77⁵ § 2 Kodeksu pracy."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-40",
+   "hash": "4065756bfd500716f6ace26efea9183ad2d2018fd02c5ec960f623f2fea49431",
+   "refs": [
+    "art-3"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-40a",
+   "hash": "afdc9282beb78a5dd5c2095955c5ad39db630f96ba7eeca5caacd06937934208",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-41",
+   "hash": "43b58afbe7d248b38da7de8a86f8da9160c884f195a63554ed8c29d53cd1ac1c",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-41-1",
+   "hash": "42285e3c040541877102c62413792eae18709abc4a8460dabfcf93eaf7b330bf",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-5a"
+   ]
+  },
+  {
+   "id": "art-41-2",
+   "hash": "421ec0e2a44d8aed79e55cb202f451f70c0d8eeef53c9dc9aad5c5ae58b02a2f",
+   "refs": [
+    "art-3"
+   ],
+   "ext": [
+    "art. 10b ust. 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa",
+    "art. 338 ust. 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce",
+    "art. 3e ust. 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym",
+    "art. 5b ust. 2 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-5a"
+   ]
+  },
+  {
+   "id": "art-41-3",
+   "hash": "ab9d90fe1c543db19a6e5a370ffef67857e168c9871796e2f329a20e9cd7687d",
+   "refs": [
+    "art-37",
+    "art-38",
+    "art-39",
+    "art-40a",
+    "art-41"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-5a"
+   ]
+  },
+  {
+   "id": "art-41-4",
+   "hash": "95e6502bbf83af23ad86b3e62508222f83d37332b5599b62afc9c8b13f0fffb2",
+   "refs": [
+    "art-3"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-5a"
+   ]
+  },
+  {
+   "id": "art-41a",
+   "hash": "eb49ac95d4bd3f1a3835d1b8081522262170c65b1604ecd2798099609701f142",
+   "refs": [
+    "art-3",
+    "art-4"
+   ],
+   "ext": [
+    "art. 14 ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2",
+    "art. 16 ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–202",
+    "art. 90 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa.",
+    "art. 91 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-41b",
+   "hash": "aeb3afa41e59051b25903b4b833e02fb4fe2507d1c7de1c38752c9897be01ed0",
+   "refs": [
+    "art-3"
+   ],
+   "ext": [
+    "art. 77⁵ § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy i koszty ekspertyz związanych z realizacją zadań Rady Wojewódzkiej."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-41c",
+   "hash": "196151c4d841ce8110d1309894444dbe05c044aa6d9d1775421fc65a8dfeb409",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-41d",
+   "hash": "947162115140e0fd710adc65e425e13f1eac91e8a6003fb4fbb34e9bf923fa6a",
+   "refs": [
+    "art-38"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-41e",
+   "hash": "ed83b02c0514c8d7172956e0e07f52d738e0f5c214cb4bf4506461c419847514",
+   "refs": [
+    "art-3"
+   ],
+   "ext": [
+    "art. 101 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym oraz art. 87 i art. 88 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym.",
+    "art. 101a ustawy z dnia 8 marca 1990 r. o samorządzie gminnym oraz art. 87 i art. 88 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym.",
+    "art. 87 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym.",
+    "art. 88 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-41f",
+   "hash": "2cd42cbecb75bacc3178db360d582785e84672c9b1518f15093f83d74d2084f8",
+   "refs": [
+    "art-3"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-41g",
+   "hash": "fcf067bec5f526ce8e86a08921691ee41e1b94c68069e944a517eb40786102c9",
+   "refs": [
+    "art-3",
+    "art-41f"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-41h",
+   "hash": "eee59ecf9768dc6b3083d89ee527fc0b64efcaf7edbce1966328d177ac423140",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-41i",
+   "hash": "70ffdd2a8dcc8e1140fc34ca4d4805fa0430af60f9b11e587084d98a5203f3c0",
+   "refs": [
+    "art-4",
+    "art-3"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-41j",
+   "hash": "7dac7b4165e08e278af19682f732432de64683c620e9603348be192e241c6205",
+   "refs": [
+    "art-38"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-41k",
+   "hash": "3afbb78459277b1ab009f0e8d29aa9c98d2ca46fa1d6348fcb06ca78cac95f58",
+   "refs": [],
+   "ext": [
+    "art. 18 ust. 1 ustawy z dnia 23 stycznia 2009 r. o wojewodzie i administracji rządowej w województwie"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-41l",
+   "hash": "21ea0304b8d1430181ee3b33334445d40872a46b3fc493bc697dfa9dbb1b8bf0",
+   "refs": [
+    "art-5b"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-7"
+   ]
+  },
+  {
+   "id": "art-42",
+   "hash": "27f9b4ed5e31faf4281d6554beb901e22ea98d10a9694b43344c549c34331c05",
+   "refs": [
+    "art-3"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-43",
+   "hash": "9ec6e26908a8c6a0bf99dc36f02bb42929aed91a3f2de1fb4e0eab7d512438aa",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-44",
+   "hash": "a74174e26d3ea547649a42ec3048b1f097fef115370686f42fdcb0aaa2b86e03",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-45",
+   "hash": "39133fb2ff261e13f25978926ae97ea0b934f8ef6e050f95ac911c3a5d1b69e1",
+   "refs": [
+    "art-44"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-46",
+   "hash": "eb5b711584f0d1cb946925bfe0d874c53dc5bf638aa47ce7109b4e949e2a3bf4",
+   "refs": [
+    "art-42"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-47",
+   "hash": "e2d090c37727e04e3b5828d3bccc9fe7d72e29becc9a72437df82fed860aa375",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-48",
+   "hash": "f6d82c9da8510c56f94be165bc7a518f70982571682667be0191f6fff4725bb4",
+   "refs": [
+    "art-42"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-49",
+   "hash": "d325810178dcd7d06053f250a4956fb6dfec2b1f6d100b1fe0da85c671504ddf",
+   "refs": [
+    "art-45",
+    "art-46",
+    "art-3",
+    "art-42"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-50",
+   "hash": "11ef0b826afe09d2ac26a3ca3b7a7a18f43f34e992dc45444df3b28cf2d954a9",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-50a",
+   "hash": "c3ed60a6dae6a1c6eced64743d08862088785fe4c1bac9740cde8d8f43764f5f",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-50b",
+   "hash": "ac4296ad6df84799e6e8ec1e9cc42f6ca4bab4a670aa15201ef0469063df5373",
+   "refs": [
+    "art-3"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-50c",
+   "hash": "e7f3148321897ff8d4e1f8c6e70c23cf8f02e2474fba0cf880c5fa5fb9783654",
+   "refs": [
+    "art-27a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-50d",
+   "hash": "b7f6618b88922465d11321665c9a06093b5b196fbd01b2e0f11468e231cb6ced",
+   "refs": [
+    "art-27c"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-50e",
+   "hash": "d5c727f83fe66b7eb62d327b8604eb6d2870df9e670cb346e37b32662de79aa6",
+   "refs": [
+    "art-50b",
+    "art-50c",
+    "art-50d"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-51",
+   "hash": "f54dc6b949501ae9f9013d351d3b1c1961a1861a242b3f6c692b0589c89541bd",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-52",
+   "hash": "8fe16d27897987218ec740a6c295aa4e4e7380ae445b6a058541c420c8505ca1",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-53",
+   "hash": "d1875ac4aa770490d9d8612848d98c350f11c7bd57b0d010c6e9135c46e9d978",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-2"
+   ]
+  }
+ ]
+}

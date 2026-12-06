@@ -1,0 +1,118 @@
+{
+ "art-1": {
+  "hash": "5d58ceb38918e7abff94d975f984ce1f877e842502c57a1417238c4a74b14775",
+  "opis": "Zakres ustawy: osoba przybrana, obsługa osób uprawnionych przez organy administracji, dofinansowanie szkoleń PJM/SJM/SKOGN, monitorowanie rozwiązań wspierających komunikowanie się."
+ },
+ "art-2": {
+  "hash": "b459e14f47efd8600e51cf55acafe774a745ce966998ed727f5f6b8e5f9f83b5",
+  "opis": "Kogo dotyczy ustawa: osoby uprawnione (trudności w komunikowaniu się), członkowie rodzin, osoby w stałym kontakcie; rodzice i opiekunowie w systemie oświaty."
+ },
+ "art-3": {
+  "hash": "b210313f909488c4d5f5ff840407c2059acc7747c19e0503df913d271109246c",
+  "opis": "Słowniczek: osoba przybrana, język polski, PJM, SJM, SKOGN, środki wspierające komunikowanie się (e-mail, SMS, komunikatory, wideo, faks, dostępne strony internetowe), organy administracji, jednostki systemu, podmioty lecznicze."
+ },
+ "art-4": {
+  "hash": "3e42e2ab530b79034950c96199dc4a48069a26e9c664b6e6ca088d1392239169",
+  "opis": "Prawo osoby uprawnionej do swobodnego wyboru formy komunikowania się; współdecydowanie przy ograniczonej zdolności do czynności prawnych."
+ },
+ "art-5": {
+  "hash": "d6031413b6b15632df24ac787194e980d9dc1939d54d259baf6c8e4676536c70",
+  "opis": "Uprawnienia osób uprawnionych: usługi komunikowania się, świadczenie tłumacza, dofinansowanie szkoleń."
+ },
+ "art-6": {
+  "hash": "d5227ebe4f792a6c0d59136695275802e1e18ba5cd2ff072f91454532405e2ed",
+  "opis": "Podmioty zobowiązane: organy administracji publicznej, jednostki ratownictwa medycznego, podmioty lecznicze, Policja, PSP, straże gminne, jednostki ochotnicze."
+ },
+ "art-7": {
+  "hash": "8ee382f8f8b93c1665ee9c9cad83e81a937698d198cfb4de486831fdc469a1f2",
+  "opis": "Prawo do pomocy osoby przybranej w kontaktach z podmiotami zobowiązanymi; ograniczenie tylko ze względu na informacje niejawne; zakaz żądania dokumentów potwierdzających znajomość PJM/SJM/SKOGN."
+ },
+ "art-8": {
+  "hash": "1445cc70e313fa72202204f9a5432593711f19a479f1a22f4e6dc95ed4b4b3a8",
+  "opis": "Cel przetwarzania informacji i danych podczas pomocy osoby przybranej."
+ },
+ "art-9": {
+  "hash": "8dc9c8f1cc3652a717c5a7ad751130f28d7421ec75f8dd2318ac21dee822201f",
+  "opis": "Obowiązek organu administracji udostępnienia usługi komunikowania się (środki wspierające) i informowania o niej w BIP, na stronie internetowej i w siedzibie."
+ },
+ "art-10": {
+  "hash": "bbd136af1f0feb1390c58d9ce2ee4eadbdcb8c68751d839cf67dc302d1c744b9",
+  "opis": "Podmiot zobowiązany zapewnia możliwość korzystania z wybranego tłumacza języka migowego lub tłumacza-przewodnika."
+ },
+ "art-11": {
+  "hash": "1698a197a63368e27700ad37671399d9f1359a035deca7775c45ea0ed30e8ff5",
+  "opis": "Świadczenie usług tłumacza PJM, SJM i SKOGN przez organ administracji, także przez pracownika lub środki wspierające; bezpłatne dla osoby niepełnosprawnej."
+ },
+ "art-12": {
+  "hash": "432d5bc0ceff7e5b4894f62382d102c5ecf3ac8b11f4d5ac4a555a1d26a85249",
+  "opis": "Zgłoszenie chęci skorzystania z tłumacza co najmniej 3 dni robocze wcześniej (poza sytuacjami nagłymi), forma zgłoszenia, termin obsługi, zawiadomienie o braku możliwości."
+ },
+ "art-13": {
+  "hash": "2f1eb11fdbab436dfe7a20f678619776b0d41ba205e0f9b871aa86364ea476eb",
+  "opis": "Tajemnica osoby realizującej świadczenie tłumacza i wyjątki (zagrożenie życia lub zdrowia, zgoda)."
+ },
+ "art-14": {
+  "hash": "aea03e65b8d93183001f722aba93679d54ef90339f0f8cfd9a1f7febb3c1e942",
+  "opis": "Udostępnianie dokumentów w formie dostępnej na wniosek osoby uprawnionej; informacje o organie i realizacji ustawy w miejscach dostępnych."
+ },
+ "art-15": {
+  "hash": "b2c20ecd128b65a1079a2931cb4af261c0493f55ff55816532dec70b694e7dd0",
+  "opis": "Rejestr tłumaczy PJM, SJM i SKOGN prowadzony przez wojewodę elektronicznie i bezpłatnie."
+ },
+ "art-16": {
+  "hash": "c3157419f7c48fe07857a3a07b4e5697db7b7d88705abaf530ac7d7d61af4b6e",
+  "opis": "Delegacja do rozporządzenia ministra o rejestrze tłumaczy (wzory wniosków, zasady wpisu i wykreślenia)."
+ },
+ "art-17": {
+  "hash": "4c9f8c242317abceabdd3365b4bb1cdfb4c257a2586a9f3fa3bba609bffc3a81",
+  "opis": "Wynagrodzenie tłumacza z rejestru: maks. 2% przeciętnego wynagrodzenia za godzinę, wypłaca organ administracji."
+ },
+ "art-18": {
+  "hash": "0c154d0c6c1d89665b3984078cceabe112cbc95cf7a9855ab384299a383e819f",
+  "opis": "Dofinansowanie z PFRON kosztów szkolenia PJM, SJM, SKOGN, tłumacza-przewodnika i języka polskiego: do 20% przeciętnego wynagrodzenia; rozporządzenie o trybie wniosków."
+ },
+ "art-19": {
+  "hash": "3a3aac3f2cdc393540b304b4f95b211e83ef4d54ac33b8e800f4c0eb3fdb7126",
+  "opis": "Polska Rada Języka Migowego: organ doradczy ministra, zakres działania (rekomendacje, promocja, opinie)."
+ },
+ "art-20": {
+  "hash": "8d4521529d81847d08d588afa49cec99be7f3c489d3f833e7af91aaa63b455cc",
+  "opis": "Skład Rady (17 członków), wymagania wobec członków, przedstawiciele ministrów, KRRiT, powoływanie i zgłaszanie kandydatów."
+ },
+ "art-21": {
+  "hash": "4b7e67d030a1a7af556da8961eb72c3f2d3a482b30e103de07db12147f9a1429",
+  "opis": "Przewodniczący Rady (osoba uprawniona znająca PJM i polski) i wiceprzewodniczący (Pełnomocnik Rządu ds. Osób Niepełnosprawnych)."
+ },
+ "art-22": {
+  "hash": "07a18f042fec31f7fd528fff3710d8b07fcc0beff59712869426e71b917018c8",
+  "opis": "Zwoływanie posiedzeń Rady, co najmniej raz na pół roku."
+ },
+ "art-23": {
+  "hash": "a9ac7d25fa421ded5617b2912af78542ec786c12b6ac63fe7d2873d14c7dc1c5",
+  "opis": "Kadencja Rady 4 lata, odwołanie członka przed końcem kadencji, wygaśnięcie mandatu."
+ },
+ "art-24": {
+  "hash": "b2ca6ca68a50751871a1268ff59b4092342c1942f588af99c97db6594cab9676",
+  "opis": "Powołanie nowego członka Rady po odwołaniu lub wygaśnięciu kadencji."
+ },
+ "art-25": {
+  "hash": "5c6e4d0a4be89ff4ae09b0e9b1fb1e9281e9da039dda511f974bf873e3bf9ffd",
+  "opis": "Finansowanie obsługi Rady, zwolnienie od pracy z zachowaniem wynagrodzenia, zwrot kosztów podróży członków i tłumaczy-przewodników, zarządzenie o trybie działania."
+ },
+ "art-26": {
+  "hash": "7cc1f8c4df0702bb6b42f8f686d077701f5be4ffeb4ade7dfd4d1dab93708247",
+  "opis": "(pominięty)"
+ },
+ "art-27": {
+  "hash": "b84ee38b35c5ac2f70744125bd4fb85a95aae6310e8f29ea380f97e43d3482a3",
+  "opis": "Coroczna informacja Rady Ministrów o funkcjonowaniu ustawy w ramach informacji o Karcie Praw Osób Niepełnosprawnych."
+ },
+ "art-28": {
+  "hash": "fab467eb02e3910b7036ba64b70fcdf2e264f1bd6d77c2f752146e509fe6ddf7",
+  "opis": "Odpowiednie stosowanie KPA w sprawach nieuregulowanych."
+ },
+ "art-29": {
+  "hash": "538f5d950dc875150fa7bfc3f47d626f3d02d6200a6a43d60c4189af854829e5",
+  "opis": "Wejście w życie 1 kwietnia 2012 r.; art. 7 i 8 po 14 dniach od ogłoszenia."
+ }
+}

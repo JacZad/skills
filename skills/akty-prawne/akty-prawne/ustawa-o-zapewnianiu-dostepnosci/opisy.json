@@ -1,0 +1,242 @@
+{
+ "art-1": {
+  "hash": "b2244af1a7efc7efd8e61568b336e536c8a7cba5a07e6c0a2034feaa80d0a79c",
+  "opis": "Przedmiot ustawy: środki zapewniania dostępności osobom ze szczególnymi potrzebami i obowiązki podmiotów publicznych; w sprawach dostępności cyfrowej stosuje się ustawę o dostępności cyfrowej stron i aplikacji."
+ },
+ "art-2": {
+  "hash": "b0ecc4824b673de0259204fa5a2f7bab0d2cd943f80dbbafa7fee9c0896c9e3b",
+  "opis": "Słowniczek: bariera, dostępność (architektoniczna, cyfrowa, informacyjno-komunikacyjna), osoba ze szczególnymi potrzebami, uniwersalne projektowanie, racjonalne usprawnienie."
+ },
+ "art-3": {
+  "hash": "3948bcc1ee731a266a371693fdbc9d5494a503c0f9ae002982afb369d7819883",
+  "opis": "Kto jest podmiotem publicznym zobowiązanym do zapewnienia dostępności (jednostki sektora finansów publicznych, państwowe jednostki, osoby prawne użyteczności publicznej, związki)."
+ },
+ "art-4": {
+  "hash": "bea9f934c6fddbc31a40110c1aa0ead2dd2ac0aa869245b496b5f7cd7ea5067a",
+  "opis": "Obowiązki podmiotu publicznego: uniwersalne projektowanie lub racjonalne usprawnienia, uwzględnianie potrzeb, usuwanie barier, warunki dostępności w umowach i zamówieniach publicznych."
+ },
+ "art-5": {
+  "hash": "ce83911a266ac4ce385b316187e48516344daede5076cdcdafa7c640afbf1c95",
+  "opis": "Przedsiębiorcy i organizacje pozarządowe dążą do dostępności; podmiot realizujący zadanie publiczne na podstawie umowy zapewnia dostępność w zakresie określonym w umowie."
+ },
+ "art-6": {
+  "hash": "d719026685280d6dd351b2289c5bdce606a952a5ade6517c94ef1f1b7b126553",
+  "opis": "Minimalne wymagania dostępności: architektoniczna (przestrzenie bez barier, informacja o rozkładzie, pies asystujący, ewakuacja), cyfrowa (ustawa o dostępności cyfrowej), informacyjno-komunikacyjna (tłumacz migowy, pętle indukcyjne, informacje na stronie, komunikacja na wniosek)."
+ },
+ "art-7": {
+  "hash": "bb497c8a3ad61e960e4c9a90fae75a42642d526e8dddd15f9e2bb6890bd413df",
+  "opis": "Dostęp alternatywny, gdy nie można zapewnić dostępności (wsparcie osoby, wsparcie techniczne, organizacja podmiotu); w dostępności cyfrowej art. 7 ustawy o dostępności cyfrowej."
+ },
+ "art-8": {
+  "hash": "811895ff58d6ee6bc01f74154ef87af6195a03d11f66217388eff8847449fba7",
+  "opis": "Koordynacja zapewniania dostępności należy do ministra właściwego do spraw rozwoju regionalnego."
+ },
+ "art-9": {
+  "hash": "71792e2ffe5f09182bd318fa16b34eb5c931e7f34edc3937c4a1404ce67a2d25",
+  "opis": "Zadania koordynacji: monitorowanie, inicjowanie zmian prawa, działania informacyjne i badania, współpraca, świadomość społeczna, opiniowanie programów."
+ },
+ "art-10": {
+  "hash": "e76fd6554822b66a82f8394d3038d58c2605b581b7b53075c49b5da10183ee23",
+  "opis": "Rządowe programy wsparcia dostępności (np. Dostępność Plus) przyjmowane uchwałą Rady Ministrów."
+ },
+ "art-11": {
+  "hash": "3a286baed0427d34d2370ac73c597a9607401d8042820d66f708f3d8561a4519",
+  "opis": "Raport o stanie zapewniania dostępności: podmiot publiczny co 4 lata do 31 marca, treść, formularz, adresaci (minister albo wojewoda), raporty zbiorcze wojewody i ministra, opinia Rady Dostępności."
+ },
+ "art-12": {
+  "hash": "e21e5080462ba61dd7b0f6bde96d8bbca74fc7638933a06062bacf7ba0866b8b",
+  "opis": "Minister może w uzasadnionych przypadkach żądać od podmiotów publicznych sprawozdań o dostępności."
+ },
+ "art-13": {
+  "hash": "9286cdeba5596fa3a86f2e39b569b72b68eabda7478fdf9633f714cb884e1791",
+  "opis": "Rada Dostępności: zadania, skład (do 50 członków), powoływanie, kadencja 4 lata, wygaśnięcie członkostwa, przewodniczący, obsługa, regulamin; od 28.06.2025 także dostępność produktów i usług."
+ },
+ "art-14": {
+  "hash": "a78d0abe6f05d4bb1ee9636ee2cca6c864d0e70922e248b8b487ecef1032c7d6",
+  "opis": "Koordynator do spraw dostępności: obowiązek wyznaczenia w organach władzy publicznej, zadania, plan działania, publikacja danych kontaktowych i planu w BIP."
+ },
+ "art-15": {
+  "hash": "2d0b51cca15ef1b8611cd5091c3dfc5a1ab39e2cf5aef6a6c790415a4f857e9c",
+  "opis": "Certyfikacja dostępności: cel, zakres (audyt, zalecenia, certyfikat), podmioty certyfikujące wyłaniane w naborze."
+ },
+ "art-16": {
+  "hash": "819c0287609a44caf1e2b7197c944757f4e92f94636bb362881ab43f2b4868c4",
+  "opis": "Otwarty nabór podmiotów dokonujących certyfikacji: ogłoszenie, wymogi, Zespół do weryfikacji wniosków."
+ },
+ "art-17": {
+  "hash": "72896ae06707dc26d7b9796c74437de401f3723a10ceabb8e1aa1f91b010c169",
+  "opis": "Wykaz podmiotów dokonujących certyfikacji."
+ },
+ "art-18": {
+  "hash": "a252c8a933ea13826c694f07d2c691a73b856db101dd14e235131617b9f235b0",
+  "opis": "Odmowa nadania statusu lub pozbawienie statusu podmiotu dokonującego certyfikacji (decyzja ministra)."
+ },
+ "art-19": {
+  "hash": "7da5bafcee05694eeb46a4149c329e372be254140bc0361c51f3e99cb582798b",
+  "opis": "Certyfikat dostępności: ważność 4 lata, treść, zalecenia."
+ },
+ "art-20": {
+  "hash": "d39280a0a61054b736b48e84a4ec090e61d4bb3033dc132779f0646eb0023ff1",
+  "opis": "Kontrola ministra nad działalnością podmiotów dokonujących certyfikacji."
+ },
+ "art-21": {
+  "hash": "518f8203e3d2ef0f223b12c4208c7c38e602870a15ba30aa25fecdb84e6af99e",
+  "opis": "Wniosek o certyfikację: treść, forma (papierowa lub elektroniczna z podpisem kwalifikowanym), brak powiązań z podmiotem certyfikującym."
+ },
+ "art-22": {
+  "hash": "4bf3886febb694ba28a806fbf70b34e13e4e1fd94b93387b8bb6fe10bb0f440e",
+  "opis": "Umowa o certyfikację i opłata certyfikacyjna: limit jako wielokrotność przeciętnego wynagrodzenia zależny od liczby obiektów."
+ },
+ "art-23": {
+  "hash": "8cca802a89e3adc25d5cca46b3643c6c69267bf0bfd5219f43f120dd0be1d364",
+  "opis": "Termin 3 miesięcy na wydanie certyfikatu albo zawiadomienie o odmowie."
+ },
+ "art-24": {
+  "hash": "9f2b6fbf6a2e6f2a17e588fb71958c18486ab614bff4dc605bdf488c8a034079",
+  "opis": "Obowiązki podmiotu certyfikującego: przechowywanie certyfikatu i dokumentów (5 lat), informacje dla ministra."
+ },
+ "art-25": {
+  "hash": "51cd61bb169b084d4b25236bdf75356f88bb5c83d523d5037dd74d5fd47fe6e7",
+  "opis": "Obowiązki w okresie ważności certyfikatu i kontrola podmiotu, który go uzyskał."
+ },
+ "art-26": {
+  "hash": "327d624b6b793f9069fa603acee84c4e9857b63796fb1a013aa4871190281b0a",
+  "opis": "Cofnięcie certyfikatu, gdy podmiot przestał spełniać wymagania; zawiadomienie ministra i podmiotu."
+ },
+ "art-27": {
+  "hash": "e339cf2285963735f417a0c86f7d02539c6685f65061d200ee9c99a50530531f",
+  "opis": "Skarga do sądu administracyjnego (30 dni) na odmowę wydania lub cofnięcie certyfikatu."
+ },
+ "art-28": {
+  "hash": "634f0b0424c78256b1a4ad99619c71fa0e02c5107f6dcdd3aa9930c557ba6e3e",
+  "opis": "Informacje o podmiotach z certyfikatem w BIP; upoważnienie do rozporządzenia o wymogach, wzorze wniosku i certyfikatu."
+ },
+ "art-29": {
+  "hash": "1ecc92ea64630692caf24b0be8bcbc5a5fb84c95a704425f7806ae8f0d5a8b83",
+  "opis": "Każdy może poinformować podmiot publiczny o braku dostępności architektonicznej lub informacyjno-komunikacyjnej (bez wykazywania interesu)."
+ },
+ "art-30": {
+  "hash": "c678fec251320952e9cf9ecdf34b13f502cae6477a971b663fa37f17ab7ff557",
+  "opis": "Wniosek o zapewnienie dostępności: kto może go złożyć (osoba ze szczególnymi potrzebami), do kogo, treść."
+ },
+ "art-31": {
+  "hash": "c17a00076772200098c560fc7c590c2db09d0c23205a50006195dd509867e375",
+  "opis": "Zapewnienie dostępności po wniosku: 14 dni, do 2 miesięcy, zawiadomienie o niemożności, dostęp alternatywny; KPA stosuje się tylko w wybranym zakresie."
+ },
+ "art-32": {
+  "hash": "134cb8079fe0e73d61ca70eef7c84f02e773a1e56a1e330dad49151be429effd",
+  "opis": "Skarga na brak dostępności do Prezesa Zarządu PFRON (30 dni): strony, decyzja nakazująca zapewnienie dostępności albo odmowna, postępowanie jednoinstancyjne."
+ },
+ "art-33": {
+  "hash": "1590b3930b23a7bca17c2938dc949a2088c3f6224cbac524ab8b79d23236bbf0",
+  "opis": "W sprawach nieuregulowanych w postępowaniu skargowym stosuje się działy I i II KPA."
+ },
+ "art-34": {
+  "hash": "5bf84a27d75d4e14a96c80a2452ae187d71e31b86fed87c20a01b5fd51f626ae",
+  "opis": "Egzekucja nakazu: grzywna w celu przymuszenia, naczelnik urzędu skarbowego, środki trafiają do Funduszu Dostępności."
+ },
+ "art-35": {
+  "hash": "439014aab6e186025577fb75fe669c55bfa38d7be7001b69072cb47e21a524f9",
+  "opis": "Fundusz Dostępności: państwowy fundusz celowy, dysponent minister, przeznaczenie środków."
+ },
+ "art-36": {
+  "hash": "f876e8f84034b3f7ac65c2af2783b45dd3f7cab97db03f5ac72bc78d99a4610a",
+  "opis": "Źródła przychodów Funduszu Dostępności: środki europejskie, grzywny, dotacje, odsetki, Fundusz Solidarnościowy, kary z ustawy o dostępności produktów i usług."
+ },
+ "art-37": {
+  "hash": "3d4145cdcd0788c7de313fe4a7e8aee5e8e405e37d9b13aa04e04f3037ded45d",
+  "opis": "Pożyczki i kredyty z Funduszu przez Bank Gospodarstwa Krajowego: zasady, umowa, wykorzystanie spłat."
+ },
+ "art-38": {
+  "hash": "64f5455b2786d2608783d10f4231c3d597f6f5d9506a7510f55537c8f16ac20b",
+  "opis": "Zadania Banku Gospodarstwa Krajowego przy zarządzaniu środkami Funduszu (pośrednicy finansowi, rozliczenia, kontrola)."
+ },
+ "art-39": {
+  "hash": "ab55ab15a29af27d63756124aa8deeda3b4fc8d9abd1ba84550bfbf67889db69",
+  "opis": "Udzielanie wsparcia z Funduszu (BGK lub pośrednicy): umowa, pomoc publiczna i de minimis."
+ },
+ "art-40": {
+  "hash": "1bf55f6ef41cc5df0fe422f7bb09c58e43dd5d742467db5f9abdfe98d65521aa",
+  "opis": "Środki przekazane BGK stanowią koszty Funduszu."
+ },
+ "art-41": {
+  "hash": "2e3813de743c01da09d04c72952d8230245978382cd8d2e4aca14e35a1763ebd",
+  "opis": "Roczny plan finansowy Funduszu Dostępności."
+ },
+ "art-42": {
+  "hash": "98e7d5e767b39d51d385044a651bba2da622d89db4a7dd99b65b419eb8dea80e",
+  "opis": "Pominięte: rozdział ze zmianami w innych ustawach (art. 43–55 nie ma w tekście jednolitym)."
+ },
+ "art-56": {
+  "hash": "fda1eda4424fb61fc6f0d044fd3bc116b4a4c3aa97460149b97033480c590d12",
+  "opis": "Przegląd prawa przez ministrów pod kątem dostępności w ciągu 12 miesięcy; raporty i opinia Rady Dostępności."
+ },
+ "art-57": {
+  "hash": "6d2b47d99ffc8aefa92ea2cff2a4d948686b29e37d8eeb567bbf88cbb3ef365c",
+  "opis": "Rządowy Program Dostępność Plus staje się programem z art. 10 ust. 2."
+ },
+ "art-58": {
+  "hash": "c7a0eada0bfab4748f49ef0499009b32e15cdc8cfd9d41e1a6b4c2ee7b55098f",
+  "opis": "Pierwsze raporty o stanie dostępności do 31 marca 2021."
+ },
+ "art-59": {
+  "hash": "121e8190b4a3fbb4eb7c5f03f0891cd05eec8cd5cc177980ebbd947d70cbaa51",
+  "opis": "Koordynatorzy do spraw dostępności wyznaczeni do 30 września 2020."
+ },
+ "art-60": {
+  "hash": "595efe25311edd357fb1a0a8bf694b131c1c517b40209e7a33d715117eef7818",
+  "opis": "Przepis przejściowy: zmiany w Prawie bankowym (art. 109 i 111) stosuje się do umów i regulaminów po 2 miesiącach od wejścia w życie."
+ },
+ "art-61": {
+  "hash": "fbe4eb9487c5ffc198e8348bed014468513742b1781815bbccbbb0aac86d3316",
+  "opis": "Przepis przejściowy: zmiany w planowaniu przestrzennym (studia, plany miejscowe) po 6 miesiącach."
+ },
+ "art-62": {
+  "hash": "dc58d5c25e853b26f7fb44dde5a9c20eea262c2de8a41005d337d89fd0ccd9e0",
+  "opis": "Przepis przejściowy: dokumentacja konserwatorska rozpoczęta przed wejściem w życie (ochrona zabytków)."
+ },
+ "art-63": {
+  "hash": "61b85541a368d2e7571c31eebc120e1b4a3cce87f7a7628b14de3cce3b4bb70a",
+  "opis": "Przepis przejściowy: zmiany w prawach pacjenta (informacje) po 2 miesiącach."
+ },
+ "art-64": {
+  "hash": "2cd25344e61ad8ccc99e9a50b7114c0306b18433e9527c5864e912622c6d37d6",
+  "opis": "Przepis przejściowy: postępowania o zamówienia publiczne (publiczny transport zbiorowy) wszczęte przed wejściem w życie."
+ },
+ "art-65": {
+  "hash": "b34a4a6e83b95a59049f46560916fc5d376c038808703e748bb0652379077fc3",
+  "opis": "Przepis przejściowy: gminne programy rewitalizacji po 6 miesiącach."
+ },
+ "art-66": {
+  "hash": "94fbffe74653dfe33a4557bf1bb5a598b0e5ed43db94a04a2711b0a695403871",
+  "opis": "Przepis przejściowy: zachowanie mocy przepisów wykonawczych do Prawa budowlanego (do 84 miesięcy)."
+ },
+ "art-67": {
+  "hash": "3a9c1a4ac7906d46c7eb4608eb689e9f94d3b14d797d8d1ffde7fbceef2b73c8",
+  "opis": "Powołanie do Rady Nadzorczej PFRON członka wskazanego przez ministra rozwoju regionalnego."
+ },
+ "art-68": {
+  "hash": "9d9aa698268b395f5c1449396e18130902e7edabdf9124a341e4c82f4ab6d8f4",
+  "opis": "Przekazanie 40 mln zł z Solidarnościowego Funduszu Wsparcia Osób Niepełnosprawnych na Fundusz Dostępności w 2019 r."
+ },
+ "art-69": {
+  "hash": "24be39061dcdd38378c6951ff741562ab29ffca39ca50fe1dc02b9891586ff30",
+  "opis": "Pierwszy plan finansowy Funduszu Dostępności (do 31.12.2019)."
+ },
+ "art-70": {
+  "hash": "c8f2880c776e0853cc1f92e39dab985ca9a6bf3e435e62bbc1af8f96e288959e",
+  "opis": "Okres przejściowy 24 miesięcy od ogłoszenia: dostęp alternatywny traktowany jako zapewnienie dostępności."
+ },
+ "art-71": {
+  "hash": "72d07f5777db5691509617a07e4ee2d9c7c53344b624d06c9840a321a0cc8fd3",
+  "opis": "Utworzenie Rady Dostępności."
+ },
+ "art-72": {
+  "hash": "edd069508687853293d7c424ac9b3e6bc39dfa736a344b470b97fe89624131b5",
+  "opis": "Limit wydatków budżetu państwa 2019–2028 (375 112 000 zł) i mechanizm korygujący."
+ },
+ "art-73": {
+  "hash": "e18d6e252a52b6e6ac022e53cc9e269499b2fc5bf81387613de3ec0d7c33b096",
+  "opis": "Wejście w życie: 14 dni po ogłoszeniu; wyjątki: art. 1 ust. 2, art. 6 pkt 2 i art. 7 ust. 3 (dostępność cyfrowa, 2019–2021), art. 15–28 (certyfikacja, po 18 miesiącach), art. 4 ust. 3–4, art. 5 ust. 2, art. 29–34 i art. 51 (po 24 miesiącach)."
+ }
+}

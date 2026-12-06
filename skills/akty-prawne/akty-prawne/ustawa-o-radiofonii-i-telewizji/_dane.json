@@ -1,0 +1,2095 @@
+{
+ "meta": {
+  "slug": "ustawa-o-radiofonii-i-telewizji",
+  "tytul": "Ustawa z dnia 29 grudnia 1992 r. o radiofonii i telewizji.",
+  "tekst": "Dz.U. 2022 poz. 1722",
+  "eli": "DU/2022/1722",
+  "akt_bazowy_eli": "DU/1993/34",
+  "stan_na": "2022-08-05",
+  "pobrano": "2026-11-25",
+  "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2022/1722/text.html",
+  "format_zrodla": "html",
+  "liczba_artykulow": 134,
+  "tekst_sha256": "92bd6cb142865ed18bb3fae363ecc5f311e600a7c9a5cd55957121c0d6d967b0",
+  "ostrzezenia": [
+   "Podano DU/1993/34, użyto najnowszego tekstu jednolitego DU/2022/1722.",
+   "UWAGA: zmiany z datą późniejszą niż tekst jednolity (2022-08-05) i niewidoczne w przypisach, więc prawdopodobnie nieuwzględnione: DU/2026/1296 (2026-11-06), DU/2026/1003 (2026-10-28), DU/2024/96 (2024-01-26), DU/2024/1222 (2024-11-10)"
+  ],
+  "pominiete": [
+   "Treść obwieszczenia"
+  ],
+  "przypisy_tytulu": {},
+  "uwagi_importu": [],
+  "porownanie": null,
+  "sekcje": [
+   {
+    "id": "rozdzial-1",
+    "label": "Rozdział 1",
+    "tytul": "Przepisy ogólne",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-1",
+     "art-1a",
+     "art-2",
+     "art-3",
+     "art-3a",
+     "art-4"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-2",
+    "label": "Rozdział 2",
+    "tytul": "Krajowa Rada Radiofonii i Telewizji",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-5",
+     "art-6",
+     "art-7",
+     "art-8",
+     "art-9",
+     "art-10",
+     "art-11",
+     "art-12"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-3",
+    "label": "Rozdział 3",
+    "tytul": "Programy radiowe i telewizyjne",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-13",
+     "art-14",
+     "art-14a",
+     "art-15",
+     "art-15a",
+     "art-15b",
+     "art-16",
+     "art-16a",
+     "art-16b",
+     "art-16c",
+     "art-17",
+     "art-17a",
+     "art-18",
+     "art-18a",
+     "art-19",
+     "art-20",
+     "art-20a",
+     "art-20b",
+     "art-20c"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-4",
+    "label": "Rozdział 4",
+    "tytul": "Publiczna radiofonia i telewizja",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-21",
+     "art-21a",
+     "art-21b",
+     "art-21c",
+     "art-21d",
+     "art-22",
+     "art-23",
+     "art-23a",
+     "art-24",
+     "art-25",
+     "art-26",
+     "art-27",
+     "art-28",
+     "art-28a",
+     "art-29",
+     "art-30",
+     "art-30a",
+     "art-31",
+     "art-31a",
+     "art-31b",
+     "art-31c",
+     "art-32"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-5",
+    "label": "Rozdział 5",
+    "tytul": "Koncesje na rozpowszechnianie programów",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-33",
+     "art-34",
+     "art-35",
+     "art-35a",
+     "art-36",
+     "art-36a",
+     "art-36b",
+     "art-36c",
+     "art-36d",
+     "art-37",
+     "art-37a",
+     "art-37b",
+     "art-37c",
+     "art-38",
+     "art-38a",
+     "art-38b",
+     "art-39",
+     "art-39a",
+     "art-39b",
+     "art-40",
+     "art-40a",
+     "art-40b"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-6",
+    "label": "Rozdział 6",
+    "tytul": "Rozpowszechnianie niektórych programów telewizyjnych i rozprowadzanie programów",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-41",
+     "art-42",
+     "art-43",
+     "art-43a",
+     "art-44",
+     "art-44a",
+     "art-44b",
+     "art-45",
+     "art-46",
+     "art-46a",
+     "art-46b",
+     "art-47"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-6a",
+    "label": "Rozdział 6a",
+    "tytul": "Audiowizualne usługi medialne na żądanie",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-47a",
+     "art-47b",
+     "art-47c",
+     "art-47ca",
+     "art-47d",
+     "art-47e",
+     "art-47f",
+     "art-47g",
+     "art-47h",
+     "art-47i",
+     "art-47j",
+     "art-47ja",
+     "art-47k"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-6b",
+    "label": "Rozdział 6b",
+    "tytul": "Platformy udostępniania wideo",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-47l",
+     "art-47m",
+     "art-47n",
+     "art-47o",
+     "art-47p",
+     "art-47q",
+     "art-47r",
+     "art-47s",
+     "art-47t",
+     "art-47u",
+     "art-47v",
+     "art-47w"
+    ],
+    "przypisy": {
+     "86": "Rozdział dodany przez art. 1 pkt 35 ustawy, o której mowa w odnośniku 1."
+    }
+   },
+   {
+    "id": "rozdzial-7",
+    "label": "Rozdział 7",
+    "tytul": "",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-8",
+    "label": "Rozdział 8",
+    "tytul": "Odpowiedzialność prawna",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-52",
+     "art-53",
+     "art-53a",
+     "art-53b",
+     "art-53c",
+     "art-53d",
+     "art-53e",
+     "art-54",
+     "art-55",
+     "art-56"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "rozdzial-9",
+    "label": "Rozdział 9",
+    "tytul": "Zmiany w przepisach obowiązujących, przepisy przejściowe i końcowe",
+    "poziom": 2,
+    "rodzic": null,
+    "artykuly": [
+     "art-57",
+     "art-63",
+     "art-64",
+     "art-65",
+     "art-66",
+     "art-67",
+     "art-68",
+     "art-69",
+     "art-70",
+     "art-71"
+    ],
+    "przypisy": {}
+   }
+  ]
+ },
+ "articles": [
+  {
+   "id": "art-1",
+   "hash": "f8015ca7687008221dd8a090e5fe51a2dcc3b862e4b730fdba9266303820518b",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-1a",
+   "hash": "19726a713802a16dcd953521a991031956896e124d5dabb80b3fab97f8baeae0",
+   "refs": [],
+   "ext": [
+    "art. 21 ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym (dalej: „tej ustawy”)",
+    "art. 3 pkt 4 ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym",
+    "art. 3 ust. 1 pkt 37 ustawy z dnia 29 września 1994 r. o rachunkowości",
+    "art. 3 ust. 1 pkt 39 ustawy z dnia 29 września 1994 r. o rachunkowości"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-2",
+   "hash": "6223d1e1a90d46cd35d4b7dc5b2bf50401212b2ab999aeaa3bea973b36852e93",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-3",
+   "hash": "9710f6fa7ccd2e72ba1ec3045d72f0a9386189a0b826bcc32fe1ee96b357ce87",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-3a",
+   "hash": "8514299b2a96fa3499ef66b72be33eca5a99cbc61b3d7b7a0ed90e9a1ee849df",
+   "refs": [
+    "art-14a",
+    "art-16b",
+    "art-18a",
+    "art-47e",
+    "art-47g",
+    "art-47p",
+    "art-47q",
+    "art-47t",
+    "art-47u"
+   ],
+   "ext": [
+    "art. 2 pkt 5 ustawy z dnia 23 sierpnia 2007 r. o przeciwdziałaniu nieuczciwym praktykom rynkowym."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-4",
+   "hash": "2ea975388aef795a549894b5700bdc9e63ed8096e3c46cf04be21d77bcf2eb9d",
+   "refs": [
+    "art-18"
+   ],
+   "ext": [
+    "art. 3 pkt 5 ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym",
+    "art. 33¹ § 1 Kodeksu cywilnego, korzystająca z platformy udostępniania wideo, w szc",
+    "art. 33¹ § 1 Kodeksu cywilnego, która podejmuje inicjatywę, faktycznie organizuje i"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-1"
+   ]
+  },
+  {
+   "id": "art-5",
+   "hash": "c7c7bbc55414517198444580146b9aeae0033d48a27e1d8bcdae3ea9d2ff69d2",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-6",
+   "hash": "ecbde062868cca239c73d7378854dee3c99bb83841e0abbd2f343c7d68a878b4",
+   "refs": [
+    "art-1a",
+    "art-18a",
+    "art-47g",
+    "art-3",
+    "art-47p"
+   ],
+   "ext": [
+    "art. 15 ust. 3 ustawy oraz art. 19 ust. 3, 3a, 6a i 6b ustawy z dnia 30 czerwca 2005",
+    "art. 15a ust. 1 ustawy oraz art. 19 ust. 3, 3a, 6a i 6b ustawy z dnia 30 czerwca 2005",
+    "art. 19 ust. 3, 3a, 6a i 6b ustawy z dnia 30 czerwca 2005 r. o kinematografii",
+    "art. 47f ust. 2 ustawy oraz art. 19 ust. 3, 3a, 6a i 6b ustawy z dnia 30 czerwca 2005"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-7",
+   "hash": "14dbed854d03097594a70363fb29b23dd7710a547717c548c45b4292da456952",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-8",
+   "hash": "8b4d21720555f485ca6c049684450fad002c31781d9779420bd1fd4b5c29e45e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-9",
+   "hash": "6ce3c6f38ad037e15622b73bbc3d1ee55b31860dafa99b59ebf36c36705a2029",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-10",
+   "hash": "cb9a01a4194f4a20bc118fcc6193ba907df98dc6ec9a8ce1adbc8f432251a9b8",
+   "refs": [
+    "art-44b",
+    "art-26",
+    "art-21b",
+    "art-31b"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-11",
+   "hash": "22e67d6399f1070b0f3b7e30aa6ee10945db0b7e5324ae1635c9356347576952",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-12",
+   "hash": "511c877c18a7991759d5072ede82922a19ecb93a0720b115688be1c79b6a447a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-2"
+   ]
+  },
+  {
+   "id": "art-13",
+   "hash": "2d1d4b18a75898849b3bcc9ba9ad0e3758c8a75e4d052ee729900081a6f63c71",
+   "refs": [
+    "art-1"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-14",
+   "hash": "33545c1e5354f2ed87ce51f064d7814fd8e86adf07919928aab227b7d3d90ae5",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-14a",
+   "hash": "6e33113800e83a0cc5cc3606578d4309221c457c29031ae86b91c8d72b5220ec",
+   "refs": [],
+   "ext": [
+    "art. 4 pkt 14 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów",
+    "art. 55 ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-15",
+   "hash": "b776084203a06a228dc78be000e99f73e9fd1590f1a7c7f052860f12d564d5be",
+   "refs": [
+    "art-33"
+   ],
+   "ext": [
+    "art. 19 ustawy z dnia 6 stycznia 2005 r. o mniejszościach narodowych i etnicznych oraz o języku regionalnym"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-15a",
+   "hash": "489291c15ac4bb8c762987ab999010527d59166f5fa683f674a4af6a0d38dc49",
+   "refs": [
+    "art-15"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-15b",
+   "hash": "28d596c2e4612b4b3e64386f494632c33140ab6d703d412d62b07012ca7951b7",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-16",
+   "hash": "65805c330a2db8c2a8641542e7f6a7f96afb3e58be2ee1d0bdac36380b4ffbce",
+   "refs": [],
+   "ext": [
+    "art. 4 pkt 14 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-16a",
+   "hash": "61e6093047e2c6fc49014289768ba19ddb4630a980b0a5fa4b313427e041f891",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-16b",
+   "hash": "d7d42e84e84fc5ac583b76b6145ebf8d3affdbad0e489b04ed64946903f98658",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-16c",
+   "hash": "54c5b103a401ba09be3d7d9b2a01a59b7e4c21009b08c8f367b20fe7ea9ad587",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-17",
+   "hash": "b5842cd869cd20f606e99174215cd647852cbb6d0e8e276bc51ea4d3c119c2ce",
+   "refs": [
+    "art-16b"
+   ],
+   "ext": [
+    "art. 13¹ ust.5 i 6 ustawy o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-17a",
+   "hash": "6c6046b5df4ec29110051bd7f7af8643fef5151de61bfe26706117685e4c1d27",
+   "refs": [
+    "art-16b",
+    "art-10"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-18",
+   "hash": "721ade1b0d76958e2fd5bb077fb4b6741e436c333f3a185be441d5b638dc91ba",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-18a",
+   "hash": "d1581a16b6b18027a054d973f22cef54a202f7c6b026a1f654a7a82abef1b76f",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-19",
+   "hash": "7ebc2f07aa2a7919383cb629e684a4a46623825af96da5b54b8ef01be19cc3d1",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-20",
+   "hash": "e3485cdbfee982915b8572ee1ca2fc9ac167a5b75d9e1f81248f2f1c5e1c9b03",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-20a",
+   "hash": "bfdd1979b37bf014aba21c1165552161c86beff4121a4119c9f923bce58ffe70",
+   "refs": [
+    "art-20"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-20b",
+   "hash": "b1ee276b95199f5e3c67758f75b4fad94ac5fc642fb10e9bab8b78ac5ee4b9f3",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-20c",
+   "hash": "029dbb7e9e6210fc41031b5ef439c09994078b08e2ef8a99efc2cb6aa72cfca4",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-3"
+   ]
+  },
+  {
+   "id": "art-21",
+   "hash": "6eee09fa23565a4dfd554759ccc7960e0bd0fef8db36c95faff4202d59e97156",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-21a",
+   "hash": "c321c465e1b208add38ed21fce38ac1f2950e8cd1c43d7c6344b1b1bafb1cd7c",
+   "refs": [
+    "art-21",
+    "art-31",
+    "art-15",
+    "art-15a",
+    "art-18a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-21b",
+   "hash": "04d2f2d397f65c19982fb8724cdf96cd7dee275d9451fad8f56f85fde584cb24",
+   "refs": [
+    "art-21",
+    "art-18a",
+    "art-47g",
+    "art-21a"
+   ],
+   "ext": [
+    "art. 4 pkt 9 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-21c",
+   "hash": "8d477da55a8f666a01498578f35d84a2ae6db20e8acbc39ef7e8ca5cd3057b1c",
+   "refs": [
+    "art-21"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-21d",
+   "hash": "05ecd2c0e417da2b49557101380ff43fe267755cb332632575045456a88dd413",
+   "refs": [
+    "art-21c",
+    "art-31"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-22",
+   "hash": "22924095e472ff5cfc8334996d9cdb39f1199a6be04af21610dcd79c39cf1fc6",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-23",
+   "hash": "d1b484c8a1ec1698fe172fc2276ef353eadd35c1c4afab52a80a9817e0345db8",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-23a",
+   "hash": "e73e313c4173889b37da7f9a4910677fc3f8a7d4711406a32d29a1f7d3035cab",
+   "refs": [],
+   "ext": [
+    "art. 4 ustawy o działalności pożytku publicznego i o wolontariacie oraz ich z"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-24",
+   "hash": "be753cd6135a5fa3a2d5f7a2a4c6db2736c11c9978e0dd98814185102fbcbf5f",
+   "refs": [],
+   "ext": [
+    "art. 48 ust. 1 ustawy z dnia 14 marca 2003 r. o referendum ogólnokrajowym"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-25",
+   "hash": "72971c6e2e923f390732bcfcf602f10beec5611878dc04795f829158e0b2ab69",
+   "refs": [
+    "art-26"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-26",
+   "hash": "75ad378e30b1e8c5df86082a4fcbb2e4a0d6acb09213c20cbe6dc28691f5644d",
+   "refs": [
+    "art-21"
+   ],
+   "ext": [
+    "art. 115 ust. 3 ustawy z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne.",
+    "art. 27-30 ustawy, przepisy Kodeksu spółek handlowych z wyjątkiem art. 312 i 402."
+   ],
+   "missing": [
+    "116",
+    "312",
+    "402"
+   ],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-27",
+   "hash": "aa2aca8639cd15402003e618899b08b44d94d49d0b5f7beb6255ec020d0c5da7",
+   "refs": [],
+   "ext": [
+    "art. 21 ust. 1a i 2 ustawy."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-28",
+   "hash": "3915209cc2129a6eedc15967d53b86240a7d22af5af036ffc43ae914d17577b5",
+   "refs": [
+    "art-26"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-28a",
+   "hash": "3013cd9561a194360c0199e0bf60e43ff01d2e9e75263c2dea0ed122a2bbfd10",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-29",
+   "hash": "deef3f470a2397fed74d4cbe068ce548b3aefb3d5a4dbf40f21b6ebdefb96b7a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-30",
+   "hash": "8b5bf0bc144bfb95a7219da21cc22651d147290cb70c1a187df5e6fbfdbbd065",
+   "refs": [
+    "art-26"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-30a",
+   "hash": "17f449b6e72aaab31f5e69ff35d11ea0a938281f6a529764ee42759fd3d5e8dd",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-31",
+   "hash": "b314f089e1cd761a7702eb36f70f86e526da44ac174e5c5479ac6678cc8ededf",
+   "refs": [
+    "art-26",
+    "art-21",
+    "art-21c",
+    "art-31b",
+    "art-21a"
+   ],
+   "ext": [
+    "art. 3 ust. 5 i 6 ustawy z dnia 21 kwietnia 2005 r. o opłatach abonamentowych oraz przy zawieraniu porozumienia",
+    "art. 8 ust. 1 ustawy z dnia 21 kwietnia 2005 r. o opłatach abonamentowych (dalej: „tej ustawy”)",
+    "art. 8 ust. 2 ustawy z dnia 21 kwietnia 2005 r. o opłatach abonamentowych oraz przy zawieraniu porozumienia"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-31a",
+   "hash": "c4d4b889a59a5f819e315c9e84f5cf2038e793f2033385f501db1b031fee9c6a",
+   "refs": [
+    "art-26",
+    "art-21",
+    "art-31b"
+   ],
+   "ext": [
+    "art. 10 ustawy z dnia 29 września 1994 r. o rachunkowości"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-31b",
+   "hash": "66f4ed6a5accf02401cf6a28bdf78708911adb83a4e6c684c9374a19386da60b",
+   "refs": [
+    "art-21",
+    "art-31",
+    "art-31a",
+    "art-21c"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-31c",
+   "hash": "80ee4f046399ca14a25b7998aa805c04482ae319332561bb88c57c074a8b36da",
+   "refs": [
+    "art-21"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-32",
+   "hash": "b65b2588cb853a8086c783095ef665d496a87e2a4e48c2522d5fd7e016f8e5e7",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-4"
+   ]
+  },
+  {
+   "id": "art-33",
+   "hash": "6afe558aa556894317ef7a4354e8fc41609c182ec2ee9543db233244fc3c9927",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-34",
+   "hash": "623dbc88b63b225374495553b79d20a5d0295bde88b3c7db72e7433314b273cc",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-35",
+   "hash": "a21323fe2ba9af47abb00510722ec22018ce4fb1f7d4acae608a102baedfcd30",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-35a",
+   "hash": "9e313937eaef67979b97ab5e983bbdfe387dadaef418df8ba6ede2aee8ff8f8a",
+   "refs": [
+    "art-38",
+    "art-34",
+    "art-36"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-36",
+   "hash": "dce4249f2bfbe210e4086a62787a5fd50726af87b31af6bef41f116a9a92652e",
+   "refs": [
+    "art-15"
+   ],
+   "ext": [
+    "art. 1 ust. 1 ustawy, z uwzględnieniem stopnia realizacji tych zadań przez innych na"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-36a",
+   "hash": "14259c778ce0c522d3664b5e42af5b168c8479a0bc21606a7b1e5e46e3cd1c75",
+   "refs": [
+    "art-36"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-36b",
+   "hash": "1c9ae938da5b76b0b6975a5e28cae161753a45f3b97273356e5aa7a1c7534b47",
+   "refs": [
+    "art-36a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-36c",
+   "hash": "ea924daf6edfea36248e6d759275fb8d6256fb2b8a8ebbdeb3aa5f94fe5739d8",
+   "refs": [
+    "art-34"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-36d",
+   "hash": "c497417344c611f61ae47ab6c29af2d79f117c677caf11dbf32743e7ef2abb8f",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-37",
+   "hash": "c77b40d524e3218696a924139a7c3913cb3c26c6c3fab9f2deee3ee563aa407a",
+   "refs": [],
+   "ext": [
+    "art. 114 ust. 3 ustawy z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne."
+   ],
+   "missing": [
+    "116"
+   ],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-37a",
+   "hash": "d63f84d1bb4e37aedf771e616262c44e1bb87ce163dd93dac1cb4c9612607b3b",
+   "refs": [
+    "art-45"
+   ],
+   "ext": [
+    "art. 45 ust. 1 ustawy z dnia 29 września 1994 r. o rachunkowości"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-37b",
+   "hash": "d2ea98620a0873c8d6cc17f57b03fe55bb21f47862fa92e814f9b89ff17c1db6",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-37c",
+   "hash": "146acb9f393c6ef90949eec27b7f81a4f6e786cdada760499c02d9b4bd4279ae",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-38",
+   "hash": "ea2d76e67e0fd56786f8517c3796cc5414e409751741af25bd510609e0ca29ff",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-38a",
+   "hash": "d483c77387bd99c4398eb849b5c5849c122e1026580c274fbf979252e383e850",
+   "refs": [
+    "art-35",
+    "art-36"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-38b",
+   "hash": "92792583cd2c36073d91c1b82e5c4a636557034af410afe204f5fda378f05795",
+   "refs": [
+    "art-34",
+    "art-40"
+   ],
+   "ext": [
+    "art. 123 ust. 13 ustawy z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-39",
+   "hash": "f4c14529aa4a45409fba89f42e35f2c836876867fc1ffe8e102b17c71e3caa4f",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-39a",
+   "hash": "315f853d2c1ccdc5fbfbee739fb17e06b0fc5aa92538626f1cfef2e43d1cfe2f",
+   "refs": [
+    "art-15",
+    "art-15a",
+    "art-15b",
+    "art-16",
+    "art-16a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-39b",
+   "hash": "ed65d7d92ea3aac70037fe5224f1507bd0a4cea467200f87b7a1dc305a745198",
+   "refs": [
+    "art-4"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-40",
+   "hash": "f07fc6df50eeb5d2fa8d96690617c1bbdef9b1f07effd8f22f2defd78ab27856",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-40a",
+   "hash": "ea5119a0ac1ba1b91ae1a6acc75e6b5211f12a8ab478926760443709eb8e479e",
+   "refs": [
+    "art-33",
+    "art-35",
+    "art-36",
+    "art-38"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-40b",
+   "hash": "5fafbf4b8901754a1229da2b981be906f6154560d258d691c61a840a16935349",
+   "refs": [
+    "art-33"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-5"
+   ]
+  },
+  {
+   "id": "art-41",
+   "hash": "ef29fd9e25810e2f2ff62dd3eee3bb82f5bcbcd366ff5e80d4c7fa96eeddf1ee",
+   "refs": [
+    "art-43"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-42",
+   "hash": "b38e0c7ca91b2763b7893a01a93c804e98ded6438c7021a872e28b888dbf0834",
+   "refs": [
+    "art-40"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-43",
+   "hash": "70b890584054f27055e78738940f39c48dd495eac39d6b613c7c062c22f4d4bb",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-43a",
+   "hash": "213ac6f9a9509402148cc6f023eb2f424e65a05baa577ef8d5dd228885718af4",
+   "refs": [
+    "art-43"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-44",
+   "hash": "e8657a0034ed0b33564120e66e18f27314ab14ba25fe4f9a9357b3c53e184bd8",
+   "refs": [
+    "art-41",
+    "art-42"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-44a",
+   "hash": "661df94ad6b5a8bbb9c6a32531d65074e7e97e5bb509cb02bddc1ef46d31b5f9",
+   "refs": [
+    "art-41"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-44b",
+   "hash": "4c80ab080ba68548b2c31f3d1f0fe02ea2fbab4f63ddba382eb14ce4290ea620",
+   "refs": [
+    "art-4"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-45",
+   "hash": "8ca10a3b9b7787acb5736bec88bff6d72886af9bc4e1660f83ec8ce5a48d1df1",
+   "refs": [
+    "art-41",
+    "art-18",
+    "art-44b",
+    "art-33"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-46",
+   "hash": "64780bc7f2ba5321937cf58a3a3533bcfba3a81a86be30caa6bc0392e027bb14",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-46a",
+   "hash": "2f87c48c857ffbf0d660502a03aaec82c96efda5170cf32b7f03773cc2103856",
+   "refs": [
+    "art-45",
+    "art-1a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-46b",
+   "hash": "4e6d865a133f173e1dc5f21e94ef51410ffc9cb646b2006c4c1904bf66a4ef54",
+   "refs": [
+    "art-46a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-47",
+   "hash": "192acbab46ce7a6664dbb63bbe634d977f2d19cf7bb9b24c9185d1b61c51e4c0",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6"
+   ]
+  },
+  {
+   "id": "art-47a",
+   "hash": "f28fecac786420f3aa1ce3bc1889a74742cd09ec30834cf82c97bf28d8bf9b52",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6a"
+   ]
+  },
+  {
+   "id": "art-47b",
+   "hash": "43a7839d349ad9c52c2ea6cdc1453042883f30436029f2eebdcef6a3b318eda5",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6a"
+   ]
+  },
+  {
+   "id": "art-47c",
+   "hash": "79c8f3c90f0cc4ab6d714778a664ff71844f4e4af1f507f826326f63080d906e",
+   "refs": [],
+   "ext": [
+    "art. 4 pkt 14 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów.",
+    "art. 55 ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6a"
+   ]
+  },
+  {
+   "id": "art-47ca",
+   "hash": "e4568633e04164b6972b21916d4464c1ce02d46c81f9c87b9285478fc37c2220",
+   "refs": [
+    "art-47ja"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6a"
+   ]
+  },
+  {
+   "id": "art-47d",
+   "hash": "a45736bb1e41ffe2673a09edc3baaa738580c9d9fe25339708bd9fea98006e33",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6a"
+   ]
+  },
+  {
+   "id": "art-47e",
+   "hash": "d36da1e6b37f848d6d7f9a59b396906e2ffc43d4e3fe695f387c2939f617d0dd",
+   "refs": [
+    "art-18"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6a"
+   ]
+  },
+  {
+   "id": "art-47f",
+   "hash": "0237556af4ed85943753eb51b9dac6773ada91f065b25970f228cd9e0fc53a15",
+   "refs": [],
+   "ext": [
+    "art. 29 ust. 1 ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych",
+    "art. 7 ust. 1 pkt 1 ustawy z dnia 6 marca 2018 r. - Prawo przedsiębiorców"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6a"
+   ]
+  },
+  {
+   "id": "art-47g",
+   "hash": "9be5d513b7cc0249c6f7f7b98797a866f6cf9dd00f52fb31542f14bf4fe54c76",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6a"
+   ]
+  },
+  {
+   "id": "art-47h",
+   "hash": "96c84c71b922e6fad54fbfe333196218a0fd8a2146334a51ef820e345b4fe62a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6a"
+   ]
+  },
+  {
+   "id": "art-47i",
+   "hash": "443a18f8bef0cd15b9d3ea9d844bae9f11b278ef987915918beb8e0338966fa6",
+   "refs": [
+    "art-10"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6a"
+   ]
+  },
+  {
+   "id": "art-47j",
+   "hash": "aead532c99ebdf56342997b2462a02a3bbf138adcb441219bba75f8d14958552",
+   "refs": [
+    "art-47e",
+    "art-47f",
+    "art-47g",
+    "art-47c"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6a"
+   ]
+  },
+  {
+   "id": "art-47ja",
+   "hash": "a1f690ee6da61dec0b0f9a3358a60c8a8a6cfb957baff394c761d2247c2b29a6",
+   "refs": [
+    "art-10",
+    "art-46a",
+    "art-53c"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6a"
+   ]
+  },
+  {
+   "id": "art-47k",
+   "hash": "a0ffa470415ced283b1041e4a0ff727d63ce380a68982d1e3894ac07bae21b56",
+   "refs": [
+    "art-16",
+    "art-16b",
+    "art-16c",
+    "art-17",
+    "art-17a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6a"
+   ]
+  },
+  {
+   "id": "art-47l",
+   "hash": "e806563e0f729b7ee44df12be3ee5d01f2221167629eb6d7cb87ce21a3a4cd0e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6b"
+   ]
+  },
+  {
+   "id": "art-47m",
+   "hash": "4891b074616bf4e432d39331b3b9a1133e84077972a2c2144544475346b0fd36",
+   "refs": [],
+   "ext": [
+    "art. 4 pkt 14 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów.",
+    "art. 55 ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6b"
+   ]
+  },
+  {
+   "id": "art-47n",
+   "hash": "e1583037dbaad5ffe59de26142a445e8ea756bea9315f907e5c8f3c24a73e64d",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6b"
+   ]
+  },
+  {
+   "id": "art-47o",
+   "hash": "234ea6730137cf460b55d29a50b3bc8c9650a4bd3b4b8e4329eff2057ee7a4c9",
+   "refs": [
+    "art-47p"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6b"
+   ]
+  },
+  {
+   "id": "art-47p",
+   "hash": "513f59f0e3f95e43081805215bc1b20c815baedd833b89deb89f2f9c6e42049e",
+   "refs": [
+    "art-47o"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6b"
+   ]
+  },
+  {
+   "id": "art-47q",
+   "hash": "918166bb2e6e5fc3857e10b726137e2d00302162aef5b33a41b6c37912ee9e40",
+   "refs": [
+    "art-16",
+    "art-16b",
+    "art-16c",
+    "art-17",
+    "art-17a"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6b"
+   ]
+  },
+  {
+   "id": "art-47r",
+   "hash": "ea66907620b6705f59a95d2b3e90818323e3482f0c41d87a61dd834bc4d5b277",
+   "refs": [
+    "art-47p",
+    "art-47q",
+    "art-47o",
+    "art-47t",
+    "art-47u"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6b"
+   ]
+  },
+  {
+   "id": "art-47s",
+   "hash": "6fea6a489af03c5a7001398502784a888eca0e6d72d247ea380125eeb708bf92",
+   "refs": [
+    "art-47o"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6b"
+   ]
+  },
+  {
+   "id": "art-47t",
+   "hash": "04ca47b5d8078182e3ef3f18dfd2a0855a0567e14154950e588679170ffc6a62",
+   "refs": [
+    "art-47p",
+    "art-47o",
+    "art-16",
+    "art-16b",
+    "art-16c",
+    "art-17",
+    "art-17a",
+    "art-47q",
+    "art-47r",
+    "art-10",
+    "art-2"
+   ],
+   "ext": [
+    "art. 14 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną nie stosuje się."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6b"
+   ]
+  },
+  {
+   "id": "art-47u",
+   "hash": "6c4fc8c070a364fb4ae05fe8f67cb315bbffc59e342247d349bd7cf14cb71ae4",
+   "refs": [
+    "art-47s"
+   ],
+   "ext": [
+    "art. 183¹-183⁷ Kodeksu postępowania cywilnego stosuje się odpowiednio.",
+    "art. 183¹¹-183¹⁵ Kodeksu postępowania cywilnego stosuje się odpowiednio."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6b"
+   ]
+  },
+  {
+   "id": "art-47v",
+   "hash": "71b1d47c09b9c029fbf5beee548b3e020685beff370119d6910ecfd57083c9c2",
+   "refs": [
+    "art-10"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6b"
+   ]
+  },
+  {
+   "id": "art-47w",
+   "hash": "504a558108238ff711fb1735501a980fcacbe82ada9dfa9ed22c420695c1f2c6",
+   "refs": [
+    "art-47l",
+    "art-47m",
+    "art-47o",
+    "art-47p",
+    "art-47q",
+    "art-47r",
+    "art-47s",
+    "art-47t",
+    "art-47u"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-6b"
+   ]
+  },
+  {
+   "id": "art-52",
+   "hash": "641be7acebe440ce74bbbc81b755ca869445e15c6ddd16043bc63b12c8e681b6",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-53",
+   "hash": "a5efc30ce9d0aa9f797d34df53c7be4c8a2168baf457537e31a2c3963833735b",
+   "refs": [
+    "art-14a",
+    "art-15",
+    "art-15a",
+    "art-16",
+    "art-16a",
+    "art-16b",
+    "art-16c",
+    "art-17",
+    "art-17a",
+    "art-18",
+    "art-18a",
+    "art-20",
+    "art-20b",
+    "art-20c",
+    "art-37c",
+    "art-43",
+    "art-43a",
+    "art-10"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-53a",
+   "hash": "342be79b4780f38c61c14d7960978258332aafe301f2490eed1de3c5f9643ed6",
+   "refs": [
+    "art-53"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-53b",
+   "hash": "e470078ab672a2cb194e577a46dce202bd7512e03cd8c6856643260485123dad",
+   "refs": [
+    "art-43",
+    "art-43a",
+    "art-44b"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-53c",
+   "hash": "e2f89dfdb9a41a91429a54116b1b7e53c47b971ff56c8ed0e58acafaa7985544",
+   "refs": [
+    "art-16",
+    "art-16b",
+    "art-16c",
+    "art-17",
+    "art-17a",
+    "art-47a",
+    "art-47b",
+    "art-47c",
+    "art-47ca",
+    "art-47d",
+    "art-47e",
+    "art-47f",
+    "art-47g",
+    "art-47h",
+    "art-47i"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-53d",
+   "hash": "cf983f7e82d8089fed21a0793017398192171a9e6ed9c874a5bb1fa46e05eeda",
+   "refs": [
+    "art-47j",
+    "art-10"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-53e",
+   "hash": "dc23474c7f3485c7ed7ae3b36ed3f3f20502a026296d7c59eaae5d73db49b1f4",
+   "refs": [
+    "art-47m",
+    "art-47n",
+    "art-47p",
+    "art-47q",
+    "art-47r",
+    "art-47s",
+    "art-47w",
+    "art-47o",
+    "art-10"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-54",
+   "hash": "406b6aed75888d78ccbcda1aeed943869ad6a1d5188cd9e0f3318ee2f8523c9b",
+   "refs": [
+    "art-10",
+    "art-31b"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-55",
+   "hash": "74ea80e612c75a143da48baf14247faaf2d6f42096331f193608b28592bb130e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [
+    "art. 53-54"
+   ],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-56",
+   "hash": "295744c241b7e7059228814f5a047aef3ff7921e387ad902a1cbf413943d072b",
+   "refs": [
+    "art-10"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [
+    "art. 53-54"
+   ],
+   "sciezka": [
+    "rozdzial-8"
+   ]
+  },
+  {
+   "id": "art-57",
+   "hash": "38a247b001e195565ca134ae8889b113306b224849df1a556f7e7611d2355d40",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-9"
+   ]
+  },
+  {
+   "id": "art-63",
+   "hash": "d734c569c3a095de9cb47d0199f278658224df4e55d4413a09445e17d83e60c3",
+   "refs": [
+    "art-26",
+    "art-52"
+   ],
+   "ext": [],
+   "missing": [
+    "59"
+   ],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-9"
+   ]
+  },
+  {
+   "id": "art-64",
+   "hash": "57e5c61872be3a2ea05798971e885e02d917fcb0e453c1f5c55e5305b5505af5",
+   "refs": [
+    "art-26"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-9"
+   ]
+  },
+  {
+   "id": "art-65",
+   "hash": "9f15e0770f72ad05da7bdb5bfd00b717b933c71a0c7ecd8904faef9517a8199f",
+   "refs": [
+    "art-64"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-9"
+   ]
+  },
+  {
+   "id": "art-66",
+   "hash": "5fdb641caf88e5073635291e33f84e17c39bb324ef1f2db45446bc4ad807700d",
+   "refs": [],
+   "ext": [
+    "art. 236 Kodeksu cywilnego.",
+    "art.41 ust. 1 ustawy z dnia 29 kwietnia 1985 r. o gospodarce gruntami i wywłaszczaniu nieruchomości"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-9"
+   ]
+  },
+  {
+   "id": "art-67",
+   "hash": "15433f7a83dcf79409678130349d2b0e52681da1263a7fd92474decbf8d0014c",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-9"
+   ]
+  },
+  {
+   "id": "art-68",
+   "hash": "be563e7041f75824f53d6f7d9821c30b03771fd5fbb978dea4c96999f6b2d2af",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-9"
+   ]
+  },
+  {
+   "id": "art-69",
+   "hash": "c62157e05e1c90da93f38dc179968aa6f1291b5a5a25d731fb396789ca33ed4b",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-9"
+   ]
+  },
+  {
+   "id": "art-70",
+   "hash": "9d98a36de0d2004269580ede7277546ff6c00ba49721e6477494b7edc10d8d13",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-9"
+   ]
+  },
+  {
+   "id": "art-71",
+   "hash": "98f6dc6a95f3402494673a9623212f6cd4c718c39a8b24cae5bd87a94370ffa6",
+   "refs": [
+    "art-52"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "rozdzial-9"
+   ]
+  }
+ ]
+}

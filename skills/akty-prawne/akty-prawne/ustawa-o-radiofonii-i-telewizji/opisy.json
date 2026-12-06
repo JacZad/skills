@@ -1,0 +1,578 @@
+{
+ "art-1": {
+  "hash": "f8015ca7687008221dd8a090e5fe51a2dcc3b862e4b730fdba9266303820518b",
+  "opis": "Zadania radiofonii i telewizji (informacja, kultura, edukacja, sport, rozrywka, twórczość audiowizualna); odbiór programów, wolność odbioru."
+ },
+ "art-1a": {
+  "hash": "19726a713802a16dcd953521a991031956896e124d5dabb80b3fab97f8baeae0",
+  "opis": "Zakres stosowania ustawy: dostawcy usług medialnych i platform udostępniania wideo ustanowieni w Polsce; warunki uznania za ustanowionego (siedziba, decyzje redakcyjne, zatrudnienie)."
+ },
+ "art-2": {
+  "hash": "6223d1e1a90d46cd35d4b7dc5b2bf50401212b2ab999aeaa3bea973b36852e93",
+  "opis": "Prawo rozpowszechniania programów (koncesja albo wpis do rejestru, jednostki publiczne); wyłączenia ze stosowania ustawy."
+ },
+ "art-3": {
+  "hash": "9710f6fa7ccd2e72ba1ec3045d72f0a9386189a0b826bcc32fe1ee96b357ce87",
+  "opis": "Stosowanie przepisów prawa prasowego do programów radiowych i telewizyjnych."
+ },
+ "art-3a": {
+  "hash": "8514299b2a96fa3499ef66b72be33eca5a99cbc61b3d7b7a0ed90e9a1ee849df",
+  "opis": "Kodeksy dobrych praktyk tworzone przez dostawców usług medialnych i platform udostępniania wideo."
+ },
+ "art-4": {
+  "hash": "2ea975388aef795a549894b5700bdc9e63ed8096e3c46cf04be21d77bcf2eb9d",
+  "opis": "Słowniczek: usługa medialna, audycja, program, nadawca, dostawca, reklama, telesprzedaż, sponsorowanie, lokowanie produktu, producent niezależny i inne pojęcia ustawy."
+ },
+ "art-5": {
+  "hash": "c7c7bbc55414517198444580146b9aeae0033d48a27e1d8bcdae3ea9d2ff69d2",
+  "opis": "Utworzenie Krajowej Rady Radiofonii i Telewizji jako organu państwowego."
+ },
+ "art-6": {
+  "hash": "ecbde062868cca239c73d7378854dee3c99bb83841e0abbd2f343c7d68a878b4",
+  "opis": "Zadania Krajowej Rady (ochrona wolności słowa, pluralizmu i interesów odbiorców, koncesje, kontrola nadawców); jej rola wobec nadawców."
+ },
+ "art-7": {
+  "hash": "14dbed854d03097594a70363fb29b23dd7710a547717c548c45b4292da456952",
+  "opis": "Skład Krajowej Rady (pięciu członków, kto powołuje), przewodniczący, kadencja, odwołanie członków."
+ },
+ "art-8": {
+  "hash": "8b4d21720555f485ca6c049684450fad002c31781d9779420bd1fd4b5c29e45e",
+  "opis": "Status członka Krajowej Rady: urlop bezpłatny, zawieszenie członkostwa w organizacjach, zakaz łączenia funkcji i udziałów w spółkach."
+ },
+ "art-9": {
+  "hash": "6ce3c6f38ad037e15622b73bbc3d1ee55b31860dafa99b59ebf36c36705a2029",
+  "opis": "Rozporządzenia i uchwały Krajowej Rady; większość 2/3 głosów, regulamin obrad."
+ },
+ "art-10": {
+  "hash": "cb9a01a4194f4a20bc118fcc6193ba907df98dc6ec9a8ce1adbc8f432251a9b8",
+  "opis": "Przewodniczący Krajowej Rady: kieruje pracami, reprezentuje, może żądać materiałów i wyjaśnień od dostawców."
+ },
+ "art-11": {
+  "hash": "22e67d6399f1070b0f3b7e30aa6ee10945db0b7e5324ae1635c9356347576952",
+  "opis": "Biuro Krajowej Rady, jego regulamin, koszty z budżetu państwa, status pracowników."
+ },
+ "art-12": {
+  "hash": "511c877c18a7991759d5072ede82922a19ecb93a0720b115688be1c79b6a447a",
+  "opis": "Coroczne sprawozdanie Krajowej Rady dla Sejmu, Senatu, Prezydenta i Prezesa Rady Ministrów; przyjęcie lub odrzucenie sprawozdania."
+ },
+ "art-13": {
+  "hash": "2d1d4b18a75898849b3bcc9ba9ad0e3758c8a75e4d052ee729900081a6f63c71",
+  "opis": "Odpowiedzialność nadawcy za treść programu; swoboda w kształtowaniu programu."
+ },
+ "art-14": {
+  "hash": "33545c1e5354f2ed87ce51f064d7814fd8e86adf07919928aab227b7d3d90ae5",
+  "opis": "Zakaz nakładania na nadawcę obowiązku rozpowszechniania audycji poza ustawą; oznaczanie audycji nie od nadawcy."
+ },
+ "art-14a": {
+  "hash": "6e33113800e83a0cc5cc3606578d4309221c457c29031ae86b91c8d72b5220ec",
+  "opis": "Obowiązek informacyjny nadawcy: dane identyfikujące program i nadawcę (nazwa, siedziba, organy, kontakt), dostępne dla odbiorców."
+ },
+ "art-15": {
+  "hash": "b776084203a06a228dc78be000e99f73e9fd1590f1a7c7f052860f12d564d5be",
+  "opis": "Kwoty audycji w języku polskim (co najmniej 33% w TV, w radiu udział polskich utworów); wyłączenia."
+ },
+ "art-15a": {
+  "hash": "489291c15ac4bb8c762987ab999010527d59166f5fa683f674a4af6a0d38dc49",
+  "opis": "Kwoty audycji europejskich od producentów niezależnych (10% i 5% czasu nadawania w telewizji)."
+ },
+ "art-15b": {
+  "hash": "28d596c2e4612b4b3e64386f494632c33140ab6d703d412d62b07012ca7951b7",
+  "opis": "Definicja audycji europejskiej i audycji producentów niezależnych."
+ },
+ "art-16": {
+  "hash": "65805c330a2db8c2a8641542e7f6a7f96afb3e58be2ee1d0bdac36380b4ffbce",
+  "opis": "Przekazy handlowe: rozpoznawalność, odróżnianie reklam, limity czasu reklam i telesprzedaży na godzinę dnia."
+ },
+ "art-16a": {
+  "hash": "61e6093047e2c6fc49014289768ba19ddb4630a980b0a5fa4b313427e041f891",
+  "opis": "Umieszczanie reklam podczas audycji: transmisje sportowe, filmy, seriale, przerwy, audycje dla dzieci, programy religijne."
+ },
+ "art-16b": {
+  "hash": "d7d42e84e84fc5ac583b76b6145ebf8d3affdbad0e489b04ed64946903f98658",
+  "opis": "Zakazane przekazy handlowe (tytoń, alkohol, leki, hazard i inne) oraz ograniczenia dla dzieci i alkoholu."
+ },
+ "art-16c": {
+  "hash": "54c5b103a401ba09be3d7d9b2a01a59b7e4c21009b08c8f367b20fe7ea9ad587",
+  "opis": "Zakaz ukrytych przekazów handlowych i lokowania tematów."
+ },
+ "art-17": {
+  "hash": "b5842cd869cd20f606e99174215cd647852cbb6d0e8e276bc51ea4d3c119c2ce",
+  "opis": "Sponsorowanie audycji: oznaczanie sponsora, zakazy (sponsorowanie serwisów informacyjnych i inne), zakazani sponsorzy."
+ },
+ "art-17a": {
+  "hash": "6c6046b5df4ec29110051bd7f7af8643fef5151de61bfe26706117685e4c1d27",
+  "opis": "Lokowanie produktu: dopuszczalność, wyłączenia (serwisy, audycje dla dzieci i inne), oznaczanie."
+ },
+ "art-18": {
+  "hash": "721ade1b0d76958e2fd5bb077fb4b6741e436c333f3a185be441d5b638dc91ba",
+  "opis": "Treści zakazane w audycjach i przekazach (nawoływanie do nienawiści, sprzeczność z prawem), ochrona małoletnich, oznaczanie audycji."
+ },
+ "art-18a": {
+  "hash": "d1581a16b6b18027a054d973f22cef54a202f7c6b026a1f654a7a82abef1b76f",
+  "opis": "Dostępność audycji dla osób z niepełnosprawnościami wzroku i słuchu (udogodnienia, minimalny udział w czasie nadawania, informowanie)."
+ },
+ "art-19": {
+  "hash": "7ebc2f07aa2a7919383cb629e684a4a46623825af96da5b54b8ef01be19cc3d1",
+  "opis": "Redakcja programu; stosowanie przepisów do przekazów tekstowych."
+ },
+ "art-20": {
+  "hash": "e3485cdbfee982915b8572ee1ca2fc9ac167a5b75d9e1f81248f2f1c5e1c9b03",
+  "opis": "Utrwalanie i przechowywanie audycji i reklam (28 dni); wydawanie zapisów."
+ },
+ "art-20a": {
+  "hash": "bfdd1979b37bf014aba21c1165552161c86beff4121a4119c9f923bce58ffe70",
+  "opis": "Obowiązki nadawcy wobec Prezesa UOKiK: dane zleceniodawcy i wydanie zapisu audycji lub przekazu handlowego."
+ },
+ "art-20b": {
+  "hash": "b1ee276b95199f5e3c67758f75b4fad94ac5fc642fb10e9bab8b78ac5ee4b9f3",
+  "opis": "Ważne wydarzenia o zasadniczym znaczeniu społecznym: transmisje tylko w programie dostępnym bez opłat."
+ },
+ "art-20c": {
+  "hash": "029dbb7e9e6210fc41031b5ef439c09994078b08e2ef8a99efc2cb6aa72cfca4",
+  "opis": "Prawo do krótkiego sprawozdania z wydarzeń transmitowanych na wyłączność."
+ },
+ "art-21": {
+  "hash": "6eee09fa23565a4dfd554759ccc7960e0bd0fef8db36c95faff4202d59e97156",
+  "opis": "Misja publiczna radiofonii i telewizji oraz jej zadania."
+ },
+ "art-21a": {
+  "hash": "c321c465e1b208add38ed21fce38ac1f2950e8cd1c43d7c6344b1b1bafb1cd7c",
+  "opis": "Karta powinności: zakres misji publicznej na 5 lat, programy i usługi, finansowanie, tryb ustalania."
+ },
+ "art-21b": {
+  "hash": "04d2f2d397f65c19982fb8724cdf96cd7dee275d9451fad8f56f85fde584cb24",
+  "opis": "Nowa istotna usługa jednostki publicznej radiofonii i telewizji: kiedy wymaga objęcia kartą powinności."
+ },
+ "art-21c": {
+  "hash": "8d477da55a8f666a01498578f35d84a2ae6db20e8acbc39ef7e8ca5cd3057b1c",
+  "opis": "Roczny plan programowo-finansowy jednostki publicznej: termin, zatwierdzanie przez Krajową Radę."
+ },
+ "art-21d": {
+  "hash": "05ecd2c0e417da2b49557101380ff43fe267755cb332632575045456a88dd413",
+  "opis": "Skutki braku porozumienia w sprawie karty powinności (przedłużenie poprzedniej, ograniczenie przychodów)."
+ },
+ "art-22": {
+  "hash": "22924095e472ff5cfc8334996d9cdb39f1199a6be04af21610dcd79c39cf1fc6",
+  "opis": "Niezależność publicznej radiofonii i telewizji od organów państwowych; prezentacja polityki państwa."
+ },
+ "art-23": {
+  "hash": "d1b484c8a1ec1698fe172fc2276ef353eadd35c1c4afab52a80a9817e0345db8",
+  "opis": "Możliwość przedstawienia stanowiska przez partie polityczne, związki zawodowe i pracodawców."
+ },
+ "art-23a": {
+  "hash": "e73e313c4173889b37da7f9a4910677fc3f8a7d4711406a32d29a1f7d3035cab",
+  "opis": "Nieodpłatne informowanie o działalności organizacji pożytku publicznego w mediach publicznych."
+ },
+ "art-24": {
+  "hash": "be753cd6135a5fa3a2d5f7a2a4c6db2736c11c9978e0dd98814185102fbcbf5f",
+  "opis": "Audycje wyborcze i referendalne w programach publicznych."
+ },
+ "art-25": {
+  "hash": "72971c6e2e923f390732bcfcf602f10beec5611878dc04795f829158e0b2ab69",
+  "opis": "Programy publiczne dla odbiorców za granicą; usługi w sieciach telekomunikacyjnych."
+ },
+ "art-26": {
+  "hash": "75ad378e30b1e8c5df86082a4fcbb2e4a0d6acb09213c20cbe6dc28691f5644d",
+  "opis": "Forma prawna jednostek publicznej radiofonii i telewizji (spółki Skarbu Państwa: TVP, Polskie Radio, rozgłośnie regionalne)."
+ },
+ "art-27": {
+  "hash": "aa2aca8639cd15402003e618899b08b44d94d49d0b5f7beb6255ec020d0c5da7",
+  "opis": "Zarząd jednostek publicznej radiofonii i telewizji: powoływanie przez Radę Mediów Narodowych, wymogi, status członków."
+ },
+ "art-28a": {
+  "hash": "3013cd9561a194360c0199e0bf60e43ff01d2e9e75263c2dea0ed122a2bbfd10",
+  "opis": "Rady programowe publicznej radiofonii i telewizji: skład (15 osób), powoływanie, kadencja, opiniowanie."
+ },
+ "art-28": {
+  "hash": "3915209cc2129a6eedc15967d53b86240a7d22af5af036ffc43ae914d17577b5",
+  "opis": "Rada nadzorcza spółki publicznej radiofonii i telewizji: liczba członków (trzech), powoływanie przez Radę Mediów Narodowych, wymogi, uchwały."
+ },
+ "art-29": {
+  "hash": "deef3f470a2397fed74d4cbe068ce548b3aefb3d5a4dbf40f21b6ebdefb96b7a",
+  "opis": "Walne zgromadzenie spółek publicznych: udział Rady Mediów Narodowych, zmiana statutu, brak związania poleceniami co do treści programu."
+ },
+ "art-30": {
+  "hash": "8b5bf0bc144bfb95a7219da21cc22651d147290cb70c1a187df5e6fbfdbbd065",
+  "opis": "Regionalne programy telewizji publicznej: terenowe oddziały spółki, dyrektor oddziału, rada programowa oddziału."
+ },
+ "art-30a": {
+  "hash": "17f449b6e72aaab31f5e69ff35d11ea0a938281f6a529764ee42759fd3d5e8dd",
+  "opis": "Program TV Polonia i jego rada programowa."
+ },
+ "art-31": {
+  "hash": "b314f089e1cd761a7702eb36f70f86e526da44ac174e5c5479ac6678cc8ededf",
+  "opis": "Przychody spółek publicznej radiofonii i telewizji (opłaty abonamentowe, prawa do audycji, przekazy handlowe, inne)."
+ },
+ "art-31a": {
+  "hash": "c4d4b889a59a5f819e315c9e84f5cf2038e793f2033385f501db1b031fee9c6a",
+  "opis": "Rachunkowość spółek publicznych: odrębne ujęcie przychodów i kosztów misji publicznej i pozostałej działalności."
+ },
+ "art-31b": {
+  "hash": "66f4ed6a5accf02401cf6a28bdf78708911adb83a4e6c684c9374a19386da60b",
+  "opis": "Roczne sprawozdanie jednostek publicznych z realizacji misji publicznej: termin 30 kwietnia, zawartość, składanie Krajowej Radzie."
+ },
+ "art-31c": {
+  "hash": "80ee4f046399ca14a25b7998aa805c04482ae319332561bb88c57c074a8b36da",
+  "opis": "Sprawozdanie z wykorzystania wpływów z opłat abonamentowych na misję publiczną."
+ },
+ "art-32": {
+  "hash": "b65b2588cb853a8086c783095ef665d496a87e2a4e48c2522d5fd7e016f8e5e7",
+  "opis": "Tworzenie przedsiębiorców przez spółki publicznej radiofonii i telewizji za zgodą Rady Mediów Narodowych."
+ },
+ "art-33": {
+  "hash": "6afe558aa556894317ef7a4354e8fc41609c182ec2ee9543db233244fc3c9927",
+  "opis": "Obowiązek koncesji na rozpowszechnianie programów (wyjątki), organ koncesyjny (Przewodniczący Krajowej Rady), tryb decyzji."
+ },
+ "art-34": {
+  "hash": "623dbc88b63b225374495553b79d20a5d0295bde88b3c7db72e7433314b273cc",
+  "opis": "Ogłoszenie o możliwościach uzyskania koncesji (Monitor Polski), termin wniosków (min. 45 dni), co zawiera ogłoszenie."
+ },
+ "art-35": {
+  "hash": "a21323fe2ba9af47abb00510722ec22018ce4fb1f7d4acae608a102baedfcd30",
+  "opis": "Kto może uzyskać koncesję; ograniczenia dla spółek z udziałem osób zagranicznych."
+ },
+ "art-35a": {
+  "hash": "9e313937eaef67979b97ab5e983bbdfe387dadaef418df8ba6ede2aee8ff8f8a",
+  "opis": "Wniosek o koncesję na kolejny okres (12 miesięcy przed wygaśnięciem) i przesłanki odmowy."
+ },
+ "art-36": {
+  "hash": "dce4249f2bfbe210e4086a62787a5fd50726af87b31af6bef41f116a9a92652e",
+  "opis": "Kryteria oceny wniosków koncesyjnych (zgodność z zadaniami, inwestycje, udział audycji własnych i inne)."
+ },
+ "art-36a": {
+  "hash": "14259c778ce0c522d3664b5e42af5b168c8479a0bc21606a7b1e5e46e3cd1c75",
+  "opis": "Przetarg na koncesję, gdy wnioskodawców jest więcej niż koncesji."
+ },
+ "art-36b": {
+  "hash": "1c9ae938da5b76b0b6975a5e28cae161753a45f3b97273356e5aa7a1c7534b47",
+  "opis": "Ogłoszenie przetargu koncesyjnego: minimalna opłata, termin i miejsce ofert, wadium."
+ },
+ "art-36c": {
+  "hash": "ea924daf6edfea36248e6d759275fb8d6256fb2b8a8ebbdeb3aa5f94fe5739d8",
+  "opis": "Wybór ofert w przetargu koncesyjnym według zadeklarowanych opłat."
+ },
+ "art-36d": {
+  "hash": "c497417344c611f61ae47ab6c29af2d79f117c677caf11dbf32743e7ef2abb8f",
+  "opis": "Klauzula poufności dla tajemnicy przedsiębiorstwa w postępowaniu koncesyjnym."
+ },
+ "art-37": {
+  "hash": "c77b40d524e3218696a924139a7c3913cb3c26c6c3fab9f2deee3ee563aa407a",
+  "opis": "Treść koncesji (nadawca, przedmiot, sposób rozpowszechniania i parametry techniczne, rodzaj programu, data rozpoczęcia, termin wygaśnięcia) i warunki dodatkowe."
+ },
+ "art-37a": {
+  "hash": "d63f84d1bb4e37aedf771e616262c44e1bb87ce163dd93dac1cb4c9612607b3b",
+  "opis": "Składanie sprawozdań finansowych dostawców usług medialnych do Krajowej Rady."
+ },
+ "art-37b": {
+  "hash": "d2ea98620a0873c8d6cc17f57b03fe55bb21f47862fa92e814f9b89ff17c1db6",
+  "opis": "Obowiązek zgłaszania zmian danych z wniosku koncesyjnego w terminie 14 dni."
+ },
+ "art-37c": {
+  "hash": "146acb9f393c6ef90949eec27b7f81a4f6e786cdada760499c02d9b4bd4279ae",
+  "opis": "Informacja o państwach odbioru programu telewizyjnego rozpowszechnianego poza Polską."
+ },
+ "art-38": {
+  "hash": "ea2d76e67e0fd56786f8517c3796cc5414e409751741af25bd510609e0ca29ff",
+  "opis": "Cofnięcie koncesji: przesłanki obowiązkowe i fakultatywne (naruszenia warunków, zakaz działalności, brak usunięcia uchybień)."
+ },
+ "art-38a": {
+  "hash": "d483c77387bd99c4398eb849b5c5849c122e1026580c274fbf979252e383e850",
+  "opis": "Niezbywalność uprawnień z koncesji; przejście przy przekształceniach spółek za zgodą Krajowej Rady."
+ },
+ "art-38b": {
+  "hash": "92792583cd2c36073d91c1b82e5c4a636557034af410afe204f5fda378f05795",
+  "opis": "Zmiana koncesji z urzędu po decyzji z Prawa telekomunikacyjnego."
+ },
+ "art-39": {
+  "hash": "f4c14529aa4a45409fba89f42e35f2c836876867fc1ffe8e102b17c71e3caa4f",
+  "opis": "Koncesja na program telewizyjny obejmuje także przekazy tekstowe."
+ },
+ "art-39a": {
+  "hash": "315f853d2c1ccdc5fbfbee739fb17e06b0fc5aa92538626f1cfef2e43d1cfe2f",
+  "opis": "Koncesja na programy poświęcone wyłącznie telesprzedaży lub autopromocji (kablowe i satelitarne) i wyjątki od przepisów."
+ },
+ "art-39b": {
+  "hash": "ed65d7d92ea3aac70037fe5224f1507bd0a4cea467200f87b7a1dc305a745198",
+  "opis": "Nadawca społeczny: kto może wystąpić o uznanie, zwolnienie z opłat koncesyjnych, odebranie statusu."
+ },
+ "art-40": {
+  "hash": "f07fc6df50eeb5d2fa8d96690617c1bbdef9b1f07effd8f22f2defd78ab27856",
+  "opis": "Opłaty za udzielenie koncesji (maksymalne kwoty dla radia i telewizji), waloryzacja i ogłaszanie."
+ },
+ "art-40a": {
+  "hash": "ea5119a0ac1ba1b91ae1a6acc75e6b5211f12a8ab478926760443709eb8e479e",
+  "opis": "Zezwolenie na nabycie udziałów lub akcji w spółce koncesyjnej przez osobę zagraniczną."
+ },
+ "art-40b": {
+  "hash": "5fafbf4b8901754a1229da2b981be906f6154560d258d691c61a840a16935349",
+  "opis": "Kontrola działalności gospodarczej przedsiębiorcy koncesyjnego według Prawa przedsiębiorców."
+ },
+ "art-41": {
+  "hash": "ef29fd9e25810e2f2ff62dd3eee3bb82f5bcbcd366ff5e80d4c7fa96eeddf1ee",
+  "opis": "Rejestr programów rozprowadzanych i telewizyjnych w systemach teleinformatycznych: obowiązek zgłoszenia, organ, postępowanie."
+ },
+ "art-42": {
+  "hash": "b38e0c7ca91b2763b7893a01a93c804e98ded6438c7021a872e28b888dbf0834",
+  "opis": "Opłata 100 zł za wpis programu do rejestru; waloryzacja."
+ },
+ "art-43": {
+  "hash": "70b890584054f27055e78738940f39c48dd495eac39d6b613c7c062c22f4d4bb",
+  "opis": "Obowiązek operatora rozprowadzania programów publicznych (must carry) i programów z ustawy o telewizji cyfrowej."
+ },
+ "art-43a": {
+  "hash": "213ac6f9a9509402148cc6f023eb2f424e65a05baa577ef8d5dd228885718af4",
+  "opis": "Nieodpłatne udostępnianie programów objętych obowiązkiem rozprowadzania na wniosek operatora."
+ },
+ "art-44": {
+  "hash": "e8657a0034ed0b33564120e66e18f27314ab14ba25fe4f9a9357b3c53e184bd8",
+  "opis": "Zgłoszenie do rejestru programu rozprowadzanego: termin (miesiąc przed rozpoczęciem), zawartość, wpis."
+ },
+ "art-44a": {
+  "hash": "661df94ad6b5a8bbb9c6a32531d65074e7e97e5bb509cb02bddc1ef46d31b5f9",
+  "opis": "Zgłoszenie do rejestru programu telewizyjnego rozpowszechnianego wyłącznie w sieci teleinformatycznej."
+ },
+ "art-44b": {
+  "hash": "4c80ab080ba68548b2c31f3d1f0fe02ea2fbab4f63ddba382eb14ce4290ea620",
+  "opis": "Zakaz naruszania integralności usługi medialnej bez zgody dostawcy (zmiany, zakrywanie, modyfikowanie reklam) i wyjątki."
+ },
+ "art-45": {
+  "hash": "8ca10a3b9b7787acb5736bec88bff6d72886af9bc4e1660f83ec8ce5a48d1df1",
+  "opis": "Wykreślenie z rejestru i odmowa wpisu programu (poważne naruszenia art. 18, treści zakazane)."
+ },
+ "art-46": {
+  "hash": "64780bc7f2ba5321937cf58a3a3533bcfba3a81a86be30caa6bc0392e027bb14",
+  "opis": "Delegacja dla Krajowej Rady do wydania rozporządzenia o rejestrze programów (wzory, tryb)."
+ },
+ "art-46a": {
+  "hash": "2f87c48c857ffbf0d660502a03aaec82c96efda5170cf32b7f03773cc2103856",
+  "opis": "Procedura wobec nadawcy z innego państwa UE: zawiadomienie o naruszeniach i wykreślenie programu rozprowadzanego."
+ },
+ "art-46b": {
+  "hash": "4e6d865a133f173e1dc5f21e94ef51410ffc9cb646b2006c4c1904bf66a4ef54",
+  "opis": "Działania Przewodniczącego Krajowej Rady wobec nadawców z państw UE kierujących programy do Polski."
+ },
+ "art-47": {
+  "hash": "192acbab46ce7a6664dbb63bbe634d977f2d19cf7bb9b24c9185d1b61c51e4c0",
+  "opis": "Przepis uchylony."
+ },
+ "art-47a": {
+  "hash": "f28fecac786420f3aa1ce3bc1889a74742cd09ec30834cf82c97bf28d8bf9b52",
+  "opis": "Audiowizualne usługi medialne na żądanie: odpowiedzialność dostawcy za katalog audycji."
+ },
+ "art-47m": {
+  "hash": "4891b074616bf4e432d39331b3b9a1133e84077972a2c2144544475346b0fd36",
+  "opis": "Obowiązki informacyjne dostawcy platformy udostępniania wideo (dane, kontakt, informacje dla użytkowników)."
+ },
+ "art-47b": {
+  "hash": "43a7839d349ad9c52c2ea6cdc1453042883f30436029f2eebdcef6a3b318eda5",
+  "opis": "Obowiązek lub zakaz udostępniania audycji w usłudze na żądanie tylko na podstawie ustawy."
+ },
+ "art-47c": {
+  "hash": "79c8f3c90f0cc4ab6d714778a664ff71844f4e4af1f507f826326f63080d906e",
+  "opis": "Obowiązek informacyjny dostawcy usługi na żądanie: nazwa usługi, dane podmiotu, kontakt."
+ },
+ "art-47ca": {
+  "hash": "e4568633e04164b6972b21916d4464c1ce02d46c81f9c87b9285478fc37c2220",
+  "opis": "Wykaz podmiotów dostarczających usługi medialne na żądanie: zgłoszenie 14 dni przed rozpoczęciem, treść zgłoszenia, zmiany."
+ },
+ "art-47d": {
+  "hash": "a45736bb1e41ffe2673a09edc3baaa738580c9d9fe25339708bd9fea98006e33",
+  "opis": "Lokowanie produktu i sponsorowanie w usługach na żądanie bez naruszania niezależności redakcyjnej."
+ },
+ "art-47e": {
+  "hash": "d36da1e6b37f848d6d7f9a59b396906e2ffc43d4e3fe695f387c2939f617d0dd",
+  "opis": "Ochrona małoletnich w usługach na żądanie: zabezpieczenia techniczne dla treści szkodliwych, oznaczanie audycji."
+ },
+ "art-47f": {
+  "hash": "0237556af4ed85943753eb51b9dac6773ada91f065b25970f228cd9e0fc53a15",
+  "opis": "Promowanie audycji europejskich w usługach na żądanie (udział w katalogu, oznaczanie, wyszukiwanie)."
+ },
+ "art-47g": {
+  "hash": "9be5d513b7cc0249c6f7f7b98797a866f6cf9dd00f52fb31542f14bf4fe54c76",
+  "opis": "Dostępność usług na żądanie dla osób z niepełnosprawnościami wzroku i słuchu (co najmniej 30% katalogu, udogodnienia, informowanie)."
+ },
+ "art-47h": {
+  "hash": "96c84c71b922e6fad54fbfe333196218a0fd8a2146334a51ef820e345b4fe62a",
+  "opis": "Zakaz treści nawołujących do nienawiści lub dyskryminujących w audycjach na żądanie."
+ },
+ "art-47i": {
+  "hash": "443a18f8bef0cd15b9d3ea9d844bae9f11b278ef987915918beb8e0338966fa6",
+  "opis": "Przechowywanie kopii audycji na żądanie przez co najmniej 28 dni od usunięcia."
+ },
+ "art-47j": {
+  "hash": "aead532c99ebdf56342997b2462a02a3bbf138adcb441219bba75f8d14958552",
+  "opis": "Roczne sprawozdanie dostawców usług na żądanie dla Krajowej Rady: termin, zawartość."
+ },
+ "art-47ja": {
+  "hash": "a1f690ee6da61dec0b0f9a3358a60c8a8a6cfb957baff394c761d2247c2b29a6",
+  "opis": "Wykreślenie z wykazu dostawcy usługi na żądanie po powtarzającym się umieszczaniu treści szkodliwych dla małoletnich."
+ },
+ "art-47k": {
+  "hash": "a0ffa470415ced283b1041e4a0ff727d63ce380a68982d1e3894ac07bae21b56",
+  "opis": "Stosowanie do usług na żądanie przepisów o przekazach handlowych, sponsorowaniu i lokowaniu produktu."
+ },
+ "art-47l": {
+  "hash": "e806563e0f729b7ee44df12be3ee5d01f2221167629eb6d7cb87ce21a3a4cd0e",
+  "opis": "Obowiązek lub zakaz umieszczania treści na platformie udostępniania wideo tylko na podstawie ustawy."
+ },
+ "art-47n": {
+  "hash": "e1583037dbaad5ffe59de26142a445e8ea756bea9315f907e5c8f3c24a73e64d",
+  "opis": "Wykaz dostawców platform udostępniania wideo: zgłoszenie 14 dni przed rozpoczęciem, treść zgłoszenia."
+ },
+ "art-47o": {
+  "hash": "234ea6730137cf460b55d29a50b3bc8c9650a4bd3b4b8e4329eff2057ee7a4c9",
+  "opis": "Zakazane treści na platformach udostępniania wideo (zagrażające małoletnim, nawoływanie do nienawiści i inne)."
+ },
+ "art-47p": {
+  "hash": "513f59f0e3f95e43081805215bc1b20c815baedd833b89deb89f2f9c6e42049e",
+  "opis": "Środki ochrony małoletnich na platformach wideo: kontrola rodzicielska, kwalifikowanie i oznaczanie treści."
+ },
+ "art-47q": {
+  "hash": "918166bb2e6e5fc3857e10b726137e2d00302162aef5b33a41b6c37912ee9e40",
+  "opis": "Przekazy handlowe na platformach udostępniania wideo i rozporządzenie Krajowej Rady o ich oznaczaniu."
+ },
+ "art-47r": {
+  "hash": "ea66907620b6705f59a95d2b3e90818323e3482f0c41d87a61dd834bc4d5b277",
+  "opis": "Regulamin platformy udostępniania wideo: wymagane informacje o kwalifikowaniu i oznaczaniu treści."
+ },
+ "art-47s": {
+  "hash": "6fea6a489af03c5a7001398502784a888eca0e6d72d247ea380125eeb708bf92",
+  "opis": "Mechanizmy zgłaszania naruszeń na platformie wideo: odpowiedź w 48 godzin."
+ },
+ "art-47t": {
+  "hash": "04ca47b5d8078182e3ef3f18dfd2a0855a0567e14154950e588679170ffc6a62",
+  "opis": "Obowiązek zablokowania dostępu do niezgodnych z prawem treści po wezwaniu użytkownika."
+ },
+ "art-47u": {
+  "hash": "6c4fc8c070a364fb4ae05fe8f67cb315bbffc59e342247d349bd7cf14cb71ae4",
+  "opis": "Mediacja w sporze użytkownika z dostawcą platformy wideo o rozpatrzenie zgłoszenia."
+ },
+ "art-47v": {
+  "hash": "71b1d47c09b9c029fbf5beee548b3e020685beff370119d6910ecfd57083c9c2",
+  "opis": "Przechowywanie kopii treści z platformy wideo przez co najmniej 28 dni."
+ },
+ "art-47w": {
+  "hash": "504a558108238ff711fb1735501a980fcacbe82ada9dfa9ed22c420695c1f2c6",
+  "opis": "Upowszechnianie przez dostawcę platformy wideo wiedzy o prawach i obowiązkach użytkowników (edukacja medialna)."
+ },
+ "art-52": {
+  "hash": "641be7acebe440ce74bbbc81b755ca869445e15c6ddd16043bc63b12c8e681b6",
+  "opis": "Przestępstwa: rozpowszechnianie programu bez koncesji i rozprowadzanie bez wpisu do rejestru (grzywna, ograniczenie lub pozbawienie wolności)."
+ },
+ "art-53": {
+  "hash": "a5efc30ce9d0aa9f797d34df53c7be4c8a2168baf457537e31a2c3963833735b",
+  "opis": "Kary pieniężne dla nadawców za naruszenia ustawy (do 10% przychodu), zasady wymiaru kary."
+ },
+ "art-53a": {
+  "hash": "342be79b4780f38c61c14d7960978258332aafe301f2490eed1de3c5f9643ed6",
+  "opis": "Kara za rozpowszechnianie programu w systemie teleinformatycznym bez wpisu do rejestru."
+ },
+ "art-53b": {
+  "hash": "e470078ab672a2cb194e577a46dce202bd7512e03cd8c6856643260485123dad",
+  "opis": "Kara dla operatora rozprowadzającego program za naruszenie obowiązku rozprowadzania programów publicznych."
+ },
+ "art-53c": {
+  "hash": "e2f89dfdb9a41a91429a54116b1b7e53c47b971ff56c8ed0e58acafaa7985544",
+  "opis": "Kary dla dostawców audiowizualnych usług medialnych na żądanie za naruszenia ustawy."
+ },
+ "art-53d": {
+  "hash": "cf983f7e82d8089fed21a0793017398192171a9e6ed9c874a5bb1fa46e05eeda",
+  "opis": "Kara do 1000 zł dla osoby kierującej za niezłożenie sprawozdania usługi na żądanie."
+ },
+ "art-53e": {
+  "hash": "dc23474c7f3485c7ed7ae3b36ed3f3f20502a026296d7c59eaae5d73db49b1f4",
+  "opis": "Kary dla dostawców platform udostępniania wideo za naruszenia przepisów rozdziału 6b."
+ },
+ "art-54": {
+  "hash": "406b6aed75888d78ccbcda1aeed943869ad6a1d5188cd9e0f3318ee2f8523c9b",
+  "opis": "Kary pieniężne dla osób kierujących działalnością dostawcy za niewykonanie decyzji Krajowej Rady i niedostarczenie informacji."
+ },
+ "art-55": {
+  "hash": "74ea80e612c75a143da48baf14247faaf2d6f42096331f193608b28592bb130e",
+  "opis": "Kary pieniężne z art. 53 i 54 jako dochód budżetu państwa."
+ },
+ "art-56": {
+  "hash": "295744c241b7e7059228814f5a047aef3ff7921e387ad902a1cbf413943d072b",
+  "opis": "Odwołanie od decyzji Przewodniczącego Krajowej Rady do Sądu Okręgowego w Warszawie (sądu gospodarczego)."
+ },
+ "art-57": {
+  "hash": "38a247b001e195565ca134ae8889b113306b224849df1a556f7e7611d2355d40",
+  "opis": "Przepis pominięty (zmiana innych ustaw)."
+ },
+ "art-63": {
+  "hash": "d734c569c3a095de9cb47d0199f278658224df4e55d4413a09445e17d83e60c3",
+  "opis": "Przepis przejściowy: zniesienie Komitetu do Spraw Radia i Telewizji i przejęcie jego zadań."
+ },
+ "art-64": {
+  "hash": "57e5c61872be3a2ea05798971e885e02d917fcb0e453c1f5c55e5305b5505af5",
+  "opis": "Przepis przejściowy: zawiązanie spółek publicznej radiofonii i telewizji przez ministra Skarbu Państwa."
+ },
+ "art-65": {
+  "hash": "9f15e0770f72ad05da7bdb5bfd00b717b933c71a0c7ecd8904faef9517a8199f",
+  "opis": "Przepis przejściowy: wniesienie mienia PRTV do spółek."
+ },
+ "art-66": {
+  "hash": "5fdb641caf88e5073635291e33f84e17c39bb324ef1f2db45446bc4ad807700d",
+  "opis": "Przepis przejściowy: grunty Skarbu Państwa w zarządzie PRTV jako użytkowanie wieczyste spółek."
+ },
+ "art-67": {
+  "hash": "15433f7a83dcf79409678130349d2b0e52681da1263a7fd92474decbf8d0014c",
+  "opis": "Przepis przejściowy: przejęcie pracowników PRTV przez spółki."
+ },
+ "art-68": {
+  "hash": "be563e7041f75824f53d6f7d9821c30b03771fd5fbb978dea4c96999f6b2d2af",
+  "opis": "Przepis przejściowy: przejście uprawnień i obowiązków z decyzji administracyjnych na spółki."
+ },
+ "art-69": {
+  "hash": "c62157e05e1c90da93f38dc179968aa6f1291b5a5a25d731fb396789ca33ed4b",
+  "opis": "Przepis pominięty."
+ },
+ "art-70": {
+  "hash": "9d98a36de0d2004269580ede7277546ff6c00ba49721e6477494b7edc10d8d13",
+  "opis": "Utrata mocy ustawy o Komitecie do Spraw Radia i Telewizji."
+ },
+ "art-71": {
+  "hash": "98f6dc6a95f3402494673a9623212f6cd4c718c39a8b24cae5bd87a94370ffa6",
+  "opis": "Wejście ustawy w życie (po miesiącu od ogłoszenia, art. 52 od 1 lipca 1993 r.)."
+ },
+ "sekcja:rozdzial-1": {
+  "hash": "5bb5e50cf2bd66b9894f4dc5e084f7c2282b0f54f77f480dac8fd6c408dcc9e8",
+  "opis": "Zadania radiofonii i telewizji, zakres stosowania ustawy, słowniczek (art. 1–4)."
+ },
+ "sekcja:rozdzial-2": {
+  "hash": "47d8d63cc94b22dd06c5ea5c4916b7136eeb74adfa34453b6b54d3e67ecb5b8e",
+  "opis": "Krajowa Rada Radiofonii i Telewizji: skład, status członków, zadania, uchwały (art. 5–12)."
+ },
+ "sekcja:rozdzial-3": {
+  "hash": "56a8e6fcc3961a69cd914ab4dbba56b3292308e2b7320364c3cae7e3b2afe601",
+  "opis": "Programy radiowe i telewizyjne: obowiązki nadawców, kwoty audycji, reklama, sponsoring, lokowanie, dostępność (art. 13–20c)."
+ },
+ "sekcja:rozdzial-4": {
+  "hash": "75c513f2071787e2c0e6561978f8524391b85aa494173dbe09fc0c5d8579f786",
+  "opis": "Publiczna radiofonia i telewizja: misja, karta powinności, spółki, organy, finansowanie (art. 21–32)."
+ },
+ "sekcja:rozdzial-5": {
+  "hash": "a96be0872134edd180a032d551a2e29de25840b6dd63960acd622a48268997be",
+  "opis": "Koncesje na rozpowszechnianie programów: tryb, przetarg, treść, cofnięcie, opłaty (art. 33–40b)."
+ },
+ "sekcja:rozdzial-6": {
+  "hash": "90afc81c3e3c964c84110b84ae5b1a48edd844000b3877a996e96a3b812eda5e",
+  "opis": "Rejestr programów w sieci teleinformatycznej i rozprowadzanych; obowiązek rozprowadzania programów publicznych (art. 41–47)."
+ },
+ "sekcja:rozdzial-6a": {
+  "hash": "7aa2001b658ce666f31dbdce7cc2b596aeaec85aa3b521610a5c3a3137430509",
+  "opis": "Audiowizualne usługi medialne na żądanie: obowiązki dostawców, ochrona małoletnich, dostępność (art. 47a–47k)."
+ },
+ "sekcja:rozdzial-6b": {
+  "hash": "16355e7ae3c366881f7746ec80927a8464d699251a880f689c479a0c82874863",
+  "opis": "Platformy udostępniania wideo: obowiązki dostawców, ochrona małoletnich, zgłaszanie naruszeń (art. 47l–47w)."
+ },
+ "sekcja:rozdzial-8": {
+  "hash": "37986711406ad11491d6b26266e5daa7f5b9351c4956ff81cea1babebfb7ef1b",
+  "opis": "Odpowiedzialność prawna: przestępstwa, kary pieniężne, odwołania (art. 52–56)."
+ },
+ "sekcja:rozdzial-9": {
+  "hash": "b070960574e9c25e0fac92b1c1c65ff56d5244a5c2e014a1624ee04b06d0b0ec",
+  "opis": "Zmiany w innych przepisach, przepisy przejściowe i końcowe (art. 57–71)."
+ }
+}

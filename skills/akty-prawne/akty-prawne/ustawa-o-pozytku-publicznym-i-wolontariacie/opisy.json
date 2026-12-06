@@ -1,0 +1,526 @@
+{
+ "sekcja:dzial-i": {
+  "hash": "b867412da63deb3edf87aa722dc7ea20215505ea6979ac88cc1be0cd532f3742",
+  "opis": "Przepisy ogólne (art. 1–5c). Opis z tytułu działu."
+ },
+ "sekcja:dzial-ii-rozdzial-1": {
+  "hash": "cb5abfdf52a44ab38149572a07770a62ebbe1196c182bbc1ac671576afcd2d3b",
+  "opis": "Działalność odpłatna i nieodpłatna pożytku publicznego (art. 6–10a)."
+ },
+ "sekcja:dzial-ii-rozdzial-2": {
+  "hash": "4490e5045d7d4e8e61a09ae40709557335fe9e1e00321eaa43e089aa4427ab35",
+  "opis": "Prowadzenie działalności pożytku publicznego na podstawie zlecenia realizacji zadań publicznych (art. 11–19a)."
+ },
+ "sekcja:dzial-ii-rozdzial-2a": {
+  "hash": "49dd96179ec8f27008cb884ac7028baf7a317537e33b21cdfd8a695634990eba",
+  "opis": "Inicjatywa lokalna (art. 19b–19h)."
+ },
+ "sekcja:dzial-ii-rozdzial-3": {
+  "hash": "7bc38ce0ae3ce0e19334031128db22268b121fbfbce10bdde799f2ef4b016b51",
+  "opis": "Organizacje pożytku publicznego (art. 20–27c)."
+ },
+ "sekcja:dzial-ii-rozdzial-4": {
+  "hash": "16a28a8a5177a7c39a9f48ff24809eb1b6b5ec4a9cb6981e86e788ab82270b41",
+  "opis": "Nadzór (art. 28–34)."
+ },
+ "sekcja:dzial-ii-rozdzial-4a": {
+  "hash": "0f0b2c46911f289bf54951376988473086beec2e997810ac574ddccf69f1d795",
+  "opis": "Organizacja i tryb działania Komitetu (art. 34a–34h)."
+ },
+ "sekcja:dzial-ii-rozdzial-5": {
+  "hash": "425195d89bb66337a815fcd07a53f8b7fdc09460bcbfc21e90e056ba4259a84b",
+  "opis": "Rada Działalności Pożytku Publicznego (art. 35–41)."
+ },
+ "sekcja:dzial-ii-rozdzial-5a": {
+  "hash": "e7de03a68ecc64bd436bb9e4e21700066d6c6c27472ea4af4aa4079aad6d36e1",
+  "opis": "Rada Dialogu z Młodym Pokoleniem (art. 41-1–41-4)."
+ },
+ "sekcja:dzial-ii-rozdzial-6": {
+  "hash": "e68086db5b220f720a3a30b41065968de39cced3224ced9d5861167f8c7f3b58",
+  "opis": "Wojewódzkie, powiatowe i gminne rady działalności pożytku publicznego (art. 41a–41j)."
+ },
+ "sekcja:dzial-ii-rozdzial-7": {
+  "hash": "7c1b310ad6ca2e3d06106278aaa5d359bcb8ce847a00ed1b1b7c4488ef8a19cc",
+  "opis": "Pełnomocnicy wojewody do spraw społeczeństwa obywatelskiego (art. 41k–41l)."
+ },
+ "sekcja:dzial-iii-rozdzial-1": {
+  "hash": "d5bef7a1b2f33640a6cd0031f62e0248314cb477b06790ec265dceb3154fba60",
+  "opis": "Wolontariat: przepisy ogólne (art. 42–44)."
+ },
+ "sekcja:dzial-iii-rozdzial-2": {
+  "hash": "51e90aafb0904a05798dd1ec6bff95895d4859035250624e8a8448154d81bcc3",
+  "opis": "Wolontariat: przepisy szczególne (art. 45–53)."
+ },
+ "sekcja:dzial-ii": {
+  "hash": "92b604b47a4e0eb5a24dcb6be767cf97c52488b9afd604b9a5ae620b60cefe7d",
+  "opis": "Działalność pożytku publicznego (art. 6–41l). Opis z tytułu działu."
+ },
+ "sekcja:dzial-iii": {
+  "hash": "266d2e9029ce255db9f52f20dc8bf3f465396cdfac2dbd6320846451ff4fd6c0",
+  "opis": "Wolontariat (art. 42–53). Opis z tytułu działu."
+ },
+ "art-1": {
+  "hash": "ef80052a012e73e226ad4b088fd86e0762e9625fdf525469df8edc74515bf1a0",
+  "opis": "Zakres ustawy: zasady działalności pożytku publicznego organizacji pozarządowych, współpracy administracji z organizacjami, statusu organizacji pożytku publicznego, nadzoru i rad działalności pożytku publicznego oraz warunków pracy wolontariuszy."
+ },
+ "art-1a": {
+  "hash": "23456cbfa9e31a09403ef299257864ad568ad26a4b04c4a4b5914edb3080bfc1",
+  "opis": "Komitet do spraw Pożytku Publicznego jako organ administracji rządowej właściwy w sprawach pożytku publicznego i wolontariatu."
+ },
+ "art-2": {
+  "hash": "f35fc4bcb3ec82948e40b76d05c4250333675b986fe352bc8a4a803479f73ad0",
+  "opis": "Słowniczek: dotacja, środki publiczne, wolontariusz, inicjatywa lokalna, operator i realizator projektu, projekt, Narodowy Instytut Wolności."
+ },
+ "art-3": {
+  "hash": "7e5d5feeafaf70c650cc487130809775ac9d0e976fbcbde69e85efd9c277cb5f",
+  "opis": "Kto jest organizacją pozarządową (nieprowadzące działalności zarobkowej fundacje i stowarzyszenia, z wyłączeniem jednostek sektora finansów publicznych i partii) oraz kto jeszcze może prowadzić działalność pożytku publicznego (kościoły, spółdzielnie socjalne, kluby sportowe itp.)."
+ },
+ "art-4": {
+  "hash": "4f770e4221099abcbad633c3b5feb708b523698182b29c4d474c2b5cfdb392b2",
+  "opis": "Sfera zadań publicznych: lista 34 obszarów, od pomocy społecznej, przez zdrowie, kulturę i edukację, po ekologię, ratownictwo, prawa konsumentów i wolontariat; Rada Ministrów może dodać inne zadania."
+ },
+ "art-4a": {
+  "hash": "b1bf76ea7b9bdd49a5ec2a613f18a9e4f5875ff9a3863609dc76660075941d7b",
+  "opis": "Obowiązek udostępniania informacji publicznej przez organizacje pozarządowe wykonujące zadania publiczne lub dysponujące majątkiem publicznym."
+ },
+ "art-4b": {
+  "hash": "ba7539fb943353814c65627713ffa24fc6ea70ee76df6d15f5bad0790b5cfaef",
+  "opis": "Sposoby udostępniania informacji publicznej przez organizacje: w BIP, na własnej stronie internetowej albo na wniosek."
+ },
+ "art-4c": {
+  "hash": "d0d91800905845998124b54fe23516bea48ea6dc64bb79e5ff6ce967e65ae72a",
+  "opis": "Odesłanie do ustawy o dostępie do informacji publicznej w zakresie nieuregulowanym w tej ustawie."
+ },
+ "art-4d": {
+  "hash": "c467dfc59f356158112802eb61b7795f40362b15c5f3356f458581c1e02e453c",
+  "opis": "Opieka nad Polonią i Polakami za granicą sprawowana przez Senat i ministra spraw zagranicznych, realizowana przez zlecanie zadań organizacjom w formie powierzenia lub wsparcia wraz z dotacją."
+ },
+ "art-5": {
+  "hash": "23fd81a043e34bc8bd7228eede87ee9ec423b4d86747c0ebf3ca36a720d6c8b6",
+  "opis": "Współpraca administracji z organizacjami: formy (zlecanie zadań, konsultacje projektów aktów prawnych, wspólne zespoły, umowy o inicjatywie lokalnej, partnerstwo), zasady (pomocniczość, partnerstwo, jawność) i jednostki prowadzone wspólnie."
+ },
+ "art-5a": {
+  "hash": "4bc8afb5dfe3ef9f168c1178d0b3635740c3714ae03542991345c48dc8f61609",
+  "opis": "Roczny i wieloletni program współpracy samorządu z organizacjami: uchwalany do 30 listopada, zawartość programu oraz obowiązkowe sprawozdanie za poprzedni rok do 31 maja."
+ },
+ "art-5b": {
+  "hash": "e2ce925fafd3efe026c2a7d16c5f79e325de247e0db4e2714e0649b65a279485",
+  "opis": "Roczne lub wieloletnie (do 5 lat) programy współpracy ministra lub wojewody przyjmowane zarządzeniem po konsultacjach; coroczne sprawozdanie do 30 kwietnia."
+ },
+ "art-5c": {
+  "hash": "a9734fc9b0f275cefcd2d948b587fc93838a69ca6e11e55c8b352454e251a0ab",
+  "opis": "Resortowe programy wspierania rozwoju organizacji pozarządowych, opracowywane przez ministra po opinii Rady Działalności Pożytku Publicznego."
+ },
+ "art-6": {
+  "hash": "3bd0d3baf3837a127b500132bd59237addf04ecd4d439f86f266ccafa50fb912",
+  "opis": "Działalność pożytku publicznego jako zasadniczo nie działalność gospodarcza; może być nieodpłatna lub odpłatna."
+ },
+ "art-7": {
+  "hash": "9a9b339984501e8c906835988b22cf0be46357923fd570a7a05088f0405723c4",
+  "opis": "Definicja działalności nieodpłatnej pożytku publicznego (za zadania, za które nie pobiera się wynagrodzenia)."
+ },
+ "art-8": {
+  "hash": "4b339ca63b2fbe6a764e245113cb6f1653cdc6dfda37e2269b26aa96925fedf2",
+  "opis": "Definicja działalności odpłatnej pożytku publicznego (wynagrodzenie za zadania, sprzedaż towarów i usług w zakresie rehabilitacji i integracji zawodowej, sprzedaż darowizn); przychód służy wyłącznie działalności pożytku publicznego."
+ },
+ "art-9": {
+  "hash": "bd0acab56b19a80e701495ba1e8dcd42f3c2baa62af376828eee9b3069a9cb32",
+  "opis": "Kiedy działalność odpłatna staje się działalnością gospodarczą (wynagrodzenie wyższe od kosztów lub wynagrodzenie pracowników ponad 3-krotność średniej w sektorze przedsiębiorstw); obowiązek wpisu do rejestru przedsiębiorców i zakaz łączenia działalności odpłatnej i gospodarczej w tym samym przedmiocie."
+ },
+ "art-10": {
+  "hash": "4b916436ef9064889cb66fa1895277e9244255a3ff72cc55a678962e04534b81",
+  "opis": "Obowiązek rachunkowego wyodrębnienia nieodpłatnej, odpłatnej i gospodarczej działalności oraz określenie jej zakresu w statucie."
+ },
+ "art-10a": {
+  "hash": "3da8265bdc6f43b0f1da6b88d409c5c402a1672a277767643421610c432281cd",
+  "opis": "Uproszczona ewidencja przychodów i kosztów: kto może ją prowadzić (warunki, w tym limity przychodów 100 000 zł i 1 000 000 zł), jak zawiadomić urząd skarbowy i kiedy zrezygnować; zmiany wprowadzane później ustawą z 2024 r. (uwagi w przypisach)."
+ },
+ "art-11": {
+  "hash": "e950710e6d03ee2b0fca31d503e3105967e1cacbec3b5a2fed358df163f2f1c0",
+  "opis": "Zlecanie zadań publicznych organizacjom: wsparcie lub powierzenie zadania po otwartym konkursie ofert (lub w trybach art. 11a–11c, 19a); obsługa konkursu, możliwość unieważnienia i zasada wysokiej jakości wykonania."
+ },
+ "art-11a": {
+  "hash": "adb672d966d0d0c2bf9cf2b30586947250977f6d1e53913873167baa633f40ed",
+  "opis": "Zlecanie zadań bez konkursu w razie klęski żywiołowej, katastrofy naturalnej lub awarii technicznej."
+ },
+ "art-11b": {
+  "hash": "539dcd428c95b826cc1d16369ae3784cbf088d0069b65697ccdbfb0f27d577ac",
+  "opis": "Zlecanie zadań bez konkursu przez Prezesa Rady Ministrów z uwagi na ważny interes społeczny lub publiczny; ograniczenie dofinansowania inwestycji do 80% kosztorysu (z wyjątkami)."
+ },
+ "art-11c": {
+  "hash": "5886d45f533786fb2e243cf212c745009daea709c82dc1169922cc875d28f4a6",
+  "opis": "Zlecanie bez konkursu zadań ochrony ludności i ratownictwa ministrowi właściwemu do spraw wewnętrznych podmiotom ratownictwa górskiego i wodnego, straży pożarnej i PCK."
+ },
+ "art-11d": {
+  "hash": "d218dc0adba5ab7bbb897b1943ab74a96e9d98b01c7ff53e4ed9432122e94f8e",
+  "opis": "Stosowanie przepisów o ocenie ofert, umowach i sprawozdaniach do zadań zlecanych w trybach art. 11a–11c."
+ },
+ "art-12": {
+  "hash": "96f2cc0ea8631eba56ace6d728b40198cfefa2475d01d9b01898b27bfe4d1ac3",
+  "opis": "Wniosek organizacji o realizację zadania z własnej inicjatywy: wymagana treść wniosku i rozpatrzenie przez organ w ciągu miesiąca."
+ },
+ "art-13": {
+  "hash": "ada56329ef7c766ff634d48b086f7dcc4849fc2b3dadba6f837608c2e8cda538",
+  "opis": "Ogłaszanie otwartego konkursu ofert: termin składania ofert (co najmniej 21 dni), zawartość ogłoszenia, miejsca publikacji."
+ },
+ "art-14": {
+  "hash": "1c86ab5e84026bbd17b1996e6841f7fa4277acb6516e88acd907422f06bbad6b",
+  "opis": "Wymagana treść oferty (zakres, termin, kalkulacja kosztów, doświadczenie, zasoby, deklaracja odpłatności) oraz oferta wspólna i odpowiedzialność solidarna organizacji."
+ },
+ "art-15": {
+  "hash": "dbc301675e302fb2ecc339a733bbdbe973bf2c1fbb659e81c6282b2edf0de138",
+  "opis": "Zasady oceny ofert przez organ (możliwość realizacji, kalkulacja, jakość i kwalifikacje, wkład własny i wolontariat, rzetelność w poprzednich zleceniach) oraz skład i zasady pracy komisji konkursowej (w tym przedstawiciele organizacji i wyłączenia osób)."
+ },
+ "art-16": {
+  "hash": "58c021bc6c38765be0b7c422eb59fb619481a1e194a70909f0fb981ac8277cf6",
+  "opis": "Umowa o wsparcie lub powierzenie zadania publicznego: forma pisemna pod rygorem nieważności, czas (do 5 lat), zakaz podwykonawstwa bez zgody i wyodrębnienie środków w ewidencji."
+ },
+ "art-16a": {
+  "hash": "391032170cc3664a17904abb0f8cd5fe25344c5d2eaee4bac8f7433d6b517b16",
+  "opis": "Zlecanie projektów: operator projektu wybiera realizatorów w konkursie i przekazuje im środki w ciągu 14 dni od umowy."
+ },
+ "art-17": {
+  "hash": "06d3f50edf21a7e0e7c4261e15dba042548ce8ea7063b5503aef2aac9159f4f9",
+  "opis": "Kontrola i ocena realizacji zadania przez organ zlecający: stopień realizacji, efektywność, wydatkowanie środków, dokumentacja."
+ },
+ "art-18": {
+  "hash": "bbba2fe3001d7db4469e8c593c0c8605dbe9e33ea27cb1e480853ecf72243b35",
+  "opis": "Sprawozdanie z wykonania zadania: termin 30 dni po zakończeniu, okres roczny, częściowe sprawozdania na wezwanie, zawartość (w tym dodatkowe dane o realizatorach dla operatora projektu)."
+ },
+ "art-18a": {
+  "hash": "b28d8d785a716230e11c74ccc53aced53e61ac2bccc801872e4e1a423cffc6ed",
+  "opis": "Unieważnienie otwartego konkursu ofert, gdy nie złożono ofert albo żadna nie spełnia wymagań ogłoszenia."
+ },
+ "art-19": {
+  "hash": "6cb19fc8595bc4442bc9cf6637225a60d56b53fa851b759243bb7063263ec17f",
+  "opis": "Wzory ofert, umów i sprawozdań określa rozporządzenie Przewodniczącego Komitetu."
+ },
+ "art-19a": {
+  "hash": "1dbbcde8fb4e1cb6ac0f67652948a5e55aa9a7eab2e5ae1960666cdcd5fcf52e",
+  "opis": "Zlecanie zadań lokalnych do 10 000 zł bez konkursu przez samorząd (uproszczona procedura z 7-dniowym okresem na uwagi): limit 20 000 zł rocznie na jeden podmiot i 20% dotacji planowanych na zadania; uproszczone wzory oferty i sprawozdania."
+ },
+ "art-19b": {
+  "hash": "2eea29949b5575b70860a39f154fb10cbcf1e99a0472ebbfd00a289a5c31b85a",
+  "opis": "Inicjatywa lokalna: wniosek mieszkańców o zadanie publiczne w określonych obszarach (drogi, kultura fizyczna, ochrona przyrody, porządek, rewitalizacja itp.)."
+ },
+ "art-19c": {
+  "hash": "f98bafed5e5a4eb6b8ff95838ea591945b7e9c7849f6a2ae79f0e6241c9febf8",
+  "opis": "Tryb oceny wniosków o inicjatywę lokalną; samorząd określa kryteria, z naciskiem na pracę społeczną."
+ },
+ "art-19d": {
+  "hash": "bc2c4f455dad5b86836f7095f67a51d5ab63001c6a1c18f34608bb5b8d48dd36",
+  "opis": "Umowa o wykonanie inicjatywy lokalnej zawierana na czas określony po uwzględnieniu wniosku."
+ },
+ "art-19e": {
+  "hash": "a9f5a004f5e6ccebebf20b5d0ad4fb1cb8164b83a4a75102b38bd21785468d4a",
+  "opis": "Zobowiązanie wnioskodawcy: praca społeczna lub świadczenia pieniężne albo rzeczowe."
+ },
+ "art-19f": {
+  "hash": "3bad8a41c7f5b3bd2da845389663bc597daec5e0b80535613fb65244079abb20",
+  "opis": "Samorząd może udostępnić wnioskodawcy rzeczy niezbędne do realizacji inicjatywy na czas umowy."
+ },
+ "art-19g": {
+  "hash": "722f6e2baddf6b5b24edf11b2d7d4b85a52ed0e710f7ab3b96b3369e2e58f83e",
+  "opis": "Samorząd i wnioskodawca wspólnie przygotowują harmonogram i kosztorys inicjatywy."
+ },
+ "art-19h": {
+  "hash": "279f66b41d4c7fd797d12c4f2c29dfe82ea0408a4bc38558ea9fa5b9761ae9dc",
+  "opis": "Do umowy o inicjatywę lokalną stosuje się w zakresie nieuregulowanym przepisy Kodeksu cywilnego."
+ },
+ "art-20": {
+  "hash": "4a333fe5c94a13e795ba5bf3fa3eddd422b2df8ab2fb579e7a0cc5bb5578973f",
+  "opis": "Warunki uzyskania statusu organizacji pożytku publicznego: działalność na rzecz społeczności (także grupy w trudnej sytuacji), limit działalności gospodarczej, organ kontroli, zakaz preferencji dla członków, osób bliskich i pracowników."
+ },
+ "art-21": {
+  "hash": "549796f4c6bbb8b3322de1361911242d53bfc7b1b65d209de8dc8f87367b7a45",
+  "opis": "Wyodrębnienie działalności pożytku publicznego w fundacjach i stowarzyszeniach (organizacje pozarządowe z art. 3 ust. 3 pkt 1)."
+ },
+ "art-22": {
+  "hash": "c5906bc75be6d8e8e777af5f26d4337a50ac65e9ff05b94b7e363fe39872f8b3",
+  "opis": "Nabywanie i utrata statusu organizacji pożytku publicznego (wpis do KRS, 2 lata działalności, wykreślenia), oraz przekazywanie niewydatkowanego 1,5% podatku do Funduszu Wspierania Organizacji Pożytku Publicznego."
+ },
+ "art-22a": {
+  "hash": "2711f4ece2ba6e5781d2b90ff3b0099bf2af051f7d15799b6b385cec608318bc",
+  "opis": "Ponowne uzyskanie statusu organizacji pożytku publicznego po wykreśleniu: warunki i okresy karencji (2 lata)."
+ },
+ "art-23": {
+  "hash": "1bdb5419a995bae2828ae2e257453059f35c44fd5a0a67c184ec4cee6bbcc807",
+  "opis": "Sprawozdania organizacji pożytku publicznego: roczne merytoryczne i finansowe (dla działalności wyodrębnionej przy podmiotach z art. 3 ust. 3 pkt 1) oraz ich publikacja w internecie i BIP."
+ },
+ "art-24": {
+  "hash": "fb426565b38f689efde48989e00dc8c02e4363e1ca3b31afb3cacac14d5aebd1",
+  "opis": "Zwolnienia podatkowe organizacji pożytku publicznego (podatek dochodowy, od nieruchomości, od czynności cywilnoprawnych, opłata skarbowa, sądowa) oraz możliwość nabycia prawa użytkowania nieruchomości Skarbu Państwa; utrata zwolnień po utracie statusu."
+ },
+ "art-25": {
+  "hash": "ea86aa0dbaa85cfd98c6adf2025034a3d3c364c52085048f2eb33c2491c5151e",
+  "opis": "Osoby odbywające służbę zastępczą mogą pracować w organizacji pożytku publicznego."
+ },
+ "art-26": {
+  "hash": "66c14c202fbeb181b7625c3c8be283503ed09297fdf2999825ce1e03964337d0",
+  "opis": "Obowiązek jednostek publicznej radiofonii i telewizji umożliwienia organizacjom nieodpłatnego informowania o działalności."
+ },
+ "art-27": {
+  "hash": "435c7a5d3a317085864bac8ea7167623cf972cb05d324f1c4ca413dec9c210fa",
+  "opis": "1,5% podatku dochodowego od osób fizycznych: możliwość przekazania organizacji, zasady wykorzystania środków, zwrot środków wydatkowanych niezgodnie z przeznaczeniem, wykazy i informacje publikowane przez ministra i Dyrektora Narodowego Instytutu."
+ },
+ "art-27a": {
+  "hash": "a12ca62366fca5a7afdb65c1bd7e44c50b5e17a1c1c8639e065a2eb910ac0c17",
+  "opis": "Wykaz organizacji pożytku publicznego uprawnionych do otrzymania 1,5% podatku: warunki wpisu (terminowe sprawozdania, brak likwidacji i upadłości), zawartość wykazu i zgłoszenie numeru rachunku do 30 czerwca."
+ },
+ "art-27aa": {
+  "hash": "4ff18db81a48401b83955364f4e435a784e324760102d746538089b9932d48d5",
+  "opis": "Zakaz wzywania do przekazania 1,5% podatku organizacjom spoza wykazu lub przez nie; środki trafiające do organizacji spoza wykazu idą do Funduszu Wspierania."
+ },
+ "art-27ab": {
+  "hash": "8a1249746a28c210edcfd1ebeeeb0ac933532e1c68493e0a5153de4093d77556",
+  "opis": "Fundusz Wspierania Organizacji Pożytku Publicznego: cele, dysponent (Dyrektor Narodowego Instytutu), źródła przychodów (m.in. niewydatkowany 1,5% i kary) i zasady wsparcia w trybie konkursu."
+ },
+ "art-27b": {
+  "hash": "d69b4c806ede26ff43413b3f613e7950b8de85fe6ba33f2484c0e04460284876",
+  "opis": "Odpowiedzialność członków organów zarządzających, kontroli i nadzoru oraz likwidatorów za szkody wyrządzone organizacji (także przy społecznym wykonywaniu funkcji)."
+ },
+ "art-27c": {
+  "hash": "b129111724dcb75e814ac7be3c00d92353f730982e92fe3b85f16e5a32cdee9d",
+  "opis": "Zasady promocji 1,5% podatku przez organizacje: obowiązkowa informacja o finansowaniu i obowiązek informacji w programach do rozliczeń podatkowych."
+ },
+ "art-28": {
+  "hash": "8c28d99e734e29c09ff7b3a43c357c084808ed34c0e11a06bbff9e93549caf33",
+  "opis": "Nadzór nad działalnością organizacji pożytku publicznego sprawuje Przewodniczący Komitetu do spraw Pożytku Publicznego."
+ },
+ "art-29": {
+  "hash": "4dd94da7bd39593035cde2ad284503db82411b2032ad9728563fc366671f01df",
+  "opis": "Kontrola organizacji pożytku publicznego: z urzędu lub na wniosek, możliwość powierzenia kontroli wojewodzie lub Dyrektorowi Narodowego Instytutu, wymagane upoważnienie."
+ },
+ "art-29a": {
+  "hash": "8c2de7358dc1f73ba32aee1879ac24b70aa35211d314ac86acad13051a23d87b",
+  "opis": "Limity kontroli: jednoczesna kontrola tej samej organizacji zakazana, łącznie do 24 dni roboczych w roku, powtórna kontrola do 7 dni przy rażącym naruszeniu."
+ },
+ "art-30": {
+  "hash": "157188d64eb7aef6c93f796f4dc4f64d4e270e68418fd1bf8929a5e02ca0fc1b",
+  "opis": "Uprawnienia kontrolujących: wstęp na teren działalności, żądanie wyjaśnień i dokumentów, obecność przedstawiciela organizacji."
+ },
+ "art-31": {
+  "hash": "d2d22fb1d0c51a1af9e4ce8d469122162e1c6c3e11169b038c8783e3d2404583",
+  "opis": "Protokół kontroli: podpisywanie, prawo złożenia wyjaśnień lub zastrzeżeń w 14 dni i stanowisko kontrolujących."
+ },
+ "art-32": {
+  "hash": "0f1fa752e7cda062d383398571ea148401ba5b10a39ff89bbcb2596302d9e442",
+  "opis": "Wystąpienie pokontrolne: zawartość (stan faktyczny, uchybienia, przyczyny, odpowiedzialni) i termin usunięcia uchybień (nie krócej niż 30 dni)."
+ },
+ "art-33": {
+  "hash": "fb7704af3544864cff9cb066c6866704ff05990f7f86558f5c79165534165c2d",
+  "opis": "Działania po kontroli: przekazanie wystąpienia w 14 dni, wniosek o wykreślenie z KRS w razie nieusunięcia uchybień lub rażącego naruszenia prawa albo niespełniania warunków statusu."
+ },
+ "art-33a": {
+  "hash": "37960032f26b7784f459edd4e7064191625330cc4ca685d86133d1df4a4c5423",
+  "opis": "Działania Dyrektora Narodowego Instytutu wobec organizacji naruszających obowiązki sprawozdawcze, zbiórek publicznych, wymogi zdrowotne, podatkowe, składkowe i AML; wezwanie i wniosek o wykreślenie z KRS po 30 dniach."
+ },
+ "art-33aa": {
+  "hash": "34572536ff7e81777b1e8cc9ad1c5c654236fb140e1500809cd0c42d2dc26e28",
+  "opis": "Wykreślenie organizacji z KRS na wniosek Dyrektora Narodowego Instytutu, gdy sąd lub organ wskazał naruszenie wymogów statusu (art. 20)."
+ },
+ "art-33b": {
+  "hash": "542b1668ea374b7aebf19afbf1c3c5cbe17c2bd3e163fea34ad23f3bbf73c91a",
+  "opis": "Rozporządzenie Przewodniczącego Komitetu o trybie kontroli i wzorze upoważnienia."
+ },
+ "art-34": {
+  "hash": "d71fa111694b923c1064dd1073c391f77ff0e1ccd48e9c36b49b30705fad0988",
+  "opis": "Stosowanie przepisów o finansach publicznych w nadzorze wydatkowania środków; odrębne uprawnienia innych organów nie są wyłączone."
+ },
+ "art-34a": {
+  "hash": "8612c125891125b5eb2938878c0f52dabb8db97d5724cb157454a43eb4ad5903",
+  "opis": "Skład Komitetu do spraw Pożytku Publicznego: przewodniczący (członek Rady Ministrów), wiceprzewodniczący, ministrowie oraz Dyrektor Narodowego Instytutu."
+ },
+ "art-34b": {
+  "hash": "887d876ece10d185f9ad00ccf2a02d6f0b45d3e944293a196bbac632d971fa61",
+  "opis": "Zadania Komitetu: koordynowanie współpracy z organizacjami, przygotowywanie programów rozwoju społeczeństwa obywatelskiego, opiniowanie projektów prawa i umów międzynarodowych."
+ },
+ "art-34c": {
+  "hash": "8d35dc4bb01ad86c057ef6684f4305caa39bdae7901f4f6e837f9ccaef1fc424",
+  "opis": "Kierowanie pracami Komitetu przez przewodniczącego i tworzenie zespołów roboczych."
+ },
+ "art-34d": {
+  "hash": "48320dd3fae2b626c065b4a3d5c6e57dfc0b61d38c36b946aae2b47881198284",
+  "opis": "Zasady podejmowania uchwał Komitetu: głosowanie jawne, zwykła większość, kworum z udziałem przewodniczącego."
+ },
+ "art-34e": {
+  "hash": "52ae0b7737b23e708968d09b6e56222a16e0bac70bb344745fa9d181a5341c5d",
+  "opis": "Regulamin pracy Komitetu uchwalany na pierwszym posiedzeniu."
+ },
+ "art-34f": {
+  "hash": "79d46a986508ec58411aca9088fb90be7f37b8b48b6ce93965d900a08dd833e2",
+  "opis": "Plan prac Komitetu przyjmowany przez Komitet i zatwierdzany przez Radę Ministrów."
+ },
+ "art-34g": {
+  "hash": "c8e4685069d23e8aee60aeef4ae606f076658bb1ee8f5a0084e781e45028176c",
+  "opis": "Obsługa Komitetu przez Kancelarię Prezesa Rady Ministrów i jej finansowanie z budżetu państwa."
+ },
+ "art-34h": {
+  "hash": "888fa452675081c609091bcadba1e26a14f4b4bff8edf4762ec843fdc81845c9",
+  "opis": "Roczne sprawozdanie Przewodniczącego Komitetu dla Rady Ministrów do 30 czerwca."
+ },
+ "art-35": {
+  "hash": "e37ef3c244b6d62404dda35ba18af8bfbf3f42b722b9b6bb185bbaa90becf0e9",
+  "opis": "Rada Działalności Pożytku Publicznego jako organ opiniodawczo-doradczy: zadania (opinie o projektach i programach, spory, analiza kontroli, standardy, wybór przedstawicieli do komitetów monitorujących), kadencja 3 lata i termin opinii 30 dni."
+ },
+ "art-36": {
+  "hash": "fbb7ddf88aec4ef277c203455a9fe7661b7758ee5220a7f477f6d435e2c8db5c",
+  "opis": "Skład Rady (co najmniej 20 członków, co najmniej połowa to przedstawiciele organizacji), zasady powoływania (poparcie 20 organizacji) i odwoływania członków przed upływem kadencji."
+ },
+ "art-37": {
+  "hash": "e2faa88004de8e4576cdce29d79fe3ae6160d90c89e7d7fe3de0dad5c4ca1adc",
+  "opis": "Zwoływanie posiedzeń Rady przez przewodniczącego lub na wniosek co najmniej jednej czwartej członków."
+ },
+ "art-38": {
+  "hash": "cec90c433a5de350ae891fcf293294bd7dadff632809c065f79e96afcdcb35bf",
+  "opis": "Uprawnienia Rady: powoływanie ekspertów, zapraszanie gości, zlecanie badań i ekspertyz."
+ },
+ "art-39": {
+  "hash": "6c887fe742d27f70b6e81a5ff2a3b1a09ec915011bdfc3b3a4c543f649205b4d",
+  "opis": "Finansowanie Rady z budżetu państwa, diety i zwrot kosztów podróży członków oraz zwolnienie pracowników z pracy na posiedzenia."
+ },
+ "art-40": {
+  "hash": "4065756bfd500716f6ace26efea9183ad2d2018fd02c5ec960f623f2fea49431",
+  "opis": "Rozporządzenie Przewodniczącego Komitetu o trybie powoływania, organizacji i pracy Rady."
+ },
+ "art-40a": {
+  "hash": "afdc9282beb78a5dd5c2095955c5ad39db630f96ba7eeca5caacd06937934208",
+  "opis": "Sprawozdanie Rady z działalności na koniec kadencji."
+ },
+ "art-41": {
+  "hash": "43b58afbe7d248b38da7de8a86f8da9160c884f195a63554ed8c29d53cd1ac1c",
+  "opis": "Obsługa administracyjno-biurowa Rady przez Kancelarię Prezesa Rady Ministrów."
+ },
+ "art-41-1": {
+  "hash": "42285e3c040541877102c62413792eae18709abc4a8460dabfcf93eaf7b330bf",
+  "opis": "Rada Dialogu z Młodym Pokoleniem jako organ opiniodawczo-doradczy Przewodniczącego Komitetu: zadania dotyczące młodego pokolenia i partycypacji młodych ludzi, kadencja 2 lata, termin opinii 30 dni."
+ },
+ "art-41-2": {
+  "hash": "421ec0e2a44d8aed79e55cb202f451f70c0d8eeef53c9dc9aad5c5ae58b02a2f",
+  "opis": "Skład Rady Dialogu z Młodym Pokoleniem (co najmniej 20 członków), w tym przedstawiciele Prezydenta, Rzecznika Praw Dziecka i Prezesa Rady Ministrów."
+ },
+ "art-41-3": {
+  "hash": "ab9d90fe1c543db19a6e5a370ffef67857e168c9871796e2f329a20e9cd7687d",
+  "opis": "Skład Rady Dialogu z Młodym Pokoleniem (przedstawiciele ministrów, samorządów, organizacji i młodzieżowych rad) oraz zasady powoływania i odwoływania członków; kadencja 2 lata."
+ },
+ "art-41-4": {
+  "hash": "95e6502bbf83af23ad86b3e62508222f83d37332b5599b62afc9c8b13f0fffb2",
+  "opis": "Rozporządzenie Przewodniczącego Komitetu o trybie powoływania i działaniu Rady Dialogu z Młodym Pokoleniem."
+ },
+ "art-41a": {
+  "hash": "eb49ac95d4bd3f1a3835d1b8081522262170c65b1604ecd2798099609701f142",
+  "opis": "Wojewódzka Rada Działalności Pożytku Publicznego: utworzenie na wniosek co najmniej 50 organizacji, zadania opiniodawcze, opinie w terminie 30 dni, kadencja 3 lata."
+ },
+ "art-41b": {
+  "hash": "aeb3afa41e59051b25903b4b833e02fb4fe2507d1c7de1c38752c9897be01ed0",
+  "opis": "Skład Wojewódzkiej Rady (przedstawiciele wojewody, marszałka i sejmiku, co najmniej połowa z organizacji) i tryb powoływania oraz odwoływania członków."
+ },
+ "art-41c": {
+  "hash": "196151c4d841ce8110d1309894444dbe05c044aa6d9d1775421fc65a8dfeb409",
+  "opis": "Zasady obradowania Wojewódzkiej Rady: posiedzenia i głosowanie zwykłą większością przy obecności połowy członków."
+ },
+ "art-41d": {
+  "hash": "947162115140e0fd710adc65e425e13f1eac91e8a6003fb4fbb34e9bf923fa6a",
+  "opis": "Do Wojewódzkiej Rady stosuje się odpowiednio przepisy o zwoływaniu i kompetencjach rady krajowej (art. 38)."
+ },
+ "art-41e": {
+  "hash": "ed83b02c0514c8d7172956e0e07f52d738e0f5c214cb4bf4506461c419847514",
+  "opis": "Powiatowe i gminne rady działalności pożytku publicznego: utworzenie na wniosek co najmniej 5 organizacji, kadencja 3 lata."
+ },
+ "art-41f": {
+  "hash": "2cd42cbecb75bacc3178db360d582785e84672c9b1518f15093f83d74d2084f8",
+  "opis": "Skład powiatowej i gminnej rady (przedstawiciele organu stanowiącego i wykonawczego oraz co najmniej połowa z organizacji)."
+ },
+ "art-41g": {
+  "hash": "fcf067bec5f526ce8e86a08921691ee41e1b94c68069e944a517eb40786102c9",
+  "opis": "Tryb powoływania i działania powiatowych i gminnych rad określany uchwałą samorządu; odwoływanie członków."
+ },
+ "art-41h": {
+  "hash": "eee59ecf9768dc6b3083d89ee527fc0b64efcaf7edbce1966328d177ac423140",
+  "opis": "Współpraca rad wojewódzkich, powiatowych i gminnych na zasadach partnerstwa."
+ },
+ "art-41i": {
+  "hash": "70ffdd2a8dcc8e1140fc34ca4d4805fa0430af60f9b11e587084d98a5203f3c0",
+  "opis": "Zadania powiatowych i gminnych rad: opiniowanie strategii, programów współpracy i uchwał, spory, zlecanie zadań; termin opinii 14 dni."
+ },
+ "art-41j": {
+  "hash": "7dac7b4165e08e278af19682f732432de64683c620e9603348be192e241c6205",
+  "opis": "Do powiatowych i gminnych rad stosuje się odpowiednio przepisy o zwoływaniu i kompetencjach rady krajowej (art. 38)."
+ },
+ "art-41k": {
+  "hash": "3afbb78459277b1ab009f0e8d29aa9c98d2ca46fa1d6348fcb06ca78cac95f58",
+  "opis": "Możliwość ustanowienia przez wojewodę pełnomocnika do spraw społeczeństwa obywatelskiego."
+ },
+ "art-41l": {
+  "hash": "21ea0304b8d1430181ee3b33334445d40872a46b3fc493bc697dfa9dbb1b8bf0",
+  "opis": "Zadania pełnomocnika wojewody: monitorowanie programów wspierania społeczeństwa obywatelskiego i koordynowanie współpracy administracji z organizacjami."
+ },
+ "art-42": {
+  "hash": "27f9b4ed5e31faf4281d6554beb901e22ea98d10a9694b43344c549c34331c05",
+  "opis": "Kto może korzystać z pracy wolontariuszy: organizacje pozarządowe, organy administracji, ich jednostki i podmioty lecznicze (z wyłączeniem działalności gospodarczej)."
+ },
+ "art-43": {
+  "hash": "9ec6e26908a8c6a0bf99dc36f02bb42929aed91a3f2de1fb4e0eab7d512438aa",
+  "opis": "Kwalifikacje wolontariusza, gdy wynikają z odrębnych przepisów."
+ },
+ "art-44": {
+  "hash": "a74174e26d3ea547649a42ec3048b1f097fef115370686f42fdcb0aaa2b86e03",
+  "opis": "Porozumienie między wolontariuszem a korzystającym: zakres i czas świadczeń, możliwość rozwiązania, forma pisemna przy dłuższych świadczeniach (ponad 30 dni), zaświadczenia i opinie."
+ },
+ "art-45": {
+  "hash": "39133fb2ff261e13f25978926ae97ea0b934f8ef6e050f95ac911c3a5d1b69e1",
+  "opis": "Obowiązki korzystającego wobec wolontariusza: informowanie o ryzyku, bezpieczne warunki pracy, zwrot kosztów podróży i diet, pokrycie kosztów szkoleń; możliwość zwolnienia z obowiązku zwrotu kosztów w formie pisemnej pod rygorem nieważności."
+ },
+ "art-46": {
+  "hash": "eb5b711584f0d1cb946925bfe0d874c53dc5bf638aa47ce7109b4e949e2a3bf4",
+  "opis": "Ochrona wolontariusza: świadczenia zdrowotne, zaopatrzenie z tytułu wypadku, ubezpieczenie od nieszczęśliwych wypadków (także przy delegowaniu za granicę, w tym w rejonach konfliktów) i od odpowiedzialności cywilnej."
+ },
+ "art-47": {
+  "hash": "e2d090c37727e04e3b5828d3bccc9fe7d72e29becc9a72437df82fed860aa375",
+  "opis": "Obowiązek korzystającego poinformowania wolontariusza o jego prawach i obowiązkach."
+ },
+ "art-48": {
+  "hash": "f6d82c9da8510c56f94be165bc7a518f70982571682667be0191f6fff4725bb4",
+  "opis": "Świadczenia i zwrot kosztów przy delegowaniu wolontariusza za granicę na podstawie umowy międzynarodowej."
+ },
+ "art-49": {
+  "hash": "d325810178dcd7d06053f250a4956fb6dfec2b1f6d100b1fe0da85c671504ddf",
+  "opis": "Zaliczenie wydatków na wolontariat do kosztów działalności statutowej organizacji i kosztów korzystających."
+ },
+ "art-50": {
+  "hash": "11ef0b826afe09d2ac26a3ca3b7a7a18f43f34e992dc45444df3b28cf2d954a9",
+  "opis": "Wartość pracy wolontariusza nie jest darowizną w rozumieniu prawa cywilnego i podatkowego."
+ },
+ "art-50a": {
+  "hash": "c3ed60a6dae6a1c6eced64743d08862088785fe4c1bac9740cde8d8f43764f5f",
+  "opis": "Sprawozdanie Rady Ministrów z wykonania ustawy co 2 lata dla Sejmu i Senatu."
+ },
+ "art-50b": {
+  "hash": "ac4296ad6df84799e6e8ec1e9cc42f6ca4bab4a670aa15201ef0469063df5373",
+  "opis": "Kara grzywny za podawanie się za organizację pożytku publicznego bez takiego statusu."
+ },
+ "art-50c": {
+  "hash": "e7f3148321897ff8d4e1f8c6e70c23cf8f02e2474fba0cf880c5fa5fb9783654",
+  "opis": "Kara grzywny za wzywanie do przekazywania 1,5% podatku organizacjom spoza wykazu lub z pominięciem wykazu."
+ },
+ "art-50d": {
+  "hash": "b7f6618b88922465d11321665c9a06093b5b196fbd01b2e0f11468e231cb6ced",
+  "opis": "Kara grzywny za brak informacji przy promocji 1,5% podatku (art. 27c)."
+ },
+ "art-50e": {
+  "hash": "d5c727f83fe66b7eb62d327b8604eb6d2870df9e670cb346e37b32662de79aa6",
+  "opis": "Tryb orzekania w sprawach wykroczeń z art. 50b–50d (Kodeks postępowania w sprawach o wykroczenia)."
+ },
+ "art-51": {
+  "hash": "f54dc6b949501ae9f9013d351d3b1c1961a1861a242b3f6c692b0589c89541bd",
+  "opis": "Przepis pominięty w tekście jednolitym."
+ },
+ "art-52": {
+  "hash": "8fe16d27897987218ec740a6c295aa4e4e7380ae445b6a058541c420c8505ca1",
+  "opis": "Przepis pominięty w tekście jednolitym."
+ },
+ "art-53": {
+  "hash": "d1875ac4aa770490d9d8612848d98c350f11c7bd57b0d010c6e9135c46e9d978",
+  "opis": "Przepis końcowy: wejście w życie wg odrębnej ustawy (przepisy wprowadzające z 2003 r.; daty w przypisie)."
+ }
+}

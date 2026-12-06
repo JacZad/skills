@@ -1,0 +1,1398 @@
+{
+ "art-1": {
+  "hash": "f8d447bb541137d68702088e447d12fbd532d2ec412467e73d6b4278565a7aad",
+  "opis": "Zakres przedmiotowy kodeksu: postępowanie przed organami administracji w sprawach indywidualnych (decyzje, załatwianie milczące), zaświadczenia, spory o właściwość, administracyjne kary pieniężne, europejska współpraca administracyjna."
+ },
+ "art-2": {
+  "hash": "4c5b8bb9400f2f86be29826f3598077fced2a3d1d30b8b2a0a6a9b9e99959559",
+  "opis": "Kodeks normuje też postępowanie w sprawie skarg i wniosków (Dział VIII)."
+ },
+ "art-2a": {
+  "hash": "2a1909914c280f8fce66c17041850b76e348a1882d2e64a11dd292d0dfc03845",
+  "opis": "Wykonywanie obowiązku informacyjnego z art. 13 RODO (ochrona danych osobowych) w postępowaniach z art. 1–2; nie wpływa na tok i wynik postępowania."
+ },
+ "art-3": {
+  "hash": "79100e4a8186883cbd85f41e5038c2877d49725282bc55901fdad243a0607dcc",
+  "opis": "Wyłączenia z kodeksu: sprawy karne skarbowe, Ordynacja podatkowa (poza działami IV i VIII), sprawy dyplomatyczne i konsularne, nadrzędność i podległość służbowa; Rada Ministrów może rozciągnąć stosowanie."
+ },
+ "art-4": {
+  "hash": "766d1ff2f49570fb6f01f1b89bcf6550c94933f60c5f5fa4b2c62ff4a78ab124",
+  "opis": "Kodeks nie narusza immunitetu dyplomatycznego i konsularnego ani umów i zwyczajów międzynarodowych."
+ },
+ "art-5": {
+  "hash": "59604eda858b8883b741a10bcc72f6361897706dbb40bfb05313780d80db393c",
+  "opis": "Słowniczek: kodeks, organy administracji publicznej, ministrowie, organizacje społeczne, organy jednostek samorządu terytorialnego; odesłania do „przepisów o postępowaniu administracyjnym”."
+ },
+ "art-6": {
+  "hash": "b75d5f886661653726bd3a16413633ad30e033d1364cc4b6961405cb02802f74",
+  "opis": "Zasada legalizmu: organy administracji działają na podstawie przepisów prawa."
+ },
+ "art-7": {
+  "hash": "845826443c2b27eeb166fb544e4fd0ad805582c2aa5ef1151322301c51b89c5c",
+  "opis": "Zasada prawdy obiektywnej: organy stoją na straży praworządności i z urzędu wyjaśniają stan faktyczny, z uwzględnieniem interesu społecznego i słusznego interesu obywateli."
+ },
+ "art-7a": {
+  "hash": "504ab87ffc657e84aec30c2af020dad7963c306a9613b6579daac8574ed85c94",
+  "opis": "Wątpliwości co do treści normy rozstrzyga się na korzyść strony (in dubio pro libertate); wyjątki: sporne interesy stron, interes publiczny, sprawy osobowe funkcjonariuszy i żołnierzy."
+ },
+ "art-7b": {
+  "hash": "d4dece706043a23773c806d814192979445d6b5c4a66f67f917521471c74d502",
+  "opis": "Zasada współdziałania organów w wyjaśnianiu stanu faktycznego i prawnego sprawy."
+ },
+ "art-8": {
+  "hash": "b8cc52de984a2d88e272633269bb3f9ce1e6b32d5d1ad5346b2156797db565d9",
+  "opis": "Zasada zaufania do władzy publicznej: proporcjonalność, bezstronność, równe traktowanie; zakaz odstępowania bez przyczyny od utrwalonej praktyki rozstrzygania."
+ },
+ "art-9": {
+  "hash": "7266996be46923eede7fd3c26333bea29cb030e61322938faa3341bfb31d3c6b",
+  "opis": "Zasada informowania stron: organy wyczerpująco informują o okolicznościach faktycznych i prawnych, udzielają wyjaśnień i wskazówek."
+ },
+ "art-10": {
+  "hash": "e8cb01d7697b10fd7c55c558aa03f3061af2c0e6a451d3df8863bc8adddfb327",
+  "opis": "Zasada czynnego udziału stron: prawo wypowiedzenia się co do dowodów i żądań przed wydaniem decyzji; wyjątki (zagrożenie życia, zdrowia, szkoda) i adnotacja w aktach."
+ },
+ "art-11": {
+  "hash": "5d07843091fdc52b0f3ef02b0e185b5f1ced46829535303cb8014b50ff05759d",
+  "opis": "Zasada przekonywania: organy wyjaśniają stronom przesłanki rozstrzygnięcia, aby uniknąć środków przymusu."
+ },
+ "art-12": {
+  "hash": "2aaf972dc84c4e79056489d893e35c850ee209946db736bd0f2919503f9f28be",
+  "opis": "Zasada szybkości i prostoty postępowania; niezwłoczne załatwianie spraw niewymagających dowodów."
+ },
+ "art-13": {
+  "hash": "301e1aa72c56c3ff7d343530179b1ea745e59fef1eb5fe9a031d63198d77b083",
+  "opis": "Zasada polubownego załatwiania spraw: ugoda i mediacja."
+ },
+ "art-14": {
+  "hash": "feabacc6247da969bdc9d100d0138ad83e7070ace3314abc3a8f6e519f88102a",
+  "opis": "Forma załatwiania spraw: pismo papierowe lub elektroniczne, podpisy i pieczęć elektroniczna, pisma generowane automatycznie, usługi online, załatwianie ustne i telefoniczne z adnotacją w aktach (§ 1 uchylony)."
+ },
+ "art-14a": {
+  "hash": "40d552e119cb1f0d88706c0bc887d04f21c16adfc05ccbf2b91dbb155757b3cc",
+  "opis": "Prawo stron do oceny działania urzędów i ich pracowników."
+ },
+ "art-15": {
+  "hash": "4108949763a344f1184aca7f84ff6b7854e800c2e9f402ee35bb73f64ba82d80",
+  "opis": "Zasada dwuinstancyjności postępowania administracyjnego."
+ },
+ "art-16": {
+  "hash": "0a43225c808b6ca419d1b46308dfb650c4225aa2ebdaa88abe9cbaa47490d0d9",
+  "opis": "Trwałość decyzji ostatecznych: wyjątki od ostateczności (uchylenie, nieważność, wznowienie), skarga do sądu administracyjnego, prawomocność."
+ },
+ "art-17": {
+  "hash": "e917a1d0402ed250c634043c2bb59819109d5e6ed3f4cbf51d55288f3dff3c11",
+  "opis": "Organy wyższego stopnia: samorządowe kolegia odwoławcze, ministrowie, organy nadrzędne."
+ },
+ "art-18": {
+  "hash": "c66d349e906494e812c7405bd01d563a9b09587a9c0f52ecb1d4f48507fa7269",
+  "opis": "Organy naczelne: Prezes Rady Ministrów, ministrowie, organy o zasięgu ogólnokrajowym."
+ },
+ "art-19": {
+  "hash": "8f047b0e066fe4b12159b5acf8e34ab77ad7653f451551d0d3803975f7026c2a",
+  "opis": "Organ z urzędu przestrzega swojej właściwości rzeczowej i miejscowej."
+ },
+ "art-20": {
+  "hash": "24631ed5e4d418909b2055390d6b9c6b37260fbbde217506d0358c6a18cc3f92",
+  "opis": "Właściwość rzeczowa organu ustalana według przepisów o zakresie jego działania."
+ },
+ "art-21": {
+  "hash": "8a4147fd6c06457e446dcbea3e638fb9151d727953ca9f39a66cfd093c84efd7",
+  "opis": "Właściwość miejscowa organu: nieruchomość, zakład pracy, miejsce zamieszkania lub siedziby strony, zdarzenie, Śródmieście w Warszawie."
+ },
+ "art-22": {
+  "hash": "2291f8a75f21fea88d280530bbfea44b3f23c29b13fd7b21cc39175c03036575",
+  "opis": "Spory o właściwość między organami: kto rozstrzyga (wspólny organ wyższego stopnia, starosta, wojewoda, minister, Prezes RM, sąd administracyjny) i kto może wystąpić do sądu."
+ },
+ "art-23": {
+  "hash": "700019d008bc1a4129abd81129e3b4f95cd07fc3d6f93a3f2fa120c8cdd41753",
+  "opis": "Do rozstrzygnięcia sporu o właściwość organ podejmuje tylko czynności niecierpiące zwłoki."
+ },
+ "art-24": {
+  "hash": "6aee5f4953674978a09d833e16339fb59f88cc3ac0b4a4c812ec0bbe19706fcd",
+  "opis": "Wyłączenie pracownika organu od udziału w sprawie (jest stroną, małżonek i krewni, świadek, przedstawiciel, wcześniejsze wydanie decyzji, wątpliwość co do bezstronności)."
+ },
+ "art-25": {
+  "hash": "805af1256ac58a7968a283da76f1b28ce2c1da327cd2dd531f76bf2c73690aad",
+  "opis": "Wyłączenie organu od sprawy dotyczącej interesów majątkowych jego kierownika lub osób z organu wyższego stopnia."
+ },
+ "art-26": {
+  "hash": "4452d3efce939d31e8ac328476761461aa643d8bff1b68f32c868fbe1c194771",
+  "opis": "Skutki wyłączenia pracownika lub organu: kto wyznacza innego pracownika i kto załatwia sprawę."
+ },
+ "art-27": {
+  "hash": "64f61718598c1cf55110f5f0aee1d0a29728af96f8288ff31054a2c936b251e1",
+  "opis": "Wyłączenie członka organu kolegialnego i członka samorządowego kolegium odwoławczego; brak quorum."
+ },
+ "art-27a": {
+  "hash": "60df47f1e0ab88a7fb65d006792eb9f29415a3a64203125d99900b4f784f6400",
+  "opis": "Uchylony."
+ },
+ "art-28": {
+  "hash": "727ce5d682f2417e79c14d598ec5651f264ea6fe8614951a5dbecb42baacfcbb",
+  "opis": "Definicja strony postępowania: ten, czyjego interesu prawnego lub obowiązku dotyczy postępowanie albo kto żąda czynności organu."
+ },
+ "art-29": {
+  "hash": "81165562469ca8f9eb9dd17d41c772f9a54766a00583966ed16ef00e0fa01ee2",
+  "opis": "Kto może być stroną: osoby fizyczne i prawne oraz jednostki organizacyjne bez osobowości prawnej."
+ },
+ "art-30": {
+  "hash": "5760ab9f892deaa08d642623f82f42ef8edc13b43ad9c658d2cc59c94eac7382",
+  "opis": "Zdolność prawna i do czynności prawnych stron, przedstawiciele ustawowi, następcy prawni, zarządca sukcesyjny, sprawy spadkowe."
+ },
+ "art-31": {
+  "hash": "ba0a148d2878079dfa2d339d9a3c03136a45a7566d0ff2243785c08c5d1edd1a",
+  "opis": "Organizacja społeczna w cudzej sprawie: żądanie wszczęcia postępowania lub udziału, prawa strony, zawiadomienie o postępowaniu, przedstawienie poglądu."
+ },
+ "art-32": {
+  "hash": "98b82e0c41fe9c59b2d0ccf2f893ec9c489b839b526d8c90b1f41ff5217d6abc",
+  "opis": "Strona może działać przez pełnomocnika, chyba że wymagane jest osobiste działanie."
+ },
+ "art-33": {
+  "hash": "c19e636a0a1cd9a7685848bf24bde34d4abf8d854e0f2f60744590a328e571a4",
+  "opis": "Pełnomocnik strony: kto może nim być, forma pełnomocnictwa (pisemna lub do protokołu), dołączanie do akt, uwierzytelnianie przez adwokata lub radcę, sprawy mniejszej wagi."
+ },
+ "art-34": {
+  "hash": "1c6d2f0430853fed54865ebc88d287c331021027cd694eb6d3d826aa96c52312",
+  "opis": "Przedstawiciel dla osoby nieobecnej lub niezdolnej do czynności prawnych: wniosek do sądu, tymczasowe wyznaczenie przez organ."
+ },
+ "art-35": {
+  "hash": "7efbe71dd3d1f66acf9efc70369a9bce13f575238857157f674a9d28ac692d53",
+  "opis": "Terminy załatwienia spraw: niezwłocznie, miesiąc, dwa miesiące (sprawy skomplikowane), miesiąc w odwołaniu, postępowanie uproszczone; czego nie wlicza się do terminów."
+ },
+ "art-36": {
+  "hash": "8ffa77b2ae60c573ef38675500f2a03afeafc0d2652f28e95c4b795d9407ff94",
+  "opis": "Obowiązek zawiadomienia stron o niezałatwieniu sprawy w terminie: przyczyny, nowy termin, pouczenie o ponagleniu."
+ },
+ "art-37": {
+  "hash": "18dd5baf20e6bae73d38953173bacc9949a4be0559118b2a55b17f5d379fef88",
+  "opis": "Ponaglenie (bezczynność, przewlekłość): kto i do kogo je wnosi, termin 7 dni, treść postanowienia, skutki."
+ },
+ "art-38": {
+  "hash": "c91d5bbac29e916ece839a0cc779f4a3186023ceb4fa26cf7693d192153e8fdc",
+  "opis": "Odpowiedzialność pracownika za niezałatwienie sprawy w terminie lub zbędne przewlekanie postępowania."
+ },
+ "art-39": {
+  "hash": "e408d7ff2d31f617e88d32ed8c644cf9aa31ab6b94a00eb9923c71d334d2e1a5",
+  "opis": "Sposoby doręczania pism: adres do doręczeń elektronicznych, operator wyznaczony (usługa hybrydowa), przesyłka rejestrowana, pracownicy organu; doręczanie decyzji natychmiast wykonalnych."
+ },
+ "art-39-1": {
+  "hash": "ec245453256d40aa60f52eada3bbd5d9839e0c0ef0c0b3ae44172c5c67bbc403",
+  "opis": "Na jaki adres doręcza się elektronicznie: baza adresów elektronicznych, pełnomocnik, usługa rejestrowanego doręczenia elektronicznego."
+ },
+ "art-39-2": {
+  "hash": "a0de6f1979d3b73d54ea8a6acc577d1ce1a0f0b02fdd9b2b5f35f41695e393d8",
+  "opis": "Uchylony."
+ },
+ "art-39-3": {
+  "hash": "5b00d07e463a693bb11967773ec2839347490b0e53a055d19906ff9658829675",
+  "opis": "Doręczenie wydruku pisma wydanego elektronicznie: wymagana treść wydruku, identyfikator, podpis odtwarzany mechanicznie, moc dowodowa."
+ },
+ "art-39-4": {
+  "hash": "bce8a4b4c35fc35f90abc026ab20e587076285216125b3f425e7c0f84de6591a",
+  "opis": "Ustalanie dnia doręczenia przy doręczeniu elektronicznym (art. 42 ustawy o doręczeniach elektronicznych)."
+ },
+ "art-40": {
+  "hash": "bb2055dc99a3a1fa24a8ac1e41d46e28f35723d5ae177af61a4f2133eeeb2f3a",
+  "opis": "Do kogo doręcza się pisma: strona, przedstawiciel, pełnomocnik, wiele stron; pełnomocnik do doręczeń dla strony spoza Polski i UE/EOG; skutek niewskazania."
+ },
+ "art-41": {
+  "hash": "013e64716de13801de4445966cddff228e885a07d4374954c72fa9d633a0b75e",
+  "opis": "Obowiązek zawiadomienia o zmianie adresu; skutek doręczenia pod dotychczasowym adresem."
+ },
+ "art-42": {
+  "hash": "b658dd11a00cd572509271036eff7fae1f91b705b161291f5acc4e5c2fdbe27f",
+  "opis": "Miejsce doręczenia osobom fizycznym: mieszkanie, miejsce pracy, lokal organu, każde miejsce gdzie zastano adresata."
+ },
+ "art-43": {
+  "hash": "b61c14a62046b05af80a32566ad9abea069934f577711af15db611b558e01428",
+  "opis": "Doręczenie zastępcze nieobecnemu adresatowi: dorosły domownik, sąsiad, dozorca."
+ },
+ "art-44": {
+  "hash": "689e12da9e9c561fbebc752ade391f75933d2c3133aa4f9388d79d0de4860574",
+  "opis": "Awizo: przechowanie pisma 14 dni, zawiadomienia o pozostawieniu, powtórne zawiadomienie, skutek doręczenia z upływem terminu (fikcja doręczenia)."
+ },
+ "art-45": {
+  "hash": "b23421b61038fa9b73eb7fe3555dd8858cc35eff70c261e234c860dc3c0cbd3e",
+  "opis": "Doręczanie jednostkom organizacyjnym i organizacjom społecznym w lokalu siedziby."
+ },
+ "art-45a": {
+  "hash": "c551ece6aaae4feaef40d23e8b85c2e012aae8ec7ffac1d50cb70115cfefc1a0",
+  "opis": "Doręczenie, gdy adres siedziby jednostki lub organizacji nie istnieje lub jest niezgodny z rejestrem: doręczenie osobom upoważnionym do reprezentacji, pozostawienie w aktach, adnotacja."
+ },
+ "art-46": {
+  "hash": "d4bec842d61bffa4d59d7530b9be63331d67b616e08b84c87750dad83e28f95f",
+  "opis": "Potwierdzenie odbioru pisma, odmowa potwierdzenia i adnotacja doręczającego (§ 3–10 uchylone)."
+ },
+ "art-47": {
+  "hash": "bb2c7f0a9dd585052fa2a1ec966b6b1cb7a0d5d2ba35ee41259b59a036523c4c",
+  "opis": "Odmowa przyjęcia pisma: zwrot nadawcy z adnotacją, skutek doręczenia w dniu odmowy."
+ },
+ "art-48": {
+  "hash": "e87a648871fd65fe1a0a433326c4ad9e4d7a6f6177b471dba87bb53d2733ba66",
+  "opis": "Doręczanie osobom nieznanym z miejsca pobytu i osobom z immunitetem dyplomatycznym lub konsularnym."
+ },
+ "art-49": {
+  "hash": "94fd9b5f4f8f9ff42c924f7ec23a5f6c31e937f30a4d179b999859741f900072",
+  "opis": "Zawiadomienie stron przez publiczne obwieszczenie lub BIP, gdy przepis szczególny tak stanowi; skutek po 14 dniach."
+ },
+ "art-49a": {
+  "hash": "e3c7b327e33fb79e1088b03b61d269315809bcd8e11185add2cbc4308695b703",
+  "opis": "Zawiadomienie publiczne w postępowaniach z udziałem ponad dwudziestu stron."
+ },
+ "art-49b": {
+  "hash": "7d2f44150ce7d2304417e7d305289f89e28acc266c00ae0efe57523b39261192",
+  "opis": "Udostępnienie stronie odpisu decyzji lub postanowienia na wniosek po zawiadomieniu publicznym (w ciągu 3 dni)."
+ },
+ "art-50": {
+  "hash": "1473f671d2848195959dea046fecf9faab42545170e43b8978b320a7579920fa",
+  "opis": "Wezwania: organ może wzywać do udziału w czynnościach, złożenia wyjaśnień lub zeznań osobiście, przez pełnomocnika lub na piśmie; przesłuchanie w miejscu pobytu osoby chorej."
+ },
+ "art-51": {
+  "hash": "1bac226d18e1e10b066a290bd26282305d28fc4d42485c8eaf318dcf67b92f21",
+  "opis": "Obowiązek osobistego stawiennictwa tylko w obrębie gminy lub miasta zamieszkania albo pobytu (także sąsiedniej gminy)."
+ },
+ "art-52": {
+  "hash": "a3a974183fa8ca2e97b6d7724abe65f37be06f813b28743490f71f804c732b3d",
+  "opis": "Zwrócenie się do organu terenowego o wezwanie osoby z innej gminy do złożenia wyjaśnień lub zeznań."
+ },
+ "art-53": {
+  "hash": "3a91408a012b8b65965fe3dec5cce6ae26e1383a6072aa78fd03b3d4d87e5dbe",
+  "opis": "Wyjątek od art. 51–52: gdy sprawa wymaga czynności przed organem prowadzącym postępowanie."
+ },
+ "art-54": {
+  "hash": "59aa4939d09727111c7bcc12fb030a968d1ebf1e31d92c144c499ded14d7bbbf",
+  "opis": "Treść wezwania: organ, wzywany, sprawa i cel, forma stawiennictwa, termin, skutki niezastosowania się, informacje RODO, podpis pracownika."
+ },
+ "art-55": {
+  "hash": "cac93ab765f4d82b1a2d884841073173185d67dce412ae6978510047406ea06f",
+  "opis": "Wezwanie telefoniczne lub innymi środkami łączności w sprawach niecierpiących zwłoki; skuteczność."
+ },
+ "art-56": {
+  "hash": "c134eb2b25c3fe6bd4fe2c1ed6c66b940fda7e2a2f1b266698ac64a23cb69e56",
+  "opis": "Koszty podróży i należności osoby wezwanej; zgłoszenie żądania przed wydaniem decyzji."
+ },
+ "art-57": {
+  "hash": "1df76a8a9ae01a42e60f67658d27eb6f891f818619a7971b4d36696240d5af0f",
+  "opis": "Obliczanie terminów (dni, tygodnie, miesiące, lata), sobota i dni wolne, zachowanie terminu (e-doręczenia, poczta, konsul, wojsko, statek, zakład karny)."
+ },
+ "art-58": {
+  "hash": "13b6ec11ed643d6d6f3063b47ca9e8f63c9becf86334ded03a9445354021b17f",
+  "opis": "Przywrócenie terminu: przesłanki (brak winy), termin 7 dni na prośbę, jednoczesne dopełnienie czynności."
+ },
+ "art-59": {
+  "hash": "2ee37fd86da376abefb888ea3397a27ac9c1481b9057d74785823ffef212975b",
+  "opis": "Kto postanawia o przywróceniu terminu; zażalenie na odmowę; przywrócenie terminu do odwołania lub zażalenia."
+ },
+ "art-60": {
+  "hash": "737dcfdd5808cb7b0c9cb168b7712422903f9bb4dec9fd125c72eb713934e52f",
+  "opis": "Wstrzymanie wykonania decyzji lub postanowienia przed rozpatrzeniem prośby o przywrócenie terminu."
+ },
+ "art-61": {
+  "hash": "b51bce0517c355df85a4b026b59eff4d97a97183225a53bc232072e3e22db990",
+  "opis": "Wszczęcie postępowania: na żądanie strony lub z urzędu, data wszczęcia (także drogą elektroniczną), zawiadomienie stron, informacje RODO."
+ },
+ "art-61a": {
+  "hash": "fda991aa4d40af60a4d8e20ef4c91bb0ea4cee2488b0a1b16b4af322bca83fe5",
+  "opis": "Postanowienie o odmowie wszczęcia postępowania (żądanie osoby niebędącej stroną lub inne przyczyny); zażalenie."
+ },
+ "art-62": {
+  "hash": "00f56385732d5ad7304a57ff6677267cf1dc5ac7d678fdce2e319b5adc65283d",
+  "opis": "Jedno postępowanie dotyczące wielu stron przy tym samym stanie faktycznym, podstawie prawnej i organie."
+ },
+ "art-63": {
+  "hash": "e98dd7fb318f09910d2ba35dd919e00c9ab44d3bcb23918919d30dc8f4f48fc3",
+  "opis": "Podania (żądania, wyjaśnienia, odwołania, zażalenia): forma pisemna, ustna do protokołu, elektroniczna, treść i podpis, potwierdzenie wniesienia."
+ },
+ "art-64": {
+  "hash": "80a98fc630a1e4f3e386a5b93852fbd9cc24b7087ef01bc542ac85e9ed7c00af",
+  "opis": "Braki podania: brak adresu (bez rozpoznania), wezwanie do usunięcia braków w terminie co najmniej 7 dni."
+ },
+ "art-65": {
+  "hash": "478d70278a9ec9f4f31072d0a619b1cc3f62f5814511823a9b8a3bdabff9a24a",
+  "opis": "Podanie wniesione do organu niewłaściwego: przekazanie organowi właściwemu, zachowanie terminu."
+ },
+ "art-66": {
+  "hash": "244d771f09821b3c5f118b7f5b5d007eb74bfb04342050ac128b118c7139d555",
+  "opis": "Podanie dotyczące kilku spraw różnych organów; zwrot podania wniesionego do organu niewłaściwego lub gdy właściwy jest sąd powszechny."
+ },
+ "art-66a": {
+  "hash": "410e82e0d0761bf67cf9f4526d23a0aff23a8dc5277c3fadab52cf0393b0a39d",
+  "opis": "Metryka sprawy: obowiązkowa część akt, osoby i czynności, rozporządzenia o wzorze i wyłączeniach."
+ },
+ "art-67": {
+  "hash": "a390163987885d4c614218d37a773263db3e5d3d2449c025a4dc21dc3665f07a",
+  "opis": "Protokół z czynności istotnych dla rozstrzygnięcia (przyjęcie podania ustnego, przesłuchanie, oględziny, rozprawa, ogłoszenie decyzji)."
+ },
+ "art-68": {
+  "hash": "60ae636cfb44b48c1968b7d8d08c09dea39c5169ee2ce94fcce43e4069f9de2b",
+  "opis": "Treść protokołu, odczytanie i podpisanie, odmowa podpisu."
+ },
+ "art-69": {
+  "hash": "b787ba2d5401c449e60266b1f492a311cb0ba9d568ebe80824ca133592086e0f",
+  "opis": "Protokół przesłuchania: odczytanie, podpis, zeznania w języku obcym i tłumacz."
+ },
+ "art-70": {
+  "hash": "342cfdbea52c137c7bbe1d68a9445ced40ccced7aa1b829d8bef0a3565c08c5b",
+  "opis": "Dołączanie do protokołu zeznania na piśmie i dokumentów."
+ },
+ "art-71": {
+  "hash": "4c52331fd91359f1bbaf227e8c93d528ae6d5663bce8718652eb0ffa6c30162f",
+  "opis": "Skreślenia i poprawki w protokole."
+ },
+ "art-72": {
+  "hash": "be5c8d1e3ddbb19cec6efc1adbb6e583f81b5e0adc448fd89631d7d4aeb0f34a",
+  "opis": "Adnotacja w aktach z czynności, z których nie sporządza się protokołu."
+ },
+ "art-73": {
+  "hash": "653eb3baf6321385a84025353295c98e21707a3deb644808b4a69431aee8eb20",
+  "opis": "Wgląd strony w akta sprawy, notatki, kopie i odpisy, także po zakończeniu postępowania; uwierzytelnienie; dostęp przez system teleinformatyczny."
+ },
+ "art-74": {
+  "hash": "6a8145906845a6e51afe24db537d7252f6c195794bc1e25f32aa3df32e832de4",
+  "opis": "Wyłączenie wglądu w akta (informacje niejawne tajne i ściśle tajne, ważny interes państwowy); postanowienie o odmowie i zażalenie."
+ },
+ "art-74a": {
+  "hash": "21cb0c4c9d207b9993e9a24bad14ba305ac4f40f095ca45e7498f83955b0f6cd",
+  "opis": "Prawo dostępu do danych osobowych z art. 15 RODO nie jest naruszone przez art. 73."
+ },
+ "art-75": {
+  "hash": "24dcce861db0aeb0e0668cd483b97abaf11510821b452f4c81e37657a876192c",
+  "opis": "Dowody: wszystko co nie jest sprzeczne z prawem (dokumenty, świadkowie, biegli, oględziny); oświadczenie pod rygorem odpowiedzialności karnej."
+ },
+ "art-76": {
+  "hash": "4f5ba2fbc5566a36ec7d48de097ae3414f6f34c8d29bbba2dfbd9da525e65a36",
+  "opis": "Dokumenty urzędowe jako dowód tego, co urzędowo stwierdzono; możliwość dowodu przeciwnego."
+ },
+ "art-76a": {
+  "hash": "c40c418d72dbfd37b45b76d28a40dcd40b393ed44fb85f9cdbf80e192f042e60",
+  "opis": "Odpisy dokumentów: poświadczenie zgodności z oryginałem (notariusz, adwokat, radca prawny, pracownik organu), poświadczenie elektroniczne, żądanie oryginału."
+ },
+ "art-77": {
+  "hash": "2788676511d723f1ed73a6bea5bccdb5379715e025f452532781163e8028a491",
+  "opis": "Obowiązek wyczerpującego zebrania i rozpatrzenia materiału dowodowego; fakty powszechnie znane i znane z urzędu."
+ },
+ "art-78": {
+  "hash": "8f4d605c4e7a3d7448447f730c6c80fa86d68a75b68d4fc2a8eb9364565d6cb0",
+  "opis": "Żądanie strony przeprowadzenia dowodu: kiedy należy je uwzględnić."
+ },
+ "art-79": {
+  "hash": "37da1a9dc32dc091c73f5487e366ec2ae8338e132d61b723efa859a7d223bb59",
+  "opis": "Zawiadomienie strony o przeprowadzeniu dowodu (7 dni), udział strony w dowodzie, pytania do świadków i biegłych."
+ },
+ "art-79a": {
+  "hash": "ffb17b1ac3d2231adcc8665705055e25561dd5cfbd04db18d1b0d67b1912ea95",
+  "opis": "Wskazanie przesłanek niespełnionych przez stronę przed wypowiedzeniem się co do dowodów; dodatkowe dowody."
+ },
+ "art-80": {
+  "hash": "a6b259aaaf348aa3852e76199c1f73ed1a78a290e9d6b8a8e69bd85e4677d822",
+  "opis": "Swobodna ocena dowodów na podstawie całokształtu materiału."
+ },
+ "art-81": {
+  "hash": "77d8f9f50aa3053f03e322a28819c0d8833e618a5b4b7de8b7240d0bad7d4245",
+  "opis": "Uznanie okoliczności za udowodnioną, gdy strona mogła się wypowiedzieć."
+ },
+ "art-81a": {
+  "hash": "7e2845c22a64984bca249225f09dcf3349dac61555e142472ad9df90c48e0c01",
+  "opis": "Niedające się usunąć wątpliwości co do stanu faktycznego rozstrzyga się na korzyść strony; wyjątki."
+ },
+ "art-82": {
+  "hash": "3631cc7403217cbe4bc479b58a9668ccc3d1968ee98e31d21bc2aefdf4990dc2",
+  "opis": "Kto nie może być świadkiem (niezdolni do spostrzegania, tajemnica niejawna, spowiedź)."
+ },
+ "art-83": {
+  "hash": "c2d3e768894793cb454d359d9432c74f964db9e6a0c45330adf45a5666ced2bd",
+  "opis": "Prawo odmowy zeznań i odpowiedzi na pytania, uprzedzenie świadka, mediator jako świadek."
+ },
+ "art-84": {
+  "hash": "6e5fb556a9f7dcb8b14bf5896421b666f79c05ebe115b40e16c0adf3314a6b80",
+  "opis": "Biegły: opinia przy wiadomościach specjalnych, wyłączenie biegłego."
+ },
+ "art-85": {
+  "hash": "eb78bc44444e0b1ed042728da14ceb2b944d06ca465f7adff31ab6310f5e78ae",
+  "opis": "Oględziny, obowiązek okazania przedmiotu przez osoby trzecie."
+ },
+ "art-86": {
+  "hash": "687c37716187e739c2e20dfa72cd0e029efa3888c27374cbe73c7fd4528cbdfe",
+  "opis": "Przesłuchanie strony, gdy pozostały niewyjaśnione fakty."
+ },
+ "art-87": {
+  "hash": "7b753471a9b1fdad9141f2e6392d33406bb9945e58a19451f4f3ee86577be784",
+  "opis": "Zlecenie postępowania dowodowego przez organ kolegialny członkowi lub pracownikowi."
+ },
+ "art-88": {
+  "hash": "91443247506032038ee446d13af369333202a3a4fd5fe7659de1cc97568d489c",
+  "opis": "Grzywna dla świadka lub biegłego za niestawiennictwo lub bezzasadną odmowę (do 50 zł, do 200 zł); zwolnienie z kary, zażalenie."
+ },
+ "art-88a": {
+  "hash": "d213b5101243999d139f7d50bab13fb0f801129b2f3d4a38cecac4bc26329854",
+  "opis": "Żołnierz w czynnej służbie: zamiast grzywny wniosek o odpowiedzialność dyscyplinarną."
+ },
+ "art-89": {
+  "hash": "c0cc8d1bb1277a1979c7f10e096248ede2dd905d8516c602934e46ea8bce8f81",
+  "opis": "Rozprawa administracyjna: kiedy organ ją przeprowadza (z urzędu lub na wniosek, uzgodnienie interesów stron, świadkowie, biegli, oględziny)."
+ },
+ "art-90": {
+  "hash": "d0ce76d89e728fcc92840e8e8a54a50769ffe5c6b683fae83099b82d76115cc3",
+  "opis": "Czynności przed rozprawą i wezwania stron, świadków, biegłych, jednostek i organizacji."
+ },
+ "art-91": {
+  "hash": "593f0d332c0f7f825c2eee6e9377f590216639c0e9c35172d06e60b81cfb5d3e",
+  "opis": "Wezwanie na rozprawę: termin, miejsce, przedmiot, obwieszczenie, gdy mogą być nieznane strony."
+ },
+ "art-92": {
+  "hash": "4fc2a6da281d4883c15834eb86fb3b9b685425655531b9845c99901a4ee2d5a0",
+  "opis": "Termin rozprawy: doręczenie wezwań i ogłoszenie co najmniej 7 dni przed rozprawą."
+ },
+ "art-93": {
+  "hash": "e8a1907ff12691ab48178e46af964b160e6fb051f43a97263e200d840622c0c3",
+  "opis": "Kierowanie rozprawą."
+ },
+ "art-93a": {
+  "hash": "5589d902bf9ad136ebb38b21c1a798affd41b8a6ed330f2e3dc688c7bd17d9d6",
+  "opis": "Udział w rozprawie osoby pozbawionej wolności na odległość (urządzenia techniczne)."
+ },
+ "art-94": {
+  "hash": "99868a80677a7aef02a3d741af141add5bdec787a0e016de65e8a5274685daf4",
+  "opis": "Nieobecność stron na rozprawie, odroczenie rozprawy."
+ },
+ "art-95": {
+  "hash": "8af7e7b6e5caf1181e8af547c2dc087a779a0bd5e907d5d346a2d9c3db912684",
+  "opis": "Prawa stron na rozprawie: wyjaśnienia, żądania, dowody; uchylanie pytań."
+ },
+ "art-96": {
+  "hash": "28c685eed33a175021c29d3af901c04d7d2c13d5bdcd9740f70282212eed8245",
+  "opis": "Porządek na rozprawie: wydalenie i grzywna do 100 zł za niewłaściwe zachowanie; zażalenie."
+ },
+ "art-96a": {
+  "hash": "75b06940a77a01205cbf74a88a1e97893b14c6ac8ae13d16f7a1f818a417d609",
+  "opis": "Mediacja w postępowaniu administracyjnym: dopuszczalność, sprawy w szczególności nadające się do mediacji, adnotacja o możliwości mediacji, dobrowolność, cel, uczestnicy."
+ },
+ "art-96b": {
+  "hash": "eb7a54d8ee4c53db2f548221ec3e5f445067fcd08946284868be12986da8a5ec",
+  "opis": "Zawiadomienie o możliwości mediacji: wniosek strony, wybór mediatora, termin 14 dni na zgodę, pouczenie, odstąpienie od zawiadomienia."
+ },
+ "art-96c": {
+  "hash": "7d778713b5bf502b285c7e8224f295bd098b21dc9c9abacb749aab64fc1cb363",
+  "opis": "Brak mediacji, gdy nie wyrażono zgody w terminie."
+ },
+ "art-96d": {
+  "hash": "f99787306b53ddd8819854cf42523e4bd1549b618903c64bddbb6c8676ca0af2",
+  "opis": "Postanowienie o skierowaniu sprawy do mediacji; wskazanie mediatora."
+ },
+ "art-96e": {
+  "hash": "840455092b549eac42aa5b8901ee02c746d97a22196bb19c88d4436b36d4f414",
+  "opis": "Odroczenie rozpatrzenia sprawy na czas mediacji (do dwóch miesięcy, przedłużenie o miesiąc); zakończenie mediacji."
+ },
+ "art-96f": {
+  "hash": "be6f9da6053e6ea46860a4daf5a3d9de0ed999062f96b8b6a537dbf2668985be",
+  "opis": "Kto może być mediatorem (lista stałych mediatorów, organizacja pozarządowa, uczelnia); pracownik organu nie może."
+ },
+ "art-96g": {
+  "hash": "52c874ab27cbd53d6629dc1628f732905bddb79238d793b415497cbf186d0139",
+  "opis": "Bezstronność mediatora, ujawnianie okoliczności, odmowa prowadzenia mediacji."
+ },
+ "art-96h": {
+  "hash": "42378339d45cb59f7a82302bab61e38e5ce017997c94f3d9974cde2fa1331a07",
+  "opis": "Przekazanie mediatorowi danych kontaktowych uczestników."
+ },
+ "art-96i": {
+  "hash": "d09419b7ccb5f0ea182bcb8ca1c3700aae872c583b0b6c11bb66c04784f21432",
+  "opis": "Dostęp mediatora do akt sprawy."
+ },
+ "art-96j": {
+  "hash": "8f06e13c7a4afc702240799d40c0e292a93ef5786e4e85c70a04783f503453f1",
+  "opis": "Niejawność mediacji i tajemnica; zakaz wykorzystania propozycji ugodowych po mediacji."
+ },
+ "art-96k": {
+  "hash": "f474e268cf447c648e1894a9704a0beade6a1f230b33280537217b7046f36468",
+  "opis": "Zadanie mediatora: polubowne rozwiązanie sporu."
+ },
+ "art-96l": {
+  "hash": "9dc783d115312189638d804cdd98a5e703eb268f65b483212d3e8ebaa403cd6b",
+  "opis": "Wynagrodzenie mediatora i koszty mediacji."
+ },
+ "art-96m": {
+  "hash": "7a279308fb42ab4847e10024f6ad7ab2935aeb221facefdc17ed5c93d215a202",
+  "opis": "Protokół z przebiegu mediacji: treść i przekazanie organowi."
+ },
+ "art-96n": {
+  "hash": "499e39a94d92b83dae5b175765d6597675146fd9f1ca4c689e5447870275c22a",
+  "opis": "Skutek mediacji: organ załatwia sprawę zgodnie z ustaleniami z protokołu; materiały ujawnione w mediacji nie trafiają do akt."
+ },
+ "art-97": {
+  "hash": "c798250f0b13df987fe2536f04d427eeffb4f6b78f1628961aab47253aeaf02d",
+  "opis": "Obowiązkowe zawieszenie postępowania (śmierć strony lub przedstawiciela, utrata zdolności, zagadnienie wstępne, wniosek BFG); podjęcie; umorzenie po 3 latach zawieszenia i sprzeciw pozostałych stron."
+ },
+ "art-98": {
+  "hash": "5809806c53120340c38c15a9e00827bc9fe889f8b20958e10b1f485fd86dea80",
+  "opis": "Zawieszenie na żądanie strony, na której wniosek wszczęto postępowanie; wycofanie żądania po 3 latach bez wniosku o podjęcie."
+ },
+ "art-99": {
+  "hash": "1b53dae69e331b6db00bc255f186854c53eccd67c1131fd5400ef913ad197c5f",
+  "opis": "Kroki organu w celu usunięcia przeszkody do dalszego prowadzenia zawieszonego postępowania."
+ },
+ "art-100": {
+  "hash": "115ced01dd84d734dcdee6945af4652cdc296ccfc926c61a4b91ba4081877bd9",
+  "opis": "Zagadnienie wstępne: wystąpienie do organu lub sądu, rozstrzygnięcie we własnym zakresie przy zagrożeniu życia lub szkodzie, zabezpieczenie."
+ },
+ "art-101": {
+  "hash": "2809c7358f254a919c751bcb881236823d099593689a1132b0d6675b8c53fb5a",
+  "opis": "Zawiadomienie o zawieszeniu i podjęciu postępowania, pouczenie, zażalenie na postanowienie."
+ },
+ "art-102": {
+  "hash": "1402acb9fa74f2ca1bc87f3852ebaed21f8d2d61812d6144b69e7570fcca2a53",
+  "opis": "Czynności organu w czasie zawieszenia postępowania (zapobieganie zagrożeniom)."
+ },
+ "art-103": {
+  "hash": "1de436e16a0eba9a9d999110254630872d185de965fcd0702772ad1b5f783409",
+  "opis": "Zawieszenie postępowania wstrzymuje bieg terminów z kodeksu."
+ },
+ "art-104": {
+  "hash": "a534edb48ede8d5d8891553a6c410279a9d7b6d508bbf8e6ed64bb715264a8a9",
+  "opis": "Decyzja jako podstawowa forma załatwienia sprawy: rozstrzyga co do istoty lub w inny sposób kończy sprawę w instancji."
+ },
+ "art-105": {
+  "hash": "2b670673dbb8d5cc8949797f514959766d6014b9b16dadc57868409824ed65f5",
+  "opis": "Umorzenie postępowania: z powodu bezprzedmiotowości (obligatoryjne) oraz na wniosek strony (fakultatywne)."
+ },
+ "art-106": {
+  "hash": "6b9e33f8a393021d4b258de0c54b63aed26625c719fbbb271c092c3b3f9fecaf",
+  "opis": "Współdziałanie organów: gdy decyzja zależy od stanowiska innego organu (opinia, zgoda), termin dwóch tygodni, postanowienie i zażalenie, ponaglenie."
+ },
+ "art-106a": {
+  "hash": "8240cf1da3f57cdfbc47e1721da4e70c9a6056b3f7fc3b1efa3dd430de9c0cb6",
+  "opis": "Posiedzenie w trybie współdziałania organów dla przyspieszenia zajęcia stanowiska."
+ },
+ "art-107": {
+  "hash": "bcf71eff63370fe31867c9deccb54b0f01621dfefad41716422ae8fecb24aa2c",
+  "opis": "Treść decyzji: organ, data, strony, podstawa prawna, rozstrzygnięcie, uzasadnienie faktyczne i prawne, pouczenie o odwołaniu, podpis; odstąpienie od uzasadnienia."
+ },
+ "art-108": {
+  "hash": "cb1ba7f06a8fdc75ce36f81a598bdd1a1e416b256cdc916b624199ead12a8e1d",
+  "opis": "Rygor natychmiastowej wykonalności decyzji: przesłanki, zabezpieczenie, nadanie po wydaniu decyzji."
+ },
+ "art-109": {
+  "hash": "afbdc4bd9360e11073d459bd26d1699c987c695ef3525f32adb519ca008c92a2",
+  "opis": "Doręczenie decyzji na piśmie, ogłoszenie ustne, załączniki na trwałym nośniku informacji."
+ },
+ "art-110": {
+  "hash": "602f7645c8531732090055db0a57993683c11ba4459acfcc6e4004fc8f58c654",
+  "opis": "Związanie organu własną decyzją od doręczenia lub ogłoszenia; związanie przy milczącym załatwieniu."
+ },
+ "art-111": {
+  "hash": "e6f698f73fb852f5a6fe4ece3dedb71ebbed3bc95af939c6f5d8dc2db3d15f62",
+  "opis": "Uzupełnienie decyzji co do rozstrzygnięcia lub pouczenia (14 dni), z urzędu lub na żądanie; postanowienie."
+ },
+ "art-112": {
+  "hash": "9c950d64fd948257216767c3a8ea0b2e9220ee3eea3514fa671ae3183e002c4b",
+  "opis": "Błędne pouczenie w decyzji nie może szkodzić stronie."
+ },
+ "art-113": {
+  "hash": "be43f0b6fe1e5e6f215474f21a108d9dc78e8ebb4f082329006c88831d496d72",
+  "opis": "Sprostowanie błędów pisarskich i rachunkowych oraz oczywistych omyłek w decyzji; wyjaśnienie wątpliwości co do jej treści."
+ },
+ "art-114": {
+  "hash": "1e87ce3354568dd731992910424261a54b2f46a7dd7f630aa9a1f247886d5b0a",
+  "opis": "Ugoda administracyjna: dopuszczalność, gdy pozwala na to charakter sprawy."
+ },
+ "art-115": {
+  "hash": "3e80d2628412ac72ecd3fe2b8c65fa058164636c2afff66a357cc880b955612f",
+  "opis": "Przed którym organem i do kiedy można zawrzeć ugodę."
+ },
+ "art-116": {
+  "hash": "3d431eb5ffc246ee4c268adbd1f7ab19c44f3417dba6cf51dbe076fbb9f1d0c6",
+  "opis": "Odroczenie wydania decyzji dla zawarcia ugody; odstąpienie od zamiaru zawarcia ugody."
+ },
+ "art-117": {
+  "hash": "02ff1f93b725464d9034f94e18f3fc1ee7f4f8aca3845c247c9c8d350dd69c80",
+  "opis": "Sporządzenie i treść ugody (organ, strony, data, przedmiot, podpisy)."
+ },
+ "art-118": {
+  "hash": "5f892b6f114762aa6a94fa403640a34d99c792a8ff0e3dda98f7bd25d00e16bd",
+  "opis": "Zatwierdzenie ugody przez organ; odmowa przy naruszeniu prawa lub interesu społecznego."
+ },
+ "art-119": {
+  "hash": "a0c2e6419f94e587f1347d1ea0bd82a37e5d64a56c7cde167ecb43ccee2c9032",
+  "opis": "Postanowienie o zatwierdzeniu lub odmowie zatwierdzenia ugody (7 dni), zażalenie, utrata mocy decyzji pierwszej instancji."
+ },
+ "art-120": {
+  "hash": "f0853faee69e038ad20c6e5e4c77aa39bb0276b23b16829c152ba2ad1b18b740",
+  "opis": "Wykonalność ugody od ostateczności postanowienia o zatwierdzeniu."
+ },
+ "art-121": {
+  "hash": "73646d77640df8eccdb656ecce250c9395d3523f188f3749b9da0ed139ea7702",
+  "opis": "Zatwierdzona ugoda ma skutki decyzji administracyjnej."
+ },
+ "art-121a": {
+  "hash": "ce3fc10da63bb5f36bdec23855bc13cab7622bf178ce1602e98751a0d967b52f",
+  "opis": "Ugoda zawarta przed mediatorem: odpowiednie stosowanie art. 117–121."
+ },
+ "art-122": {
+  "hash": "e0eb78f87708215f4ad0fa71ea390644a51d6ffd3fc7701774bdc182c81030c4",
+  "opis": "Odpowiednie stosowanie przepisów o decyzjach do ugody i postanowienia o jej zatwierdzeniu."
+ },
+ "art-122a": {
+  "hash": "840ee9d6a4f39c1cad44d57f3070c46cf555ec9954fc98dae3173e58a8bb24a2",
+  "opis": "Milczące załatwienie sprawy: gdy przepis szczególny tak stanowi; milczące zakończenie postępowania lub milcząca zgoda (miesiąc bez decyzji lub sprzeciwu)."
+ },
+ "art-122b": {
+  "hash": "deb45f09fb606f18d45984dfe1003b0bfe73f81b476aa9cb82a8d18b6315b492",
+  "opis": "Za dzień wydania decyzji lub wniesienia sprzeciwu przy milczącym załatwieniu uznaje się dzień nadania, doręczenia lub wprowadzenia do systemu."
+ },
+ "art-122c": {
+  "hash": "c36ade1fa69af22956860f44c73d8f4e03762fd70f6598e13e2c5a4ef5093476",
+  "opis": "Moment milczącego załatwienia sprawy, braki podania, decyzja kasacyjna organu odwoławczego."
+ },
+ "art-122d": {
+  "hash": "79b08e08bc6857d6d1efecc465c56f92a572b0786b5afe038651966586137628",
+  "opis": "Niestosowanie art. 10 i art. 79a przy milczącym załatwieniu; zawieszenie wstrzymuje bieg terminu."
+ },
+ "art-122e": {
+  "hash": "c9bde85069aafe4530772434f9d56e499d8c11d5d1de0426145547dd2455b274",
+  "opis": "Adnotacja w aktach o milczącym załatwieniu sprawy."
+ },
+ "art-122f": {
+  "hash": "07912eeadc3d25f35a59879920286c13077c633c330eccd71930416165d6d9b3",
+  "opis": "Zaświadczenie o milczącym załatwieniu sprawy: wniosek, postanowienie, zażalenie, treść, doręczenie."
+ },
+ "art-122g": {
+  "hash": "efefaedc0b15d48aa193d20b0bfbbfef024b20509265606366bc001dc5be8163",
+  "opis": "Zastosowanie przepisów o stwierdzeniu nieważności i wznowieniu (rozdz. 12–13) do spraw załatwionych milcząco; skutek ostatecznej decyzji po 14 dniach."
+ },
+ "art-122h": {
+  "hash": "4d121ec0f223594b943c779694fe6ff9d366eeedc923694fd73644bb0bf6b439",
+  "opis": "Informacje RODO przy milczącym załatwieniu: BIP, strona internetowa, siedziba organu."
+ },
+ "art-123": {
+  "hash": "8ecebbdec505dbe25cd42fc3de86b824676a21967a3996d044cfbf6b1df64987",
+  "opis": "Postanowienia: dotyczą poszczególnych kwestii w toku postępowania i nie rozstrzygają o istocie sprawy."
+ },
+ "art-124": {
+  "hash": "4c0239559e2c817be11edc54828dff6581f49e3db089496159bad6301e7a0b29",
+  "opis": "Treść postanowienia: organ, data, strony, podstawa prawna, rozstrzygnięcie, pouczenie o zażaleniu, skardze lub sprzeciwie, podpis; uzasadnienie."
+ },
+ "art-125": {
+  "hash": "a1cc07810678eabdbed0a4468498a21f47e2d8711a2d9581ef70e1e070d5d201",
+  "opis": "Doręczenie postanowień (na piśmie, ustne ogłoszenie), pouczenie o skardze do sądu lub sprzeciwie."
+ },
+ "art-126": {
+  "hash": "aa4fa9277228864df269b5ac292f19f6a008e78308d1b82b225173a8006941ba",
+  "opis": "Odpowiednie stosowanie do postanowień przepisów o decyzjach (umorzenie, uzasadnienie, doręczenie, sprostowanie, wznowienie, nieważność)."
+ },
+ "art-127": {
+  "hash": "2c43333a9e5a4a67da4fb50483ca6b1ccefb802c7f0d49f7f9ddf83e2890f357",
+  "opis": "Odwołanie od decyzji pierwszej instancji do organu wyższego stopnia; wniosek o ponowne rozpatrzenie sprawy od decyzji ministra i SKO."
+ },
+ "art-127a": {
+  "hash": "4706eda63649d0748a45279c933917d60d81e2a747dc9b00160b0ad3d3664e7e",
+  "opis": "Zrzeczenie się prawa do wniesienia odwołania; ostateczność decyzji."
+ },
+ "art-128": {
+  "hash": "c1f307ce4dcc859ee8562c4b0e0aafc2b74b9e4a64fc5a7fbeb9d01832f8bf1c",
+  "opis": "Odwołanie nie wymaga uzasadnienia; wystarczy, że wynika niezadowolenie z decyzji."
+ },
+ "art-129": {
+  "hash": "bfc61f68312849da78b4d70339b27c2b9859b49bccb4fe739ab1b3647a08769c",
+  "opis": "Wniesienie odwołania: za pośrednictwem organu, który wydał decyzję, termin 14 dni."
+ },
+ "art-130": {
+  "hash": "3d35d9fc48cab857278bebf2b4da5d14580a33eafba5a22a664ea4be88f53d59",
+  "opis": "Wstrzymanie wykonania decyzji przed upływem terminu do odwołania i po jego wniesieniu; wyjątki (rygor natychmiastowej wykonalności)."
+ },
+ "art-131": {
+  "hash": "321323026cefc5340d9ea219a3d6ce82f89389e4e0747b75d1b5228135da7fe3",
+  "opis": "Zawiadomienie stron o wniesieniu odwołania."
+ },
+ "art-132": {
+  "hash": "8ed0c78c15f8d0b6382049346024ddcd231afe9b4b90942673104a94038d31be",
+  "opis": "Autokontrola: organ pierwszej instancji może wydać nową decyzję uwzględniającą odwołanie; od nowej decyzji służy odwołanie."
+ },
+ "art-133": {
+  "hash": "ef366dc42296af3fc68a61c36a58578e9d9f344adacb6ff1d5f1ae153da33ff5",
+  "opis": "Przesłanie odwołania z aktami organowi odwoławczemu w terminie 7 dni."
+ },
+ "art-134": {
+  "hash": "4359c07f8520e56bda05a06c8a2cde1d27fc577edd91900b0919f6d0d56de79f",
+  "opis": "Postanowienie o niedopuszczalności odwołania lub uchybieniu terminu (organ odwoławczy)."
+ },
+ "art-135": {
+  "hash": "ba5475031d9363ecb8e80fe74687927c6983c7994baf2e6992bf0744b13dd241",
+  "opis": "Wstrzymanie natychmiastowego wykonania decyzji przez organ odwoławczy."
+ },
+ "art-136": {
+  "hash": "0ae8f91571da00a832055dd0acb35a7e22818331097115ec53f2ac430d011aca",
+  "opis": "Dodatkowe postępowanie dowodowe i wyjaśniające przed organem odwoławczym."
+ },
+ "art-137": {
+  "hash": "3763ad2dab5be17087ad07be530bd2a40706be87d062ff5a5c6eced308f895c3",
+  "opis": "Cofnięcie odwołania."
+ },
+ "art-138": {
+  "hash": "c1da506a298c6077eb0f68e6ee00a714343aac2222d35702538857d2273173ff",
+  "opis": "Rozstrzygnięcia organu odwoławczego: utrzymanie w mocy, uchylenie i orzeczenie co do istoty, umorzenie; decyzja kasacyjna z wytycznymi."
+ },
+ "art-139": {
+  "hash": "a0a7f65f140f898b45cbeb130ac08891d32ff03a07cd40e2cb6601e3dd4f1285",
+  "opis": "Zakaz reformationis in peius: organ odwoławczy nie może orzec na niekorzyść odwołującego się (wyjątki)."
+ },
+ "art-139a": {
+  "hash": "4bd88e3378a92843dfe44754e6ff11989d2a8873185414fdc54baa790705dba6",
+  "opis": "Związanie organu pierwszej instancji wskazówkami i wytycznymi organu odwoławczego przy ponownym rozpatrzeniu sprawy."
+ },
+ "art-140": {
+  "hash": "b9b9c5437995dcd5d349eeba2e29dc36840493b01ee63606b3e07eb8bffe603c",
+  "opis": "Odpowiednie stosowanie przepisów o postępowaniu w pierwszej instancji przed organami odwoławczymi."
+ },
+ "art-141": {
+  "hash": "df49b3c2dcbc729c8da7496ec09bbc6a28a7eba9cc45c6bb68ee4ff7e60749b5",
+  "opis": "Zażalenie na postanowienia: gdy kodeks tak stanowi, termin 7 dni."
+ },
+ "art-142": {
+  "hash": "eab0be336d39fa8623114db936504ed7e202f0c72554d9818189c114e5964f26",
+  "opis": "Postanowienie, na które nie służy zażalenie, można zaskarżyć tylko w odwołaniu od decyzji."
+ },
+ "art-143": {
+  "hash": "e71debb0db8bdfcc3ce62a829d52e2618ca6f4a72346bca6a6bae3dbf8c8c24c",
+  "opis": "Zażalenie nie wstrzymuje wykonania postanowienia (organ może wstrzymać)."
+ },
+ "art-144": {
+  "hash": "7c2b95edacd46f0e2ffeb97e532573c9db4186d450cba3f33d42ffaff5aa825e",
+  "opis": "Odpowiednie stosowanie przepisów o odwołaniach do zażaleń."
+ },
+ "art-145": {
+  "hash": "f5b20deb3f1b7274a5cf188424035af703de5575bb80b347396c1c52a984bade",
+  "opis": "Przesłanki wznowienia postępowania: fałszywe dowody, przestępstwo, brak wyłączenia pracownika, brak udziału strony bez jej winy, nowe okoliczności lub dowody, brak wymaganego stanowiska organu, zagadnienie wstępne, uchylenie decyzji będącej podstawą."
+ },
+ "art-145a": {
+  "hash": "98ff0edb1a5913121605eeec84bf708994935978f402ca19fdaa59dea49fb99a",
+  "opis": "Wznowienie po wyroku Trybunału Konstytucyjnego o niezgodności aktu normatywnego; termin miesiąca."
+ },
+ "art-145aa": {
+  "hash": "0595dde736746156357fd0da2097444a84794b210350612726dbdbcefbe8aa61",
+  "opis": "Wznowienie po orzeczeniu TSUE mającym wpływ na decyzję; termin miesiąca."
+ },
+ "art-145b": {
+  "hash": "5d529bb9e1d04e95a62bd01514ac183948e1dbffadab18f6a5e3adb1843fc50b",
+  "opis": "Wznowienie po wyroku sądu stwierdzającym naruszenie zasady równego traktowania; termin miesiąca."
+ },
+ "art-146": {
+  "hash": "16fbdf66f6de47be6b18ae0f9e362727ce959212dca636e8d3c1052ccf4c347a",
+  "opis": "Ograniczenia uchylenia decyzji we wznowieniu: upływ 10 lat (pkt 1–2) i 5 lat (pozostałe), decyzja o tej samej istocie."
+ },
+ "art-147": {
+  "hash": "0626ac0263b3976dcf0a08d8c3eff7d09b03a1d91a1c3578d9e9f17bf17015f5",
+  "opis": "Wznowienie z urzędu lub na żądanie strony (niektóre przesłanki tylko na żądanie)."
+ },
+ "art-148": {
+  "hash": "503480a282966594f36ddc69a5bf322d083c4abb1858ddac1eeebaea1ad35864",
+  "opis": "Podanie o wznowienie postępowania: organ, termin jednego miesiąca od dowiedzenia się o przyczynie."
+ },
+ "art-149": {
+  "hash": "1ed69308bebccaa1ab391bcaafa8c59480453e19e1a84677cf3c802e2db86a9c",
+  "opis": "Wznowienie lub odmowa wznowienia w drodze postanowienia; zażalenie na odmowę."
+ },
+ "art-150": {
+  "hash": "0dc57209c411fdfade42925f12ef763d69ffbd2d94739d03f2162d06173c795e",
+  "opis": "Organ właściwy do wznowienia postępowania; gdy przyczyną jest działalność tego organu."
+ },
+ "art-151": {
+  "hash": "740f7594b83fda78a53ba4778a47856534ae167864fca81d1e32cebe1f67c510",
+  "opis": "Decyzja po wznowieniu: odmowa uchylenia albo uchylenie i nowa decyzja; stwierdzenie naruszenia prawa bez uchylenia."
+ },
+ "art-152": {
+  "hash": "6f7dc871f6207ea3a71bd59c83b7e09f7de1d22cd5f2872a41f66d2be3196a71",
+  "opis": "Wstrzymanie wykonania decyzji w toku wznowienia; zażalenie."
+ },
+ "art-153": {
+  "hash": "8d22123552978afee3d0b0623247daca950e7d51875b2bd7ed71ea6bc71d795b",
+  "opis": "Uchylony."
+ },
+ "art-154": {
+  "hash": "f21cb356f069caaa9f572ec143a3d6453ffa89ad3b3ab04c78f31e7d2e33be8b",
+  "opis": "Uchylenie lub zmiana decyzji ostatecznej, na mocy której nikt nie nabył prawa (interes społeczny lub słuszny interes strony)."
+ },
+ "art-155": {
+  "hash": "ca05e3989d57a3703c51429fe247764865198d45c8901cca329d4cfb5f9c3aa3",
+  "opis": "Uchylenie lub zmiana decyzji ostatecznej, na mocy której strona nabyła prawo, za zgodą strony."
+ },
+ "art-155a": {
+  "hash": "2c7c21756f36e1809125f7ec318c986314ff3d663a81fea1e03e04962351d7cd",
+  "opis": "Niestosowanie przepisów o milczącym załatwieniu w sprawach z art. 154 i 155."
+ },
+ "art-156": {
+  "hash": "db10d09b8d84089440e70045a9970de0abe4e040dffd8f7aa85d211f8966a5f3",
+  "opis": "Stwierdzenie nieważności decyzji: naruszenie właściwości, brak podstawy prawnej lub rażące naruszenie prawa, sprawa już rozstrzygnięta, decyzja do osoby niebędącej stroną, niewykonalność, czyn zagrożony karą, wada nieważności; 10 lat i nieodwracalne skutki."
+ },
+ "art-157": {
+  "hash": "73ab720190479c8cac9e5a4dc5a4ea8bb40ef00cf58f80a0a51098288b7f4f41",
+  "opis": "Organ właściwy do stwierdzenia nieważności; wszczęcie z urzędu lub na żądanie strony."
+ },
+ "art-158": {
+  "hash": "d973ec5d3f5d550a430b0df9c9a8bf406004ee630ab0ab1ee14d136db7c55313",
+  "opis": "Rozstrzygnięcie o nieważności w drodze decyzji; stwierdzenie wydania z naruszeniem prawa; 30 lat."
+ },
+ "art-159": {
+  "hash": "7896a84739a0e97dcee8f8978ec2b207443c3eb4a7e8f93a97106e541f2e9363",
+  "opis": "Wstrzymanie wykonania decyzji w postępowaniu o stwierdzenie nieważności; zażalenie."
+ },
+ "art-160": {
+  "hash": "d82c39148e11df4153b75b95e1488e5f2ab0197e2f1d6e2eda5987f725abe195",
+  "opis": "Uchylony."
+ },
+ "art-161": {
+  "hash": "014b39f3da86239e1066706f5bd62866733d0d216bbd8e7bbbe21da600efc203",
+  "opis": "Uchylenie lub zmiana decyzji przez ministra lub wojewodę przy zagrożeniu życia, zdrowia lub ważnych interesów Państwa; odszkodowanie i jego przedawnienie."
+ },
+ "art-162": {
+  "hash": "0ed777dff3c6cd2a15be4392319802db877ce37a659a125ac5c363337a986081",
+  "opis": "Wygaśnięcie decyzji (bezprzedmiotowość, niespełnienie warunku) i uchylenie decyzji przy niedopełnieniu czynności w terminie."
+ },
+ "art-163": {
+  "hash": "d7021f787a979046b40dbfca8d83bd44d3d087add7dd3f5576182d2e67f58bf1",
+  "opis": "Uchylenie lub zmiana decyzji, na mocy której strona nabyła prawo, w przypadkach przewidzianych w przepisach szczególnych."
+ },
+ "art-163a": {
+  "hash": "940a52b5dbdf430e018f86ceab6a80059e1c71a804fda6b55247d0e1e0a8adc2",
+  "opis": "Niestosowanie przepisów o milczącym załatwieniu w sprawach z art. 161–163."
+ },
+ "art-163b": {
+  "hash": "3ac5015a3e252740fe7b31f39f43051666e32a239e0300545a983a33a45df687",
+  "opis": "Postępowanie uproszczone: gdy przepis szczególny tak stanowi, jedna strona, milczące załatwienie."
+ },
+ "art-163c": {
+  "hash": "4d2531a6b59beaf8800bc5464f87d7d4e6a15337124aaf177a22cb128b73e7eb",
+  "opis": "Podanie na urzędowym formularzu w postępowaniu uproszczonym; zakaz zgłaszania nowych żądań."
+ },
+ "art-163d": {
+  "hash": "a5fc63a4ad707d01ffcd127f7d1d2a4092477a713d217e0e9318c581be09e241",
+  "opis": "Wyjście z postępowania uproszczonego przy nowych istotnych okolicznościach."
+ },
+ "art-163e": {
+  "hash": "58832fa468db527056e9aa8b225e805118d98513fee681763e57540db4e2661c",
+  "opis": "Ograniczone postępowanie dowodowe w postępowaniu uproszczonym; niestosowanie art. 81."
+ },
+ "art-163f": {
+  "hash": "60525ec85a35da8131a55626bdd7c215a257b90e7ac67d37e7bc8a566dbe07a6",
+  "opis": "Skrócone uzasadnienie decyzji w postępowaniu uproszczonym."
+ },
+ "art-163g": {
+  "hash": "0c6d5b1f2049bfbb85353e227bd21442edaca6dc63989170e0d89617ecfea574",
+  "opis": "Zaskarżanie postanowień w postępowaniu uproszczonym tylko w odwołaniu od decyzji (z wyjątkami)."
+ },
+ "art-164": {
+  "hash": "99a9d5492a83278971dabc92edc579c7ec71d849ae3a449d826225a496f60633",
+  "opis": "Uchylone przepisy art. 164–179 (Dział III, ubezpieczenia społeczne)."
+ },
+ "art-180": {
+  "hash": "6c08482e90242bbe0bd8de9c08c06d0552317a683a384b2e28803ecf10993183",
+  "opis": "Stosowanie kodeksu w sprawach z zakresu ubezpieczeń społecznych; definicja takich spraw."
+ },
+ "art-181": {
+  "hash": "9fed46dc87f87b6849374a28f7bb6b84dc728c03682082b4db84f6527ff7cf49",
+  "opis": "Organy odwoławcze w sprawach ubezpieczeń społecznych określają przepisy odrębne."
+ },
+ "art-182": {
+  "hash": "d5627e37e6bf6f5fb7b0f9b456a647f14cf5d0deacb930c4ddf396672490fae5",
+  "opis": "Prokurator: prawo żądania wszczęcia postępowania w celu usunięcia stanu niezgodnego z prawem."
+ },
+ "art-183": {
+  "hash": "4aca60490ab098e7f8fc6f5ac171e04c7d3dbc9ee1043c3ff16eb6a2e6162909",
+  "opis": "Prokurator: prawo udziału w każdym stadium postępowania; zawiadomienie o postępowaniu."
+ },
+ "art-184": {
+  "hash": "41c1ede1468c8b11658e156d766dfe9a1ff0a278438e0b9bbbb5991eae963ffe",
+  "opis": "Sprzeciw prokuratora od decyzji ostatecznej (wznowienie, nieważność, uchylenie lub zmiana); Prokurator Generalny wobec decyzji ministra."
+ },
+ "art-185": {
+  "hash": "950f316f6a0b74247c95b41734c7c06b342b5d1aa940b8acb7ce4b3197f43578",
+  "opis": "Rozpatrzenie sprzeciwu prokuratora w ciągu 30 dni."
+ },
+ "art-186": {
+  "hash": "7d7b14c7c7bb111390633a3cf977a7b57854889fd8d7d30aac67ff22e357a411",
+  "opis": "Wszczęcie postępowania z urzędu po sprzeciwie prokuratora."
+ },
+ "art-187": {
+  "hash": "5d344e8c2de97d9a8165a69e9757b243b4bc18947a8037d8d28040423700cd28",
+  "opis": "Rozważenie wstrzymania wykonania decyzji po sprzeciwie prokuratora."
+ },
+ "art-188": {
+  "hash": "160ec06f4ba32abc63a4e74082c907b221971e870395500aed5fec42fe6674ec",
+  "opis": "Prokurator ma prawa strony."
+ },
+ "art-189": {
+  "hash": "746191a29e065a686ef57f17a4d240b419816b069c7198920a92e3247a0fb572",
+  "opis": "Prokurator, który wniósł skargę do sądu administracyjnego, nie może z tych samych przyczyn wnieść sprzeciwu."
+ },
+ "art-189a": {
+  "hash": "9c2b5228d3057e0b4ef4b0ac09edb7e5618d23b3ed3ef5389b5f0f596866a8e1",
+  "opis": "Administracyjne kary pieniężne: zakres działu IVA i wyłączenia (przepisy odrębne, wykroczenia, odpowiedzialność dyscyplinarna)."
+ },
+ "art-189b": {
+  "hash": "bf09be173afafc13bb75aa3e3456c12a4db54611a803cb09d49fbc85df374274",
+  "opis": "Definicja administracyjnej kary pieniężnej."
+ },
+ "art-189c": {
+  "hash": "dc531c2d149784cf5c441c43c2c13ba32124ceaa5e77edc39ff7db34b4588cc4",
+  "opis": "Zmiana ustawy: stosuje się nową, chyba że poprzednia jest względniejsza dla strony."
+ },
+ "art-189d": {
+  "hash": "2ee59555600c675dcab4aeb4b228fe0165017b55454c41611d6fabb3d04959aa",
+  "opis": "Przesłanki wymiaru administracyjnej kary pieniężnej (waga naruszenia, częstotliwość, uprzednie ukaranie, przyczynienie się, korzyści, warunki osobiste)."
+ },
+ "art-189e": {
+  "hash": "bda44300f064c0fe5af67c6d04eda06f0ec806e0a877081e958484b36069a90c",
+  "opis": "Siła wyższa: brak ukarania."
+ },
+ "art-189f": {
+  "hash": "1961c76dd984933c015595bb25d8b722d2c909f0d23b5b8cab0d31ab42e8c429",
+  "opis": "Odstąpienie od nałożenia kary i pouczenie (znikoma waga, ukaranie za to samo, usunięcie naruszenia)."
+ },
+ "art-189g": {
+  "hash": "14845590eb606ea8846d04fd0c728629e17252d4a0a685a2dbf2036c07f65f95",
+  "opis": "Przedawnienie nałożenia kary (5 lat) i jej egzekucji (5 lat)."
+ },
+ "art-189h": {
+  "hash": "10d7bd94fb8dbda2147e4f418ec6bafcd576d05992182d276fab775702bd4bcb",
+  "opis": "Przerwanie, zawieszenie i bieg terminu przedawnienia nałożenia kary (upadłość, środki zaskarżenia, zabezpieczenie, zawieszenie postępowania)."
+ },
+ "art-189i": {
+  "hash": "ee15665fd4e9e6a3995b673e00ed3a2acec76e0040b85aba1dda385da4f72bd8",
+  "opis": "Zaległa administracyjna kara pieniężna i odsetki za zwłokę."
+ },
+ "art-189j": {
+  "hash": "420698a63e36e84f818d880d06a740dbe909b994da69856ced323181f68acebf",
+  "opis": "Przerwanie i bieg terminu przedawnienia egzekucji kary (upadłość, środek egzekucyjny, zabezpieczenie)."
+ },
+ "art-189k": {
+  "hash": "aa9fa8da87e23a84b898b59824f6f93168bc230dc5607e30317deea57b36a4a0",
+  "opis": "Ulgi w wykonaniu kary na wniosek (odroczenie, raty, umorzenie kary i odsetek), skutki niedotrzymania rat, pomoc publiczna i de minimis."
+ },
+ "art-189l": {
+  "hash": "eb04faa2e57e0f441ffbe6f506d03b401fdbaf07ce0588eaebb5c3b3d8bed320",
+  "opis": "Ulgi w wykonaniu kary udzielane z urzędu (bezskuteczna egzekucja, likwidacja lub upadłość, niska kwota)."
+ },
+ "art-217": {
+  "hash": "6d8d287575f30776934105826795cbbe77f0176cb8c1ef2ea9636962a01933e2",
+  "opis": "Zaświadczenia: kiedy organ je wydaje (wymaga przepis albo interes prawny), termin 7 dni."
+ },
+ "art-217a": {
+  "hash": "666cd342fa19140a1898a7a57a2e33f63022f67224f4cef9e28e6dae390efcb3",
+  "opis": "Informacje RODO przy wydawaniu zaświadczeń: przy pierwszej czynności skierowanej do strony."
+ },
+ "art-218": {
+  "hash": "0cc51cddd588b20adb4e4f193f293162bcf4e76958551f2221d47a09749e10df",
+  "opis": "Obowiązek wydania zaświadczenia o faktach z ewidencji i rejestrów organu; postępowanie wyjaśniające."
+ },
+ "art-219": {
+  "hash": "9d78eb79f51341342c430be3b29d6907bf92d0d0f5a5745bb2309f049d3aac60",
+  "opis": "Odmowa wydania zaświadczenia lub zaświadczenia o żądanej treści: postanowienie i zażalenie."
+ },
+ "art-220": {
+  "hash": "502da4643c870c6106a996b99c6aa4d553f01fed5097f6525ab58cbddf160959",
+  "opis": "Zakaz żądania zaświadczeń i oświadczeń o faktach znanych organowi lub dostępnych w rejestrach; elektroniczne kopie dokumentów, żądanie oryginału."
+ },
+ "art-221": {
+  "hash": "e7a16c9c9cb1fb7de8c0e0775836d18ef6fd801d1cfd0997e6a111bf62c473af",
+  "opis": "Skargi i wnioski: konstytucyjne prawo, kto i do kogo może je składać, w interesie publicznym, własnym lub cudzym."
+ },
+ "art-222": {
+  "hash": "32a0538f4d1ee0df2efa6b3a5662375f4da805aac3ec6251665a268a8efb3804",
+  "opis": "O tym, czy pismo jest skargą lub wnioskiem, decyduje jego treść."
+ },
+ "art-223": {
+  "hash": "e1bf9c1d46f2872ce2ebc3753c5ca5fa1e2047ebf60f3bbd959685623753aac0",
+  "opis": "Obowiązek rozpatrywania skarg i wniosków; odpowiedzialność pracownika za niewłaściwe lub nieterminowe załatwienie."
+ },
+ "art-224": {
+  "hash": "86fb7d8ad3a347f475bda4c83275ae17ec706441dd29eb5d6ffdeda877bf09c9",
+  "opis": "Pojęcie organów państwowych w dziale o skargach i wnioskach."
+ },
+ "art-225": {
+  "hash": "71e7d50957e97dfaac48588f62ec5af87554e9d5ce5f9673ce1b9956421da57f",
+  "opis": "Zakaz represji za złożenie skargi lub wniosku; obowiązek przeciwdziałania hamowaniu krytyki."
+ },
+ "art-226": {
+  "hash": "c5fafba83c14964c6a4c90b610557f9077cd864925ee0052de19403d36b6fd11",
+  "opis": "Upoważnienie dla Rady Ministrów do rozporządzenia o organizacji przyjmowania i rozpatrywania skarg i wniosków."
+ },
+ "art-226a": {
+  "hash": "8690ba4e5d199d6b5e497c6403e10b38c67883af89a5c353a51aa773a307ffea",
+  "opis": "Informacje RODO dla skarżącego lub wnioskodawcy przy pierwszej czynności."
+ },
+ "art-227": {
+  "hash": "4b21ebfdcd136274825b562f657868c720069e976588f731ba5fdc45c9ac46b8",
+  "opis": "Przedmiot skargi: zaniedbania, naruszenie praworządności, przewlekłe lub biurokratyczne załatwianie spraw."
+ },
+ "art-228": {
+  "hash": "5d0a3e98eb48242a8230ca5d4cbff251a42010fa1c237af641a285ee678a94e1",
+  "opis": "Skargi składa się do organów właściwych do ich rozpatrzenia."
+ },
+ "art-229": {
+  "hash": "b99304da2e26c4f58e6baccca4c18c08818b68bc01cfce35c5a3cf281642948b",
+  "opis": "Organ właściwy do rozpatrzenia skargi na poszczególne organy (wojewoda, rada gminy, rada powiatu, sejmik, minister, Prezes RM i inne)."
+ },
+ "art-230": {
+  "hash": "3bf14dce7a19c65fcf0236ee6335fd564c98f972ce99b79f03bc49510a62be0b",
+  "opis": "Właściwość do skarg na organizacje społeczne."
+ },
+ "art-231": {
+  "hash": "409bd48d7b415af81938d91440055691b41cd1cb3fde4129f0cba9cbc17d4ba8",
+  "opis": "Przekazanie skargi organowi właściwemu w ciągu 7 dni; informacje RODO."
+ },
+ "art-232": {
+  "hash": "e7fc67de65a2d339d67a9ea5d359e332c870a2d23ef66601e8d3f7687fe686fe",
+  "opis": "Przekazanie skargi do załatwienia organowi niższego stopnia lub przełożonemu pracownika."
+ },
+ "art-233": {
+  "hash": "00d3b754ba7e2235f594414b2dbc9d2d92b30f58a65ab347ca4f7a6e7e47f6a7",
+  "opis": "Skarga w sprawie indywidualnej niebędącej przedmiotem postępowania: wszczęcie postępowania."
+ },
+ "art-234": {
+  "hash": "174cbb66d01c3ced492df97aaa6c51a55946dc94c4e6545f879147d8e898ed46",
+  "opis": "Skarga w sprawie, w której toczy się postępowanie: od strony i od innych osób."
+ },
+ "art-235": {
+  "hash": "7d46bcd236c9ea632f5d1b66878ccafc595d0d4c7427c03cbbf4021dc6713ddd",
+  "opis": "Skarga w sprawie zakończonej decyzją ostateczną jako żądanie wznowienia, nieważności, uchylenia lub zmiany."
+ },
+ "art-236": {
+  "hash": "02ac63b5b31b870b08adb94fd4e82e155dffafef9e319f61268b4f0bd54fea2f",
+  "opis": "Organ właściwy do rozpatrzenia skargi w sprawach z art. 233–235; ochrona danych skarżącego."
+ },
+ "art-237": {
+  "hash": "229db0fece76b82ccbc494865d597a65277279312e5468774ae8bc5557dfd31e",
+  "opis": "Termin załatwienia skargi (miesiąc), zawiadomienie posłów, senatorów i radnych, ponaglenie przy zwłoce."
+ },
+ "art-238": {
+  "hash": "5b85c61b7c62e845ec297008570bdb13ea4da940f52e96d201518be2c4243316",
+  "opis": "Treść zawiadomienia o sposobie załatwienia skargi, uzasadnienie przy odmowie, pouczenie."
+ },
+ "art-239": {
+  "hash": "924bd9a16e23aeced3a7014dcefed34a6a8aeb141426a67002b3254f24f70cb5",
+  "opis": "Ponowiona skarga bez nowych okoliczności: podtrzymanie stanowiska bez zawiadamiania skarżącego."
+ },
+ "art-240": {
+  "hash": "e4fedb7ef700efe4407bf40dd6e971e8414b28c93fe0911e6f3cc2ec16d80bfd",
+  "opis": "Skargi w sprawach niepodlegających kodeksowi lub poza właściwością administracji: odpowiednie stosowanie."
+ },
+ "art-241": {
+  "hash": "15c212be030f02f6892c09fa0a455e25da73a1da1b38b2f1f29874efdc1eb67d",
+  "opis": "Przedmiot wniosku: ulepszenie organizacji, praworządność, usprawnienie pracy, ochrona własności, potrzeby ludności."
+ },
+ "art-242": {
+  "hash": "4484cd5784503c8e5a360af2e7daebcda600b51cdf13635f68b702d86e093f5f",
+  "opis": "Do kogo składa się wnioski."
+ },
+ "art-243": {
+  "hash": "24613648ea34f72b9b5d05ab1e9ddc2f12cc41d71a6b999a0fbbbb9f9696752d",
+  "opis": "Przekazanie wniosku organowi właściwemu w ciągu 7 dni."
+ },
+ "art-244": {
+  "hash": "8dda412355b12044bd1790108668e36fcf07bc62753689983caff214ad020eaa",
+  "opis": "Termin załatwienia wniosku i zawiadomienie wnioskodawcy."
+ },
+ "art-245": {
+  "hash": "47393a38691d3bd5a26d13e4adeb9d507f653ae35fdf50dfb3fdba31d2ddad2b",
+  "opis": "Zawiadomienie wnioskodawcy o czynnościach i przewidywanym terminie, gdy wniosku nie można załatwić w terminie."
+ },
+ "art-246": {
+  "hash": "30293e97ecce928511d91bfc6a81391863d66578cb7c38d4c998fba2ef12be5e",
+  "opis": "Skarga wnioskodawcy niezadowolonego z załatwienia wniosku lub z jego niezałatwienia w terminie."
+ },
+ "art-247": {
+  "hash": "6f0994311bfff4741998d72bec4b44981c6ad523594bee7afea3f0b1814a52c2",
+  "opis": "Odpowiednie stosowanie art. 230, 237 § 2 i art. 238 do wniosków."
+ },
+ "art-248": {
+  "hash": "b2bf7a74ba545911cfb009ee89df96c8177765a84c856e73d9ca3a692c9631e9",
+  "opis": "Skargi i wnioski przekazane przez redakcje prasowe, radiowe i telewizyjne; zawiadomienie redakcji."
+ },
+ "art-249": {
+  "hash": "e2adc92b529974257891b01a44908230a7f0852093892f7178293a869f0a08c6",
+  "opis": "Skargi i wnioski przekazane przez organizacje społeczne."
+ },
+ "art-250": {
+  "hash": "b8c3b78f9edfe4d9f25ad3b44b465585400aec42f97498c89f913e4356569cf7",
+  "opis": "Uchylony."
+ },
+ "art-251": {
+  "hash": "ac2b51e72222388c1137d53fcd9ca0af85f3335c7a3135fa7166c713b54f68db",
+  "opis": "Odpowiednie stosowanie do redakcji prasowej, która opublikowała i przesłała artykuł lub notatkę."
+ },
+ "art-252": {
+  "hash": "d43f0bbd94305f228f719c192752e302d5f2d76c66bc9d3c1142f0cd057488cd",
+  "opis": "Uchylony."
+ },
+ "art-253": {
+  "hash": "88c576da4ac7a78fff7f65cd5d4f6ea2fc83d6a9c506f5d9071efeed71ec3348",
+  "opis": "Przyjmowanie obywateli w sprawach skarg i wniosków: dni i godziny, kierownik co najmniej raz w tygodniu, informacja o przyjęciach."
+ },
+ "art-254": {
+  "hash": "f2cfbc78b7c03f0d540925b69dc113ace077d77125fb14ab14dc51b45f85cf41",
+  "opis": "Rejestracja i przechowywanie skarg i wniosków."
+ },
+ "art-255": {
+  "hash": "4df2a1f8b0523d1aade85defb7d816308306682ba8b8336f8d17787bcde7fb7b",
+  "opis": "Uchylony."
+ },
+ "art-256": {
+  "hash": "52821be6f1b5607670cfb07a2248154b1fb9b9e18cec7a1c6b33738586878d1d",
+  "opis": "Pracownik przekazuje skargę na siebie przełożonemu."
+ },
+ "art-257": {
+  "hash": "1dae9741849aa18dea7ed6f699b42c0e849721db5c227527500960c9b586e01a",
+  "opis": "Zwierzchni nadzór nad przyjmowaniem i załatwianiem skarg i wniosków (KRS, Prezes Rady Ministrów)."
+ },
+ "art-258": {
+  "hash": "54f654b04740c1be5fbc5fd5dedfa5f2ce0c60396d58325fddc39583e5fd92cd",
+  "opis": "Organy sprawujące nadzór i kontrolę nad skargami i wnioskami (ministrowie, wojewodowie, organy wyższego stopnia)."
+ },
+ "art-259": {
+  "hash": "87108c8e6292cf0c13f69749d026daf0fc4ec26df65bc8a7ebb98c865007b696",
+  "opis": "Okresowa ocena przyjmowania i załatwiania skarg i wniosków, co najmniej raz na dwa lata."
+ },
+ "art-260": {
+  "hash": "5c8e5ecc4eb9e93e1d1c34d6312193c82d058277950bb943cbb1b72893184e85",
+  "opis": "Uchylony."
+ },
+ "art-260a": {
+  "hash": "bd6af583fd74ca85014ceae04ce127108a6ed5c83eeb3d7b76309ee23148ec4e",
+  "opis": "Europejska współpraca administracyjna: pomoc organom innych państw członkowskich UE, z urzędu lub na wniosek, właściwość."
+ },
+ "art-260b": {
+  "hash": "6e68a62953fb000975099c4794f149edab38cd3eb62a0ff8a2d789df767cf84f",
+  "opis": "Rozpatrywanie wniosku o pomoc: uzasadnienie, język, braki formalne (14 dni), zwrot, termin."
+ },
+ "art-260c": {
+  "hash": "b10a9c8d4c893cb5570206ff689648fbd8cbd08a94dc09e082bfff95baa50ec7",
+  "opis": "Wnioski polskich organów o pomoc do organów UE i państw członkowskich: uzasadnienie, język."
+ },
+ "art-260d": {
+  "hash": "6a4c066e2d3f600bf629eabab50e7aa44235c9496b7675e23ac23872addbe122",
+  "opis": "Przekazywanie informacji między organami w szczególności drogą elektroniczną."
+ },
+ "art-260e": {
+  "hash": "e76c081564d507096961b6e25e8700cff4ec73741b48cfc254833892518c63b8",
+  "opis": "Koszty udzielania pomocy w współpracy europejskiej."
+ },
+ "art-260f": {
+  "hash": "55f0299ff4f49f859ed3f48ffd697073d8bf6c3467b5fefb3a1fdbb9c054892e",
+  "opis": "Stosowanie przepisów o współpracy do EFTA i Szwajcarii."
+ },
+ "art-260g": {
+  "hash": "4936f4d8675e883bcd1d48f84102de04aec613444475bb517478fe7585ed174b",
+  "opis": "Pierwszeństwo przepisów UE i szczególnych przed działem o współpracy europejskiej."
+ },
+ "art-261": {
+  "hash": "fa1651c88739f32ede039347674d49a828d764566ca377809f66d5b59ff79ad8",
+  "opis": "Opłaty i koszty uiszczane z góry: termin 7–14 dni, zwrot podania, wyjątki (względy społeczne, termin zawity, osoba zagraniczna)."
+ },
+ "art-262": {
+  "hash": "325de2cd11775f7953ea63ce8e9b87ab5c11ac060c6a05894912f139fc5c1437",
+  "opis": "Kto ponosi koszty postępowania (wina strony, interes strony); zaliczka."
+ },
+ "art-263": {
+  "hash": "e6c086f802220e48e551cd60cf4a121404c97df745b6b91501cd10f48a560e37",
+  "opis": "Co zalicza się do kosztów postępowania (podróże, oględziny, doręczenia, mediacja)."
+ },
+ "art-263a": {
+  "hash": "b9d2d65a9d75e1f49182e0eea8802fe93c8be81f31f0823c7612472215f6afff",
+  "opis": "Upoważnienie do rozporządzenia o wynagrodzeniu mediatora i wydatkach."
+ },
+ "art-264": {
+  "hash": "179d6e9ddc71235d9f08fd3eec5f36f3a9524f6a021fa7770430066335737048",
+  "opis": "Postanowienie o wysokości kosztów postępowania i kosztów mediacji; zażalenie."
+ },
+ "art-265": {
+  "hash": "8ee657d34e6890ab5feffad00c6cbd43d9f2123286e97f3f869a4391a9cfbc7e",
+  "opis": "Ściąganie nieuiszczonych opłat i kosztów w trybie egzekucji administracyjnej."
+ },
+ "art-266": {
+  "hash": "a132f8d710a6b205d4a51ecd5fbd5ff65fd6b9e99ba520729e971df83a5b9c15",
+  "opis": "Zwrot kosztów błędnego wezwania przez winnego pracownika."
+ },
+ "art-267": {
+  "hash": "e018689aa74c1ca0e23936775f4a9279a891caa2f08929c96c0a11f532793bce",
+  "opis": "Zwolnienie strony z opłat, kosztów i należności przy niemożności ich poniesienia."
+ },
+ "art-268": {
+  "hash": "cb7ea64db23de9131d12b5e6f6af9ed137288a764740f1891b999f96a20e7184",
+  "opis": "Uchylony."
+ },
+ "art-268a": {
+  "hash": "3d24f9a3d4a0198f37908c9b56e4262eda178ff6ef180d8f92b2f26853ffa5b3",
+  "opis": "Upoważnianie pracowników do załatwiania spraw w imieniu organu (decyzje, postanowienia, zaświadczenia, poświadczanie odpisów)."
+ },
+ "art-269": {
+  "hash": "6b4debd75ccf94e249dd3648886bf018b94dbef42dbb8e19f537a850ff7e70e5",
+  "opis": "Decyzje określone w innych przepisach jako prawomocne uważa się za ostateczne."
+ },
+ "sekcja:dzial-i": {
+  "hash": "f6199db585ad3a6f274c9af24ab78c9553367257fb4cbdf3d81f6bc021eba29d",
+  "opis": "Przepisy ogólne: zakres i słowniczek, zasady postępowania, organy i właściwość, wyłączenia, strona i pełnomocnik, terminy załatwiania i ponaglenie, doręczenia, wezwania, terminy procesowe."
+ },
+ "sekcja:dzial-i-rozdzial-1": {
+  "hash": "016304a8030c06b2c62ea2e97e0cb191d7155e022af8b611cae72e33fb449c96",
+  "opis": "Zakres obowiązywania kodeksu, wyłączenia, RODO, słowniczek."
+ },
+ "sekcja:dzial-i-rozdzial-2": {
+  "hash": "301aec6163d90aee1661d1699125053d8e470e7c1639e09949c9107b1c92c1c5",
+  "opis": "Zasady ogólne: legalizm, prawda obiektywna, in dubio pro libertate, informowanie, czynny udział strony, szybkość, ugoda, forma załatwiania spraw, dwuinstancyjność, trwałość decyzji."
+ },
+ "sekcja:dzial-i-rozdzial-3": {
+  "hash": "7dd0de94681f1cba1a38d964379ff3413179e19458c335937f80fac602b4a31b",
+  "opis": "Definicje organów wyższego stopnia i organów naczelnych."
+ },
+ "sekcja:dzial-i-rozdzial-4": {
+  "hash": "2bb917612a22eb720f953839cb3994467d77406cfff6102047caa02e1501b85d",
+  "opis": "Właściwość rzeczowa i miejscowa organów, spory o właściwość."
+ },
+ "sekcja:dzial-i-rozdzial-5": {
+  "hash": "751117a7fdd3b9258ef3c682332158d9320e499a040cca6384eff4cdaac59920",
+  "opis": "Wyłączenie pracownika i organu od udziału w sprawie (bezstronność)."
+ },
+ "sekcja:dzial-i-rozdzial-6": {
+  "hash": "bce6d0b1b4da6eaa99036b566bb9e36679dd8d00b756c44f97b049e565045c9b",
+  "opis": "Strona postępowania, zdolność, następcy prawni, organizacje społeczne, pełnomocnik, przedstawiciel."
+ },
+ "sekcja:dzial-i-rozdzial-7": {
+  "hash": "10668084a87b9f872418db78552eeb5a740843503fbe84feccb109b068fa07c3",
+  "opis": "Terminy załatwiania spraw, zawiadomienie o zwłoce, ponaglenie (bezczynność, przewlekłość), odpowiedzialność pracownika."
+ },
+ "sekcja:dzial-i-rozdzial-8": {
+  "hash": "7ace3d00ada68bd2b43afe14607492bc97a99b175d7493a2cdb86721fa13b7f8",
+  "opis": "Doręczenia pism: e-doręczenia, awizo, doręczenie zastępcze, odmowa przyjęcia, obwieszczenia publiczne."
+ },
+ "sekcja:dzial-i-rozdzial-9": {
+  "hash": "278b033dee78f3fe6552f2f50ccefb47de0cdb7436643eb9a5c5408e57566d3c",
+  "opis": "Wezwania: kogo i jak wzywać, treść wezwania, koszty stawiennictwa."
+ },
+ "sekcja:dzial-i-rozdzial-10": {
+  "hash": "a3bd486810c928d68a0904e3d9b2327f4bd4778aa807394221607088790d5c9d",
+  "opis": "Terminy: obliczanie, zachowanie terminu, przywrócenie terminu."
+ },
+ "sekcja:dzial-ii": {
+  "hash": "1d4f7854a75b06a88d821bd15528f9b5ddd67536cd930d07cc58ef10908687c5",
+  "opis": "Postępowanie: wszczęcie, akta, dowody, rozprawa, mediacja, zawieszenie, decyzje i postanowienia, ugoda, milczące załatwienie, odwołania i zażalenia, wznowienie, nieważność, uchylenie i zmiana decyzji, postępowanie uproszczone."
+ },
+ "sekcja:dzial-ii-rozdzial-1": {
+  "hash": "547f562622f7d2c0c3034d8ffb3a495b0ce6421d7385e6fcee95ccaaec30b3ba",
+  "opis": "Wszczęcie postępowania: żądanie strony lub z urzędu, podania, braki, organ niewłaściwy."
+ },
+ "sekcja:dzial-ii-rozdzial-2": {
+  "hash": "37ccec2671f05c0032f000b6cadd62bfc613d6f0881eed8e554c74430c6aa893",
+  "opis": "Metryka sprawy, protokoły i adnotacje."
+ },
+ "sekcja:dzial-ii-rozdzial-3": {
+  "hash": "5d4086f8cbe3029e60f52f0cb7edfdfed842c03bf982bb79ad675d56e96e0acd",
+  "opis": "Udostępnianie akt sprawy stronie."
+ },
+ "sekcja:dzial-ii-rozdzial-4": {
+  "hash": "6fd9f3c5646502d3ef06bfd429f8a162e575a9efb41c9e5f115b1f76845d60d4",
+  "opis": "Dowody: środki dowodowe, dokumenty, świadkowie, biegli, oględziny, przesłuchanie strony, grzywny."
+ },
+ "sekcja:dzial-ii-rozdzial-5": {
+  "hash": "bf3a31e02f059631919f73a4e6831ba24e4093b550895cb074dde0c9694f7f11",
+  "opis": "Rozprawa administracyjna."
+ },
+ "sekcja:dzial-ii-rozdzial-5a": {
+  "hash": "4ef7c302f78335bb20f95404a8c3000fc6d113de8174bdeee783d95744e7ff91",
+  "opis": "Mediacja w postępowaniu administracyjnym."
+ },
+ "sekcja:dzial-ii-rozdzial-6": {
+  "hash": "4d5af8d70ae3fd47a58bf28e4c378c95267274809cad75e9fc7fded9bb5b2aa9",
+  "opis": "Zawieszenie postępowania."
+ },
+ "sekcja:dzial-ii-rozdzial-7": {
+  "hash": "c9631e71a0bc95aaaa1596099edfa548760d9679cc28416650850991bc65d824",
+  "opis": "Decyzje: umorzenie, współdziałanie organów, treść decyzji, rygor natychmiastowej wykonalności, doręczenie, sprostowanie."
+ },
+ "sekcja:dzial-ii-rozdzial-8": {
+  "hash": "d5723f6687c24723276cc5e809289ced1fce309a14cd05adda5f46f37d83a47d",
+  "opis": "Ugoda administracyjna."
+ },
+ "sekcja:dzial-ii-rozdzial-8a": {
+  "hash": "579fc69047d1609b13db45b1a51c93b187757d4f9ec581f27c71151d5ccbaf95",
+  "opis": "Milczące załatwienie sprawy."
+ },
+ "sekcja:dzial-ii-rozdzial-9": {
+  "hash": "b7ce696c41747cfafbe7da92c45f59d053665fa30a788ae4f598a821bef58851",
+  "opis": "Postanowienia."
+ },
+ "sekcja:dzial-ii-rozdzial-10": {
+  "hash": "be5e441934523776cafaa31878cb4618a6c2499ddcb3ad68af2aa77650d57e3f",
+  "opis": "Odwołania od decyzji: termin, tryb, autokontrola, rozstrzygnięcia organu odwoławczego, zakaz reformationis in peius."
+ },
+ "sekcja:dzial-ii-rozdzial-11": {
+  "hash": "9026f172282fd4a8ad5fac8d6e9cb86be050960eb649ac08ab59da20663b9ef5",
+  "opis": "Zażalenia na postanowienia."
+ },
+ "sekcja:dzial-ii-rozdzial-12": {
+  "hash": "0b006d8757bfb1f1b18aed57e16e640508e10cf3558c726d4ba35df732faf3d8",
+  "opis": "Wznowienie postępowania: przesłanki, terminy, organ, decyzja."
+ },
+ "sekcja:dzial-ii-rozdzial-13": {
+  "hash": "a7df25fa248f538da08d9bc4eeafdd9055f11ff605d8d0c033ee332f52a7b614",
+  "opis": "Uchylenie, zmiana, stwierdzenie nieważności i wygaśnięcie decyzji."
+ },
+ "sekcja:dzial-ii-rozdzial-14": {
+  "hash": "2d167e6c04bdf960f46f5ec3dc4dee31c8face47675dae8667808459ccc0b66f",
+  "opis": "Postępowanie uproszczone."
+ },
+ "sekcja:dzial-iii": {
+  "hash": "d4fdf2c428012fa6f2bc93eb52535030b495edaed454d8dc1d03f092c424845c",
+  "opis": "Ubezpieczenia społeczne: stosowanie kodeksu i organy odwoławcze (art. 164–179 uchylone)."
+ },
+ "sekcja:dzial-iv": {
+  "hash": "f6750920e905b88b46a5b7364101818bbe0dbdaabe640f42da6cb704a6009158",
+  "opis": "Udział prokuratora: żądanie wszczęcia, udział w postępowaniu, sprzeciw od decyzji ostatecznej."
+ },
+ "sekcja:dzial-iva": {
+  "hash": "9c96004682a0955431a47da4ab3212e260be94de6427a3580e872013e5467c3f",
+  "opis": "Administracyjne kary pieniężne: wymiar, odstąpienie, przedawnienie, odsetki, ulgi w wykonaniu."
+ },
+ "sekcja:dzial-vii": {
+  "hash": "37f62c598209dc9f99650bdb1a45c1532d61acd61fe1371551d9cd9e7227ddb6",
+  "opis": "Wydawanie zaświadczeń."
+ },
+ "sekcja:dzial-viii": {
+  "hash": "5491b17f01a876240319fa0c99dfefb3496447480f0d2b809026dd12117c6a1c",
+  "opis": "Skargi i wnioski: przedmiot, właściwość, tryb i terminy rozpatrywania, przyjmowanie, nadzór."
+ },
+ "sekcja:dzial-viii-rozdzial-1": {
+  "hash": "c37c50f06c51ce3c667a8a29ac3d191193c5ebfe4cd55c41b05c471cd05408bd",
+  "opis": "Skargi i wnioski: postanowienia ogólne (prawo, treść pisma, odpowiedzialność, brak represji)."
+ },
+ "sekcja:dzial-viii-rozdzial-2": {
+  "hash": "15c9fbd70d3ac40467991d62f77cadc65dfd8718842a5b5ea522d34dc8b5e936",
+  "opis": "Skargi: przedmiot, organ właściwy, przekazanie, termin, zawiadomienie o załatwieniu."
+ },
+ "sekcja:dzial-viii-rozdzial-3": {
+  "hash": "758fd22b6c8b92d65a313228d4374b2136715e44290b7f87e33f11e034327846",
+  "opis": "Wnioski: przedmiot, właściwość, termin, skarga na załatwienie wniosku."
+ },
+ "sekcja:dzial-viii-rozdzial-4": {
+  "hash": "b83ac150661e7eb455b677eb467643355a966e1190848ed852f2092e1d13ca7f",
+  "opis": "Udział prasy i organizacji społecznych w skargach i wnioskach."
+ },
+ "sekcja:dzial-viii-rozdzial-5": {
+  "hash": "f7821d8bfc2805f14b05c3c61775fb200226bf627bcc8ac9c18dc10b36e136e0",
+  "opis": "Przyjmowanie skarg i wniosków: dyżury, rejestracja."
+ },
+ "sekcja:dzial-viii-rozdzial-6": {
+  "hash": "ad7fce3756d2c4e929517bf836e5c186512adc66015ef6ed360a3307f090e54f",
+  "opis": "Nadzór i kontrola nad załatwianiem skarg i wniosków."
+ },
+ "sekcja:dzial-viiia": {
+  "hash": "4bceb0407c9dc4612acdb8dfc6185ba2422de43d49d3525e2582e20cdcf3bcf3",
+  "opis": "Europejska współpraca administracyjna: pomoc organom UE i państw członkowskich."
+ },
+ "sekcja:dzial-ix": {
+  "hash": "0bb583d4163e874b8610dcb7d58cff2a876848e5a1cdcd66f5212bf5cf92e3e6",
+  "opis": "Opłaty i koszty postępowania: zasady, ustalanie, zwolnienia, mediacja."
+ },
+ "sekcja:dzial-x": {
+  "hash": "5a89166103aebaafaa679c3c623f9562851bbac43ab2f9c7ad74bd06160feade",
+  "opis": "Przepisy końcowe: upoważnianie pracowników do załatwiania spraw, prawomocność decyzji."
+ }
+}
