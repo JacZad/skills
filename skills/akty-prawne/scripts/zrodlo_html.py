@@ -6,7 +6,7 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 from model import (ImportError_, STRUCT_RE, SUPCH, article_md, canon, clean, make_section, to_sup, words)
 
 KNOWN_UNITS = {"arti", "pass", "para", "pint", "lett", "none"}
-STRUCT_UNITS = {"bran", "chpt"}
+STRUCT_UNITS = {"bran", "chpt", "schp"}
 
 
 def classes(tag):

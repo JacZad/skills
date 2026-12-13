@@ -146,6 +146,43 @@ def plausible(kind, num, parent):
     return (n == ln + 1 and suf == "" and sup == 0) or (n == ln and (suf, sup) > (ls, lsup))
 
 
+def _mark_version(root, notes):
+    """Oznacza wersję przypisem, jak w HTML: „[przypis N] treść”."""
+    mark = " ".join(f"[przypis {n}]" for n in notes)
+    if not mark:
+        return
+    items = root["items"]
+    if items and items[0][0] == "t":
+        items[0] = ("t", f"{mark} {items[0][1]}")
+    else:
+        items.insert(0, ("t", mark))
+
+
+def merge_dual_versions(arts, sections, uwagi):
+    """W PDF artykuł z dwiema wersjami (obecną „do wejścia w życie zmiany” i przyszłą) ma dwa nagłówki
+    „Art. N.”. Scala je w jeden artykuł z obiema wersjami oznaczonymi przypisami, tak jak w HTML."""
+    out = []
+    for a in arts:
+        prev = out[-1] if out else None
+        if prev and prev["id"] == a["id"] and any(
+                re.search(r"obowiązuje do wejścia w życie", t, re.I) for t in prev["notes"].values()):
+            if not prev.get("_dual"):
+                _mark_version(prev["root"], prev["notes"])
+                prev["_dual"] = True
+            _mark_version(a["root"], a["notes"])
+            prev["root"]["items"].extend(a["root"]["items"])
+            prev["notes"].update(a["notes"])
+            if a["path"]:
+                lst = sections[a["path"][-1]]["artykuly"]
+                lst.reverse(); lst.remove(a["id"]); lst.reverse()
+            uwagi.append(f"{a['id']}: dwie wersje (obecna i po zmianie) scalone w jeden artykuł")
+            continue
+        out.append(a)
+    for a in out:
+        a.pop("_dual", None)
+    return out
+
+
 def parse_pdf(data, vocab=None, own_title=None):
     try:
         import fitz
@@ -271,20 +308,27 @@ def parse_pdf(data, vocab=None, own_title=None):
 
     for row in all_rows:
         t = row["text"]
-        mstruct = STRUCT_RE.match(t) if not row["bold"] and re.fullmatch(r"(Dział|DZIAŁ|Rozdział|Oddział)\s+\S+", t) else None
+        ts = re.sub(r"(?:\[przypis \d+\])+$", "", t)  # „DZIAŁ XIA[przypis 73]”: dział dodany nowelizacją
+        mstruct = STRUCT_RE.match(ts) if not row["bold"] and re.fullmatch(r"(Dział|DZIAŁ|Rozdział|Oddział)\s+\S+", ts) else None
         if mstruct:
             close_article()
             word, num = mstruct.group(1), mstruct.group(2)
+            mnum = re.fullmatch(r"([IVXLC]+)([ABDEFGH])", num)
+            if mnum:  # w PDF wersalikami: „XIA” to „XIa”
+                num = mnum.group(1) + mnum.group(2).lower()
             level = {"dział": 1, "rozdział": 2, "oddział": 3}[word.lower()]
             path = [p for p in path if sections[p]["poziom"] < level]
             sid = make_section(word, num, "", path[-1] if path else None, sections)
+            if row["foot"]:
+                sections[sid]["przypisy"] = dict(row["foot"])
             path.append(sid)
             pending = sid
             continue
         if pending and row["x0"] > 60 and not ART_RE_.match(t) and not ART_RANGE_RE.match(t) and (
                 row["bold"] or t.startswith("(uchyl")):  # tytuł działu; „DZIAŁ V (uchylony)” nie jest pogrubiony
             s = sections[pending]
-            s["tytul"] = (s["tytul"] + " " + t).strip()
+            s["tytul"] = (s["tytul"] + " " + re.sub(r"\[przypis \d+\]", "", t)).strip()
+            s["przypisy"].update(row["foot"])
             continue
         pending = None
         mr = ART_RANGE_RE.match(t) if row["bold"] else None
@@ -315,6 +359,7 @@ def parse_pdf(data, vocab=None, own_title=None):
         cur_art["notes"].update(row["foot"])
         consume(t, row)
     close_article()
+    arts = merge_dual_versions(arts, sections, uwagi)
     uniq = sorted(set(unc))
     uwagi += [f"dywiz: {u}" for u in uniq]
     return {"articles": arts, "sections": sections, "skipped": [], "title_notes": {}, "uwagi": uwagi}

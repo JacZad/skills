@@ -1,0 +1,275 @@
+Porównanie z DU/2024/1320 (słowa, bez interpunkcji i przypisów)
+identyczne: 551, różne: 72, tylko w nowym: ['art-16a', 'art-16b', 'art-128a', 'art-469a', 'art-508a', 'art-521a', 'art-568a', 'art-588a', 'art-617a', 'art-617b', 'art-617c', 'art-617d', 'art-617e'], tylko we wzorcu: []
+
+art-2:
+   „130” → „170”
+art-4:
+   „2023” → „2025”
+   „1270” → „1483 1844 i 1846 oraz”
+   „późn zm” → „2026 r poz 426 635 i 680”
+art-7:
+   „2020 r poz 344 oraz z” → „”
+   „1222” → „1513”
+art-8:
+   „2024” → „2025”
+   „1061” → „1071 1172 i 1508 oraz z 2026 r poz 184 i 507”
+art-11:
+   „” → „z późn zm”
+   „2023” → „2025”
+   „140” → „1688”
+   „2023” → „2024”
+   „742” → „1571”
+   „1” → „”
+   „” → „pkt 16 17 19 i pkt 32 lit a e g h oraz m”
+   „564 1081” → „1669”
+art-12:
+   „2024” → „2025”
+   „632 i 1222” → „1209”
+art-18:
+   „2022” → „2026”
+   „1233” → „85”
+art-34:
+   „2024” → „2026”
+   „725 834” → „524 605”
+   „1222” → „646”
+art-56:
+   „2024” → „2025”
+   „17” → „383 1818”
+   „1228” → „1872”
+art-64:
+   „2024” → „2025”
+   „307 i 1222” → „1703 oraz z 2026 r poz 160”
+art-65:
+   „85 834” → „1691”
+   „1006” → „1840”
+   „2023” → „2026”
+   „1640 oraz z 2024 r poz 467 i 1222” → „558”
+art-82:
+   „130” → „170”
+art-83:
+   „a” → „”
+   „” → „a”
+   „w aspekcie” → „”
+   „” → „zamówienia c podniesienia konkurencyjności postępowania o udzielenie”
+   „” → „3a warunki zamówienia sprzyjające podniesieniu konkurencyjności postępowania o udzielenie zamówienia których zastosowanie przewiduje zamawia”
+art-85:
+   „2024” → „2025”
+   „594” → „1714”
+art-87:
+   „z wzorami standardowych formularzy” → „ze standardowymi formularzami”
+   „2015 1986” → „2019 1780”
+   „11 listopada 2015” → „23 września 2019”
+   „nr 842 2011” → „2015 1986 e formularze”
+   „296” → „272”
+   „12 11 2015” → „25 10 2019”
+   „1” → „7”
+   „” → „4 minister właściwy do spraw gospodarki może określić w drodze rozporządzenia te z pól standardowych formularzy ogłoszeń nieoznaczonych w za”
+art-94:
+   „2024” → „2025”
+   „44 858 1089” → „913 1301 1665”
+   „1165” → „1746 oraz z 2026 r poz 26”
+   „kwietnia 2004” → „marca 2025”
+   „promocji zatrudnienia i instytucjach” → „”
+   „” → „i służbach zatrudnienia”
+   „” → „poz 620 1746 i 1794 oraz”
+   „2024” → „2026”
+art-95:
+   „2023” → „2025”
+   „1465” → „277 807 1423 i 1661”
+   „2024” → „2026”
+   „878” → „25”
+   „1222” → „473”
+art-96:
+   „kwietnia 2004” → „marca 2025”
+   „promocji zatrudnienia i instytucjach” → „”
+   „” → „i służbach zatrudnienia”
+   „kwietnia 2004” → „marca 2025”
+   „promocji zatrudnienia i instytucjach” → „”
+   „” → „i służbach zatrudnienia”
+   „2022” → „2025”
+   „2241” → „1718”
+art-97:
+   „2024” → „2025”
+   „419” → „98”
+art-102:
+   „2022” → „2025”
+   „1854 oraz z 2024 r poz 1089” → „568”
+art-108:
+   „2023” → „2026”
+   „2048 oraz z 2024 r poz 1166” → „95 i 615”
+   „2024” → „2026”
+   „930” → „253”
+   „2021” → „2025”
+   „1745” → „1567”
+   „2023” → „2025”
+   „1124 1285 1723” → „644”
+art-112:
+   „” → „3 zamawiający określając warunki udziału w postępowaniu w zakresie o którym mowa w ust 2 pkt 4 stosuje poziomy zdolności określone w przepis”
+art-124:
+   „” → „1”
+   „” → „2 w postępowaniu o udzielenie zamówienia wykonawca zamiast odpowiednich podmiotowych środków dowodowych może złożyć certyfikat potwierdzając”
+art-146:
+   „” → „4a został złożony przez wykonawcę pochodzącego z państwa trzeciego niebędącego stroną umowy międzynarodowej lub wspólnie z wykonawcą pochodz”
+art-163:
+   „i” → „”
+   „” → „i 19”
+   „” → „17”
+   „16” → „19”
+art-197:
+   „” → „17”
+   „16” → „19”
+art-214:
+   „2024” → „2025”
+   „910” → „1119 oraz z 2026 r poz 176 i 516”
+   „” → „oraz z 2026 r poz 426”
+art-224:
+   „” → „5a”
+   „2020” → „2024”
+   „2207 oraz z 2023 r poz 1667” → „1773”
+art-225:
+   „2024” → „2025”
+   „361 i 852” → „775 z późn zm”
+art-226:
+   „” → „5a została złożona przez wykonawcę pochodzącego z państwa trzeciego niebędącego stroną umowy międzynarodowej lub wspólnie z wykonawcą pochod”
+   „urządzenia informatyczne” → „produkt ict usługę ict”
+   „oprogramowanie” → „proces ict”
+   „2024” → „2026”
+   „1077” → „20”
+   „1222” → „252”
+   „bezpieczeństwo publiczne lub bezpieczeństwo narodowe” → „podstawowy interes bezpieczeństwa państwa”
+   „” → „19 obejmuje ona produkt ict którego typ został określony w decyzji w sprawie uznania dostawcy za dostawcę wysokiego ryzyka o której mowa w a”
+art-266:
+   „” → „do przygotowania i prowadzenia przez zamawiających publicznych postępowania o udzielenie zamówienia klasycznego o wartości mniejszej niż pro”
+art-273:
+   „” → „w oświadczeniu wykonawca wskazuje czy będzie posługiwał się certyfikatem o którym mowa w art 124 ust 2 w przypadku gdy wykonawca będzie posł”
+art-343:
+   „” → „4a został złożony przez uczestnika konkursu pochodzącego z państwa trzeciego niebędącego stroną umowy międzynarodowej lub wspólnie z uczestn”
+art-359:
+   „130” → „170”
+art-361:
+   „2024” → „2025”
+   „113” → „806”
+art-364:
+   „2023” → „2026”
+   „1436 1597 1681” → „68”
+   „1762 oraz z 2024 r poz 834” → „516”
+   „2024” → „2025”
+   „1047” → „711”
+art-365:
+   „2023” → „2026”
+   „120 295” → „522 640”
+   „1598 oraz z 2024 r poz 619” → „644”
+art-371:
+   „” → „2a zamawiający może określić w ogłoszeniu o systemie kwalifikowania wykonawców że o dopuszczenie do udziału w systemie kwalifikowania wykona”
+art-373:
+   „” → „przepisy art 125 ust 2 6 art 127 art 128 i art 393 ust 1 pkt 1 i 3 stosuje się odpowiednio 1 wykonawca ubiegający się o dopuszczenie do udzi”
+art-393:
+   „” → „z uwzględnieniem art 16b”
+   „” → „całkowitej wartości produktów objętych ofertą”
+art-395:
+   „” → „16a art 16b art”
+art-404:
+   „” → „3 zamawiający w odniesieniu do wykonawców pochodzących z innych państw niż państwa wymienione w ust 1 lub robót budowlanych dostaw i usług p”
+art-436:
+   „2024” → „2026”
+   „427” → „192”
+art-442:
+   „” → „oraz z 2025 r poz 1792”
+art-457:
+   „2023” → „2026”
+   „1550 z późn zm” → „468 i 473”
+art-466:
+   „2020” → „2026”
+   „224” → „158”
+art-469:
+   „” → „25 wykonuje zadania państwa członkowskiego o których mowa w art 13 ust 5 art 14 ust 5 7 art 36 ust 1 i art 38 ust 3 rozporządzenia parlament”
+art-476:
+   „2023” → „2025”
+   „1090” → „499 oraz z 2026 r poz 160 i 177”
+art-484:
+   „2023 r poz 2692 oraz z” → „”
+   „123” → „1356”
+art-504:
+   „2023” → „2025”
+   „1251 1429 i 1672” → „1749”
+   „2024” → „2026”
+   „834” → „26”
+   „858” → „425”
+art-505:
+   „” → „1a środki ochrony prawnej określone w niniejszym dziale nie przysługują wykonawcy uczestnikowi konkursu ani innemu podmiotowi o którym mowa ”
+art-507:
+   „pisma składane w toku” → „strony oraz uczestnicy”
+   „przez strony oraz uczestników postępowania odwoławczego wnosi się z odpisami dla stron oraz uczestników postępowania odwoławczego” → „wnosząc pismo do izby przekazują pismo albo jego kopię”
+   „pisma te składane są” → „zostało wniesione”
+   „” → „stronom oraz uczestnikom postępowania odwoławczego do pisma wniesionego do izby dołącza się dowód przekazania pisma albo jego kopii stronom ”
+art-508:
+   „2024” → „2026”
+   „1045” → „3 i 507 3 pisma składane podczas rozprawy która nie jest zdalną rozprawą lub posiedzenia które nie jest zdalnym posiedzeniem wnosi się wraz ”
+art-511:
+   „” → „1a w toku postępowania odwoławczego pełnomocnictwo może być udzielone ustnie na rozprawie lub posiedzeniu przez oświadczenie złożone przez s”
+art-516:
+   „” → „4 dowody o których mowa w ust 1 pkt 10”
+art-521:
+   „do czasu otwarcia rozprawy może” → „jest obowiązany”
+   „” → „w terminie wyznaczonym przez prezesa izby termin wniesienia odpowiedzi na odwołanie nie może być krótszy niż 5 dni od dnia przekazania zamaw”
+   „” → „w szczególności do zarzutów podniesionych w odwołaniu”
+   „” → „dołącza”
+   „uzasadnienie” → „poparcie”
+   „wniosków” → „twierdzeń”
+   „wniosków i” → „”
+art-524:
+   „” → „odwołanie albo jego”
+   „odwołania” → „”
+   „ją” → „je”
+art-525:
+   „” → „odwołania albo jego”
+   „odwołania” → „”
+   „i” → „”
+   „” → „oraz twierdzenia a także dołączając dowody na poparcie swoich twierdzeń lub w celu odparcia twierdzeń powołanych w odwołaniu lub odpowiedzi ”
+   „” → „do postępowania odwoławczego”
+   „” → „zgłoszenie przystąpienia albo”
+   „” → „jeżeli zostało wniesione w formie pisemnej”
+   „dowód przesłania kopii zgłoszenia przystąpienia zamawiającemu oraz” → „dokument potwierdzający umocowanie do reprezentowania”
+art-534:
+   „” → „1a we wniosku o przeprowadzenie dowodu strona i uczestnik postępowania odwoławczego są obowiązani oznaczyć dowód w sposób umożliwiający prze”
+art-535:
+   „” → „1”
+   „” → „przedstawiają wraz z odwołaniem odpowiedzią na odwołanie przystąpieniem do postępowania odwoławczego lub wraz z innym pismem wniesionym najp”
+   „aż” → „te dowody”
+   „” → „do przedstawiania dowodów podczas zdalnej rozprawy lub zdalnego posiedzenia przepis art 508 ust 4 zdanie drugie stosuje się odpowiednio 3 st”
+art-539:
+   „2024” → „2025”
+   „959” → „1228 oraz z 2026 r poz 346 i 473”
+art-541:
+   „” → „a także jeżeli strona lub uczestnik postępowania odwoławczego utracili prawo powoływania dowodów w toku postępowania”
+art-544:
+   „” → „w przypadku wezwania o którym mowa w art 518 ust 1 termin na rozpatrzenie odwołania liczy się od dnia poprawienia lub uzupełnienia odwołania”
+   „” → „i posiedzenia o którym mowa w art 545 ust 1”
+   „” → „3a prezes izby wyznaczając termin rozpoznania odwołania może zarządzić przeprowadzenie zdalnej rozprawy lub zdalnego posiedzenia o którym mo”
+art-545:
+   „” → „rozprawa ta może być poprzedzona posiedzeniem jawnym”
+art-548:
+   „” → „i posiedzeniu o którym mowa w art 545 ust 1”
+art-549:
+   „” → „i posiedzenie o którym mowa w art 545 ust 1”
+   „” → „5 jeżeli warunki w miejscu przebywania osoby uczestniczącej w zdalnej rozprawie lub zdalnym posiedzeniu nie licują z powagą izby lub stanowi”
+art-560:
+   „odpisy” → „orzeczenie lub odpis”
+art-566:
+   „2023” → „2026”
+   „2505” → „268”
+   „2760 oraz z 2024 r poz 858 859 i 1222” → „516”
+art-580:
+   „” → „polskiej”
+   „wyznaczonego” → „pocztowego”
+   „” → „w placówce podmiotu zajmującego się doręczaniem korespondencji na terytorium innego niż rzeczpospolita polska państwa członkowskiego unii eu”
+   „” → „jej”
+art-593:
+   „1839ustawy” → „1839 ustawy”
+art-594:
+   „” → „z 2025 r poz 1172 oraz z 2026 r poz 370”
+art-607:
+   „2024” → „2025”
+   „324” → „198”
+   „862” → „1846”
+   „” → „oraz z 2026 r poz 680”

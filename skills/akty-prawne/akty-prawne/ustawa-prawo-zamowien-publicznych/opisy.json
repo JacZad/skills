@@ -1,0 +1,2998 @@
+{
+ "art-1": {
+  "hash": "1dc8410c7f7d9f73b7d7f1e37621a3670f1aafe8f061216762c1a20016df575a",
+  "opis": "Zakres ustawy: zamówienia publiczne i konkursy, zasady i tryby udzielania, środki ochrony prawnej, kontrola, organy właściwe."
+ },
+ "art-2": {
+  "hash": "29e76671ac6463039ce1022f6b038a380709a62a28617bf4c2148e302fcc4091",
+  "opis": "Do jakich zamówień i konkursów stosuje się ustawę (zamówienia klasyczne, sektorowe, obronne; progi wartości, np. 170 000 zł)."
+ },
+ "art-3": {
+  "hash": "53641150318573f9473c8ba425482896fea57663fd93315ddc671d38732efd50",
+  "opis": "Progi unijne: definicja, obwieszczenie Prezesa Urzędu o progach i kursie euro, przeliczanie kwot z euro na złote."
+ },
+ "art-4": {
+  "hash": "8c50ec9eddd5e9b034df058e9cd9e00dbfe6c206140e2d0ab9d88d5b5bb1db2b",
+  "opis": "Zamawiający publiczni: katalog (jednostki sektora finansów publicznych, inne państwowe jednostki, podmioty prawa publicznego, związki)."
+ },
+ "art-5": {
+  "hash": "98c33f80bdcca62566d306d555ad54bdf9330a810a3d24560306c9c2ef750e00",
+  "opis": "Zamawiający sektorowi: katalog, prawa szczególne lub wyłączne, działalność sektorowa (energia, gaz, ciepło, woda, transport, porty, lotniska, poczta, paliwa)."
+ },
+ "art-6": {
+  "hash": "ba82b344dd592b7ab76f728c1a1b979cd17069663d9761d5a4a203fdfeac5cd5",
+  "opis": "Zamawiający subsydiowani: podmioty finansowane w ponad 50% ze środków publicznych przy określonych zamówieniach (roboty, szpitale, szkoły, obiekty sportowe)."
+ },
+ "art-7": {
+  "hash": "a7d9fb8c54a6e19d662f9aea4535b6308d866515366ba59dca3ff31c60426875",
+  "opis": "Słowniczek ustawy: definicje m.in. dokumentów zamówienia, kierownika zamawiającego, najkorzystniejszej oferty, wykonawcy, środków komunikacji elektronicznej, cyklu życia, robót budowlanych, umowy ramowej."
+ },
+ "art-8": {
+  "hash": "38af7810d32b58e9be889b3904decab40f964b2931f3174dedb797cdc414d583",
+  "opis": "Stosowanie Kodeksu cywilnego do czynności w postępowaniu i umów; obliczanie terminów w godzinach i dniach, dni robocze."
+ },
+ "art-9": {
+  "hash": "e21546b0e5650a7e806184284733d5f96620924eea2a98afe308da761ca4e1fd",
+  "opis": "Wyłączenia stosowania ustawy dla zamówień i konkursów udzielanych na podstawie procedur organizacji międzynarodowych i umów międzynarodowych."
+ },
+ "art-10": {
+  "hash": "02e864e8c7cc63e154e2a2db9dbf35670849aade571bc925651a59dba6ce74f0",
+  "opis": "Wyłączenia: zamówienia in-house, udzielane przez instytucje gospodarki budżetowej i podmioty kontrolowane, współpraca zamawiających; obliczanie procentu działalności."
+ },
+ "art-11": {
+  "hash": "691c21c556efb01bb110d86b4919dea60a45bf92b2a87a6f87e2113cebbd056c",
+  "opis": "Wyłączenia przedmiotowe: m.in. usługi prawne, arbitraż, nabycie nieruchomości, programy audiowizualne, usługi finansowe, kredyty, blankiety dokumentów publicznych, zamówienia poniżej progów (np. badania naukowe, przywięzienne zakłady pracy)."
+ },
+ "art-12": {
+  "hash": "4838536e6554d6cc20c292827355514d2d4e3635c3d420ea619050dc534909fd",
+  "opis": "Wyłączenia dotyczące zamówień udzielanych na podstawie umów międzynarodowych i zasad organizacji międzynarodowych lub finansowanych przez nie."
+ },
+ "art-13": {
+  "hash": "0cc3f88a6deff8fbe086f819b56174dfecca245a2f25d71c7d05407523969beb",
+  "opis": "Wyłączenia w dziedzinach obronności i bezpieczeństwa (informacje niejawne, wywiad, programy współpracy, informowanie Komisji Europejskiej)."
+ },
+ "art-14": {
+  "hash": "e3b90ebc3979d90a5e7b164ad3b67b638528df284cc4c0f7d8aded9d8cb8ca15",
+  "opis": "Wyłączenia zamówień zawierających aspekty obronności i bezpieczeństwa, gdy ochrona interesów państwa tego wymaga."
+ },
+ "art-15": {
+  "hash": "019342a6c3239b8b4c144b15ef820546b090b92487fb3a0fa32f275f60b29aa8",
+  "opis": "Przepis uchylony."
+ },
+ "art-16": {
+  "hash": "1d89c3f8ef32737d94fe4b7376326b7f2e7fd6df5d38a8c93846addf61f36cf2",
+  "opis": "Zasady udzielania zamówień: uczciwa konkurencja, równe traktowanie wykonawców, przejrzystość, proporcjonalność."
+ },
+ "art-16a": {
+  "hash": "349a411829faa498904be9ea215444bf6c274d2d0c828884926e1a28c0571345",
+  "opis": "Równe traktowanie wykonawców z państw stron porozumienia WTO GPA i innych umów międzynarodowych."
+ },
+ "art-16b": {
+  "hash": "4f07fab7666ddcb11ad59fa43924ab1bf01ea4180cf752a87e8bd6f2dee2fd2b",
+  "opis": "Możliwość wykluczenia wykonawców z państw trzecich niebędących stronami umów międzynarodowych albo ich gorszego traktowania (np. w kryteriach oceny ofert)."
+ },
+ "art-17": {
+  "hash": "b70e79b1767cc3bef7d14f955a1fe468f19cf29ee958124812638481ea56a1af",
+  "opis": "Zasady efektywności i najlepszej jakości za cenę, udzielanie zamówienia wykonawcy wybranemu zgodnie z ustawą, bezstronność i obiektywizm osób prowadzących postępowanie."
+ },
+ "art-18": {
+  "hash": "a4981e8f24f62a9b68b37e907d3f3d1555db304b4071a146b7712e61295c1ce8",
+  "opis": "Jawność postępowania i jej ograniczenia: tajemnica przedsiębiorstwa, poufność informacji, ochrona prywatności, informacje niejawne."
+ },
+ "art-19": {
+  "hash": "575da08aefc37547424e99883eb6c3530fdb8e43732b0363946f582708b14a51",
+  "opis": "Ochrona danych osobowych (RODO) w postępowaniu: obowiązki informacyjne, ograniczenia prawa do sprostowania i ograniczenia przetwarzania."
+ },
+ "art-20": {
+  "hash": "28a375865ac954aa496dc35b27b6136262b3357650adc99f9e4e21a8913ed92c",
+  "opis": "Forma pisemna postępowania, język polski, dopuszczenie języka obcego, dokumenty w języku obcym."
+ },
+ "art-21": {
+  "hash": "4686e45160a38f396a9ea5a6cb4d457aef5c53ec561660c0abe71c53d71d037b",
+  "opis": "Polityka zakupowa państwa: treść, opracowanie co 4 lata, przyjęcie przez Radę Ministrów, koordynacja przez ministra właściwego do spraw gospodarki."
+ },
+ "art-22": {
+  "hash": "53bcc7f19e386c3518d82beb4919caf6d9b1724c440eae296fa570e99be7a1c4",
+  "opis": "Strategia zarządzania kategoriami zakupowymi sporządzana przez centralne organy administracji rządowej."
+ },
+ "art-23": {
+  "hash": "7770808ccde8b9177fabc8bb28d23024becf96eec14925e8b6b9803acff14121",
+  "opis": "Plan postępowań o udzielenie zamówień: obowiązek publikacji w Biuletynie Zamówień Publicznych w ciągu 30 dni od przyjęcia budżetu, treść, aktualizacja."
+ },
+ "art-24": {
+  "hash": "886f090c98e9a55423e2a8f4cc8ce83345340edd8c39baf6f99b79f3716982ce",
+  "opis": "Zamówienia podzielne na części obejmujące równocześnie zamówienia klasyczne, sektorowe lub obronne: wybór przepisów, zakaz obchodzenia ustawy."
+ },
+ "art-25": {
+  "hash": "a75b4246ca614c8cacc8b9dd7c32ba5a28ae7679c073a5dbbcefa551f5063797",
+  "opis": "Zamówienia niepodzielne obejmujące elementy objęte i nieobjęte ustawą lub różnymi przepisami; pojęcie niepodzielności."
+ },
+ "art-26": {
+  "hash": "0ae60ff805d19816e1d3795ec27166817d5c44b3ccb98224914427b3ab570c29",
+  "opis": "Zamówienia służące kilku rodzajom działalności, w tym sektorowej: odrębne lub jedno zamówienie, wybór właściwych przepisów."
+ },
+ "art-27": {
+  "hash": "e05420301c5b6c755e996b19d1da457f77194031fbfccedbc1bcf350b06bd33e",
+  "opis": "Zamówienia mieszane (usługi, dostawy, roboty budowlane): stosowanie przepisów właściwych dla głównego przedmiotu."
+ },
+ "art-28": {
+  "hash": "5a243d62e9323c01e2e2d8aa87bf882792deb7753bebbe4c31e61cf5e177fd96",
+  "opis": "Podstawa ustalenia wartości zamówienia: całkowite szacunkowe wynagrodzenie wykonawcy bez VAT, z należytą starannością."
+ },
+ "art-29": {
+  "hash": "275af61b34ab169fef603eecec869497edb0c97d645a32a366d78b21a45f5ea5",
+  "opis": "Zakaz zaniżania wartości zamówienia i dzielenia zamówienia w celu uniknięcia stosowania ustawy."
+ },
+ "art-30": {
+  "hash": "542758b23d6bb00c71876d8166bef6556e02baf48c66c7a5aa40d271edc043ad",
+  "opis": "Wartość zamówienia udzielanego w częściach i podobnych dostaw; wartość robót budowlanych z dostawami zamawiającego; stosowanie przepisów do części."
+ },
+ "art-31": {
+  "hash": "e9ad0a1371d72ca9251932a12cb974beee31fd6d1ff71d73039452e4222c33f7",
+  "opis": "Wartość zamówienia z zamówieniami podobnymi i opcjami, wznowieniami; wartość partnerstwa innowacyjnego i nagród w dialogu konkurencyjnym."
+ },
+ "art-32": {
+  "hash": "89aa5ee8e1dd54d39eaeb9831aaa77827a686b600c0bdcd79d73858185888474",
+  "opis": "Wartość dynamicznego systemu zakupów, umowy ramowej i konkursu."
+ },
+ "art-33": {
+  "hash": "79ca3b1bc7db72a80ada83d4f454ad02d3e19382912841902f3a3a46cd8376e6",
+  "opis": "Wartość zamówienia zamawiającego złożonego z kilku jednostek organizacyjnych; samodzielne jednostki organizacyjne."
+ },
+ "art-34": {
+  "hash": "9f7d79180a394c18eea26718b51cd2f64f7d6559ca503b5e7636a0a3faed7372",
+  "opis": "Ustalanie wartości zamówienia na roboty budowlane (kosztorys inwestorski, planowane koszty); rozporządzenie o metodach."
+ },
+ "art-35": {
+  "hash": "43443f90aa8a02405c149c3458ecb317794c0e9bcd4835860ee503222aaeb31c",
+  "opis": "Wartość zamówień na usługi lub dostawy powtarzające się, dzierżawę, najem, leasing i usługi bez łącznej ceny."
+ },
+ "art-36": {
+  "hash": "3b3ec05485a29177ae805ea4576346e81ca51815dc86b2563567784f8a08a981",
+  "opis": "Termin ustalenia wartości zamówienia (3 lub 6 miesięcy przed wszczęciem) i jej aktualizacja przy zmianie okoliczności."
+ },
+ "art-37": {
+  "hash": "b68dd17924022d9414987edcece6633e1768a82f8ec16b31f98f1009f3d45f77",
+  "opis": "Przygotowanie i przeprowadzenie postępowania przez zamawiającego; powierzenie go innym podmiotom w ramach pomocniczych działań zakupowych."
+ },
+ "art-38": {
+  "hash": "500e145a865216e50b86a89292c53de732354412cddd40d54585b6975c570980",
+  "opis": "Wspólne udzielanie zamówień przez kilku zamawiających: porozumienie, wspólna odpowiedzialność, wyznaczenie zamawiającego prowadzącego."
+ },
+ "art-39": {
+  "hash": "f531529d81405d8c3e7064ac66f999d22568c759f5996ba3245c12c3338ade1d",
+  "opis": "Prezes Rady Ministrów może wyznaczyć zamawiającego udzielającego zamówień na rzecz organów administracji rządowej."
+ },
+ "art-40": {
+  "hash": "d9f252dad745290949ec4d9281e9ae45fdc9fbd5de441625363b84552f8f31b8",
+  "opis": "Minister może wyznaczyć zamawiającego udzielającego zamówień na rzecz podległych mu jednostek."
+ },
+ "art-41": {
+  "hash": "e00efda8662ba8d111fddaf2bdfcd92b45576bd583ccf2f86d3b23a116dabd11",
+  "opis": "Organ wykonawczy JST może wyznaczyć zamawiającego udzielającego zamówień na rzecz podległych jednostek."
+ },
+ "art-42": {
+  "hash": "ba8ee43a15187b554e17d29b788cac3754812ac6b557f73c27fa09fcc8f33451",
+  "opis": "Wspólne udzielanie zamówień z zamawiającymi z innych państw UE: porozumienie, podział obowiązków, prawo właściwe."
+ },
+ "art-43": {
+  "hash": "ef251fc55668d3177573e6e6a8c69dd2922e2b942b490ae54e4d3307d019a2f6",
+  "opis": "Wspólny podmiot tworzony z zamawiającymi z innych państw UE i wybór przepisów krajowych."
+ },
+ "art-44": {
+  "hash": "362ed319cc42d2c2f4b14a8fafcd8902e2bd7417f4d857f92ad3a501546030ae",
+  "opis": "Centralny zamawiający: zakres działalności, pomocnicze działania zakupowe, nabywanie od centralnego zamawiającego bez stosowania ustawy, odpowiedzialność."
+ },
+ "art-45": {
+  "hash": "057912372dcaf2a40b57a85cf12ec3bb768bc1b8f5dacadac19ece4a07f76b22",
+  "opis": "Dynamiczny system zakupów centralnego zamawiającego: wskazanie zamawiających uprawnionych do korzystania."
+ },
+ "art-46": {
+  "hash": "37bbb8c8e424f26d9190d384193e1d6cc3061dce9c3b8c1ef5be84935fc4e274",
+  "opis": "Odpowiedzialność zamawiających za zgodność z ustawą przy korzystaniu z centralnego zamawiającego."
+ },
+ "art-47": {
+  "hash": "26ddb6f8ac26125a0eb654c6c46f9f4fe7bfa9c29b3b2d7d6017abbfbb78829f",
+  "opis": "Wyznaczenie centralnego zamawiającego przez Prezesa Rady Ministrów dla administracji rządowej."
+ },
+ "art-48": {
+  "hash": "06d89052f4a3e3828de81b67602548052fb63b25b201be453a9dc897eb8586be",
+  "opis": "Wyznaczenie centralnego zamawiającego przez ministra; nabywanie przez JST od centralnego zamawiającego na podstawie porozumienia."
+ },
+ "art-49": {
+  "hash": "23dd79a60c05fe303699bba3a9fba9b79544a8d24fbf930b06fed7ac53b442e7",
+  "opis": "Centralny zamawiający w samorządzie terytorialnym: wyznaczenie, powołanie, polecenie nabywania."
+ },
+ "art-50": {
+  "hash": "b848e2a4cf7c6486876deeccb39f5bec184341eebfcf2195b2298895207e6753",
+  "opis": "Korzystanie z centralnego zamawiającego z innego państwa UE i stosowanie przepisów tego państwa."
+ },
+ "art-51": {
+  "hash": "5eaa542a34a3a97869b95e29cb2331427274a5df6e0f123b51e9e3ef9a6ace04",
+  "opis": "Zakaz wspólnego udzielania zamówień z zamawiającym z innego państwa UE w celu uniknięcia stosowania przepisów krajowych."
+ },
+ "art-52": {
+  "hash": "15673c9e5dd6712046063088a816c970b7eb2ed04fc6ded07b3575365de94533",
+  "opis": "Odpowiedzialność kierownika zamawiającego i innych osób za przygotowanie i przeprowadzenie postępowania."
+ },
+ "art-53": {
+  "hash": "ebf53eabbf0cf59141fead8ec9349b195092c0439d77b4084d6e56a02e35660a",
+  "opis": "Obowiązek powołania komisji przetargowej przy zamówieniach od progów unijnych; możliwość poniżej progów; komisja stała lub doraźna."
+ },
+ "art-54": {
+  "hash": "432bfdee70fb9bba403313f7d6ee41dc608e405ba8d0562b81b640a925c04ee7",
+  "opis": "Zadania komisji przetargowej jako zespołu pomocniczego kierownika zamawiającego (ocena wniosków i ofert, propozycja wyboru)."
+ },
+ "art-55": {
+  "hash": "26b983fc2249b2359c52a38a7eb80392f0c8602dd459856b587b2c245730905b",
+  "opis": "Skład i powoływanie komisji przetargowej (co najmniej 3 członków), regulamin pracy, biegli."
+ },
+ "art-56": {
+  "hash": "d460b54b848dad9da9bea801d3129c11d76fbf3a56303a3374b02735351aa601",
+  "opis": "Konflikt interesów: wyłączenie z postępowania osób powiązanych z wykonawcą, oświadczenia pod rygorem odpowiedzialności karnej."
+ },
+ "art-57": {
+  "hash": "a8214699c2b55641b423c1dced17b1dbb6de5c68d8880c0be1d5f13542c47134",
+  "opis": "Kto może ubiegać się o zamówienie: wykonawcy niepodlegający wykluczeniu i spełniający warunki udziału."
+ },
+ "art-58": {
+  "hash": "e1f900bcbbaea336716160c2398cc36fe92c02e7dd0e837eee5259185f7a705b",
+  "opis": "Wspólne ubieganie się wykonawców (konsorcjum): pełnomocnik, brak wymogu formy prawnej, wymagania, solidarna odpowiedzialność."
+ },
+ "art-59": {
+  "hash": "0f1e6dea7d6f1ac6374a0bb657d5058800ef1f55c61c59991d9a3cb0b30f97e9",
+  "opis": "Żądanie umowy regulującej współpracę wykonawców wspólnie ubiegających się przed zawarciem umowy w sprawie zamówienia."
+ },
+ "art-60": {
+  "hash": "e30e413d8ce547b163874514d1511a297cafa3dec8a9f7d578acf16b77bf61f3",
+  "opis": "Zastrzeżenie obowiązku osobistego wykonania kluczowych zadań przez poszczególnych wykonawców wspólnych."
+ },
+ "art-61": {
+  "hash": "01a9704ac185c83589230ce0c0ab38045809021afb06d3b8b57fcb1e86266aba",
+  "opis": "Komunikacja elektroniczna w postępowaniu i konkursie; dopuszczalność komunikacji ustnej."
+ },
+ "art-62": {
+  "hash": "964dc76dbe60ab8fc0a5c391cac648b0025c275cfa83990f0d23a60d30991e59",
+  "opis": "Pojęcie oferty w rozdziale o komunikacji (oferta wstępna, podlegająca negocjacjom, ostateczna, dodatkowa)."
+ },
+ "art-63": {
+  "hash": "7543e0d2ca9e8965079d736d8aac3fc1b556c5bf98ddbefdb614c3cd60bda84e",
+  "opis": "Forma oferty i wniosku: elektroniczna z kwalifikowanym podpisem elektronicznym od progów unijnych; poniżej progów także podpis zaufany lub osobisty."
+ },
+ "art-64": {
+  "hash": "a0e7146c8c6195dc87e9d28b39b80ca872fe8d036fba5afdf52944eaeb0bb49c",
+  "opis": "Wymagania wobec narzędzi i urządzeń komunikacji elektronicznej: niedyskryminujące, ogólnie dostępne, interoperacyjne."
+ },
+ "art-65": {
+  "hash": "cd022ef30d65bbb11dd84e5183bba486f3de0b5f12194eccb4d6d5d49f6c9fd2",
+  "opis": "Odstąpienie od wymogu komunikacji elektronicznej (szczególny charakter zamówienia, formaty, modele fizyczne, ochrona informacji) i uzasadnienie w protokole."
+ },
+ "art-66": {
+  "hash": "1e617ad3c323bb29376cf48a36a9bb3879fc1668db12fda1acac983716c774fe",
+  "opis": "Wymaganie narzędzi lub formatów niedostępnych ogólnie i zapewnienie alternatywnych środków dostępu."
+ },
+ "art-67": {
+  "hash": "e42f1c3111724c2887ec5a4197926f550f672d85cf3f88a2a07022192724a265",
+  "opis": "Informacje o środkach komunikacji elektronicznej i wymaganiach technicznych w ogłoszeniu lub dokumentach zamówienia."
+ },
+ "art-68": {
+  "hash": "3e2dc5afa931487c355234468244aa3a78985c25fa6cb1139e616fe84c5efc6f",
+  "opis": "Wymóg integralności, poufności i bezpieczeństwa przy elektronicznym przekazywaniu ofert i wniosków."
+ },
+ "art-69": {
+  "hash": "7464c4534aaabe6c3b29378003886c2121754b3d959f6c73c472d5465f220755",
+  "opis": "Elektroniczne narzędzia modelowania danych budowlanych (BIM) w zamówieniach na roboty budowlane i konkursach; alternatywny dostęp."
+ },
+ "art-70": {
+  "hash": "16cb4a60eb4eb71ac92b4b8028c997102cac7230d00af735f3cd3287553c27eb",
+  "opis": "Upoważnienie do rozporządzenia Prezesa Rady Ministrów o sposobie sporządzania i przekazywania informacji oraz wymaganiach technicznych dla dokumentów elektronicznych."
+ },
+ "art-71": {
+  "hash": "eef65ef6538627f40059bc4e63454872b17d18c33ff20dc12f716cd3854a344a",
+  "opis": "Protokół postępowania: obowiązek sporządzenia i wyjątki (np. zamówienia z umowy ramowej z jednym wykonawcą)."
+ },
+ "art-72": {
+  "hash": "eed92e4884d86fbdf85c3b95c81676deed9dbeae463d904f4ff67ba2e7bfe74e",
+  "opis": "Minimalna treść protokołu postępowania."
+ },
+ "art-73": {
+  "hash": "82ffab99c8ffbec203c1571a7a0d5305e1f4d3c72a91a9928cb64e90d3f53a78",
+  "opis": "Załączniki do protokołu (oferty, opinie biegłych, oświadczenia, zawiadomienia); informacja o konsultacjach rynkowych; zwrot materiałów."
+ },
+ "art-74": {
+  "hash": "b255ad68a6b4c4000707843d947efaee1b1b4dd4e133a50bb9cd6f9fa2084bcc",
+  "opis": "Jawność protokołu i udostępnianie go na wniosek; kiedy udostępnia się załączniki i dane osobowe."
+ },
+ "art-75": {
+  "hash": "327d179f661f37ed3560910c6846939b3e4fb8fee3c0f5a6bfd5d39a8ec558c6",
+  "opis": "Prawo dostępu do danych osobowych (art. 15 RODO) a obowiązek wskazania postępowania przez wnioskodawcę."
+ },
+ "art-76": {
+  "hash": "1ac743cd23951bf0fffb4140f5edbe9719ca1d57cdcad0f7ec2bb8ce1933536f",
+  "opis": "Prawo do sprostowania danych osobowych nie może zmieniać wyniku postępowania ani treści protokołu."
+ },
+ "art-77": {
+  "hash": "3ed57fe46eeac907b0e3c48cc2f001f423a057ca3c8b19cdda59427f9dc89120",
+  "opis": "Zwrot wykonawcom planów, projektów, próbek i podobnych materiałów na wniosek."
+ },
+ "art-78": {
+  "hash": "dc05fd44e81ebb52fa29e192094a4c898b1f2bea7270a425ff63505f7a3b45af",
+  "opis": "Przechowywanie protokołu z załącznikami przez 4 lata lub przez czas trwania umowy; przekazywanie przy platformach zewnętrznych."
+ },
+ "art-79": {
+  "hash": "2debaa514df47839bb01797a712fca86287f9a31a595d7709b4a9bb5d9f24529",
+  "opis": "Dokumentowanie postępowania: dokumenty elektroniczne i istotne zdarzenia w komunikacji z wykonawcami."
+ },
+ "art-80": {
+  "hash": "3b3e98f4deda803158c1618db880aa8a118b7ff7c60b68e58f3ee27ac339fd2e",
+  "opis": "Upoważnienie do rozporządzenia o protokołach i dokumentacji postępowania."
+ },
+ "art-81": {
+  "hash": "0be8d4433171b4602d93477bcc039ab1e74bf99871de320c80569f097a44c818",
+  "opis": "Informacja dla Prezesa Urzędu o złożonych wnioskach i ofertach; rozporządzenie o jej zakresie."
+ },
+ "art-82": {
+  "hash": "4157fafac7e19f9151368294d81d7961a7b781ba926fa25e45cd7eefc7b586f4",
+  "opis": "Roczne sprawozdanie o udzielonych zamówieniach: obowiązek, termin do 1 marca, korekta, rozporządzenie."
+ },
+ "art-83": {
+  "hash": "571fd2f74ed59559e12fdd58f665ef802642dc80320e5211a77cd578bafe6ad7",
+  "opis": "Analiza potrzeb i wymagań przed wszczęciem postępowania od progów unijnych: zakres, wnioski, wyjątki."
+ },
+ "art-84": {
+  "hash": "0048158508004055aae7151c6f737f670880c225d7a75c58594a84cc26d778a4",
+  "opis": "Wstępne konsultacje rynkowe: cel, ogłoszenie, doradztwo ekspertów i wykonawców, informacja w ogłoszeniu."
+ },
+ "art-85": {
+  "hash": "95a2b6a20330c5b668327da5269f0bf9bb98ce543ff5d8604554b74b2053ba88",
+  "opis": "Udział wykonawcy w przygotowaniu postępowania: zapewnienie konkurencji, wykluczenie tylko gdy nie da się jej zapewnić."
+ },
+ "art-86": {
+  "hash": "f128a8e32abde0d3b2815d6fa362bdf5b1a6800d552879aef2466c45c0745830",
+  "opis": "Publikacja ogłoszeń w Dzienniku Urzędowym UE przez Urząd Publikacji Unii Europejskiej."
+ },
+ "art-87": {
+  "hash": "0653aaa7adc91714cd6811e1dbfb0de8401dd5f8016c2d801c250ea2b5da86d5",
+  "opis": "Standardowe formularze ogłoszeń (eForms), przekazywanie elektroniczne, dokumentowanie daty przekazania, rozporządzenie o polach formularzy."
+ },
+ "art-88": {
+  "hash": "f0795c7e607a4afe9a19685589ca87e1b67d7f202fc1af0a2006f3ed64710cf4",
+  "opis": "Udostępnianie ogłoszenia na stronie internetowej postępowania i w innych miejscach, nie wcześniej niż publikacja w Dzienniku UE."
+ },
+ "art-89": {
+  "hash": "28cef708c0d3be150ffa4092dfe8977425f9857ac72c985ee5672c7b9eafe356",
+  "opis": "Wstępne ogłoszenie informacyjne i ogłoszenie o profilu nabywcy."
+ },
+ "art-90": {
+  "hash": "1ef25271a33b0357cd34dfa3f5a3495384b5b1931296cfa53212d8e67d80730e",
+  "opis": "Zmiana ogłoszenia (sprostowanie), przedłużenie terminów przy istotnych zmianach, istotna zmiana charakteru zamówienia."
+ },
+ "art-91": {
+  "hash": "b5845a85ea0073d61941f0aa23beeb8c13d4d243bfaa91155e27fd105e8e0a59",
+  "opis": "Podział zamówienia na części: oferty częściowe, uzasadnienie braku podziału, ograniczenie liczby części dla jednego wykonawcy."
+ },
+ "art-92": {
+  "hash": "bae23a8c20b9e2556155ecda68210250e4fb689b0afbb67fa55fd570c5c84360",
+  "opis": "Oferty wariantowe: dopuszczenie lub wymaganie, minimalne wymagania i sposób oceny."
+ },
+ "art-93": {
+  "hash": "e48c69c17a992ec2783a6b2fd492e5ce1dbda6577e5ea5bb8e2de7d71613839a",
+  "opis": "Katalogi elektroniczne jako forma oferty lub jej część."
+ },
+ "art-94": {
+  "hash": "bc0f6627649fff379181005149a13bcf73495a9c0911491741f5fc1b960ae482",
+  "opis": "Zamówienia zastrzeżone dla zakładów pracy chronionej, spółdzielni socjalnych i podmiotów zatrudniających osoby niepełnosprawne lub zagrożone wykluczeniem; przywięzienne zakłady pracy."
+ },
+ "art-95": {
+  "hash": "1c08c1cd722ae65e265fbd313480e422347140354de7eeb886ef2044f21c57ad",
+  "opis": "Obowiązek wymagania zatrudnienia na umowę o pracę osób wykonujących czynności w realizacji zamówienia na usługi lub roboty budowlane."
+ },
+ "art-96": {
+  "hash": "978c1455cd95a26f1b88b84bc309f5a6d2716c732fd6c1f0a3c7871123615287",
+  "opis": "Inne wymagania związane z realizacją zamówienia: aspekty społeczne, zatrudnienie osób niepełnosprawnych, bezrobotnych, gospodarcze, środowiskowe, innowacyjne."
+ },
+ "art-97": {
+  "hash": "3bd8d45cc4725d0ebd6d7a9ffe1e4386954af97bbc2953c960c91695cdf3782d",
+  "opis": "Wadium: żądanie, wysokość do 3% wartości zamówienia, formy wniesienia, termin, przedłużenie."
+ },
+ "art-98": {
+  "hash": "f3b435ea3c47aa53244de9ec513cd5859f31ae361aff1ddfc4a4a952a63fdf03",
+  "opis": "Zwrot i zatrzymanie wadium: terminy, odsetki, przesłanki zatrzymania."
+ },
+ "art-99": {
+  "hash": "db34ca989ec7e11314da95472ea01fa10a4ff8eb4d2447cb7277637d38883ac9",
+  "opis": "Opis przedmiotu zamówienia: jednoznaczny i wyczerpujący, Wspólny Słownik Zamówień (CPV), zakaz wskazywania znaków towarowych, wyjątki i równoważność."
+ },
+ "art-100": {
+  "hash": "303967a053290819b285e0c3653a756fdd6dd7ce7269cb5cc7b1640b059993ad",
+  "opis": "Wymagania dostępności dla osób niepełnosprawnych i projektowania uniwersalnego w opisie przedmiotu zamówienia przeznaczonego do użytku osób fizycznych; wymagania z aktów UE."
+ },
+ "art-101": {
+  "hash": "502d95d8574447a769b0a7ceea596f011b8dd9b5666582683e28284bb55be464",
+  "opis": "Sposoby opisu przedmiotu zamówienia: wymagania wydajnościowe lub funkcjonalne, odniesienie do norm, ocen technicznych i specyfikacji; definicja normy; równoważność."
+ },
+ "art-102": {
+  "hash": "fb1e826aa829ace2e97c187d763f377ccb868fe8720a0ec00c6bf769d4cf0098",
+  "opis": "Wymagane cechy materiałów i produktów przy opisie przez wymagania wydajnościowe lub funkcjonalne (roboty, dostawy, usługi)."
+ },
+ "art-103": {
+  "hash": "e1de735e6f8615bc0851b317892e4ab34bdb1fb8d36c54bab263afe1ccd8dbe8",
+  "opis": "Opis zamówienia na roboty budowlane: dokumentacja projektowa, specyfikacje techniczne, program funkcjonalno-użytkowy; rozporządzenie."
+ },
+ "art-104": {
+  "hash": "b014838739fdaedd5e85e8f17e067053b78acae976633ba2f526c45625151b35",
+  "opis": "Etykiety potwierdzające cechy środowiskowe, społeczne i inne: warunki żądania, akceptowanie etykiet równoważnych."
+ },
+ "art-105": {
+  "hash": "9ea0685d044d757e93ae75f0fece6164fe424e873347bf1f0f0fd46cc77fe183",
+  "opis": "Certyfikaty jednostek oceniających zgodność i równoważne przedmiotowe środki dowodowe."
+ },
+ "art-106": {
+  "hash": "77257d5dd27f9485d38c47bba4038317589c8e76f5fc2def041ee123956c3afa",
+  "opis": "Inne przedmiotowe środki dowodowe: proporcjonalność, związek z przedmiotem zamówienia, równoważność."
+ },
+ "art-107": {
+  "hash": "622eeb7613494549c77328260781012fd85588878c3baa8bf1a5325aa0cbd13e",
+  "opis": "Składanie przedmiotowych środków dowodowych z ofertą i ich uzupełnianie na wezwanie; wyjaśnienia."
+ },
+ "art-108": {
+  "hash": "33a15d2f470f075c3a47b0e720e7b981ec2feb3903e73c1f52958a548c355987",
+  "opis": "Obligatoryjne podstawy wykluczenia wykonawcy (m.in. skazanie za przestępstwa, zaległości podatkowe i ZUS, zmowa przetargowa, konflikt interesów)."
+ },
+ "art-109": {
+  "hash": "fea8014f525805a5d8d96f25f4232272b99eca0c5f10399efa23c1417db99442",
+  "opis": "Fakultatywne podstawy wykluczenia wykonawcy (m.in. upadłość, poważne naruszenie obowiązków zawodowych, nienależyte wykonanie wcześniejszej umowy, wprowadzenie w błąd)."
+ },
+ "art-110": {
+  "hash": "7341502f7b835137ed9c15af4a526c7ab7fb034d9edd584ed0aeca1bbe8f54a2",
+  "opis": "Wykluczenie na każdym etapie; samooczyszczenie wykonawcy (self-cleaning) i ocena jego rzetelności."
+ },
+ "art-111": {
+  "hash": "3c28f571616946d34777d078769fc735a48eff2ae827c5afe448fa41f8d70b06",
+  "opis": "Okresy wykluczenia wykonawcy w zależności od podstawy (np. 5 lat, 3 lata, 1 rok)."
+ },
+ "art-112": {
+  "hash": "af2aa81e6d7001f112311cdd41e4972d0a004a4a283631e9d37452f448ca8f41",
+  "opis": "Warunki udziału w postępowaniu: proporcjonalność, katalog (zdolność do obrotu, uprawnienia, sytuacja ekonomiczna, zdolność techniczna lub zawodowa)."
+ },
+ "art-113": {
+  "hash": "925129a6daa383434b1729c0e4a6495a604a4aaf2da6d4659096d1fb39dd1b8c",
+  "opis": "Warunek zdolności do występowania w obrocie gospodarczym (wpis do rejestru)."
+ },
+ "art-114": {
+  "hash": "b3c55b976b5806cee143d06247b31c36ec3c71c2cdea9e5fc2efa83a0df00b86",
+  "opis": "Warunek uprawnień do prowadzenia określonej działalności gospodarczej lub zawodowej (zezwolenia, licencje, członkostwo w organizacji)."
+ },
+ "art-115": {
+  "hash": "deb53582b51d49e57a6346a84a4cc5708f4c38f20b0efec1f0ca24bbf4003716",
+  "opis": "Warunki dotyczące sytuacji ekonomicznej lub finansowej: przychody (do dwukrotności wartości zamówienia), aktywa i zobowiązania, ubezpieczenie OC."
+ },
+ "art-116": {
+  "hash": "7312b0dfb6a72da798e8faf273720fc0f9cb3216b727b2ad4eec1d1102f0ce44",
+  "opis": "Warunki dotyczące zdolności technicznej lub zawodowej: wykształcenie, kwalifikacje, doświadczenie; sprzeczne interesy."
+ },
+ "art-117": {
+  "hash": "7e22272fb38804efeefb2408ac10ce38fe13dca4050a94e69921817a96a453c2",
+  "opis": "Spełnianie warunków przez wykonawców wspólnie ubiegających się o zamówienie; oświadczenie, które roboty lub usługi wykonają poszczególni wykonawcy."
+ },
+ "art-118": {
+  "hash": "74b39c1bda4a170f0ce6b017a03e7e61989eac18b03032b89b5851e94db7375a",
+  "opis": "Poleganie na zdolnościach lub sytuacji podmiotów udostępniających zasoby; zobowiązanie podmiotu."
+ },
+ "art-119": {
+  "hash": "bb62e3df4bf251e68434f62645dfdebb325040ede7f1fdd1150f5d85b6b83d59",
+  "opis": "Ocena przez zamawiającego udostępnianych zdolności i badanie podstaw wykluczenia podmiotu udostępniającego zasoby."
+ },
+ "art-120": {
+  "hash": "f4c4b751be117b27f1a7596be787809b238cef50d533d42d41e8a73cece066bf",
+  "opis": "Solidarna odpowiedzialność podmiotu udostępniającego sytuację finansową lub ekonomiczną za szkodę zamawiającego."
+ },
+ "art-121": {
+  "hash": "2d18c59a6cb4b2fd718fab04425f1804b23e923f76c9e3c7ce642a4959bc88e8",
+  "opis": "Zastrzeżenie obowiązku osobistego wykonania kluczowych zadań przez wykonawcę."
+ },
+ "art-122": {
+  "hash": "4cc138182680a3f8d9ea033060d1a19a23b06da3d18f966fe896d0f3a9b4727e",
+  "opis": "Zastąpienie podmiotu udostępniającego zasoby, który nie potwierdza spełniania warunków lub podlega wykluczeniu."
+ },
+ "art-123": {
+  "hash": "258110b7d712c3e2737ba551f3feb8a4a52439eed6e8eeae959bdcc7ac7c64ef",
+  "opis": "Zakaz powoływania się na zdolności innych podmiotów nieujawnione przed upływem terminu składania wniosków lub ofert."
+ },
+ "art-124": {
+  "hash": "047fa0dc18655d2c43fd28b3f7913e465f4cd80b5266303706e8144b36e98d5d",
+  "opis": "Żądanie oświadczeń i podmiotowych środków dowodowych; certyfikat wykonawcy zamiast podmiotowych środków dowodowych."
+ },
+ "art-125": {
+  "hash": "0da1285f07f68bda5886ee9c3864d1bb841c8452227adb123c2d69c5822d3f1b",
+  "opis": "Oświadczenie o niepodleganiu wykluczeniu i spełnianiu warunków: jednolity europejski dokument zamówienia (JEDZ), wykonawcy wspólni, podmioty udostępniające zasoby."
+ },
+ "art-126": {
+  "hash": "f41fea0602c517dfcefba153097dafa2d6f1f8e5ab73d66dc8aeb98aa4b6eab9",
+  "opis": "Wezwanie wykonawcy, którego oferta została najwyżej oceniona, do złożenia podmiotowych środków dowodowych (termin co najmniej 10 dni); aktualizacja."
+ },
+ "art-127": {
+  "hash": "50e378feb503ff7beaab48183fdf4d133acaeb1fee5dd5c1759311f69beb8834",
+  "opis": "Kiedy zamawiający nie wzywa do podmiotowych środków dowodowych (bezpłatne bazy danych, środki posiadane przez zamawiającego)."
+ },
+ "art-128": {
+  "hash": "4fd95553282a29c6a50913672c662a87a78ff1af112fbf9f050d630c8d146336",
+  "opis": "Uzupełnianie, poprawianie i wyjaśnianie oświadczeń oraz podmiotowych środków dowodowych."
+ },
+ "art-128a": {
+  "hash": "4218b652a5aae0bacb792d9f87131e1912880ae73bb836d06714fe622c609aa0",
+  "opis": "Wątpliwości co do certyfikatu wykonawcy zamówień publicznych: wyjaśnienia, informowanie podmiotu certyfikującego, zawieszenie certyfikacji."
+ },
+ "art-129": {
+  "hash": "acb06fb8b4dff17575c50130c9435057f21ca930715af0d4dc18c774d767485d",
+  "opis": "Tryby udzielania zamówień klasycznych od progów unijnych: przetarg nieograniczony i ograniczony, negocjacje z ogłoszeniem, dialog konkurencyjny, partnerstwo innowacyjne, negocjacje bez ogłoszenia, zamówienie z wolnej ręki."
+ },
+ "art-130": {
+  "hash": "9edcf268c05acfa9f021fdc40db3fe3d2f129dbd58c240ca75abc53dfc03519b",
+  "opis": "Wszczęcie postępowania: przekazanie ogłoszenia o zamówieniu lub zaproszenia; wstępne ogłoszenie informacyjne jako zaproszenie do ubiegania się."
+ },
+ "art-131": {
+  "hash": "335eba0c243b460a0272d13ee3e1b4e41fa953793f9358d736cf524c21f90bc6",
+  "opis": "Terminy składania wniosków i ofert: uwzględnienie złożoności zamówienia i czasu na przygotowanie; wizja lokalna i sprawdzanie dokumentów na miejscu."
+ },
+ "art-132": {
+  "hash": "9b224e3937fa99b7e2de8ef754bcee0815a15dea600bb74cf7d6eff8116de8b3",
+  "opis": "Definicja przetargu nieograniczonego: oferty mogą składać wszyscy zainteresowani wykonawcy."
+ },
+ "art-133": {
+  "hash": "9e4d51df15d9a2f8f7933577a10abda052569ff689617be642a3a37bea2f0dae",
+  "opis": "Udostępnianie specyfikacji warunków zamówienia (SWZ) na stronie internetowej postępowania od dnia publikacji ogłoszenia; wyjątki."
+ },
+ "art-134": {
+  "hash": "e3336c07421bd35f9678a22f817863c44c6149f43f36085403ae76a30bf81678",
+  "opis": "Obowiązkowa i dodatkowa treść SWZ w przetargu nieograniczonym."
+ },
+ "art-135": {
+  "hash": "c6cd6bf6c1b17ca82be63ba10e2d31c506faa01a40697e01d6ab28ff63733572",
+  "opis": "Wyjaśnienia treści SWZ: wniosek wykonawcy, terminy udzielenia odpowiedzi (6 lub 4 dni przed terminem składania ofert), przedłużenie terminu."
+ },
+ "art-136": {
+  "hash": "79870f71ba13dffb8b5cb762702d36317d2803e7a2650e4753b16f1f464ad9fe",
+  "opis": "Zebranie wykonawców w celu wyjaśnienia treści SWZ i informacja z zebrania."
+ },
+ "art-137": {
+  "hash": "19732f55b919a5a84f88a355c9958b603eac9367bf74d9bcb81bcf641c1ee02a",
+  "opis": "Zmiana treści SWZ przed upływem terminu składania ofert, przedłużenie terminu, ogłoszenie zmian."
+ },
+ "art-138": {
+  "hash": "e2d5b7ccbd868d561aa1755ddd5b62b87190fabdba8cdfde4246677c96100814",
+  "opis": "Terminy składania ofert w przetargu nieograniczonym: co najmniej 35 dni, skrócenie do 15 dni (wstępne ogłoszenie informacyjne, pilność), elektroniczne składanie."
+ },
+ "art-139": {
+  "hash": "ca00de9ee63350fef9a3d0efe8884c6a10e9c195416f84a3a7e22f4acaefb9e1",
+  "opis": "Procedura odwrócona: najpierw ocena ofert, potem kwalifikacja podmiotowa wykonawcy najwyżej ocenionego."
+ },
+ "art-140": {
+  "hash": "a91323b713275139ef2b52b6d6b5dcc55010d837b9c7e61b0e65af68c803e384",
+  "opis": "Definicja przetargu ograniczonego: wnioski składają wszyscy, oferty tylko zaproszeni wykonawcy."
+ },
+ "art-141": {
+  "hash": "1c577d89fffb861c020e6f4c83f2f727076bbc8955dc59f73205533732e7add0",
+  "opis": "Udostępnianie SWZ w przetargu ograniczonym na stronie internetowej postępowania."
+ },
+ "art-142": {
+  "hash": "89f776ee62a076cb0143882edfe8d654d4533481ffdd74a6d58a58d977447daf",
+  "opis": "Treść SWZ w przetargu ograniczonym."
+ },
+ "art-143": {
+  "hash": "a71f3814669b970853933e94963846b0cda29a235dbf891e021929f03894219a",
+  "opis": "Wyjaśnienia i zmiany treści SWZ na etapie wniosków w przetargu ograniczonym."
+ },
+ "art-144": {
+  "hash": "fcd9ec6d7112f7e4e323823686bb046d808d5d2fb4f85d73fa89cfec9402d79c",
+  "opis": "Termin składania wniosków w przetargu ograniczonym: co najmniej 30 dni, skrócenie w pilnych przypadkach."
+ },
+ "art-145": {
+  "hash": "c76cb84406b83f0612e4fddd90f4e1997baf24c8659bd86063d5ae9fc5276402",
+  "opis": "Zakaz zapoznania się z wnioskami o dopuszczenie do udziału przed upływem terminu ich składania."
+ },
+ "art-146": {
+  "hash": "974ce28b29c45dfea31b3de656ec755b3e1ddedb4b77ce0d3ea1ca4e939601ed",
+  "opis": "Przesłanki odrzucenia wniosku o dopuszczenie do udziału w postępowaniu."
+ },
+ "art-147": {
+  "hash": "589a6cb33b14346a266b31a51ec8b467c43d8eb76af33ca22386c7bec60df281",
+  "opis": "Informowanie wykonawców o wynikach oceny wniosków o dopuszczenie do udziału."
+ },
+ "art-148": {
+  "hash": "c5a0d25f273116a24621b47d5195ae1ee86fd06fc182a532a5fe303044e8fa49",
+  "opis": "Ograniczenie liczby wykonawców zapraszanych do składania ofert (minimum 5) i kryteria selekcji."
+ },
+ "art-149": {
+  "hash": "d31113394a3d6cc8b2409dabe7004cb40aa9a00c612292b00aaaea228da74144",
+  "opis": "Zaproszenie do składania ofert w przetargu ograniczonym; mniejsza liczba wykonawców niż minimalna."
+ },
+ "art-150": {
+  "hash": "e9237147203d3d6a4e934dc4d46bc313831595d01c22cd5d9bde80c1e904ce98",
+  "opis": "Treść zaproszenia do składania ofert; wyjaśnienia i zmiany SWZ na etapie ofert."
+ },
+ "art-151": {
+  "hash": "dee3a01e2c4b92d5a30e0990fd78757be616bc8cac54f2a9a8d5a3d752803a0c",
+  "opis": "Terminy składania ofert w przetargu ograniczonym: co najmniej 30 dni, skrócenie do 10 dni."
+ },
+ "art-152": {
+  "hash": "36b58b4f5f599612178d543639f353939f36c4d00c86935689bf02ee4a27346c",
+  "opis": "Definicja negocjacji z ogłoszeniem; udzielenie zamówienia na podstawie ofert wstępnych bez negocjacji."
+ },
+ "art-153": {
+  "hash": "d8d8aac19252f551145d4895f07a97d2e1d1187725176a44fbe2ff98665bfc0c",
+  "opis": "Przesłanki zastosowania negocjacji z ogłoszeniem (rozwiązania niedostępne bez dostosowania, innowacje, złożony charakter, brak specyfikacji, nieprawidłowe oferty)."
+ },
+ "art-154": {
+  "hash": "94873470f43c4dba274e966fdd44ae4965a97b157e378e7365eb66bdfe6dad89",
+  "opis": "Odstąpienie od publikacji ogłoszenia w negocjacjach z ogłoszeniem po nieudanym przetargu; zaproszenie wykonawców z poprzedniego postępowania."
+ },
+ "art-155": {
+  "hash": "d5d6cfc55ec75969e11c53a48895d12472298c0cd965b17b9a17f3a0d74ad614",
+  "opis": "Opis potrzeb i wymagań w negocjacjach z ogłoszeniem i jego udostępnianie."
+ },
+ "art-156": {
+  "hash": "ebabba0489ed817df0e6a14cbad71396d5b57a7a2e5ebe6d50dafc3a9388a689",
+  "opis": "Treść opisu potrzeb i wymagań."
+ },
+ "art-157": {
+  "hash": "db36d500efbc2d319871d65193ff925375a45423ddce49e67ae806e3019ce1fa",
+  "opis": "Wyjaśnienia i zmiany opisu potrzeb i wymagań."
+ },
+ "art-158": {
+  "hash": "aebd57bd81dd2fcb3ebf860a2763c58e7a39be76f4aca21e35b59dd761b3807a",
+  "opis": "Termin składania wniosków w negocjacjach z ogłoszeniem (co najmniej 30 dni) i stosowane przepisy o wnioskach."
+ },
+ "art-159": {
+  "hash": "5e1638e8a670974b703a67fa403fda4e7c8d46a8105fa835300230dad740c151",
+  "opis": "Ograniczenie liczby wykonawców zapraszanych do ofert wstępnych (minimum 3) i kryteria selekcji."
+ },
+ "art-160": {
+  "hash": "19854ea9b4cd5c5efa3b59f971988cd136e276a19dda0fab9031e9f756ede7b3",
+  "opis": "Zaproszenie do składania ofert wstępnych w negocjacjach z ogłoszeniem."
+ },
+ "art-161": {
+  "hash": "4900a77c4858a5d3995f53e24d7759deb9eb84f48e57e6a71ddd9312972d2b44",
+  "opis": "Treść zaproszenia do składania ofert wstępnych."
+ },
+ "art-162": {
+  "hash": "2478509b405a2e6727c77dd65cd7a10909756d8238ea21d569960a4f4ce5ca8b",
+  "opis": "Terminy składania ofert wstępnych: co najmniej 30 dni, skrócenie do 10 dni."
+ },
+ "art-163": {
+  "hash": "305be10fe8d3855c4a5bceffc9a371cf0846d7570aa7f2b384f3d729321193cb",
+  "opis": "Udzielenie zamówienia na podstawie ofert wstępnych bez negocjacji; badanie ofert wstępnych; negocjacje i etapy negocjacji."
+ },
+ "art-164": {
+  "hash": "ef466f6a141fccc82ae4eea8f7ab4ffe3216b1f6ec99ec803fb02798efe831d7",
+  "opis": "Zakaz zmiany minimalnych wymagań oraz kryteriów oceny ofert i ich wag w negocjacjach."
+ },
+ "art-165": {
+  "hash": "f7c3cead5443580a3bf1bfe0f45aa7e0e1845d7675af4e8eb8e455c1df057baa",
+  "opis": "Równe traktowanie wykonawców podczas negocjacji, informowanie o zmianach i wynikach kwalifikacji."
+ },
+ "art-166": {
+  "hash": "3a6944bdfff60d51d64bfd88c7809bdb45808161256aa667e75ae930c3a84287",
+  "opis": "Poufność ofert i negocjacji; ujawnianie informacji za zgodą drugiej strony; udostępnianie ofert po wyborze."
+ },
+ "art-167": {
+  "hash": "d0897b65e09d143a8af2a543973bbd700f3f72fdd428d7fda1788c13699348de",
+  "opis": "Zakończenie negocjacji i sporządzenie SWZ."
+ },
+ "art-168": {
+  "hash": "8f2262e855926bf51a5481f81b1ba380d1c5314146c44835f5dc928b8f322406",
+  "opis": "Zaproszenie do składania ofert ostatecznych i jego treść."
+ },
+ "art-169": {
+  "hash": "dd544cce17f4c49b125e0b7b9b52514421d85949fb5ef9e695fcce1f94e8a52e",
+  "opis": "Definicja dialogu konkurencyjnego."
+ },
+ "art-170": {
+  "hash": "a07c3f7ac640c9d31015158e71ed0790bbc37d5dcc9e7d767c31dd3283d4ac9a",
+  "opis": "Przesłanki zastosowania dialogu konkurencyjnego (jak dla negocjacji z ogłoszeniem)."
+ },
+ "art-171": {
+  "hash": "211b1341eab1521678f8f67241171cb8a289eb75dce81ae836b4f7fa44efcf95",
+  "opis": "Kryteria oceny ofert w dialogu konkurencyjnym: jakościowe oraz cena lub koszt; wagi."
+ },
+ "art-172": {
+  "hash": "0b4014e667043fd37b49d817d8b20f6233b42c0cad9698a039c755b3fc648320",
+  "opis": "Opis potrzeb i wymagań w dialogu konkurencyjnym."
+ },
+ "art-173": {
+  "hash": "2c2bccef2ce108e2789aa58a796f6489df79be5fd645eec8968900496fe5b074",
+  "opis": "Udostępnianie opisu potrzeb i wymagań w dialogu konkurencyjnym."
+ },
+ "art-174": {
+  "hash": "3809c741b8c3960f4471e4a6678d798da1d631fef27f539534bc3cecaeb9fbd4",
+  "opis": "Treść opisu potrzeb i wymagań w dialogu konkurencyjnym."
+ },
+ "art-175": {
+  "hash": "72587e5e2ed331ea810269320ff9a27b919c3acf7c3ad4c060a29638e6f344e6",
+  "opis": "Wyjaśnienia i zmiany opisu potrzeb i wymagań w dialogu konkurencyjnym."
+ },
+ "art-176": {
+  "hash": "585c24f4f73c003bb1d9462abc19e9e9ad335a3836fb3e00d71550bedaaa411b",
+  "opis": "Termin składania wniosków w dialogu konkurencyjnym (co najmniej 30 dni)."
+ },
+ "art-177": {
+  "hash": "ad38da7d9a6d07bf52d3c381c8ec8e64ffa3f309ccc5495f6c1593dda05b4580",
+  "opis": "Ograniczenie liczby wykonawców zapraszanych do dialogu (minimum 3) i kryteria selekcji."
+ },
+ "art-178": {
+  "hash": "7f10f9556312bf3d76853f1e9a2f429d5aa74a7e7b4c09260defc807ff41baf5",
+  "opis": "Zaproszenie do dialogu; mniejsza liczba wykonawców niż minimalna."
+ },
+ "art-179": {
+  "hash": "84f7244e50f4eff9b395f1811d40c716ae20808df393650333368fd7c80ac81a",
+  "opis": "Treść zaproszenia do dialogu."
+ },
+ "art-180": {
+  "hash": "6b718adb35fc376e2295e6d12fbcc91415b99a867dcd6cc9a366c44aa4a25422",
+  "opis": "Zakres dialogu: omawianie wszystkich warunków zamówienia."
+ },
+ "art-181": {
+  "hash": "f7ff02c9511c0e57b4fc05b2b8edac00f90dc371c6b0ec86b36964e4476e4df9",
+  "opis": "Równe traktowanie wykonawców w dialogu i informowanie o wynikach."
+ },
+ "art-182": {
+  "hash": "c1b54fc80ceddfc49788996355de506e7db164cb0ebf1a3d1c108913d3a29ec6",
+  "opis": "Poufność propozycji i dialogu."
+ },
+ "art-183": {
+  "hash": "955b8da0aec31276b67e584e180b19b08753b411e89a08b1d04dfb09608656f0",
+  "opis": "Podział dialogu na etapy w celu ograniczenia liczby rozwiązań."
+ },
+ "art-184": {
+  "hash": "7dd5acc2db59ade2abd25a0796498c1046d02f3252695e60d9b72d0091550090",
+  "opis": "Prowadzenie dialogu do określenia rozwiązania i informowanie o jego zakończeniu."
+ },
+ "art-185": {
+  "hash": "64048c0283fdf0322b335091125aa21b643e263b1c4a383ea4aea655922786ff",
+  "opis": "Sporządzenie SWZ po zakończeniu dialogu; wyjaśnienia i zmiany."
+ },
+ "art-186": {
+  "hash": "6b1536fbc1b6ff9320a33d96d40af3ab8ef8bfc0dc89d87271325a6f31aca2fb",
+  "opis": "Zaproszenie do składania ofert po dialogu i jego treść."
+ },
+ "art-187": {
+  "hash": "cef9a94db01c098d3091611c556159dcca760236a4fb4997509f048c2e30559a",
+  "opis": "Uszczegółowienie, wyjaśnienie i ulepszenie ofert w toku ich badania w dialogu."
+ },
+ "art-188": {
+  "hash": "e70d4d5c4cec7b7dfa4863811041b33dc3dbd5fdc4e127fd3ef2ded88e412c47",
+  "opis": "Negocjacje z wykonawcą najwyżej ocenionej oferty w celu potwierdzenia zobowiązań finansowych."
+ },
+ "art-189": {
+  "hash": "192ee74cf20ad14204bdcca8b6a160a61881132ef81d9ca46e7348b2a9c00d92",
+  "opis": "Partnerstwo innowacyjne: przesłanki (innowacyjny produkt, usługa, roboty niedostępne na rynku) i definicja."
+ },
+ "art-190": {
+  "hash": "6eeb41b6078c5602e0a5cff24f52f652491508d594f1913dc4b9bba8d2d94903",
+  "opis": "Partnerstwo innowacyjne z jednym lub kilkoma partnerami; pojęcie partnera."
+ },
+ "art-191": {
+  "hash": "8ad136694fe9a53a4d82ca0ef9f63f9ad3ec907f980ebfd1acd3002a317e963f",
+  "opis": "Opis potrzeb i wymagań w partnerstwie innowacyjnym i jego udostępnianie."
+ },
+ "art-192": {
+  "hash": "fcf5bd2784b6543cae2f477df22319a7f9d5b86cba2884fdac4fb189d3e2dd0a",
+  "opis": "Treść opisu potrzeb i wymagań w partnerstwie innowacyjnym."
+ },
+ "art-193": {
+  "hash": "72df6041e826b35a275fc852eaa51a61ead8aa250e745b01780efad3133d921c",
+  "opis": "Warunki udziału w partnerstwie innowacyjnym (zdolności badawczo-rozwojowe); ograniczenie liczby wykonawców."
+ },
+ "art-194": {
+  "hash": "5b5d40981e75e5d2a78021eb0c8a4c812f0a093ec033a643ed3b3d59a0c56157",
+  "opis": "Termin składania wniosków w partnerstwie innowacyjnym (co najmniej 30 dni)."
+ },
+ "art-195": {
+  "hash": "cc2dc325303c065bc0bd29600e335fb3b3f0ebbb99f2e479759168c5482a7a5d",
+  "opis": "Zaproszenie do składania ofert wstępnych w partnerstwie innowacyjnym."
+ },
+ "art-196": {
+  "hash": "b40cfd087444e90df20677fedd859b09ee39a15b84a412d44b6e4b2cdebaf228",
+  "opis": "Termin składania ofert wstępnych w partnerstwie innowacyjnym (co najmniej 30 dni)."
+ },
+ "art-197": {
+  "hash": "35aef83eb16faf7041cd6e7ff99eed196048984bd0985d0e73eac9b1de068b92",
+  "opis": "Badanie ofert wstępnych i zaproszenie do negocjacji w partnerstwie innowacyjnym."
+ },
+ "art-198": {
+  "hash": "68ec220310e50527e6799aa5bffa98528a72fb33e18659b5488faa6635e0a1c0",
+  "opis": "Podział negocjacji w partnerstwie innowacyjnym na etapy."
+ },
+ "art-199": {
+  "hash": "03933373d14d2af56fc2473cd5d74841ec9d61557bf004447a95affd0422fad4",
+  "opis": "Zakaz zmiany minimalnych wymagań i kryteriów w negocjacjach partnerstwa innowacyjnego."
+ },
+ "art-200": {
+  "hash": "db34711f73ccbcef79aeaa843ddee4677bf9731e9565fae6e41d45c1d73c857a",
+  "opis": "Równe traktowanie i poufność w negocjacjach partnerstwa innowacyjnego."
+ },
+ "art-201": {
+  "hash": "df26979bef7c289567043cfe8c6770aeba6191894a83dbdfbc9596fb1fd29d1b",
+  "opis": "Informowanie o zakończeniu etapu negocjacji."
+ },
+ "art-202": {
+  "hash": "d0eedeccd5a875541e2d30a6a18ccc093680bb1cf0fba4ed482326356c9aa12b",
+  "opis": "Opis potrzeb i wymagań sporządzany po zakończeniu negocjacji w partnerstwie innowacyjnym."
+ },
+ "art-203": {
+  "hash": "c139141b031299c83166d808a65d1db1fd2d3683910e21e272cce502ce9bad62",
+  "opis": "Zaproszenie do składania ofert w partnerstwie innowacyjnym i jego treść."
+ },
+ "art-204": {
+  "hash": "f484ad2e7acf677beb18847945c69751adffa417e74a2070174401493cc03781",
+  "opis": "Wybór najkorzystniejszej oferty w partnerstwie innowacyjnym (bilans ceny lub kosztu i jakości); wybór kilku ofert."
+ },
+ "art-205": {
+  "hash": "ea10a16021b7d07b5509c53a418a68e2b3c3eef223cc8a2c58faa46895af0bd7",
+  "opis": "Umowa ustanawiająca partnerstwo innowacyjne: z jednym lub kilkoma partnerami, obowiązkowe postanowienia (prawa własności intelektualnej, etapy)."
+ },
+ "art-206": {
+  "hash": "1c261f6accf1ce666db679df40714a01803bff7605b56064f371267db0560771",
+  "opis": "Etapy partnerstwa innowacyjnego (badania, rozwój, dostawy) i ich struktura, wartość, rozwiązanie umowy."
+ },
+ "art-207": {
+  "hash": "1e419cd8f68abe44a3e921bf0022c0c083c3761226753f9ad388b371a16de910",
+  "opis": "Wybór najkorzystniejszego rozwiązania przy wielu partnerach."
+ },
+ "art-208": {
+  "hash": "040ab0ff1fe9f154e5641c1fcdafe0b2b7224577a0a5a88ad769bae4f0275d61",
+  "opis": "Definicja negocjacji bez ogłoszenia; ogłoszenie o zamiarze zawarcia umowy."
+ },
+ "art-209": {
+  "hash": "08a83407441aa42434709e15081c1e24fbd5485df6b020596f244a7ea753cb59",
+  "opis": "Przesłanki negocjacji bez ogłoszenia (brak ofert w przetargu, pilna potrzeba, badania naukowe, dostawy uzupełniające, okazyjne zakupy)."
+ },
+ "art-210": {
+  "hash": "0d30a2de2770cedafd417cd2864f764e3927877db5b1c0d7b3a4ef6a103dfdd5",
+  "opis": "Wszczęcie negocjacji bez ogłoszenia: zaproszenie wybranych wykonawców, treść, liczba wykonawców zapewniająca konkurencję."
+ },
+ "art-211": {
+  "hash": "b125fcd5391015dfb578796fbadf94daa94a079d8a6bf9716c4255015c59bb2a",
+  "opis": "Poufność i równe traktowanie w negocjacjach bez ogłoszenia."
+ },
+ "art-212": {
+  "hash": "94d5bcc1110a78c9844f0c67380943dcb16de0ecccba2f5bc49106fb5867b936",
+  "opis": "Zakończenie negocjacji bez ogłoszenia i zaproszenie do składania ofert."
+ },
+ "art-213": {
+  "hash": "c73cbef3586a0c9c14677fb1e3552ac4dc6dedf1b4f2403dc81fcf16493cf0a0",
+  "opis": "Definicja zamówienia z wolnej ręki; ogłoszenie o zamiarze zawarcia umowy."
+ },
+ "art-214": {
+  "hash": "b5f8def7a553ad7fc671825846107b6c1bd02716ffb61b9e09ea8b13d3fc51d0",
+  "opis": "Przesłanki zamówienia z wolnej ręki (m.in. jeden wykonawca z przyczyn technicznych lub praw wyłącznych, nagła sytuacja, zamówienia powtórzone, in-house, dostawy uzupełniające, sytuacja kryzysowa)."
+ },
+ "art-215": {
+  "hash": "2d5805dedc0be94f7f6993424624f3366234da9cabe9ea1ddc98e8d7d636fd45",
+  "opis": "Odstępstwa od przepisów (komisja przetargowa, wykluczenie) w zamówieniach z wolnej ręki; protokół dla Komisji Europejskiej."
+ },
+ "art-216": {
+  "hash": "3d9bc827eb98aac9356537aa87f98ffc05393e10f0d7c83f99e07e483753ae59",
+  "opis": "Ogłoszenie o zamiarze zawarcia umowy w Biuletynie Zamówień Publicznych przy zamówieniach z wolnej ręki in-house; termin zawarcia umowy po 14 dniach."
+ },
+ "art-217": {
+  "hash": "d3ba041fd289a2d0b91307d7b1e3e4864a669e997e82f782336122e481026212",
+  "opis": "Przebieg zamówienia z wolnej ręki: informacje dla wykonawcy, oświadczenia i środki dowodowe przy zawarciu umowy."
+ },
+ "art-218": {
+  "hash": "138ab02a645a882f6fbe053a47495a5b0053612451a5f38def64c84f9a6e22f8",
+  "opis": "Jedna oferta od wykonawcy; zgodność treści oferty z wymaganiami zamawiającego."
+ },
+ "art-219": {
+  "hash": "4bd208d5990afac52e03688117734097104dbc8c620da48f78e775b78d4f228d",
+  "opis": "Termin złożenia oferty i wycofanie oferty przed jego upływem."
+ },
+ "art-220": {
+  "hash": "454627d132bf2969be9229bf79d6d4a75b9f26d87ea67bbe7a6e930805a5e15b",
+  "opis": "Termin związania ofertą (maksymalnie 90 lub 120 dni, 30 dni poniżej progów) i jego przedłużenie za zgodą wykonawców."
+ },
+ "art-221": {
+  "hash": "75f01c96b6da3bbdccdaa4fd787beb6c8f2fa16fda13ff30429fc31e161b6047",
+  "opis": "Zakaz zapoznania się z ofertami przed ich otwarciem."
+ },
+ "art-222": {
+  "hash": "4cb4181e9c71acd7e4dc2e7ee6b94d6ce03e538670362d388c8d0e2de0aa2161",
+  "opis": "Otwarcie ofert: termin, awaria systemu teleinformatycznego, informacja o kwocie na sfinansowanie zamówienia, informacja z otwarcia."
+ },
+ "art-223": {
+  "hash": "963922a3017080d5bd29863dce57fdee245640a5bca1e575d9ce9a55d48ab9ec",
+  "opis": "Wyjaśnienia treści ofert, zakaz negocjacji; poprawianie omyłek pisarskich, rachunkowych i innych w ofercie."
+ },
+ "art-224": {
+  "hash": "b3c5ae3a99e5ec04981a53e0bf13b315508842cba038cd66083d3c22d45f6a1b",
+  "opis": "Rażąco niska cena lub koszt: wezwanie do wyjaśnień, próg 30%, zakres wyjaśnień, ciężar dowodu, odrzucenie oferty."
+ },
+ "art-225": {
+  "hash": "39f2d0e07ca320d63a34273ee135a424e61aedc9f9e16f7bece9248d3ec2d21c",
+  "opis": "Oferta powodująca obowiązek podatkowy VAT po stronie zamawiającego (odwrotne obciążenie): obowiązki wykonawcy."
+ },
+ "art-226": {
+  "hash": "514d5dd79384fc56f978576f3f0d4ad633f2185d261a55734257bc36a2ba2ec9",
+  "opis": "Przesłanki odrzucenia oferty (m.in. niezgodność z warunkami zamówienia, czyn nieuczciwej konkurencji, rażąco niska cena, błędy w obliczeniu ceny, wykonawca z państwa trzeciego, dostawca wysokiego ryzyka ICT)."
+ },
+ "art-227": {
+  "hash": "7f763155ffd845c6f41dca9b01a62d978153af4a619798b16a4f2e6a4612e294",
+  "opis": "Aukcja elektroniczna: kiedy można ją przeprowadzić (tryby, wymagania zamówienia)."
+ },
+ "art-228": {
+  "hash": "6bfbd66f4a0e09fecf23711e5975eb71c723ceb68f741a8fabce539d84a75e54",
+  "opis": "Przebieg aukcji elektronicznej i wyłączenie świadczeń intelektualnych."
+ },
+ "art-229": {
+  "hash": "44e516520303d557998184e79abc1eeb8bddc8b25cbb57df393fcf64435b18ce",
+  "opis": "Elementy ofert, na których może opierać się aukcja elektroniczna (cena, koszt, wartości elementów)."
+ },
+ "art-230": {
+  "hash": "181368eadaabff9c62e64bd0a3ce803237bddbb236bda68f75efe98bc5d8c761",
+  "opis": "Informacje o aukcji elektronicznej w ogłoszeniu lub dokumentach zamówienia."
+ },
+ "art-231": {
+  "hash": "268d52aba9c39ef94f141261420aca12a524eecf8f833370be21bb95a0838666",
+  "opis": "Aukcja elektroniczna jednoetapowa lub wieloetapowa."
+ },
+ "art-232": {
+  "hash": "f5d8d4e6a123bdca24e71b674f9c3834117906d315de505c5c7852862c4aaaec",
+  "opis": "Zaproszenie do aukcji elektronicznej, jego treść i formuła matematyczna."
+ },
+ "art-233": {
+  "hash": "f85676529d9f9e063127883eeecc4cf0e0cac093bc5d322cb77b07be8420d8b2",
+  "opis": "Informacje przekazywane wykonawcom w toku aukcji (pozycja oferty, liczba uczestników)."
+ },
+ "art-234": {
+  "hash": "79c3514538535832e7af8c9bc92a1068c0d81cdb662eed2c12298d5c29a36144",
+  "opis": "Postąpienia w aukcji składane elektronicznie pod rygorem nieważności."
+ },
+ "art-235": {
+  "hash": "ad5d11a461af20c0a0d0954d42f14c9a15507a38d50a6b94c6dc849582196577",
+  "opis": "Skutek korzystniejszej oferty w aukcji dla związania pierwotną ofertą."
+ },
+ "art-236": {
+  "hash": "bd9890ba76130703a1b69c0ec13f0b025a6ff9065ffa48e22a8726cd4cc45dd9",
+  "opis": "Awaria systemu przerywająca aukcję elektroniczną i jej kontynuacja."
+ },
+ "art-237": {
+  "hash": "40f4243c01337834535adb7761301ca969ab80609c0116dd981b481817096881",
+  "opis": "Przesłanki zamknięcia aukcji elektronicznej."
+ },
+ "art-238": {
+  "hash": "088388e6edb112659b33484db7b00ef00d02c61bb50f27e55eb155950c31bf03",
+  "opis": "Ocena ofert po zamknięciu aukcji elektronicznej."
+ },
+ "art-239": {
+  "hash": "3b1c0e7149e051472d1b3cc4b2ee71877c64d7edc18f064bb08d8272b12879ad",
+  "opis": "Wybór najkorzystniejszej oferty na podstawie kryteriów oceny; definicja najkorzystniejszej oferty."
+ },
+ "art-240": {
+  "hash": "74c734e44c2352fba9145d83d8d791807e8ab997921efee41e9cf6a6aa508dda",
+  "opis": "Opis kryteriów oceny ofert: jednoznaczność, brak nieograniczonej swobody zamawiającego, weryfikowalność."
+ },
+ "art-241": {
+  "hash": "09a19bf85ed03dcf21a347aa5b42e9a0c0242c5bcc87f1a8d73b0041cae32e5d",
+  "opis": "Związek kryteriów oceny ofert z przedmiotem zamówienia; zakaz kryteriów dotyczących właściwości wykonawcy (z wyjątkiem kwalifikacji personelu)."
+ },
+ "art-242": {
+  "hash": "77f5228c51c75fbb21f0be09c3c317343faca27af9856ab9753515b7b9a8a9d4",
+  "opis": "Rodzaje kryteriów oceny: cena lub koszt i kryteria jakościowe (np. jakość, aspekty społeczne, środowiskowe, innowacyjne, organizacja personelu, serwis, termin)."
+ },
+ "art-243": {
+  "hash": "9b71a7ea3bab99dca5d7f9bc954f46739df8042eb45e722e2fe0f100a063c9a2",
+  "opis": "Kryteria przy świadczeniach twórczych lub naukowych o nieokreślonym rezultacie."
+ },
+ "art-244": {
+  "hash": "cb3827cedb05a03e63debf8150bbb657b01979aec3581ae42f0a2b9a8abbb96f",
+  "opis": "Przepis uchylony."
+ },
+ "art-245": {
+  "hash": "7e16741108418c1ace911820def46e875f14f09c83d3db882da9f532cda9553d",
+  "opis": "Kryterium kosztu oparte na rachunku kosztów cyklu życia: zakres kosztów, metoda."
+ },
+ "art-246": {
+  "hash": "e421da4dc31b426269c4b866e3ac0a6c2aad9868141927e3432b0a04b5d861db",
+  "opis": "Ograniczenie stosowania ceny jako jedynego kryterium lub kryterium o wadze powyżej 60% przez zamawiających publicznych; wyjątki i uzasadnienie."
+ },
+ "art-247": {
+  "hash": "962a069c756d25938ab521b51f5a7128e3dec9199db3867cc694ea33ac917535",
+  "opis": "Określanie wag kryteriów oceny ofert, także przedziałami."
+ },
+ "art-248": {
+  "hash": "9a0d5551e0f41f88aa57ecde470182dd247d2be30410acf23afd97e6a70438ab",
+  "opis": "Wybór przy równej ocenie ofert (kryterium o najwyższej wadze, najniższa cena, oferty dodatkowe)."
+ },
+ "art-249": {
+  "hash": "5d658662fa49129e08c3dd11b516dd9d62b1d12fa41f7b0dc393e4af97ccc09b",
+  "opis": "Oferty o takiej samej cenie lub koszcie przy jedynym kryterium ceny: wezwanie do ofert dodatkowych."
+ },
+ "art-250": {
+  "hash": "ee721b3366ef9fe5a2e41ebb09328031ee6297637f18295fb39d45848627eb08",
+  "opis": "Oferty o takim samym koszcie przy kryterium kosztu: wybór według ceny nabycia i oferty dodatkowe."
+ },
+ "art-251": {
+  "hash": "9f563b34e4f357d4765333714f2aa1c0d388698db83d312e6b59575269cd2c9e",
+  "opis": "Zakaz wyższych cen lub kosztów w ofertach dodatkowych."
+ },
+ "art-252": {
+  "hash": "95fad7154ce12fdfc52871347b168dc688498741d92d0290c6de58a93aa01cf2",
+  "opis": "Wybór najkorzystniejszej oferty w terminie związania ofertą; wezwanie do zgody na wybór po upływie terminu."
+ },
+ "art-253": {
+  "hash": "21dcda49df965a24a351aee47b1b1814621d9908ee4b4c476225e187b713137f",
+  "opis": "Zawiadomienie wykonawców o wyborze najkorzystniejszej oferty, odrzuceniu ofert; publikacja informacji na stronie postępowania."
+ },
+ "art-254": {
+  "hash": "860642ba448099689ff10656a91f8ec174b25a9fab590d008bf92596203c434e",
+  "opis": "Sposoby zakończenia postępowania (zawarcie umowy, unieważnienie)."
+ },
+ "art-255": {
+  "hash": "9d0f77659417fa64ae2f7a5b881c6dc8cb45772b4d40c073fc6224ef533c3513",
+  "opis": "Obowiązkowe przesłanki unieważnienia postępowania (brak ofert, przekroczenie budżetu, oferty o tej samej cenie, wada uniemożliwiająca zawarcie ważnej umowy, zmiana okoliczności, uchylanie się od zawarcia umowy)."
+ },
+ "art-256": {
+  "hash": "bb0d9775f800bdf85272076dee929a6d4be2608f9a9e8b4d2f1658bde52e9517",
+  "opis": "Unieważnienie postępowania przed terminem składania wniosków lub ofert z powodu okoliczności powodujących, że postępowanie nie leży w interesie publicznym."
+ },
+ "art-257": {
+  "hash": "1b9d1041c902cbab0072d0aebfa6306c7cc864f19e355bfde9c05d6403a8cef9",
+  "opis": "Unieważnienie postępowania, gdy nie przyznano środków z UE lub środków bezzwrotnych, jeśli zamawiający to przewidział."
+ },
+ "art-258": {
+  "hash": "23f0a73e3f4be89590e067283698fdd70ab799fcb8567b9c12754ee200b558ed",
+  "opis": "Unieważnienie postępowania przy zbyt małej liczbie wykonawców lub ofert w trybach z ograniczeniem liczby wykonawców."
+ },
+ "art-259": {
+  "hash": "9c67357d9c118976933be8fb4f45b6dc523dc65f150190b9225d05a32a41fc62",
+  "opis": "Unieważnienie postępowania w części przy ofertach częściowych."
+ },
+ "art-260": {
+  "hash": "95b48a57d15079c209ae5814d9ea44e47d59babbf99e25132c984fa6623c72ee",
+  "opis": "Zawiadomienie wykonawców o unieważnieniu postępowania z uzasadnieniem i publikacja na stronie postępowania."
+ },
+ "art-261": {
+  "hash": "a53c1863dbeafb6b56b57d4089e3827b62d340d6cbbf3cfb143a5b32481c3da6",
+  "opis": "Zwrot wykonawcom uzasadnionych kosztów udziału w postępowaniu (przygotowania oferty) przy unieważnieniu z przyczyn leżących po stronie zamawiającego."
+ },
+ "art-262": {
+  "hash": "69b8b8dafe5128ac66a5545a12f11c10c84f8ad26c1a9c45f2eac8a12d80effc",
+  "opis": "Informowanie wykonawców o wszczęciu kolejnego postępowania po unieważnieniu, dotyczącego tego samego przedmiotu zamówienia."
+ },
+ "art-263": {
+  "hash": "76cfd7624292d934a807c4355a13a8073cba6e7a2107fe1754ba903504b1bec0",
+  "opis": "Wybór kolejnej oferty, gdy wybrany wykonawca uchyla się od zawarcia umowy lub nie wnosi zabezpieczenia należytego wykonania umowy."
+ },
+ "art-264": {
+  "hash": "4414556efb5729d8bac8ef20f39544d028dc1a450a63ec41cfcd6e9462301197",
+  "opis": "Termin zawarcia umowy (standstill): nie krócej niż 10 dni od zawiadomienia o wyborze oferty; wyjątki pozwalające zawrzeć umowę wcześniej."
+ },
+ "art-265": {
+  "hash": "06d9c9ad9afdc70df27fbdd7d4c8b9246358b0e351b5a59adf9d8d22c8411bd0",
+  "opis": "Ogłoszenie o udzieleniu zamówienia przekazywane Urzędowi Publikacji UE w ciągu 30 dni od zakończenia postępowania; informacje nieprzeznaczone do publikacji."
+ },
+ "art-266": {
+  "hash": "ac578747ddf434c619d98d4e7dae10eb2c8855b1925844713d1fd30cf7f628b3",
+  "opis": "Zamówienia klasyczne poniżej progów unijnych: stosowanie przepisów działu II z wyłączeniami (dwie wersje przepisu: obecna i po zmianie, patrz przypisy)."
+ },
+ "art-267": {
+  "hash": "5e971152a0de413565e2388ec41130ed9814f71a252ce6597dcb13bea2954735",
+  "opis": "Ogłoszenia poniżej progów unijnych w Biuletynie Zamówień Publicznych: rodzaje ogłoszeń i dokumentowanie ich zamieszczenia."
+ },
+ "art-268": {
+  "hash": "bb9bbbc1f5eb92a3bbc670560284af2843ba8711ca07cc1a75c3dff3dcb8befa",
+  "opis": "Przepis uchylony."
+ },
+ "art-269": {
+  "hash": "907be42053c6fe26a9b39c3eb9746797c4a2c427e5b854c2199ca55ddb50d856",
+  "opis": "Zamieszczanie ogłoszeń w Biuletynie Zamówień Publicznych za pomocą formularzy elektronicznych; ograniczenie praw z RODO wobec danych w ogłoszeniach."
+ },
+ "art-270": {
+  "hash": "249cbd85eb37892810faba0aec72af336ef2df1911a34265b81e5b96eaf74a8d",
+  "opis": "Dodatkowe udostępnianie ogłoszenia, np. na stronie zamawiającego lub w Dzienniku Urzędowym UE."
+ },
+ "art-271": {
+  "hash": "8fc43c7e485fa8e3153db9c8cc61b30eca6b3159504ade1fc9319413e10452ab",
+  "opis": "Zmiana ogłoszenia w Biuletynie Zamówień Publicznych i przedłużenie terminów składania wniosków lub ofert."
+ },
+ "art-272": {
+  "hash": "37a718e219eabaf89ef20ef34a10d8a709b100087a349299f0f40810ec4cb30d",
+  "opis": "Minimalna treść ogłoszeń w Biuletynie Zamówień Publicznych; rozporządzenie o ogłoszeniach."
+ },
+ "art-273": {
+  "hash": "4c80218e72a6be214421373938d6ea10a02082cae76708e40ed6568c03488864",
+  "opis": "Podmiotowe środki dowodowe i oświadczenie wykonawcy w zamówieniach poniżej progów unijnych (tryb podstawowy, certyfikat wykonawcy)."
+ },
+ "art-274": {
+  "hash": "2a87a47e18ec06e8c21a0074325c63953074e966932a61fc4f1e7fcc3c4dc597",
+  "opis": "Wezwanie wykonawcy najwyżej ocenionej oferty do złożenia podmiotowych środków dowodowych (termin co najmniej 5 dni) poniżej progów unijnych."
+ },
+ "art-275": {
+  "hash": "3dcd08d9ffde9b4d262672ca3c98624834c2e3ff2bc01cd4f4d5bd193c32f648",
+  "opis": "Tryby udzielania zamówień poniżej progów unijnych: tryb podstawowy (trzy warianty: bez negocjacji, z możliwością negocjacji, z obowiązkowymi negocjacjami), partnerstwo innowacyjne, negocjacje bez ogłoszenia, wolna ręka."
+ },
+ "art-276": {
+  "hash": "2907571a26c5f1638670b26e22bec814f68c4b22a10b73f1c49640bd508a6e3b",
+  "opis": "Wszczęcie postępowania w trybie podstawowym przez ogłoszenie w Biuletynie Zamówień Publicznych; bezpośrednie informowanie wykonawców."
+ },
+ "art-277": {
+  "hash": "ad3f7fb1e2885fef988b08ba99601d7e26cc62bd6e5293f148ce57b549c438be",
+  "opis": "SWZ lub opis potrzeb i wymagań w poszczególnych wariantach trybu podstawowego."
+ },
+ "art-278": {
+  "hash": "3e78ba1c95e8cd81da8448537ed1d1bd38e17dc7a89a499dc9b45a72cbd7e4d8",
+  "opis": "Negocjacje treści ofert w trybie podstawowym z możliwością negocjacji: cel i zakres."
+ },
+ "art-279": {
+  "hash": "c7993737b82cf02f196df44c97613bc17315a850708c264c2db6a9305a3a9c0c",
+  "opis": "Negocjacje treści ofert w trybie podstawowym z obowiązkowymi negocjacjami: cel i zakres."
+ },
+ "art-280": {
+  "hash": "9e1c439476fa54ed7b8fbf94644ef1d5510995876fbd16b059199fd56ea37e8d",
+  "opis": "Udostępnianie SWZ lub opisu potrzeb i wymagań na stronie internetowej postępowania w trybie podstawowym."
+ },
+ "art-281": {
+  "hash": "f6b456d4280e14fdc3d16bbb2b4e4867dd9bc0849fb3daa15b806a88476a5422",
+  "opis": "Treść SWZ w trybie podstawowym."
+ },
+ "art-282": {
+  "hash": "9b3e8691426cd07e61e474b1cffee92c0a314039683e7246e182f8fe09b99a68",
+  "opis": "Treść opisu potrzeb i wymagań w trybie podstawowym z negocjacjami."
+ },
+ "art-283": {
+  "hash": "feb7546e605babf7305f713bb7bd2ffa2b85b186c56ec92b813292a3c4e999ab",
+  "opis": "Termin składania ofert w trybie podstawowym: co najmniej 7 dni (dostawy, usługi) lub 14 dni (roboty budowlane), z uwzględnieniem złożoności."
+ },
+ "art-284": {
+  "hash": "414eb32a957a6e886a660d7590d9ad0aceeb95b0e24061bbd91f355207914044",
+  "opis": "Wyjaśnienia treści SWZ lub opisu potrzeb i wymagań w trybie podstawowym (do 2 dni przed terminem składania ofert)."
+ },
+ "art-285": {
+  "hash": "594b9ad17912d9e3b69f5f633e922409a0cc3efb6107f00bce67ab6f2705457b",
+  "opis": "Zebranie wykonawców w celu wyjaśnienia treści dokumentów w trybie podstawowym."
+ },
+ "art-286": {
+  "hash": "9ecb4f6bfa5160cd08a84c1e237abbdcdc40e5fe2d2a9bffc96ee435d2811469",
+  "opis": "Zmiana treści SWZ lub opisu potrzeb i wymagań w trybie podstawowym i przedłużenie terminu składania ofert."
+ },
+ "art-287": {
+  "hash": "bc97ba48d675cf5b229213c8a37c430a71212d679556a588d3485148f480c912",
+  "opis": "Wybór oferty bez negocjacji w trybie podstawowym; oferty podlegające negocjacjom."
+ },
+ "art-288": {
+  "hash": "a91d9c3d6bc67a630bff7da8589bf7c7bec59ef2ea20080a11e612db22e82e9f",
+  "opis": "Ograniczenie liczby wykonawców zapraszanych do negocjacji w trybie podstawowym (co najmniej 3) i kryteria."
+ },
+ "art-289": {
+  "hash": "c10f920f948d65fa574f3d1582dd7ba6bfb16ba5b0c4a9a61eb05dd563639312",
+  "opis": "Zaproszenie do negocjacji w trybie podstawowym; oferty wykonawców niezaproszonych."
+ },
+ "art-290": {
+  "hash": "04a5b8a2bfacdbc93bed656e2f68078de1a99be5f20928eec2ec726ce0d7a7bf",
+  "opis": "Równe traktowanie wykonawców w negocjacjach w trybie podstawowym."
+ },
+ "art-291": {
+  "hash": "4044be55250cc1a89cea7f35cb6c773af86e9014a537203be042a788dc7b2ac8",
+  "opis": "Poufność negocjacji w trybie podstawowym i udostępnianie ofert."
+ },
+ "art-292": {
+  "hash": "f8a8750508ff45b34363b7e4de14f6df17d94d376bf386c5c748a91f04cb2344",
+  "opis": "SWZ sporządzana po negocjacjach w trybie podstawowym; zakaz zmiany minimalnych wymagań."
+ },
+ "art-293": {
+  "hash": "722c5606963dc128638d0fa41e7fdf316bf682d478bad0859ff52c2a97c0d78a",
+  "opis": "Informowanie wykonawców o zakończeniu negocjacji i zaproszenie do ofert dodatkowych lub ostatecznych."
+ },
+ "art-294": {
+  "hash": "b17e097d4c5dd06350326107b5b203f08bb2dae562bb4ce7d8d496573b3d2c74",
+  "opis": "Treść zaproszenia do składania ofert dodatkowych."
+ },
+ "art-295": {
+  "hash": "520fb71b4b3ee45b5f88935e80cb3c50ae9a9dbecec9d85a277ca6238603c3f8",
+  "opis": "Treść zaproszenia do składania ofert ostatecznych."
+ },
+ "art-296": {
+  "hash": "3ef91231dd55a4685c1826212b74e3fbecbd7bc4bd5e23cbf41decc2d27a07ba",
+  "opis": "Termin na oferty dodatkowe i ich zakres (nowe propozycje w zakresie kryteriów oceny)."
+ },
+ "art-297": {
+  "hash": "4f7a97d084cc3ddf55f485e91ef83f4df35d03dc72737e9dabf11de6576d1514",
+  "opis": "Partnerstwo innowacyjne poniżej progów unijnych: stosowanie przepisów działu II z modyfikacjami."
+ },
+ "art-298": {
+  "hash": "43e9c3ec74fbe82e7af7c6fd4bbe6f8c2d1765b204cb9d4ff7cd7186d6f08beb",
+  "opis": "Wszczęcie partnerstwa innowacyjnego poniżej progów przez ogłoszenie w Biuletynie Zamówień Publicznych."
+ },
+ "art-299": {
+  "hash": "c81018c097a489f9a6c60a4ea0e903eeb5cf770542b6243b11d716955cab2249",
+  "opis": "Terminy w partnerstwie innowacyjnym poniżej progów (wnioski co najmniej 7 dni)."
+ },
+ "art-300": {
+  "hash": "e4be43ecae9f871d64adf399e797e0e11b97c99b378c140f200e2e0a9c29d3e1",
+  "opis": "Negocjacje bez ogłoszenia poniżej progów unijnych: stosowanie przepisów działu II z modyfikacjami."
+ },
+ "art-301": {
+  "hash": "749b7e4bd80043042cac5744ea93ed6a44001dc4375ec7acc5c00eb2b990c493",
+  "opis": "Przesłanki negocjacji bez ogłoszenia poniżej progów unijnych (m.in. odstąpienie od umowy z wykonawcą)."
+ },
+ "art-302": {
+  "hash": "58b820ae1ecc012e1abc1c12d702f974975b50face9c7794529450d1671a1f03",
+  "opis": "Ogłoszenie o zamiarze zawarcia umowy w negocjacjach bez ogłoszenia poniżej progów."
+ },
+ "art-303": {
+  "hash": "e8eb66bca233c761b6a1dd02abc259c469c5aa2e71ed7647ab22b0d794f26ba0",
+  "opis": "Dokumenty zamówienia w negocjacjach bez ogłoszenia poniżej progów; wyjaśnienia i zmiany."
+ },
+ "art-304": {
+  "hash": "04677f675f2f35718ec7d6b93f182984989f6878afe123f1036781bb00095732",
+  "opis": "Zamówienie z wolnej ręki poniżej progów unijnych: stosowanie przepisów działu II z modyfikacjami."
+ },
+ "art-305": {
+  "hash": "ba6bfdf947780f89b27003c09c7630412ad57155cff7b4495100c1f3b1fa51fe",
+  "opis": "Przesłanki zamówienia z wolnej ręki poniżej progów unijnych."
+ },
+ "art-306": {
+  "hash": "cb41959c93b6b76e53366fc67d60009c8c009b3373f8ce68cd222ad7aea7df12",
+  "opis": "Ogłoszenie o zamiarze zawarcia umowy i żądanie oświadczeń przy zamówieniu z wolnej ręki poniżej progów."
+ },
+ "art-307": {
+  "hash": "a08b7f37b2b4ae71a9878cca87c367280ede1cf2517f386f07805177e9e4b667",
+  "opis": "Termin związania ofertą poniżej progów unijnych: nie dłużej niż 30 dni; przedłużenie."
+ },
+ "art-308": {
+  "hash": "bc3f19490d9d41656cb415705d6f3e45b025cccaefee2dc5883c799ace218290",
+  "opis": "Zawarcie umowy poniżej progów: termin co najmniej 5 dni od zawiadomienia o wyborze oferty (lub 10 dni), wyjątki; wadium."
+ },
+ "art-309": {
+  "hash": "ba14d2a32c3bacb2f477ba8d5aea3340b6102731f09f21ea0247b0d1258eaaf7",
+  "opis": "Ogłoszenie o wyniku postępowania w Biuletynie Zamówień Publicznych w ciągu 30 dni."
+ },
+ "art-310": {
+  "hash": "4f998a44ee38f32067264f4c31d60ade0de112eb228e3ed72e1412afdaea637b",
+  "opis": "Unieważnienie postępowania poniżej progów, gdy nie przyznano środków z UE lub środków bezzwrotnych."
+ },
+ "art-311": {
+  "hash": "1a3b36dfb891906d0c7d014f1feeb712969b99794b9febd938af3a00ebd91e16",
+  "opis": "Umowa ramowa: tryby jej zawarcia, okres do 4 lat (sektorowe 8 lat, obronne 7 lat), zakaz nadużywania."
+ },
+ "art-312": {
+  "hash": "4c14311dbd9091c2112aa250e0d72c7d5686607728f10b72ed679e58fa663786",
+  "opis": "Udzielanie zamówień na podstawie umowy ramowej tylko między jej stronami; zakaz istotnych zmian warunków."
+ },
+ "art-313": {
+  "hash": "3df119c0df6aecb9a1425446ec7f02597d3b1ba422c5471bb68c35d7232e8665",
+  "opis": "Zamówienia z umowy ramowej zawartej z jednym wykonawcą; uzupełnienie oferty."
+ },
+ "art-314": {
+  "hash": "3eb90ebb593c57dde14ab15e205d13835e3762c4b4f8b8bc97ff1d686080b2e4",
+  "opis": "Zamówienia z umowy ramowej zawartej z kilkoma wykonawcami: bez ponownego ubiegania się lub po ponownym poddaniu konkurencji (minikonkurs)."
+ },
+ "art-315": {
+  "hash": "6653532d0e07d953f79717950f0f07ecb59acb25dc1e6b4091e735c5c85068f3",
+  "opis": "Umowa ramowa z katalogami elektronicznymi i ponowne poddanie zamówień konkurencji."
+ },
+ "art-316": {
+  "hash": "137c72eb8ee8961b23d2a199aa0c169ac67457883d587b7b4cfcab80e84da498",
+  "opis": "Dynamiczny system zakupów od progów unijnych: ustanowienie, kategorie, tryb przetargu ograniczonego."
+ },
+ "art-317": {
+  "hash": "d39516d5899689e5a8f7d1a2a5d7a74d3e0fd43531cda8ac956765286e8b0bd7",
+  "opis": "Komunikacja elektroniczna w dynamicznym systemie zakupów."
+ },
+ "art-318": {
+  "hash": "afee4c0955f343e6df6c9b92f54093a3c7dda340afc7e12ff9257ea152fe8982",
+  "opis": "Udostępnianie dokumentów dynamicznego systemu zakupów na stronie internetowej przez cały okres jego obowiązywania."
+ },
+ "art-319": {
+  "hash": "58ebdc7bd369a9782b82192058eb6c2193a1d8c8e7a2b9d0f35599274ac678b7",
+  "opis": "Terminy wniosków o dopuszczenie do dynamicznego systemu zakupów (co najmniej 30 dni) i dopuszczanie nowych wykonawców."
+ },
+ "art-320": {
+  "hash": "c29e0f468839a63494220384b3c6569ab83264190c215a6d00a711e1bd6b28d2",
+  "opis": "Kwalifikacja podmiotowa wykonawcy w dynamicznym systemie zakupów: 10 dni, przedłużenie do 15 dni."
+ },
+ "art-321": {
+  "hash": "a002a6e7997b93e1713519cc44f15b4687daa3ce314f6263ff3737dd7d04aa91",
+  "opis": "Zaproszenie do dynamicznego systemu zakupów wykonawców, których wnioski nie podlegają odrzuceniu."
+ },
+ "art-322": {
+  "hash": "9f202cc954cda3ad90da1ac09e415a237d7be48950b96c4582ff4d7fa05f127b",
+  "opis": "Aktualizacja oświadczeń wykonawców w dynamicznym systemie zakupów na wezwanie (5 dni)."
+ },
+ "art-323": {
+  "hash": "8c04c0b57b3365c535a8703ed2cb47cbd3b031b3efbf24b95d9ad72cd0f1ffa2",
+  "opis": "Zaproszenie uczestników dynamicznego systemu zakupów do składania ofert na każde zamówienie; termin co najmniej 10 dni."
+ },
+ "art-324": {
+  "hash": "ed5910d2fc14181db1d904f8da1711627ed92d655a7e0ee5146812c171cee325",
+  "opis": "Oferty w postaci katalogów elektronicznych w dynamicznym systemie zakupów."
+ },
+ "art-325": {
+  "hash": "cf7acc998fc651be2c33e3f0b6e9d66cc852ed0efc0bb44383a5292daf6e5c09",
+  "opis": "Konkurs: cel (praca twórcza, architektura, urbanistyka) i obowiązek konkursu przy niektórych zamówieniach na projektowanie architektoniczne."
+ },
+ "art-326": {
+  "hash": "554f8c1c3ecb0231e72f7cb09bba7969b00b1f258040d13c880a48b9d27778cb",
+  "opis": "Nagrody w konkursie: nagroda pieniężna, rzeczowa lub zaproszenie do negocjacji w trybie z wolnej ręki."
+ },
+ "art-327": {
+  "hash": "137300a69b800c41a5d1f1807cbcf51e09c3ee92c75690f389ca67497c652ab2",
+  "opis": "Konkurs nieograniczony albo ograniczony."
+ },
+ "art-328": {
+  "hash": "30f4ddc1ac071577865cfaa36cda770f60176e796a9048789fc4caa0091d8a59",
+  "opis": "Odrębności konkursu: wyłączone przepisy, anonimowość prac, udostępnianie nagrodzonych prac."
+ },
+ "art-329": {
+  "hash": "079117844c151cfa62d830c03e9cbdcaec9a4bb86d7c9ed3587dfcb21a470941",
+  "opis": "Konkurs jednoetapowy lub dwuetapowy (opracowania studialne, ograniczenie liczby uczestników)."
+ },
+ "art-330": {
+  "hash": "4f0ebe565fd8b88dffb9d4f210f4fafec5066244aad5b9ca286918520b2a8b0b",
+  "opis": "Uczestnicy konkursu: kto może brać udział, wymagane uprawnienia, wspólny udział."
+ },
+ "art-331": {
+  "hash": "2212226b00d8b415a3430956b605464462b1fdcc44b340bcedc4852c9b662f72",
+  "opis": "Opis przedmiotu konkursu."
+ },
+ "art-332": {
+  "hash": "4d47bf406147995decbf9fd611b10c542780cf47257da241d9b674488ae2de58",
+  "opis": "Konflikt interesów osób po stronie zamawiającego w konkursie."
+ },
+ "art-333": {
+  "hash": "1f0b760476f26f6ecf518aae5c64d3b44fa59243b9c0bc14b78979c0240e6b7a",
+  "opis": "Regulamin konkursu: treść i udostępnianie."
+ },
+ "art-334": {
+  "hash": "8cbac30d14498be575de453fd8015b52b223b9def0f358bc480f2d452a0e03f3",
+  "opis": "Zebranie zainteresowanych w celu wyjaśnienia regulaminu konkursu."
+ },
+ "art-335": {
+  "hash": "b3596cc347d8901cda676ae5294ee73603a6a361e442ae7cba578e5a07d651a1",
+  "opis": "Sąd konkursowy: powołanie, skład (co najmniej 3 osoby), bezstronność, członkowie z uprawnieniami."
+ },
+ "art-336": {
+  "hash": "f56b5cc550b45114fcf8606406c89c41fbcde2e23c9e9f69194134088e4f7352",
+  "opis": "Zadania sądu konkursowego: ocena i wybór prac, uzasadnienie rozstrzygnięcia."
+ },
+ "art-337": {
+  "hash": "79e346a6042757b000df79095c83dcc7c994b73604b99a9587dbbb4159e65446",
+  "opis": "Nadzór kierownika zamawiającego nad sądem konkursowym i zatwierdzanie rozstrzygnięcia."
+ },
+ "art-338": {
+  "hash": "65814c13d3baf8dd19e4095f47d91d78de3451cc15400872f45d3d52830c23cd",
+  "opis": "Definicja konkursu nieograniczonego."
+ },
+ "art-339": {
+  "hash": "ae3002ed593a0875b7109ae94aaafd69a124624ccd05b56359184076367ca5f0",
+  "opis": "Definicja konkursu ograniczonego."
+ },
+ "art-340": {
+  "hash": "238539543432fc57f5c466309eb24aa2e65bac2501ce28cc916915ea1d936e16",
+  "opis": "Wszczęcie konkursu przez ogłoszenie i udostępnienie regulaminu."
+ },
+ "art-341": {
+  "hash": "6d1f45ac7b8b3651a495c3aea7230c58a58d05d6c00aed21948e41ea67a11a3e",
+  "opis": "Wyjaśnienia treści regulaminu konkursu."
+ },
+ "art-342": {
+  "hash": "2909aed0f45ef69d4a59cc79064ed4689ec1a375da0545a3e41cc07727d49594",
+  "opis": "Zmiana regulaminu konkursu i jej dopuszczalne terminy."
+ },
+ "art-343": {
+  "hash": "5020db20c95eed2d67c0b6babda406fa5423ddb71ea6145b31bf1b8470094d64",
+  "opis": "Termin składania wniosków w konkursie ograniczonym; odrzucenie wniosku uczestnika z państwa trzeciego."
+ },
+ "art-344": {
+  "hash": "8bf2d318b906f56349b6f5f6814bdeb1e00b76d48f8aeab07f36e4f4a331db79",
+  "opis": "Termin składania prac konkursowych."
+ },
+ "art-345": {
+  "hash": "b8428853fbf035e7c483ad2f28a94cad83348f1bd212c4ecad056c8b286b42d4",
+  "opis": "Jedna praca konkursowa od uczestnika; prace niepodlegające ocenie."
+ },
+ "art-346": {
+  "hash": "e196d7578c9ea64c63380e6b46cdac760c77ac319221fabe5897ba376952c887",
+  "opis": "Zakaz zapoznania się z pracami konkursowymi przed terminem ich składania."
+ },
+ "art-347": {
+  "hash": "1a63e8ac54e8c105c0471c90654d457a54116d118c5afaecf8d8b6c3f3303ca9",
+  "opis": "Kryteria oceny prac konkursowych."
+ },
+ "art-348": {
+  "hash": "67f74f859454e5bf302357aa071423d04d4f1985c6477bf8e68cf12c0055b2cd",
+  "opis": "Wyjaśnienia prac konkursowych z zachowaniem anonimowości."
+ },
+ "art-349": {
+  "hash": "9414b2021e2742475a7e0e46d2217a5fd3cdd984615982eab49f181cd393ad2a",
+  "opis": "Protokół prac sądu konkursowego."
+ },
+ "art-350": {
+  "hash": "3edc4ab21a921bf4275776bd0728bdf08fc7ae38ce52c81d643365ff463e4eb3",
+  "opis": "Rozstrzygnięcie konkursu przez sąd konkursowy i identyfikacja prac."
+ },
+ "art-351": {
+  "hash": "c71e4e5f60410a169c5bf8c745b6969cdab2ed245cc6968ceaef7b6ff89d546c",
+  "opis": "Informacja o planowanych kosztach wykonania prac realizowanych na podstawie pracy konkursowej."
+ },
+ "art-352": {
+  "hash": "1f550d229c4eb22fb1be64681e071a74ad18a31309fef5cb4de252dde5cebcfe",
+  "opis": "Zgłoszenie do udziału w konkursie nieograniczonym."
+ },
+ "art-353": {
+  "hash": "10c7fe0e537dfe932db62f72a86291be5215abb7c29941db6880adf789a6ca5b",
+  "opis": "Weryfikacja uprawnień autora wybranej pracy po rozstrzygnięciu konkursu nieograniczonego."
+ },
+ "art-354": {
+  "hash": "cdafc999037a66a5a75417a6abadd92813da172683079d848f1c23aecd31e6a5",
+  "opis": "Zawiadomienie uczestników o wynikach lub unieważnieniu konkursu."
+ },
+ "art-355": {
+  "hash": "daad0656ebeb27525bfadb32664ba18852d5aad1bd10befce113faa68a2f4d7e",
+  "opis": "Przesłanki unieważnienia konkursu (obowiązkowe i fakultatywne)."
+ },
+ "art-356": {
+  "hash": "8940e440112f21ba151e86e68cfaca9c6d888c3e8d0c1e3642bbed2f3e083db4",
+  "opis": "Negocjacje w trybie z wolnej ręki z autorem wybranej pracy konkursowej po konkursie."
+ },
+ "art-357": {
+  "hash": "dbcc56807c00a2a0f0a03db0f6b471b5783d1b9201fb169e48e5de4bdc4b4ca1",
+  "opis": "Ogłoszenie o wynikach konkursu przekazywane do publikacji."
+ },
+ "art-358": {
+  "hash": "3d950f1ac628b3d4826995810cb130118c736671acd0bf653815bd540f47986d",
+  "opis": "Przechowywanie dokumentacji konkursu przez 4 lata i zwrot nienagrodzonych prac."
+ },
+ "art-359": {
+  "hash": "44a0d23c1a9940afb49a37fc9a1e43f3a9abf4e8126db232d11bc4177845181a",
+  "opis": "Usługi społeczne i inne szczególne usługi: które przepisy ustawy stosuje się w zależności od wartości (próg 750 000 euro)."
+ },
+ "art-360": {
+  "hash": "65eac42f8f76f0e6379c30fab0da046ad1b355b983788fcd9e17431d534126df",
+  "opis": "Przepisy, których zamawiający może nie stosować przy zamówieniach na usługi społeczne."
+ },
+ "art-361": {
+  "hash": "ac38f682b34a82517964ce7edb5eec423f26a378a5175cf3cb557271e511a5e5",
+  "opis": "Zamówienia na usługi społeczne zastrzeżone dla organizacji spełniających określone warunki (np. ekonomii społecznej); umowa do 3 lat."
+ },
+ "art-362": {
+  "hash": "900cb9729e1ad5f6d46546889f0d2510cf5a5eee84fec406d97e965eea672c83",
+  "opis": "Przepisy stosowane do zamówień sektorowych."
+ },
+ "art-363": {
+  "hash": "23be31e2a2dadef2bf340c9855db89594bd1b798061086ad8cbe75e5daabc693",
+  "opis": "Wyłączenia zamówień sektorowych (odsprzedaż, najem, działalność poza UE)."
+ },
+ "art-364": {
+  "hash": "0c8049e6c76160135cbb5b5b39c5dd2277880ab691c3b15718186e33aecf53f0",
+  "opis": "Wyłączenia zamówień sektorowych na zakup wody, energii i paliw."
+ },
+ "art-365": {
+  "hash": "9d323160e060f27868cc289bd072b7b41d32957771a5b4cd131008f9f4c89a09",
+  "opis": "Wyłączenia zamówień sektorowych udzielanych podmiotom powiązanym."
+ },
+ "art-366": {
+  "hash": "4a40e916e137b9cf0ca954e933173e561def64870b5876327e267391da8dc338",
+  "opis": "Wyłączenia zamówień sektorowych udzielanych przez wspólne podmioty zamawiających lub im."
+ },
+ "art-367": {
+  "hash": "87023d5822d5d8298997cd8802c365b5aa28301f4aa7004b9930726d3b87b453",
+  "opis": "Obliczanie przychodów przy świadczeniu usług przez kilka podmiotów powiązanych."
+ },
+ "art-368": {
+  "hash": "453cee0ea79616732d935141657921624eb67a42ec861dc23f6db8ee40d700a3",
+  "opis": "Przekazywanie Komisji Europejskiej informacji o wyłączeniach dla podmiotów powiązanych."
+ },
+ "art-369": {
+  "hash": "c8f2db58c0e314d999f27bf50da61bc09d940f7182995a1db23b6fa50381d81b",
+  "opis": "Okresowe ogłoszenie informacyjne w zamówieniach sektorowych."
+ },
+ "art-370": {
+  "hash": "b3b34a308b782032271c846c2a7d77ff5844411bb5682877736ef733aa35e094",
+  "opis": "Okresowe ogłoszenie informacyjne jako zaproszenie do ubiegania się o zamówienie sektorowe."
+ },
+ "art-371": {
+  "hash": "2d3c4ea1cfd9377e7834e2ec908d11810a582c2673291d6359e6645cd8cb1fe7",
+  "opis": "System kwalifikowania wykonawców: ustanowienie, podstawy wykluczenia i warunki, kategorie."
+ },
+ "art-372": {
+  "hash": "ac2f1806daa2eea0d574f28ed14ded9ff803b9f37159f00c78d85aa0e840681a",
+  "opis": "Ogłoszenie o systemie kwalifikowania wykonawców i jego okres obowiązywania."
+ },
+ "art-373": {
+  "hash": "d6a7b7f215ed7bbe4953b754499bc5d7e7f65fbd9a3fff740a024464f1488505",
+  "opis": "Wniosek o dopuszczenie do systemu kwalifikowania wykonawców, terminy decyzji (4 miesiące), odmowa dopuszczenia (dwie wersje przepisu, patrz przypisy)."
+ },
+ "art-374": {
+  "hash": "96d9ec812d96d7d0607bfc24fe75ab403ea8bb87184149d5792341e9782bdd8d",
+  "opis": "Wykaz zakwalifikowanych wykonawców i zwolnienie z ponownego potwierdzania spełniania warunków."
+ },
+ "art-375": {
+  "hash": "4a69e1c38c92ed0c249a2525378e95660a16fa0b1f0cf971a39725cd793dfbf8",
+  "opis": "Wszczęcie postępowania sektorowego na podstawie systemu kwalifikowania wykonawców."
+ },
+ "art-376": {
+  "hash": "7a6038cb9481aab54d5ece16a6a8a12a7e86a7bf3af6c8e46a515c1760648d66",
+  "opis": "Tryby udzielania zamówień sektorowych."
+ },
+ "art-377": {
+  "hash": "b0d9a1276abb06d9633cb27c1a2d4c98a89bd17e3e5285f183ed607314cfabac",
+  "opis": "Wszczęcie postępowania sektorowego: ogłoszenie o zamówieniu, okresowe ogłoszenie informacyjne, ogłoszenie o systemie kwalifikowania."
+ },
+ "art-378": {
+  "hash": "df8672e401962195716584db22942d18d02b6d037fc47806cb3db42821209db5",
+  "opis": "Przetarg nieograniczony w zamówieniach sektorowych: stosowane przepisy i skrócone terminy."
+ },
+ "art-379": {
+  "hash": "33e17c7a6673431e66ac756f14c638d71dfca66b9faddaf6eafe594fd446d17b",
+  "opis": "Przetarg ograniczony w zamówieniach sektorowych: stosowane przepisy i terminy (także ustalane w porozumieniu z wykonawcami)."
+ },
+ "art-380": {
+  "hash": "3a1b423ea01123a47fcf08b8421de97ce7a8496613280b99b9e5e99cef10c017",
+  "opis": "Definicja sektorowych negocjacji z ogłoszeniem."
+ },
+ "art-381": {
+  "hash": "673ffb27f3441b2213b5f71d308d68beccf9aacee631ed8b288d597601633975",
+  "opis": "Przepisy stosowane w sektorowych negocjacjach z ogłoszeniem; udostępnianie opisu potrzeb."
+ },
+ "art-382": {
+  "hash": "9214ced9b807413a6eb25a1ef44c119a44f401a5fcecb16274560587467ad79f",
+  "opis": "Dialog konkurencyjny w zamówieniach sektorowych: stosowane przepisy."
+ },
+ "art-383": {
+  "hash": "82b8a9bb04cbaa242727f777e5f5183930cdee2af2bfa9b6cd56110688f466e2",
+  "opis": "Partnerstwo innowacyjne w zamówieniach sektorowych: stosowane przepisy."
+ },
+ "art-384": {
+  "hash": "57ba4144345510a5338eec9ecc853b01c6f5ecd1ef6491f6f86f651a8e49a9f3",
+  "opis": "Terminy w dialogu konkurencyjnym i partnerstwie innowacyjnym w zamówieniach sektorowych."
+ },
+ "art-385": {
+  "hash": "4b062501725ac2a44a21f0626b5e368e275bf2e71609ca69d95283898ebf545e",
+  "opis": "Ograniczenie liczby wykonawców w trybach sektorowych i kryteria selekcji."
+ },
+ "art-386": {
+  "hash": "93002e17f07286bb72a081e104ab67ef18bbb478cb3c1b84f10c3cf31d591cc5",
+  "opis": "Przesłanki negocjacji bez ogłoszenia w zamówieniach sektorowych."
+ },
+ "art-387": {
+  "hash": "9148e506a2008092e84b546df8865413a1d6b6966a0c4ec0d69176242e0d1a35",
+  "opis": "Zamówienie z wolnej ręki w zamówieniach sektorowych: stosowane przepisy."
+ },
+ "art-388": {
+  "hash": "545ced495e7d9027d4ee90c73f660357ee62b693d3a7522f5c142f570979490a",
+  "opis": "Przesłanki zamówienia z wolnej ręki w zamówieniach sektorowych."
+ },
+ "art-389": {
+  "hash": "91e662da97951b796ff09a8285f7bdd1ade95441aa1f5e1bd361f2a4d175b671",
+  "opis": "Umowa ramowa w zamówieniach sektorowych."
+ },
+ "art-390": {
+  "hash": "c7cfe86e7f2ab339d5b63e9af074e4fa668d2f3200b1411291d6f7f44a0cdd9c",
+  "opis": "Ogłoszenia o udzieleniu zamówień objętych umową ramową w zamówieniach sektorowych."
+ },
+ "art-391": {
+  "hash": "33787ffe7965c8b2cf55f03b9f45ff56570481b3359ca12a9a3c4b11179cb581",
+  "opis": "Dynamiczny system zakupów w zamówieniach sektorowych."
+ },
+ "art-392": {
+  "hash": "e82f5f70f4e8e8508c00dc4285dcdd6a1eb528eb8bfbe3e749ff60ec825b809f",
+  "opis": "Usługi społeczne w zamówieniach sektorowych: próg, wyłączenia, zastrzeżenie zamówień."
+ },
+ "art-393": {
+  "hash": "669be21918b61552c5f538ea3b29a0f2a06fce1f32c76911f46c20c87b9f5896",
+  "opis": "Odrzucenie oferty sektorowej z przewagą produktów z państw trzecich (ponad 50%) i preferencja ofert unijnych."
+ },
+ "art-394": {
+  "hash": "e634f40d4d30878aa1ed4ba192b86f62b543c46691ca6689cf4a9d63ea6509c9",
+  "opis": "Wniosek do Komisji Europejskiej o stwierdzenie, że działalność sektorowa podlega bezpośrednio konkurencji."
+ },
+ "art-395": {
+  "hash": "a802956f860d9a23d4c1f73cfc588dc15c2bf5d7f7b096859bd6a2ded9db162f",
+  "opis": "Zamówienia w dziedzinach obronności i bezpieczeństwa: stosowane i wyłączone przepisy."
+ },
+ "art-396": {
+  "hash": "714cb0d54461789907d3edf3ab5555473bfdeea616dd594bd570adf9c366ad75",
+  "opis": "Zamówienia obejmujące równocześnie zamówienia obronne i inne; zakaz łączenia w celu obejścia ustawy."
+ },
+ "art-397": {
+  "hash": "2abde7b79b51ab57397e48243329ed7e49d07ee9b999a6bf86efb251bf887086",
+  "opis": "Zamówienia obronne obejmujące usługi priorytetowe i niepriorytetowe."
+ },
+ "art-398": {
+  "hash": "44e1a71dc29de32e46a49ad4af875be8869e6662d5504673d34dbf53de5b0508",
+  "opis": "Postępowania o usługi niepriorytetowe w dziedzinach obronności i bezpieczeństwa."
+ },
+ "art-399": {
+  "hash": "6175b4c0b810879f2166ffb820e1d3129a888ecccc059fe134f20c334557c0d8",
+  "opis": "Ogłoszenia w zamówieniach obronnych przekazywane Urzędowi Publikacji UE."
+ },
+ "art-400": {
+  "hash": "6d6b9311f5bad70c36a496237c000360e88a590a41ca7084360bbc9b443eec78",
+  "opis": "Opis przedmiotu zamówienia w dziedzinach obronności i bezpieczeństwa (normy, specyfikacje obronne)."
+ },
+ "art-401": {
+  "hash": "c00e0af2a1f49f768af19585602a4fb374828aaee8c59877187eec90626f9f69",
+  "opis": "Komunikacja w zamówieniach obronnych z uwzględnieniem ochrony informacji niejawnych; integralność i poufność informacji."
+ },
+ "art-402": {
+  "hash": "f97870fc47e0e5198ee9bb49fe24fb42b4007c7846c1ef3bab4ff078c482e49a",
+  "opis": "Wstępne ogłoszenie informacyjne w zamówieniach obronnych."
+ },
+ "art-403": {
+  "hash": "8709d9aae611134ef3a3f6392004aed8f5c1af422c864830778011580abd6770",
+  "opis": "Oferty wariantowe w zamówieniach obronnych."
+ },
+ "art-404": {
+  "hash": "24cf54d2f93c8a1c31d4c280c0e1ed7e0157832e94c5a55848b89bbc1f57db8b",
+  "opis": "Wykonawcy uprawnieni do ubiegania się o zamówienia obronne (państwa UE, EOG, umowy międzynarodowe); ograniczenia dla innych państw."
+ },
+ "art-405": {
+  "hash": "0c87f90c310aac9cac4e5866c5f8d0cef9adc8911a167039a600ee041e1d6c0c",
+  "opis": "Wykluczenie wykonawców w zamówieniach obronnych (obligatoryjne i fakultatywne, np. brak wiarygodności w zakresie bezpieczeństwa)."
+ },
+ "art-406": {
+  "hash": "7b84b061e4db56a213b7b75bc7bc6491fbc4ab47cf4c74c63017f719c645463b",
+  "opis": "Obowiązek informowania podwykonawców o ochronie informacji niejawnych."
+ },
+ "art-407": {
+  "hash": "dcc72e05dd6fcb0df43384ebebee8777f7931ada3fa6c556e9d2759982e28060",
+  "opis": "Wymagania dotyczące bezpieczeństwa informacji w zamówieniach obejmujących informacje niejawne."
+ },
+ "art-408": {
+  "hash": "b4db20617dce6574f7a2543f5259584cfda30aea0ee9757542925461cd13c57c",
+  "opis": "Wymagania dotyczące bezpieczeństwa dostaw w zamówieniach obronnych."
+ },
+ "art-409": {
+  "hash": "4393756780e9bc5e2f669a6dec476ee3962db2c6b0a8cc3c318c7b7938da6dc2",
+  "opis": "Wymagania dotyczące podwykonawstwa w zamówieniach obronnych (wybór podwykonawców, część wartości zamówienia)."
+ },
+ "art-410": {
+  "hash": "f318ff2bc6ba3f88280313f9c5f9a3ce1a21f9e5cdd0823e66e5302ebd0e7c3b",
+  "opis": "Tryby udzielania zamówień obronnych: przetarg ograniczony, negocjacje z ogłoszeniem, dialog konkurencyjny, negocjacje bez ogłoszenia, wolna ręka, partnerstwo innowacyjne."
+ },
+ "art-411": {
+  "hash": "41ea69622f6c6eb6ba4be372140f04b0318878f1a7b3edfcf5ed1bcbd285bdac",
+  "opis": "Przetarg ograniczony w zamówieniach obronnych: odrębności i treść SWZ."
+ },
+ "art-412": {
+  "hash": "315235cddb0e8a989aab3309acbc33882b8c5da5448cad1940561e53b0024885",
+  "opis": "Negocjacje z ogłoszeniem w zamówieniach obronnych: odrębności."
+ },
+ "art-413": {
+  "hash": "509c17c6bd6bd56320a0a8ff7f7d2d453d524062c31989e328f43b650d71d7fa",
+  "opis": "Dialog konkurencyjny w zamówieniach obronnych: odrębności i przesłanki."
+ },
+ "art-414": {
+  "hash": "24523e1d1f4746ba01f645ec7db019586e080fc87e8b32a16353e58478165371",
+  "opis": "Negocjacje bez ogłoszenia w zamówieniach obronnych: przesłanki."
+ },
+ "art-415": {
+  "hash": "e02f5098e4528d069e4bee842e177089624328a00e6792ecc38c284395766175",
+  "opis": "Zamówienie z wolnej ręki w zamówieniach obronnych: przesłanki."
+ },
+ "art-416": {
+  "hash": "664a2b3a7d7a77f8f33c0c3e0cb1ee6e49c617c9a99770cdd3139d7a51cdea45",
+  "opis": "Dokumenty zamówienia w posiadaniu innego podmiotu niż zamawiający w zamówieniach obronnych."
+ },
+ "art-417": {
+  "hash": "2cbc60284e26955e0bc4fca70382a72deddde38bb45c971d4aff52560949092c",
+  "opis": "Kryteria oceny ofert w zamówieniach obronnych (cena, koszt, inne kryteria, np. bezpieczeństwo dostaw)."
+ },
+ "art-418": {
+  "hash": "6e2ff7bd61b88bf0ceae5f24c9de4f003860ac2f7439276de8e0f5b638b50883",
+  "opis": "Unieważnienie postępowania w zamówieniach obronnych i zawiadomienia."
+ },
+ "art-419": {
+  "hash": "0a2ebe700a40f3c5af1999681338b1026580c5e47b29dcb60b9885d855dc2207",
+  "opis": "Odrębności postępowań obronnych (m.in. nieujawnianie informacji z otwarcia ofert)."
+ },
+ "art-420": {
+  "hash": "45bf23fd973b32b831222dfb472aa78ffe26049afbea142ff7ff2a89e1a4f36d",
+  "opis": "Zaliczki w zamówieniach obronnych."
+ },
+ "art-421": {
+  "hash": "9cf1378016f6ae1d52e91985aaba6aeae62ebab9e5032b74a724fd7eb57f2e1f",
+  "opis": "Termin zawarcia umowy w zamówieniach obronnych (co najmniej 10 dni) i wyjątki."
+ },
+ "art-422": {
+  "hash": "55a9cc742f0b41f3032019c9b1e5de4a0a633888023abfcbad60e648a22c87ab",
+  "opis": "Umowa ramowa w zamówieniach obronnych: do 7 lat, wyjątki."
+ },
+ "art-423": {
+  "hash": "3743d9717d58c0ae1d830796d7565ef9ca45ce4664e85781d20e114baaf93b37",
+  "opis": "Wybór podwykonawców przez wykonawcę zamówienia obronnego: ogłoszenie, warunki, kryteria."
+ },
+ "art-424": {
+  "hash": "3d991fb6f2df5a221c432b388ccee7908ecb006437f065541cae929dbbe3cac5",
+  "opis": "Wykonawca będący zamawiającym publicznym lub sektorowym udziela podwykonawstwa według przepisów ustawy."
+ },
+ "art-425": {
+  "hash": "f27c58e79a55c473f29a931747d249a0e9805642401309e24af0c61fab847cc4",
+  "opis": "Umowa ramowa wykonawcy w sprawie podwykonawstwa."
+ },
+ "art-426": {
+  "hash": "fd9f2eab60ae89ca068b27eab8ef419b81b4c537a29a85b0386d1bc23d187e2a",
+  "opis": "Propozycja podwykonawstwa w ofercie dla zamówień obronnych."
+ },
+ "art-427": {
+  "hash": "525e61a89081b38a97bfb013f766702c9f10e4176197ff532d75291ee530254f",
+  "opis": "Odmowa zgody zamawiającego na podwykonawcę w zamówieniu obronnym."
+ },
+ "art-428": {
+  "hash": "d79de0074fabded03bd227e16e5ca565e81ff24a3080ea379f6eea9a79be9831",
+  "opis": "Wartość zamówienia na podwykonawstwo; wyłączenia dla grup wykonawców."
+ },
+ "art-429": {
+  "hash": "d8b1fadf680a816fcd1572d62d1bfae137e7d72b2dd6b2ec5aaa6c4a6c7e304e",
+  "opis": "Kiedy wykonawca nie udziela zamówienia na podwykonawstwo."
+ },
+ "art-430": {
+  "hash": "c04cbca202905242e9ad3cedc9d217aa75bd5ea4bbeaf2ec3a7df1a662e199d9",
+  "opis": "Wykaz podmiotów, które nie mogą być podwykonawcami, w zamówieniach obronnych."
+ },
+ "art-431": {
+  "hash": "bdbadde70c40c9c5ad429506547a36dfe2eb78b7061dafa5827e44345d151e90",
+  "opis": "Obowiązek współdziałania zamawiającego i wykonawcy przy wykonaniu umowy."
+ },
+ "art-432": {
+  "hash": "b21d3bba7ce574700357e559375f4837603a5e8f11c07b9d2b1712071f76f589",
+  "opis": "Forma pisemna umowy w sprawie zamówienia publicznego pod rygorem nieważności."
+ },
+ "art-433": {
+  "hash": "48a51d81d5e186f2528c19aa21442c3dbfd56653e157d00da6fa894235d3de18",
+  "opis": "Klauzule niedozwolone w umowie (abuzywne): odpowiedzialność za opóźnienie zamiast zwłoki, kary za okoliczności zamawiającego, kary bez limitu, ograniczenie zakresu zamówienia bez minimum."
+ },
+ "art-434": {
+  "hash": "71c093ceb0f820c4b7b7293c4f62ab8604759a03934cb14b32c36c6a21de030d",
+  "opis": "Umowa na czas oznaczony; umowy powyżej 4 lat."
+ },
+ "art-435": {
+  "hash": "b469ff90a192602a4e766d6d00efdf158bf319cfbf3f5311fd5b34935871fdad",
+  "opis": "Umowy na czas nieoznaczony (dostawy wody, energii, gazu, usługi przesyłowe)."
+ },
+ "art-436": {
+  "hash": "17a2bc692336e41ea50222f234a8ad3d67a32528c6279eae310c606c69c165d5",
+  "opis": "Obowiązkowa treść umowy: termin, warunki płatności, kary umowne i ich łączny limit, zasady zmiany umowy."
+ },
+ "art-437": {
+  "hash": "43eca31a49d9435babfd6d932d09b92cca1217e2e304fdf503489cfcbf1c0120",
+  "opis": "Postanowienia umowy o roboty budowlane dotyczące podwykonawstwa (przedkładanie umów, zapłata podwykonawcom)."
+ },
+ "art-438": {
+  "hash": "2c8f123f533c84a36ae041accf4b85c7e3ed027fce88ec220632a25364a33fa3",
+  "opis": "Zatrudnienie na podstawie umowy o pracę: postanowienia umowy i weryfikacja."
+ },
+ "art-439": {
+  "hash": "11986839e8fdfa0f2dfdf32f556ad935538cc9e8939a8dba003189541018cec6",
+  "opis": "Waloryzacja wynagrodzenia w umowach powyżej 6 miesięcy (zmiana cen materiałów lub kosztów, poziom, limit)."
+ },
+ "art-440": {
+  "hash": "fbb731d40a47ded117de1b219b27cd28a3087ba669372e4da8f443bd1145a6e0",
+  "opis": "Waloryzacja w innych umowach niż określone w art. 439 i przeniesienie zmian na podwykonawców."
+ },
+ "art-441": {
+  "hash": "ced2cefe26eeb8b0968ed5d845b2f64afe03322665710cfb10a56a3c00f625e6",
+  "opis": "Opcje w umowie: warunki skorzystania i skutki naruszenia."
+ },
+ "art-442": {
+  "hash": "042997b4ab239cdfade5af37a4b58fccd7d2886d7882ed3bf2f1c11aea1238c5",
+  "opis": "Zaliczki na poczet wykonania zamówienia."
+ },
+ "art-443": {
+  "hash": "2d358b82a15a8d922f61b496290b0abbb8dfb4fdd67b823f376b949a3aefaf54",
+  "opis": "Płatności częściowe lub zaliczki w umowach powyżej 12 miesięcy."
+ },
+ "art-444": {
+  "hash": "f38424e10a643550749fc6099858a91b36c5e9c53979662a011f7e539fcae06f",
+  "opis": "Kontrola organu nadzoru nad zamówieniem z wolnej ręki; skutki stwierdzenia braku podstaw."
+ },
+ "art-445": {
+  "hash": "e20ccc6254fe301fe99f78ad10d446bcd7987179b17806292ddb7756edc46aa4",
+  "opis": "Solidarna odpowiedzialność wykonawców wspólnych (konsorcjum) za wykonanie umowy i zabezpieczenie."
+ },
+ "art-446": {
+  "hash": "ff6bcc995ee0fbff6c269dc4084fea2d4858366ea4ab3a525d140122a8f58a43",
+  "opis": "Raport z realizacji zamówienia: kiedy obowiązkowy (kary umowne, odszkodowanie, zmiana wynagrodzenia o 10%), treść, termin."
+ },
+ "art-447": {
+  "hash": "3323d3b74d6b24a3dda3e4d7fdc8d6fb0ddc0e8bc81a18a31aaa82aa6b867c7f",
+  "opis": "Dowody zapłaty podwykonawcom przy robotach budowlanych trwających ponad 12 miesięcy; wstrzymanie płatności."
+ },
+ "art-448": {
+  "hash": "6aa51d957b09015d29cd4116b27998292f8afec5564d5dcd62e58daba43152d9",
+  "opis": "Ogłoszenie o wykonaniu umowy w Biuletynie Zamówień Publicznych w ciągu 30 dni."
+ },
+ "art-449": {
+  "hash": "f36681bc97d2b4873ed94e681a5dc2d9a40ce35a092b9ef1f3ad2a1f377f8007",
+  "opis": "Zabezpieczenie należytego wykonania umowy: pojęcie, cel, wniesienie przed zawarciem umowy."
+ },
+ "art-450": {
+  "hash": "82c9d4fd791a8c22c5a7a2056b8ff3c28aa7069ebeeb57ea265fa03f8150c85a",
+  "opis": "Formy zabezpieczenia należytego wykonania umowy (pieniądz, poręczenia, gwarancje bankowe i ubezpieczeniowe, inne)."
+ },
+ "art-451": {
+  "hash": "e1084dbde47eef62c24e9c504320d0fb1a436c1790cbaa8c194f5965fe8dbc92",
+  "opis": "Zmiana formy zabezpieczenia w trakcie realizacji umowy."
+ },
+ "art-452": {
+  "hash": "b9ab29c18762b147615c4cf9432407fba10ab5abc1eb202dfd2ea6c370b273ad",
+  "opis": "Wysokość zabezpieczenia: do 5% ceny całkowitej (wyjątkowo do 10%)."
+ },
+ "art-453": {
+  "hash": "bdc37a3b8cffedb15a6bc1f095a196237d26a199105ad2477e8e041d360d71d4",
+  "opis": "Zwrot zabezpieczenia w 30 dni; pozostawienie do 30% na rękojmię lub gwarancję."
+ },
+ "art-454": {
+  "hash": "203ab45cca677a00623233ea814e742db1c7a89ac55808d7a4cd5d58337ca924",
+  "opis": "Istotna zmiana umowy wymaga nowego postępowania; definicja istotnej zmiany."
+ },
+ "art-455": {
+  "hash": "efa7082fb0da1ee88c1aa57f97be34e05a70a627e92793e0179a92956e6f5b61",
+  "opis": "Dopuszczalne zmiany umowy bez nowego postępowania (klauzule przeglądowe, zastąpienie wykonawcy, nieprzewidziane okoliczności, zmiany o wartości poniżej progów i 10%/15%)."
+ },
+ "art-456": {
+  "hash": "4087a853f97076b39409c6fad1da185cdd801a08beb2ab78bb1b027ff4b265c9",
+  "opis": "Odstąpienie od umowy przez zamawiającego (zmiana okoliczności, istotna zmiana umowy, naruszenie prawa UE)."
+ },
+ "art-457": {
+  "hash": "d3bb851539bcf0fe0a925da78aa0e2b4e4af6da774af55595f05f78e34c737c7",
+  "opis": "Unieważnienie umowy: przesłanki (udzielenie z naruszeniem trybu, bez ogłoszenia, przed upływem standstill) i wyjątki; skutki."
+ },
+ "art-458": {
+  "hash": "0270fea349a0736e2370b2361709a079daede6bdf94d4c88cd491b91a0d6a8de",
+  "opis": "Unieważnienie zmiany umowy dokonanej z naruszeniem art. 454 i 455."
+ },
+ "art-459": {
+  "hash": "2549c5ff1525a0514427c50aca3717a8d97cd08743c110a31b0a4278bd85ad5d",
+  "opis": "Powództwo Prezesa Urzędu o unieważnienie umowy lub jej zmiany; termin 4 lat."
+ },
+ "art-460": {
+  "hash": "ba3d64e208d70a7ee9c9072fe9233e954a55368f5f64ed57068b06d8ad0dbbd3",
+  "opis": "Powództwo wykonawcy o unieważnienie umowy."
+ },
+ "art-461": {
+  "hash": "6284b129f47a180a634c580c673b2564690a2e8f33ba0f538f9cf311b4871ba7",
+  "opis": "Wygaśnięcie umowy in-house, gdy w kontrolowanej osobie prawnej pojawi się kapitał prywatny."
+ },
+ "art-462": {
+  "hash": "8a222e1e821a913dd15f90785f63434081156e44415a2ad9c1634ebc06f438d2",
+  "opis": "Podwykonawstwo: powierzenie części zamówienia, wskazanie podwykonawców, kluczowe zadania, zmiana podwykonawcy."
+ },
+ "art-463": {
+  "hash": "55c828791dd98e9c75b90c07a8dcc7f75b6ef997a27e0c4f731eebdcea54e260",
+  "opis": "Zakaz w umowie o podwykonawstwo postanowień mniej korzystnych dla podwykonawcy niż w umowie głównej (kary umowne, płatności)."
+ },
+ "art-464": {
+  "hash": "c9266f1425888698633869e37e0189631c4c0031c8acbf64d289a6ea1a88967d",
+  "opis": "Akceptacja umów o podwykonawstwo robót budowlanych przez zamawiającego, termin zapłaty podwykonawcy (do 30 dni), zastrzeżenia i sprzeciw."
+ },
+ "art-465": {
+  "hash": "80142921133139895aace5faa0dca68237c29f8e86198ede0fd8a52d736d848b",
+  "opis": "Bezpośrednia zapłata wynagrodzenia podwykonawcy przez zamawiającego przy robotach budowlanych."
+ },
+ "art-466": {
+  "hash": "d3cf84e432e3363d66aa7760c8fe5d7a22098d55b9b020cedfb263d5daacb2c1",
+  "opis": "Prezes Urzędu Zamówień Publicznych jako centralny organ; nadzór ministra właściwego do spraw gospodarki."
+ },
+ "art-467": {
+  "hash": "f7ae22dc444e511ac2799d1e4590e50dea40980106807c12a92ff3b8e4d35fd3",
+  "opis": "Urząd Zamówień Publicznych: obsługa Prezesa Urzędu, statut."
+ },
+ "art-468": {
+  "hash": "19d04c4a60552eec9018d11b37a7ac6129b9fcf50633107afb2aec8027666633",
+  "opis": "Powołanie Prezesa Urzędu w drodze otwartego naboru; wymagania; odwołanie."
+ },
+ "art-469": {
+  "hash": "e4411bcd065c1e6014ac979219c64f0b2fc2bdc15c6c4db4ab6b8d90525bb66b",
+  "opis": "Zadania Prezesa Urzędu (m.in. kontrola, opinie, Biuletyn Zamówień Publicznych, lista organizacji uprawnionych do odwołań, szkolenia, sprawozdania)."
+ },
+ "art-469a": {
+  "hash": "e75a7fc9a9138628fea1b97ab5bf4846ecbcb00a1b4d914ccbc1ae21627236b9",
+  "opis": "Współpraca Prezesa Urzędu z Prezesem UOKiK (m.in. w sprawie zmowy przetargowej)."
+ },
+ "art-470": {
+  "hash": "4a24f864f4df06edebf7e9d241b05195fc3a52ec00a6238e30edee82e302c890",
+  "opis": "Lista organizacji uprawnionych do wnoszenia środków ochrony prawnej: kto może się ubiegać, decyzja Prezesa Urzędu."
+ },
+ "art-471": {
+  "hash": "5a1e422ded1cf249cab3d7f8c4ad2ae565d5e986ac4920faf0c7b8987cb32edc",
+  "opis": "Opinie Prezesa Urzędu dotyczące stosowania ustawy, wnioski o ich wydanie."
+ },
+ "art-472": {
+  "hash": "87abc6a99bbfc350d6cef96c034cffd2a7a29b17a610e56b53337d12b40275f6",
+  "opis": "Wiceprezesi Urzędu: powołanie i odwołanie."
+ },
+ "art-473": {
+  "hash": "c9d0fd92d43e9a993a3d6a1ecfbb0ad85c872b8c3189024e70de311cb7e60442",
+  "opis": "Krajowa Izba Odwoławcza (KIO): właściwość (rozpoznawanie odwołań, opinie do kontroli uprzedniej); obsługa przez Urząd."
+ },
+ "art-474": {
+  "hash": "6c97cf3c41675fd7d614f4a70f9cecc1d309f6e1a8d96ebdb46fea704fa4c907",
+  "opis": "Skład KIO (do 100 członków), wymagania wobec członków, ślubowanie."
+ },
+ "art-475": {
+  "hash": "7b720c2def21ecae2055576b081478f33fed579829906e5de8218f54b9bd930c",
+  "opis": "Ochrona prawna i niezawisłość członków KIO."
+ },
+ "art-476": {
+  "hash": "ca291d794b9e6fff4fba257bbcb088384be8ae16dbdad826e16884b54858e6a2",
+  "opis": "Zakazy i niepołączalność dla członków KIO; oświadczenia majątkowe."
+ },
+ "art-477": {
+  "hash": "c8effe31f9eafa502ec9b9aa2f58d88d07fe58cba0c7da95835418c38e04b9a4",
+  "opis": "Postępowanie kwalifikacyjne na członków KIO."
+ },
+ "art-478": {
+  "hash": "ca3196cacfb62031f1e71dcfd74aea9878dec1b4ce1f4d08468eecd6472ebde1",
+  "opis": "Wygaśnięcie członkostwa i odwołanie członka KIO."
+ },
+ "art-479": {
+  "hash": "ba61ee81841303b53cb4069a719c90f0efbec4e7e175a9a3c7e7c02b79df0ac6",
+  "opis": "Organy KIO: Prezes Izby, wiceprezes, zgromadzenie ogólne i ich zadania."
+ },
+ "art-480": {
+  "hash": "8a47c8a661fd4be8ba896e84692024e4ccf71b41bfcba8cad2fc48084cc19ed9",
+  "opis": "Powołanie Prezesa i wiceprezesa KIO na trzyletnią kadencję."
+ },
+ "art-481": {
+  "hash": "5ec1764a4bc9cf8054e0197cce15430f1f83ab3dab0dbf551dba1b60b7914c8d",
+  "opis": "Zgromadzenie ogólne KIO: zwoływanie i podejmowanie uchwał."
+ },
+ "art-482": {
+  "hash": "2ebf76cba39f753eba8941995dbab9750d0bb9a466ded8a92fb19de901b349da",
+  "opis": "Regulamin organizacji pracy KIO."
+ },
+ "art-483": {
+  "hash": "4a1a0fcab047396ac4155359d935ae99bd1b5e0c0242e60507d86ddaad255cc1",
+  "opis": "Stosunek pracy członka KIO."
+ },
+ "art-484": {
+  "hash": "e06aa142f15cf2f63ec9ed28bd356eaa8257ebb49ac38984dbf779c9c227a6cf",
+  "opis": "Wynagrodzenie członków KIO i dodatki."
+ },
+ "art-485": {
+  "hash": "1d9a0766663aca33255180ff2663b391283a1b81c0c8f5ae2e01af111ebaedce",
+  "opis": "Odpowiedzialność dyscyplinarna członków KIO: kary."
+ },
+ "art-486": {
+  "hash": "a4f4867fe8f5683b28922031ba6caa969d9768f8b6c327b96c97ee2790629ea0",
+  "opis": "Zawieszenie członka KIO w prawach i obowiązkach."
+ },
+ "art-487": {
+  "hash": "895a38f90d9bb53befb754719d78d1f2fe166529a4149008c5bd8e9879c912f8",
+  "opis": "Skład orzekający KIO (trzyosobowy lub jednoosobowy) i składy podejmujące uchwały."
+ },
+ "art-488": {
+  "hash": "9c720edc76284decd475845ccaf2b79342fac4f4b801729eaf69410c6d64e22e",
+  "opis": "Przydział spraw w KIO według listy alfabetycznej i odstępstwa."
+ },
+ "art-489": {
+  "hash": "aa64301e2585da66ef8e522fa72c573bc2ae89fb9662ade6cee062b777fb1d0e",
+  "opis": "Wskazanie przewodniczącego składu orzekającego KIO."
+ },
+ "art-490": {
+  "hash": "3e5ff542ebe2a5ced5c06ed9751a7a888dd32c6257524118735e5e88c40ad7d6",
+  "opis": "Wyłączenie członka składu orzekającego z mocy ustawy."
+ },
+ "art-491": {
+  "hash": "b7045bc6297b882ecb69932ea439db4685acd788dad1da4eb796c3d2ecd20035",
+  "opis": "Wyłączenie członka składu orzekającego na wniosek strony lub żądanie członka."
+ },
+ "art-492": {
+  "hash": "3f95b6acca23b5bfbf901b71051f8148fe18519d55132d99ad163e94374c16db",
+  "opis": "Rozstrzyganie o wyłączeniu członka składu przez Prezesa Izby."
+ },
+ "art-493": {
+  "hash": "277fcea5a3ce3915a14f9dff96e10eb046c372f71664010d9cc1dc3a558ccf2b",
+  "opis": "Komitet do spraw Kontroli w Zamówieniach Publicznych jako organ doradczy ministra."
+ },
+ "art-494": {
+  "hash": "667d040502d3de80965cfe12dcf1086b68ab85cd26faa124200755bf927f4804",
+  "opis": "Zadania Komitetu do spraw Kontroli w Zamówieniach Publicznych."
+ },
+ "art-495": {
+  "hash": "4141e808064e862e627097c0c51aaea1f94ec101c8d84b32cbd59edbec6c0b3b",
+  "opis": "Skład Komitetu do spraw Kontroli i udział przedstawiciela NIK."
+ },
+ "art-496": {
+  "hash": "74e1b7dde5c6e21dbbac4a303a3a58b2a6a55aa19fd1512eb47ce9b18f1f524f",
+  "opis": "Przewodniczący Komitetu i zespoły robocze."
+ },
+ "art-497": {
+  "hash": "dd191b0d8cf38a067bc6a5ed2dbbc3562ae705b2dabfeb7708bb63752f598aa2",
+  "opis": "Uchwały Komitetu do spraw Kontroli."
+ },
+ "art-498": {
+  "hash": "c8afb3cddd4301e0935784a030ca2c47b7cb2802a01fb8945e770d18db675bb9",
+  "opis": "Obsługa i koszty Komitetu."
+ },
+ "art-499": {
+  "hash": "6aa346ae8d02aa17dae366b9ac197a20cb83ad10eb08830222cce9e1f7082653",
+  "opis": "Roczna informacja z działalności Komitetu (do 30 czerwca)."
+ },
+ "art-500": {
+  "hash": "72d955a3e31b385b8f92433492c4782fa2cd81953efa5dacf6f6c9528dd4385b",
+  "opis": "Rada Zamówień Publicznych: organ opiniodawczo-doradczy Prezesa Urzędu, zadania."
+ },
+ "art-501": {
+  "hash": "17d229d6c8d49cd2028e95d9248512dd6abb5055faca59c929c377b5be3ed0ca",
+  "opis": "Skład Rady Zamówień Publicznych (10–15 członków) i zgłaszanie kandydatów."
+ },
+ "art-502": {
+  "hash": "c9aab5b20b756f842f57e5d4ba5f5d364fdaa19b41ada1009e05b7591fc07e66",
+  "opis": "Rozwiązanie Rady i wygaśnięcie członkostwa."
+ },
+ "art-503": {
+  "hash": "2782cd0d5e59044ee8686be9f74b7b39697e43688d0ca9e06033ba3547f00583",
+  "opis": "Uzupełnianie składu Rady w trakcie kadencji Prezesa Urzędu."
+ },
+ "art-504": {
+  "hash": "dcb6655b9de6d69b447344c72a8a676b9e3a181288f91e9a15c747c9f69e2c99",
+  "opis": "Wynagrodzenie członków Rady Zamówień Publicznych."
+ },
+ "art-505": {
+  "hash": "09b6f08096a7a93df312422552fbd932c9bbdb3ff5f2904b04995a59a1579a9b",
+  "opis": "Kto może korzystać ze środków ochrony prawnej (wykonawca z interesem, organizacje z listy, Rzecznik MŚP); wyłączenie wykonawców z państw trzecich."
+ },
+ "art-506": {
+  "hash": "9af152bf2c2e7c651462db93a76a5c77126bdec96d869f26cae2097349be20cb",
+  "opis": "Język polski w postępowaniu odwoławczym i tłumaczenia dokumentów."
+ },
+ "art-507": {
+  "hash": "fa50e591f8a8410b66238eb14c8afbbd84c7f813a4a420ad10ca6072b98ad037",
+  "opis": "Przekazywanie pism stronom i uczestnikom postępowania odwoławczego wraz z dowodem przekazania."
+ },
+ "art-508": {
+  "hash": "cdaadb528e374fb07de839c57b6786de44a7269c0e148d1f2f8a60ce22c12100",
+  "opis": "Forma pism w postępowaniu odwoławczym (pisemna, elektroniczna); wnoszenie przez operatora pocztowego; pisma składane na rozprawie."
+ },
+ "art-508a": {
+  "hash": "4ec5429a5ef6cb43569e73567be2bf725dc10a3b1e26a77d824976a3741c1938",
+  "opis": "Zdalna rozprawa i zdalne posiedzenie przed KIO (na odległość)."
+ },
+ "art-509": {
+  "hash": "bfccf0580e496c7cccba38dca4a458e549668b4b4c2c3830d4f256cfe8b6a8e6",
+  "opis": "Obliczanie terminów w postępowaniu odwoławczym."
+ },
+ "art-510": {
+  "hash": "834b89581844c932473e927a6004bd7f6ed5be2f43b78bd6da50a8818cc28b3f",
+  "opis": "Pełnomocnicy w postępowaniu odwoławczym (adwokat, radca prawny, inni)."
+ },
+ "art-511": {
+  "hash": "081d2c9e00eb2519fa98b2fc9a12495d834736756174411579a0fb0b2c951c46",
+  "opis": "Pełnomocnictwo: dołączenie do akt, udzielenie ustne na rozprawie."
+ },
+ "art-512": {
+  "hash": "fc09546c783248181d0a3a4c2cc4393953cee10a47a01b760e61510c5493ff51",
+  "opis": "Poufność informacji z dokumentów stron dla członków KIO."
+ },
+ "art-513": {
+  "hash": "51c50a18ebe224878c9209f580e3ff540c2990476d3a70b6b5ca2f88daaa9e18",
+  "opis": "Na co przysługuje odwołanie (niezgodna z ustawą czynność lub zaniechanie zamawiającego, projektowane postanowienia umowy)."
+ },
+ "art-514": {
+  "hash": "f134ebb9e8345997e57adac4051f7e650e8124f6b3ffe405bb820b84a5bbb141",
+  "opis": "Wniesienie odwołania do Prezesa Izby i przekazanie go zamawiającemu."
+ },
+ "art-515": {
+  "hash": "6ba176e4ccc648a54b9df6d095203388ceafcae2548d965c8808276f401f0df3",
+  "opis": "Terminy wniesienia odwołania (10 lub 5 dni, od ogłoszenia lub dokumentów zamówienia, przypadki szczególne)."
+ },
+ "art-516": {
+  "hash": "c21fd2c2af25df03b2266c4b251a043479cd9ac30fb4952193e8bfdd50231018",
+  "opis": "Treść odwołania i załączniki (dowód uiszczenia wpisu, pełnomocnictwo, dowody)."
+ },
+ "art-517": {
+  "hash": "28ffb509b01f0f5c58063c8f0233fe84663b0cdede358f795baea8ef25633c21",
+  "opis": "Warunki rozpoznania odwołania i termin uiszczenia wpisu."
+ },
+ "art-518": {
+  "hash": "414346e7f0d2ddcc7c4d06ada7b3610c5e0268dff2592037a71c5663934ed554",
+  "opis": "Uzupełnianie braków formalnych odwołania."
+ },
+ "art-519": {
+  "hash": "08aad0c5a194907d7e9f747980be425e983db73a2541900f0afa327918376610",
+  "opis": "Zwrot odwołania przez Prezesa Izby i jego skutki."
+ },
+ "art-520": {
+  "hash": "77f33e6e6bc6fb3b66ab0f461fc991d9873ee21134d58d43dabd949f88e977d8",
+  "opis": "Cofnięcie odwołania do zamknięcia rozprawy i jego skutki."
+ },
+ "art-521": {
+  "hash": "e9b785185c9b6afd6e61ee7530e3086a1d577763b8e2755972ce0d0b0c3ed4b5",
+  "opis": "Odpowiedź zamawiającego na odwołanie: obowiązek, termin wyznaczony przez Prezesa Izby (co najmniej 5 dni), treść i dowody."
+ },
+ "art-521a": {
+  "hash": "467a5b21371c62a893d553444636dbfadbcf348a3500b0de713d6d84fb439510",
+  "opis": "Przesyłanie podmiotowi certyfikującemu odwołania dotyczącego certyfikatu wykonawcy i jego stanowisko."
+ },
+ "art-522": {
+  "hash": "afe9cd22c6197835aedda788c6694a5ed2110938381611bf75fed6b2603f6363",
+  "opis": "Uwzględnienie zarzutów odwołania przez zamawiającego: umorzenie postępowania odwoławczego, uwzględnienie częściowe."
+ },
+ "art-523": {
+  "hash": "72539ba7a1a47e9e05e160edac768f03800c906bff401a6ed9d99e97fcfe9485",
+  "opis": "Sprzeciw uczestnika po stronie zamawiającego wobec uwzględnienia odwołania."
+ },
+ "art-524": {
+  "hash": "d3555f0d465bb5cbf51fbdd8e886205c39ee680e5bc2642999e03580ef4ac95b",
+  "opis": "Przesłanie kopii odwołania innym wykonawcom w ciągu 2 dni."
+ },
+ "art-525": {
+  "hash": "7c3d97e07024ae412cf8a91b9b92dab74df2418b837ca4f03a8000dd89ed33dd",
+  "opis": "Przystąpienie wykonawcy do postępowania odwoławczego w ciągu 3 dni: forma, treść, dowody."
+ },
+ "art-526": {
+  "hash": "32a3ccf80fd28f5982cb1f5f0caf85c6d3e877b20ff6f0d94a074f17ef22270e",
+  "opis": "Opozycja przeciw przystąpieniu wykonawcy do postępowania odwoławczego."
+ },
+ "art-527": {
+  "hash": "fc7eea01fd07d40f1669dfc071498cb523fdbd1c7822dd5dec550b0bba16e7a5",
+  "opis": "Brak odwołania na czynności wykonane zgodnie z wyrokiem KIO lub sądu albo po uwzględnieniu zarzutów."
+ },
+ "art-528": {
+  "hash": "07045b1ddd0976a16abf24312e4a3d400613ce59a703ab742093cb65bd7c98c6",
+  "opis": "Przesłanki odrzucenia odwołania przez KIO (m.in. brak legitymacji, po terminie, brak wpisu, dotyczy czynności, na którą nie przysługuje)."
+ },
+ "art-529": {
+  "hash": "edee8177243904c895167e470483080177bed62b8c099d7af71b74eb97e8e6bb",
+  "opis": "Odrzucenie odwołania na posiedzeniu niejawnym."
+ },
+ "art-530": {
+  "hash": "56634280d62270d92d5b34f00a267ed0454cc76aaec95899e9edcae963601657",
+  "opis": "Skierowanie sprawy na rozprawę."
+ },
+ "art-531": {
+  "hash": "f28cb4cc6dedac45f0890155b1a62434e3c868a418162c28937211b5c05308a2",
+  "opis": "Przedmiot dowodu w postępowaniu odwoławczym: fakty istotne dla sprawy."
+ },
+ "art-532": {
+  "hash": "12a38ba27b152fefa7705d1b5441ac4beaa1e2e39d2b44c597eeb57132d3377d",
+  "opis": "Fakty powszechnie znane i znane Izbie z urzędu."
+ },
+ "art-533": {
+  "hash": "f7382e34d083355d53e257525a0d0504e9ed857028babf933e62792c5b6b34ff",
+  "opis": "Fakty przyznane i niezaprzeczone."
+ },
+ "art-534": {
+  "hash": "7dab3761ae03fef308c536a7cffcc2482f20fe1b81cb0125497309b701aea322",
+  "opis": "Obowiązek wskazywania dowodów przez strony i uczestników; oznaczanie dowodu we wniosku."
+ },
+ "art-535": {
+  "hash": "dea17a9a8e8ad6b37237964518f305e4f8ee461ebd7e513749c55764a3b1fffa",
+  "opis": "Termin przedstawiania dowodów (z odwołaniem, odpowiedzią, przystąpieniem lub pismem) i utrata prawa powoływania dowodów; dowody na zdalnej rozprawie."
+ },
+ "art-536": {
+  "hash": "aaa0e64fa19c3888e135efaa9a414f74d8cdb0501eb766317089619324c4d315",
+  "opis": "Zobowiązanie stron do przedstawienia dokumentów lub innych dowodów."
+ },
+ "art-537": {
+  "hash": "662fdea364a5784ad484abc876f5dd333479d3a6d69be40d332c1a7c603393fc",
+  "opis": "Ciężar dowodu braku rażąco niskiej ceny przed KIO (na wykonawcy lub zamawiającym)."
+ },
+ "art-538": {
+  "hash": "5aca61b524196ae9e157d606bb3346a606b00dcafb06e27079d0b3f3e47cbe5a",
+  "opis": "Środki dowodowe przed KIO (dokumenty, świadkowie, biegli, przesłuchanie stron) i postanowienie dowodowe."
+ },
+ "art-539": {
+  "hash": "d1bbdd5498b9789107b54c89d57017d9b617f812c7446d81172493a388a35d30",
+  "opis": "Dowód z opinii biegłego przed KIO: postanowienie, wybór biegłego, wynagrodzenie."
+ },
+ "art-540": {
+  "hash": "6880b8a4f6328f6f99e99f4ea29afc0348404c688559a2673da42fc1d2a67c0c",
+  "opis": "Dowód z zeznań świadka: pouczenie, kto nie może być świadkiem, odmowa zeznań."
+ },
+ "art-541": {
+  "hash": "6c70d84566869d22278d200d5c17ad3b482fc1e248e86198b12fbe523a6a99bf",
+  "opis": "Odmowa przeprowadzenia dowodów (fakty już stwierdzone, zwłoka, utrata prawa)."
+ },
+ "art-542": {
+  "hash": "59dba35e31dad68e34febfb09a4addec434ab472a678bf2f158af3a461a7537a",
+  "opis": "Swobodna ocena dowodów przez KIO."
+ },
+ "art-543": {
+  "hash": "d3f42c12e4d4bb4c15c1c0a50ea94b8c0097a1791698b27baa28c1a17e2a8ae5",
+  "opis": "Postępowanie wyjaśniające KIO po zawarciu umowy (unieważnienie umowy, kara finansowa, skrócenie umowy)."
+ },
+ "art-544": {
+  "hash": "d904681ae3af2345929b882aa88bdff71946d6f8f0401c8b31877aef43044769",
+  "opis": "Termin rozpoznania odwołania (15 dni), łączne rozpoznanie odwołań, zdalna rozprawa."
+ },
+ "art-545": {
+  "hash": "c5cad516c92cfa79ac5e88f0b7a79a6697415684658a654afb7518021997bb7f",
+  "opis": "Jawność rozprawy przed KIO i jej wyłączenie (tajemnica przedsiębiorstwa, informacje niejawne); posiedzenie jawne."
+ },
+ "art-546": {
+  "hash": "27add668d4cbc9e142b158bebb7121cef19588f1afbe265673dd4b36830b0646",
+  "opis": "Rozpoznanie odwołania na posiedzeniu niejawnym przy informacjach niejawnych."
+ },
+ "art-547": {
+  "hash": "2a7fd1a28918e98ce2db5eaf32f20859c5996613da9332e85e1e8241d8da762b",
+  "opis": "Odwołania w zamówieniach obronnych z informacjami niejawnymi: skład orzekający z poświadczeniem bezpieczeństwa."
+ },
+ "art-548": {
+  "hash": "fbb541061879ca81e669fabd79ffde89325fd872051a9a9f826d1a52767ae563",
+  "opis": "Tłumacz dla stron niewładających językiem polskim."
+ },
+ "art-549": {
+  "hash": "93ae08de90f6fd52b4e49c01d08cb456c7b6f5957d0f1ac1d2bf1ee5088a2916",
+  "opis": "Prowadzenie rozprawy przez przewodniczącego składu; zdalne uczestnictwo i jego warunki."
+ },
+ "art-550": {
+  "hash": "6c5eaf589726330503c6059ee46ce07bdaeed81bfc0636a39019a02ce41b4244",
+  "opis": "Odroczenie rozprawy."
+ },
+ "art-551": {
+  "hash": "254a3bc066468c2cce26899604ec5e1fe768265c67eaae021ef41a1854341194",
+  "opis": "Zamknięcie i ponowne otwarcie rozprawy."
+ },
+ "art-552": {
+  "hash": "50019298f737183dad8c6254980d3202539f1e94c79b4e67e965859107bfab5e",
+  "opis": "Podstawa wyroku KIO: stan rzeczy ustalony w postępowaniu; skład orzekający."
+ },
+ "art-553": {
+  "hash": "469c8f45ca1ed7e0c4970c120247cafcc1b00293d800f0d03cc324d08497a228",
+  "opis": "Wyrok (oddalenie lub uwzględnienie odwołania) i postanowienia KIO."
+ },
+ "art-554": {
+  "hash": "b32466ca0f7cee716bd9239aaf1be30dbff189b92425907fd313dd59a05240ba",
+  "opis": "Uwzględnienie odwołania: przesłanki (naruszenie mające wpływ na wynik), rozstrzygnięcia przed i po zawarciu umowy (nakazanie czynności, unieważnienie umowy, kara finansowa, skrócenie umowy)."
+ },
+ "art-555": {
+  "hash": "60653c751f5ed49a31bb98a558e3560f791d1b755792877054e80f1eb68b5f92",
+  "opis": "Zakaz orzekania przez KIO co do zarzutów nieobjętych odwołaniem."
+ },
+ "art-556": {
+  "hash": "08ecd97c86eb0fe13b8fe216850526806721e1403ef6a060e56e4136dd5183de",
+  "opis": "Łączne orzeczenie w sprawach połączonych odwołań."
+ },
+ "art-557": {
+  "hash": "1a5392e017ecdc9ddf0fb7a4cb8fc4735602c96347c4be628011cc7fbb3aff68",
+  "opis": "Rozstrzygnięcie o kosztach postępowania odwoławczego w wyroku lub postanowieniu."
+ },
+ "art-558": {
+  "hash": "8530452791160b0cb84597284837419d3ab9c25147105443ccca846eb3f20170",
+  "opis": "Ogłoszenie orzeczenia KIO i odroczenie ogłoszenia do 5 dni."
+ },
+ "art-559": {
+  "hash": "b331b2c2d179608efe7d5fd23b3a3edb0bcc9240dfea146cbcb0e63a23326495",
+  "opis": "Uzasadnienie orzeczenia KIO w ciągu 7 dni: treść."
+ },
+ "art-560": {
+  "hash": "ead156e386c51b4cbcb8e03249575d564bc6b67980ce7f9bf058a42b96c0e3b7",
+  "opis": "Doręczanie orzeczeń KIO stronom i uczestnikom."
+ },
+ "art-561": {
+  "hash": "ef4dfcbdd7ec9e99319786cd88ec7c145732ba31a463f4088a96d3cdd85617e9",
+  "opis": "Sprostowanie omyłek w orzeczeniu KIO."
+ },
+ "art-562": {
+  "hash": "4a7a6abccfe47f3860a54098b856e4b654c772d6880601309bb051f5da1c7a40",
+  "opis": "Moc prawna orzeczenia KIO po stwierdzeniu wykonalności przez sąd."
+ },
+ "art-563": {
+  "hash": "076a4c61315a0e265045fc47ad337d4791a5aa921ee3ff14fbf41d69219036c4",
+  "opis": "Kary finansowe nakładane przez KIO na zamawiającego (do 10% wynagrodzenia wykonawcy)."
+ },
+ "art-564": {
+  "hash": "506c713a152b2c2fa42afdb5fff3a34909c17cd59f6339291cf3f44f508833fd",
+  "opis": "Kara finansowa za samo naruszenie terminu zawarcia umowy (standstill) lub zakazu zawarcia umowy."
+ },
+ "art-565": {
+  "hash": "c15861d792d25842a9d96ba3c4a6079b6b10b6e8499da98712852e9702b2ee56",
+  "opis": "Prawomocność orzeczenia KIO o karze finansowej."
+ },
+ "art-566": {
+  "hash": "9302b929836d2b04e3e844674865d7e73e4c9a4c465bad5edff5e3cd77fadb60",
+  "opis": "Przesłanie orzeczenia o karze finansowej Prezesowi Urzędu; Prezes Urzędu jako wierzyciel."
+ },
+ "art-567": {
+  "hash": "974f17d63a517c01e3a65f73b755624c66ec886f79ec242a1f7218449692d2b0",
+  "opis": "Uiszczenie kary finansowej w 30 dni i egzekucja administracyjna."
+ },
+ "art-568": {
+  "hash": "3e37b22ab83e8c355cd1d651318b9148cd162f5a223b6004930cad0c22cebfe6",
+  "opis": "Umorzenie postępowania odwoławczego (cofnięcie odwołania, uwzględnienie zarzutów, zbędność orzekania)."
+ },
+ "art-568a": {
+  "hash": "f3bd30bd20f7254816545b6dacdfd7ddd17d37e81bfaf20bc3be05014c0321bd",
+  "opis": "Informowanie podmiotu certyfikującego o obaleniu domniemania z certyfikatu wykonawcy w postępowaniu odwoławczym."
+ },
+ "art-569": {
+  "hash": "21e812a03d2c2c85c7e7bd22e74d7c7a587d2f132dde59198c33c175817857e3",
+  "opis": "Protokół posiedzenia jawnego KIO."
+ },
+ "art-570": {
+  "hash": "669abe8f5e0f9f3ad47992b864450d8cf660725d9507354fe54c8a770cf79539",
+  "opis": "Utrwalanie przebiegu posiedzenia za pomocą nagrania dźwięku lub obrazu i protokół pisemny."
+ },
+ "art-571": {
+  "hash": "002bfbac83b0999f1d8c802f8d015f4013a9868ff5c573284548e6e50b6c3227",
+  "opis": "Treść protokołu pisemnego i nagranego."
+ },
+ "art-572": {
+  "hash": "4964fcdefbb9a43be77ade2740e8db5610b773ff61489862538b6ac2fc47c78e",
+  "opis": "Sprostowanie protokołu."
+ },
+ "art-573": {
+  "hash": "8059981fa9fe13edf05d0bfb4b14a398ae6118e743333c27988434b71c3f0525",
+  "opis": "Wniosek o koszty postępowania odwoławczego i rachunki."
+ },
+ "art-574": {
+  "hash": "900c15031f6c33beff09171041fa1e6cd1386413e93de615b52d4fd769887c68",
+  "opis": "Koszty postępowania odwoławczego: wpis i uzasadnione koszty stron."
+ },
+ "art-575": {
+  "hash": "dfbf595c3fa5d10f59b3737aad5372a4c9f103501f770b3ab32c94ad698fb63c",
+  "opis": "Ponoszenie kosztów postępowania odwoławczego stosownie do jego wyniku."
+ },
+ "art-576": {
+  "hash": "464a29c64ad8ce702480088c2e64be86e048af8c9048ed26f24f0d635f34a831",
+  "opis": "Rozporządzenie Prezesa Rady Ministrów o wysokości wpisu od odwołania i rozliczaniu kosztów."
+ },
+ "art-577": {
+  "hash": "d52ea23ec2fb679f5fbb02c611f559a857dc0bc9b49197b9e3291b8d1ce37751",
+  "opis": "Zakaz zawarcia umowy do czasu ogłoszenia wyroku lub postanowienia KIO kończącego postępowanie odwoławcze."
+ },
+ "art-578": {
+  "hash": "00ef9775dad14810f72ec53b376403c8f69fa3f13a6d053ecab33835e3fcbb24",
+  "opis": "Wniosek zamawiającego o uchylenie zakazu zawarcia umowy i przesłanki jego uwzględnienia."
+ },
+ "art-579": {
+  "hash": "0f503eefe69cc1752fe30363f8eb661edb009ee659c4d10f51c6f9d0b2c39eff",
+  "opis": "Skarga do sądu na orzeczenie KIO i postanowienie o zwrocie odwołania; stosowanie Kodeksu postępowania cywilnego."
+ },
+ "art-580": {
+  "hash": "398596d9ed3bc6fedae12bcdddef0628e140f84a56ea15d00d300a4def596f12",
+  "opis": "Skarga do Sądu Okręgowego w Warszawie (sąd zamówień publicznych): termin 14 dni, wniesienie za pośrednictwem Prezesa Izby, nadanie w placówce pocztowej."
+ },
+ "art-581": {
+  "hash": "a6e419b8e7594845f723517a587280bf4a3d7cd49dfed28fdf941e0f5a549dbf",
+  "opis": "Wymagania formalne skargi na orzeczenie KIO."
+ },
+ "art-582": {
+  "hash": "34db1a99653460e3a4b2dd8323e6b2e047b90102fd00e36b708e433df31fbafe",
+  "opis": "Zakaz rozszerzania żądań w postępowaniu skargowym."
+ },
+ "art-583": {
+  "hash": "54f89d9172a2eb4832568ed39ad5b2a0c1006a1549ad546ec96d79ca5d2f0f57",
+  "opis": "Zakaz orzekania przez sąd co do zarzutów spoza odwołania."
+ },
+ "art-584": {
+  "hash": "acdb2348e22eb58920a26a40c987f19dca1c4da985d960ca2c61199e88e3f0a5",
+  "opis": "Odrzucenie skargi przez sąd (po terminie, niedopuszczalna, nieuzupełnione braki)."
+ },
+ "art-585": {
+  "hash": "097a2e0076d3a336058e91e088fb64436500c4b08b5f6d7ea161f0274c4c7f33",
+  "opis": "Przywrócenie terminu w postępowaniu skargowym."
+ },
+ "art-586": {
+  "hash": "6e2acef09c0c2002e5d97ef82bc897bf14e6edcba5ded436755933ae250afbae",
+  "opis": "Ciężar dowodu braku rażąco niskiej ceny w postępowaniu skargowym."
+ },
+ "art-587": {
+  "hash": "f92661db10110bf4d157315301d71a5383251fe25174a952adf7414df02434ff",
+  "opis": "Termin rozpoznania skargi przez sąd: do miesiąca."
+ },
+ "art-588": {
+  "hash": "869146f037e5df3e5075d99f0c0b093efaf438f3ca45c7c47f3b17613b014dbd",
+  "opis": "Wyroki sądu zamówień publicznych: oddalenie skargi, zmiana orzeczenia KIO, uchylenie."
+ },
+ "art-588a": {
+  "hash": "1fd72dce6ee4304bf4224208ba2b7d0e13f2bcad66cf7601394fb93b1a16d44f",
+  "opis": "Informowanie podmiotu certyfikującego o obaleniu domniemania z certyfikatu wykonawcy w postępowaniu skargowym."
+ },
+ "art-589": {
+  "hash": "8040935b04fc8c8fd82a583026bba474303d18482687425180b2396281b84c34",
+  "opis": "Koszty postępowania skargowego."
+ },
+ "art-590": {
+  "hash": "ddc8ffb88ca683d476d279bcc5c258cb9b03dc98409871b94077bb71be03a8de",
+  "opis": "Skarga kasacyjna do Sądu Najwyższego (strona, Prezes Urzędu)."
+ },
+ "art-591": {
+  "hash": "88dd3c077d765671d15376f1f09138d0c82e453f453ec831e279ec4edd9292d6",
+  "opis": "Pozasądowe rozwiązywanie sporów: wniosek o mediację lub inne polubowne rozwiązanie sporu z umowy."
+ },
+ "art-592": {
+  "hash": "15f2d8e5517e849753fc8ec6665ffa74d5855768833d4695e41bb8f740eaa77f",
+  "opis": "Ugoda nie może naruszać przepisów o zmianie umowy."
+ },
+ "art-593": {
+  "hash": "b50c9611082f3a97e176d9f00c18e43ce7c9ac744e19c12f966081302cb5f03c",
+  "opis": "Informacja w pozwie o próbie mediacji; skierowanie stron do mediacji przez sąd przy dużych zamówieniach (od 10 mln euro dostawy i usługi, 20 mln euro roboty, spór powyżej 100 000 zł)."
+ },
+ "art-594": {
+  "hash": "ad519dfbd16e4d85c67bfb2b2b8ed8cb525f41cee399666e08e3d0f108db08f4",
+  "opis": "Mediacja przed Sądem Polubownym przy Prokuratorii Generalnej RP."
+ },
+ "art-595": {
+  "hash": "b0a54645acd4ec994109b06b8c7e6f4d8f5a7c2825d0db4c10d5df70da91c347",
+  "opis": "Zakaz pełnienia funkcji pełnomocnika przez mediatora w tej samej sprawie."
+ },
+ "art-596": {
+  "hash": "8d3f4a2f3ff672f362484ea4c67e5bca7897bdfba31c6560c127aaa32d9d030c",
+  "opis": "Kontrola udzielania zamówień: organy kontroli (Prezes Urzędu, NIK, RIO, instytucje zarządzające funduszami UE i inne) i stosowane przepisy."
+ },
+ "art-597": {
+  "hash": "fad11af1ae6a3d0147f764a6d5ac966df28c209b623c5732b5dfdf546e300baa",
+  "opis": "Współpraca organów kontroli i wymiana informacji."
+ },
+ "art-598": {
+  "hash": "24c21b3fd5b5b0b2b77cf23ff7da150476ad5a0eac049bc94584eedc54be121c",
+  "opis": "Planowanie kontroli na podstawie analizy ryzyka naruszenia prawa."
+ },
+ "art-599": {
+  "hash": "18b5a25dc4d03fd8cd55396299bf01520e2164f7458a60638f9c7a894de75bb5",
+  "opis": "Wzór kwestionariusza kontroli i jego publikacja."
+ },
+ "art-600": {
+  "hash": "8ee22acbe310aacd83a94e0b354982de35076595bb71b22b057f7caee69e5842",
+  "opis": "Przekazanie kwestionariusza kontroli i zakaz wykraczania poza jego zakres."
+ },
+ "art-601": {
+  "hash": "df7ff0c91217256eb616ed42fe14aa05f8f95006e25077e967395bbed85c89a5",
+  "opis": "Stwierdzenie niezgodności postępowania z ustawą: naruszenie mające wpływ na wynik."
+ },
+ "art-602": {
+  "hash": "0126f42965d5a311b2b9d220067ee78cd163d9f5e9ae1aa068ed0f181e373562",
+  "opis": "Publikacja informacji o wynikach kontroli w BIP."
+ },
+ "art-603": {
+  "hash": "bc5c27874c855d7ee3b3ef63b8272191e26fee663fba2875cceb027b3bd81d3f",
+  "opis": "Kontrola Prezesa Urzędu: zakres (postępowanie, zawarcie i zmiana umowy)."
+ },
+ "art-604": {
+  "hash": "4127ee2ae54c84891cc7b28e5e0e4f20995af6b6692ea827cfbb76948451e82f",
+  "opis": "Wyłączenie pracownika Urzędu z udziału w kontroli."
+ },
+ "art-605": {
+  "hash": "e587761276ad1a394b72b7931c77e811dec563d649034fb20ccf3d6b7f281487",
+  "opis": "Uprawnienia Prezesa Urzędu w kontroli (żądanie dokumentów, wyjaśnień, biegli)."
+ },
+ "art-606": {
+  "hash": "8c2126137be357044206aab5230e396208fdfe9fb683cba2f34f9c97e50e091d",
+  "opis": "Protokół kontroli i jego treść."
+ },
+ "art-607": {
+  "hash": "40126bbc3d45efc5b7dd75c065340bdd6b21369115eec56ac384604e036f7e57",
+  "opis": "Kontrola doraźna Prezesa Urzędu: wszczęcie z urzędu lub na wniosek, zakres."
+ },
+ "art-608": {
+  "hash": "0cd0b8d8d944c09361db807e9e24df06e26c8d97c21618f01f13bb6a217296fa",
+  "opis": "Postępowanie wyjaśniające jako wstępny etap kontroli doraźnej."
+ },
+ "art-609": {
+  "hash": "dd4437f08709d4039318a5a85d13905d544e1a7def507f96ecd4d2f18b648438",
+  "opis": "Zakończenie kontroli doraźnej."
+ },
+ "art-610": {
+  "hash": "2439bb6204343152246d361ca55b597382b4fa456a0a94c544682f3e21f5e09e",
+  "opis": "Zastrzeżenia zamawiającego do wyniku kontroli doraźnej (7 dni), opinia KIO."
+ },
+ "art-611": {
+  "hash": "f316ed0be3e3b9545bc4ae5aa53bbe96dd2d7186538995ba4e9234a0b4befff8",
+  "opis": "Działania Prezesa Urzędu po ujawnieniu naruszenia (powództwo o unieważnienie umowy, kara pieniężna, zawiadomienie organów)."
+ },
+ "art-612": {
+  "hash": "c3c9bacfa028c539aeccf90987028363ebb89ff54cc7d38e4c8bc39330e777d3",
+  "opis": "Zawiadomienie rzecznika dyscypliny finansów publicznych o naruszeniu."
+ },
+ "art-613": {
+  "hash": "b1813222125dc16d053580ab7dd4e219626403ee7e5808db837b8cf50ff293cd",
+  "opis": "Kontrola uprzednia zamówień współfinansowanych ze środków UE (powyżej określonej wartości)."
+ },
+ "art-614": {
+  "hash": "0ff1eec593f3dfcb22080a221755543d782036de988413f4cb8ac28baadd5d0c",
+  "opis": "Kontrola uprzednia zamówień innowacyjnych lub o szczególnym znaczeniu; wyłączenie części technicznej."
+ },
+ "art-615": {
+  "hash": "d1e07eb9987132e35647261f9038900a1a7c1db6e43c29e198c38e227ad45b2e",
+  "opis": "Obowiązki informacyjne zamawiającego w kontroli uprzedniej (odwołania, skargi)."
+ },
+ "art-616": {
+  "hash": "ed5cc1393ee7053fcb125436061b453ce1bb71f4be058a62af8052b02a2cae55",
+  "opis": "Zakończenie kontroli uprzedniej i zalecenia."
+ },
+ "art-617": {
+  "hash": "48bfc2fecbcd0d580d8fecf3830785eb6e6e363dc353b026d99e6611e7a5ec96",
+  "opis": "Zastrzeżenia zamawiającego do wyniku kontroli uprzedniej (7 dni)."
+ },
+ "art-617a": {
+  "hash": "b8e89c4f15bba47c780cd34252f5c16c64e577e9b32a38b16d6316eea6835f59",
+  "opis": "Prezes Urzędu jako organ wykonujący zadania państwa w zakresie subsydiów zagranicznych zakłócających rynek wewnętrzny (rozporządzenie UE 2022/2560)."
+ },
+ "art-617b": {
+  "hash": "6248292bd136e0206a481e7fdfb39d787f68f4e5d1670c333b682318f45f7798",
+  "opis": "Uprawnienia Prezesa Urzędu przy czynnościach dotyczących subsydiów zagranicznych (wezwania, kontrole, inspekcje)."
+ },
+ "art-617c": {
+  "hash": "e52ee21bbb7174836cd6f061926faca7a456e6b53abc23716c064d3e4a9c0434",
+  "opis": "Pomoc Policji przy czynnościach Prezesa Urzędu dotyczących subsydiów zagranicznych."
+ },
+ "art-617d": {
+  "hash": "aae88a75bb260f3879b41c4b63ad34ac6fdc11bb44cb6ea564b7a0f29d6e527e",
+  "opis": "Poufność informacji uzyskanych przy czynnościach dotyczących subsydiów zagranicznych."
+ },
+ "art-617e": {
+  "hash": "2ffc9f826d87f7f6f05903ae427bb707be8b6b551c5fa00580d9fda06585b73b",
+  "opis": "Weryfikacja w kontroli obowiązków zamawiającego wynikających z rozporządzenia o subsydiach zagranicznych."
+ },
+ "art-618": {
+  "hash": "d6fa80fc1cbe0ff29fa6ab5ee3e36eac77ff98c5049b33630faf2c5439666462",
+  "opis": "Zakres stosowania przepisów o karach pieniężnych (zamawiający, wobec których się je stosuje)."
+ },
+ "art-619": {
+  "hash": "d64b5b8c3accc2f74f9afc21bc300a9119ca07b08cd21ae6c02a2beb7c4a5526",
+  "opis": "Naruszenia ustawy zagrożone karą pieniężną nakładaną na zamawiającego."
+ },
+ "art-620": {
+  "hash": "eb2ed097da1154158a68a66f4f11eb1638ce9005baff971d40d5319b8c138ea3",
+  "opis": "Wysokość kary pieniężnej w zależności od wartości zamówienia."
+ },
+ "art-621": {
+  "hash": "718e35e678ab93761e64fcd20a0023632afaa7c901985c2126d6782715dbac14",
+  "opis": "Nakładanie kary pieniężnej przez Prezesa Urzędu w drodze decyzji; wyłączenia, przedawnienie."
+ },
+ "art-622": {
+  "hash": "f4d05131ca6fa092b0f24f785a95999846dcaa57bb99ff203d4d0f5421e34796",
+  "opis": "Wpływy z kar pieniężnych do budżetu państwa i egzekucja administracyjna."
+ },
+ "art-623": {
+  "hash": "4f121c0550436d596f8e8515e1c8589765a87c79803060c3538ab59792dac843",
+  "opis": "Wejście w życie ustawy w terminie określonym w ustawie Przepisy wprowadzające ustawę – Prawo zamówień publicznych."
+ },
+ "sekcja:dzial-i": {
+  "hash": "7edeb5fbcc5bd85d795383300fa24a2c9882cf924755ceee3ac2300771e0ca02",
+  "opis": "Przepisy ogólne: zakres ustawy, wyłączenia, zasady, szacowanie wartości, zamawiający i wykonawcy, komunikacja elektroniczna, dokumentowanie postępowania."
+ },
+ "sekcja:dzial-i-rozdzial-1": {
+  "hash": "ff36527137d7bbd1a7e96c2383f0bd2fbb09e2e1e200df201fac51f0fdb03fda",
+  "opis": "Przedmiot regulacji: zakres stosowania ustawy, rodzaje zamawiających, definicje i wyłączenia."
+ },
+ "sekcja:dzial-i-rozdzial-1-oddzial-1": {
+  "hash": "4372c2ee58ba4d24d1a8dafe58333b61cabc7815f533b6123cbeeb6d3019f673",
+  "opis": "Zakres ustawy, progi unijne, zamawiający publiczni, sektorowi i subsydiowani, słowniczek, terminy."
+ },
+ "sekcja:dzial-i-rozdzial-1-oddzial-2": {
+  "hash": "3f98c75a3343a949f7ea5a56ab3fe834cf4dbf34eb6d9140c70ec530d50d0a54",
+  "opis": "Wyłączenia stosowania ustawy (in-house, usługi prawne, nieruchomości, obronność, umowy międzynarodowe)."
+ },
+ "sekcja:dzial-i-rozdzial-2": {
+  "hash": "d73fbb867566972553ea5801536a80ecb4637b13e6b1bf22605971598c8b6ea6",
+  "opis": "Zasady udzielania zamówień: uczciwa konkurencja, równe traktowanie, efektywność, jawność, RODO, forma pisemna i język."
+ },
+ "sekcja:dzial-i-rozdzial-3": {
+  "hash": "2905347939d505996931e202e84b7d8d5e1b26e0c92cc4ab28b7b67f3614ee4b",
+  "opis": "Polityka zakupowa państwa, strategie kategorii zakupowych, plan postępowań."
+ },
+ "sekcja:dzial-i-rozdzial-4": {
+  "hash": "f551252689f06f279ad10271c5dcbfbe9695bec0633b8c835e8a04317e4d3297",
+  "opis": "Zamówienia mieszane: wybór przepisów przy zamówieniach obejmujących różne rodzaje lub działalności."
+ },
+ "sekcja:dzial-i-rozdzial-5": {
+  "hash": "75b9e3d39932edbfb825d48e900ce171c81e3b1dd1be5512b5ecb0c757e9290f",
+  "opis": "Szacowanie wartości zamówienia i konkursu, zakaz dzielenia zamówień, części, opcje, umowa ramowa, DSZ."
+ },
+ "sekcja:dzial-i-rozdzial-6": {
+  "hash": "18409dd29affcd92fa9f0871fd4f8b1ffc647b28c3407c7726b700371562136b",
+  "opis": "Zamawiający (wspólne zamówienia, centralny zamawiający, komisja przetargowa, konflikt interesów) i wykonawcy (konsorcja)."
+ },
+ "sekcja:dzial-i-rozdzial-6-oddzial-1": {
+  "hash": "7d3f97953369e28f4a420df9cf88abee3351a87404e6d7272e55f89aab076962",
+  "opis": "Zamawiający: pomocnicze działania zakupowe, wspólne zamówienia, centralny zamawiający, odpowiedzialność kierownika, komisja przetargowa, konflikt interesów."
+ },
+ "sekcja:dzial-i-rozdzial-6-oddzial-2": {
+  "hash": "25279f6e5f03b98173ed8e99536b7164ae4d381a5daa1852b0d2693e06e63bc7",
+  "opis": "Wykonawcy: kto może się ubiegać, wspólne ubieganie się (konsorcjum)."
+ },
+ "sekcja:dzial-i-rozdzial-7": {
+  "hash": "88c80c443769ee799a8a8a924bfa4619c4302dd616408e29d0d6eb343f5c64e4",
+  "opis": "Komunikacja elektroniczna zamawiającego z wykonawcami: forma ofert, podpisy, narzędzia, wyjątki, BIM."
+ },
+ "sekcja:dzial-i-rozdzial-8": {
+  "hash": "949a18ab6709382c3bae73a69c5bf1689d17ffe5c82397c2efc6fc3b0dae1c0d",
+  "opis": "Protokół postępowania, jawność i udostępnianie, przechowywanie dokumentacji, sprawozdania roczne."
+ },
+ "sekcja:dzial-ii": {
+  "hash": "ce0b8ee052e266b0442520741836f41e30e6e15b2edce5f2dd8c11eb863c476d",
+  "opis": "Zamówienia klasyczne od progów unijnych: przygotowanie, kwalifikacja wykonawców, tryby, oferty, ocena, aukcja, wybór, zakończenie postępowania."
+ },
+ "sekcja:dzial-ii-rozdzial-1": {
+  "hash": "9a6835dc28ae299f84868dba49ff91fbf265efadc7645c79a96089447ab56c46",
+  "opis": "Przygotowanie postępowania: analiza potrzeb, konsultacje, ogłoszenia, warunki zamówienia, opis przedmiotu, przedmiotowe środki dowodowe."
+ },
+ "sekcja:dzial-ii-rozdzial-1-oddzial-1": {
+  "hash": "d2b964f1e9bba8eff0216b8d9af9a6ce8cb59e4538104d57b3358b641792322e",
+  "opis": "Analiza potrzeb i wymagań, wstępne konsultacje rynkowe, udział wykonawcy w przygotowaniu postępowania."
+ },
+ "sekcja:dzial-ii-rozdzial-1-oddzial-2": {
+  "hash": "b31e866f35d6d314df4927c07c70fcd2e6ea6cf700350aa9a6a2c84a63de983f",
+  "opis": "Ogłoszenia w Dzienniku Urzędowym UE: formularze, publikacja, wstępne ogłoszenie informacyjne, zmiany."
+ },
+ "sekcja:dzial-ii-rozdzial-1-oddzial-3": {
+  "hash": "858bea287f8e0f04b6bff76c939f41c41bd5dfa6c4e9a4ecf4e8beadad33dfb4",
+  "opis": "Części zamówienia, oferty wariantowe, katalogi elektroniczne, zamówienia zastrzeżone, zatrudnienie na umowę o pracę, aspekty społeczne, wadium."
+ },
+ "sekcja:dzial-ii-rozdzial-1-oddzial-4": {
+  "hash": "ed3f25c64f030bcefa8fbc02e61e5d3e1e67a1775097f02a34c1c29723178b89",
+  "opis": "Opis przedmiotu zamówienia: CPV, zakaz wskazywania marek, dostępność dla osób niepełnosprawnych, normy, dokumentacja projektowa."
+ },
+ "sekcja:dzial-ii-rozdzial-1-oddzial-5": {
+  "hash": "dcba075d9ef547014d800907a9bf94cb5010fba4973d6dd2001a453cc9ee968c",
+  "opis": "Przedmiotowe środki dowodowe: etykiety, certyfikaty, uzupełnianie."
+ },
+ "sekcja:dzial-ii-rozdzial-2": {
+  "hash": "c691eca824d3a7e4a4f0953161e2de94f11765899cc048e3c06add54707542f4",
+  "opis": "Kwalifikacja podmiotowa: wykluczenie, warunki udziału, udostępnienie zasobów, podmiotowe środki dowodowe, JEDZ."
+ },
+ "sekcja:dzial-ii-rozdzial-2-oddzial-1": {
+  "hash": "48ac3f60e1027e2f7d393afd9e89af09b79d9d46c7d0e620480881185490c7b9",
+  "opis": "Obligatoryjne i fakultatywne podstawy wykluczenia, samooczyszczenie, okresy wykluczenia."
+ },
+ "sekcja:dzial-ii-rozdzial-2-oddzial-2": {
+  "hash": "bb9730c72a38086a44f818c5d532a0fce4bbfe197fcf0f38afa5f575bfe635ab",
+  "opis": "Warunki udziału w postępowaniu: zdolność do obrotu, uprawnienia, sytuacja ekonomiczna, zdolność techniczna lub zawodowa."
+ },
+ "sekcja:dzial-ii-rozdzial-2-oddzial-3": {
+  "hash": "0887546509260c1b0171cf8085e5a8b8d82e25ad153e21134d19c1be86f9c28a",
+  "opis": "Poleganie na zasobach innych podmiotów i odpowiedzialność podmiotu udostępniającego."
+ },
+ "sekcja:dzial-ii-rozdzial-2-oddzial-4": {
+  "hash": "156d3a03be6647d334051acd55431a712e228f0a7a0c7bb4b9275c7810f54aaa",
+  "opis": "Oświadczenia (JEDZ) i podmiotowe środki dowodowe: wezwania, uzupełnianie, certyfikat wykonawcy."
+ },
+ "sekcja:dzial-ii-rozdzial-3": {
+  "hash": "196ce2f22fea80fad0806457700eccdacf646aa03499280b4817b500ac2db3ff",
+  "opis": "Tryby udzielania zamówień od progów unijnych."
+ },
+ "sekcja:dzial-ii-rozdzial-3-oddzial-1": {
+  "hash": "633262ba691ea75aedbb9deb4828943a3ed81b9343d888a85594ac468789c528",
+  "opis": "Katalog trybów, wszczęcie postępowania, terminy."
+ },
+ "sekcja:dzial-ii-rozdzial-3-oddzial-2": {
+  "hash": "be6adf31939fd18d2f77aab74dc282c518e9b693dec5a23e15978cbc532a5215",
+  "opis": "Przetarg nieograniczony: SWZ, wyjaśnienia i zmiany, terminy składania ofert, procedura odwrócona."
+ },
+ "sekcja:dzial-ii-rozdzial-3-oddzial-3": {
+  "hash": "f0661a3b3e247997cff7605f5fc86c4ce4efe261d0cba539031f83c813d062de",
+  "opis": "Przetarg ograniczony: wnioski, selekcja, zaproszenie do ofert, terminy."
+ },
+ "sekcja:dzial-ii-rozdzial-3-oddzial-4": {
+  "hash": "ec686e4f818f4069944975db95bacd5b78cbc74fb3e02e78a13442313e86e7c7",
+  "opis": "Negocjacje z ogłoszeniem: przesłanki, opis potrzeb, oferty wstępne, negocjacje, oferty ostateczne."
+ },
+ "sekcja:dzial-ii-rozdzial-3-oddzial-5": {
+  "hash": "0d80e7d683f073e36baef1c16b71772f3be716d23387614aab3e6b1f56a7e285",
+  "opis": "Dialog konkurencyjny: przesłanki, opis potrzeb, przebieg dialogu, oferty."
+ },
+ "sekcja:dzial-ii-rozdzial-3-oddzial-6": {
+  "hash": "28b1a911be0c945ee29d9f5701a1ec92b30c9e541af26aaa0ea37ba565ccfa25",
+  "opis": "Partnerstwo innowacyjne: przesłanki, negocjacje, umowa i etapy partnerstwa."
+ },
+ "sekcja:dzial-ii-rozdzial-3-oddzial-7": {
+  "hash": "2496062b60ef9755ffe47eb7c9f689d6ea26f4f86970e64679869cfbd75b728e",
+  "opis": "Negocjacje bez ogłoszenia: przesłanki i przebieg."
+ },
+ "sekcja:dzial-ii-rozdzial-3-oddzial-8": {
+  "hash": "7b94428ba7b1db6e77731d084f560b74b872cdef1075b37f1439c1a987422bb6",
+  "opis": "Zamówienie z wolnej ręki: przesłanki, ogłoszenie o zamiarze zawarcia umowy, przebieg."
+ },
+ "sekcja:dzial-ii-rozdzial-4": {
+  "hash": "c7a1c65b2038f9ba26d5d37642d81b67f9dfc8689e43b39d199c6b10c160d217",
+  "opis": "Składanie ofert, termin związania ofertą, otwarcie ofert."
+ },
+ "sekcja:dzial-ii-rozdzial-4-oddzial-1": {
+  "hash": "41c8706acc2764850e8213db89d9664710aeaecc21acac1c7d23d3ecc557cf4c",
+  "opis": "Składanie i wycofanie ofert, termin związania ofertą."
+ },
+ "sekcja:dzial-ii-rozdzial-4-oddzial-2": {
+  "hash": "e62c72a8db2de193d660eac3f5ff12fa54cffe7cd2ab8684eacc327284c628a3",
+  "opis": "Otwarcie ofert i informacja z otwarcia."
+ },
+ "sekcja:dzial-ii-rozdzial-5": {
+  "hash": "32e48ca675f3d9871fa5f94a1da9da33320ed3c134fe6fa36aa0e39eaaa4bc50",
+  "opis": "Ocena ofert: wyjaśnienia, poprawianie omyłek, rażąco niska cena, odwrotne obciążenie VAT, odrzucenie oferty."
+ },
+ "sekcja:dzial-ii-rozdzial-6": {
+  "hash": "1b551b0e045776df64a263be824ac31a8d5c6e4f03d6814a60910e9ff6d1dfc5",
+  "opis": "Aukcja elektroniczna: przesłanki, przebieg, zamknięcie."
+ },
+ "sekcja:dzial-ii-rozdzial-7": {
+  "hash": "bce294fb63dac24408ffec126e0f3a0dbb6630497629173ed47f2559c46a023f",
+  "opis": "Wybór najkorzystniejszej oferty: kryteria oceny, cena jako kryterium, koszty cyklu życia, oferty równorzędne, zawiadomienia."
+ },
+ "sekcja:dzial-ii-rozdzial-8": {
+  "hash": "44d0df7cead8646f0cb237c45b678ee132fb8087c47d26e1827aebedb74225f7",
+  "opis": "Zakończenie postępowania: unieważnienie, zwrot kosztów, termin zawarcia umowy (standstill), ogłoszenie o udzieleniu zamówienia."
+ },
+ "sekcja:dzial-iii": {
+  "hash": "bf980e32ceca8359babe8a026a046eae045aefc02ba384ca99e4298ff6dfa8c8",
+  "opis": "Zamówienia klasyczne poniżej progów unijnych: ogłoszenia w BZP, kwalifikacja, tryb podstawowy i inne tryby, wybór oferty."
+ },
+ "sekcja:dzial-iii-rozdzial-1": {
+  "hash": "5a2517de5d358c225a302454806640249fa68b250eef6277ff68684f77adbd41",
+  "opis": "Zakres stosowania przepisów działu II poniżej progów unijnych."
+ },
+ "sekcja:dzial-iii-rozdzial-2": {
+  "hash": "fe58d2607761f5306172d2b00e43b3324d1fc4e5ef514ff5e685a730a457b1f3",
+  "opis": "Ogłoszenia w Biuletynie Zamówień Publicznych."
+ },
+ "sekcja:dzial-iii-rozdzial-3": {
+  "hash": "4701f748ffc1c2ec87144051891635b4b1f801d928f2998a731e7c65af467bdf",
+  "opis": "Podmiotowe środki dowodowe i oświadczenia poniżej progów unijnych."
+ },
+ "sekcja:dzial-iii-rozdzial-4": {
+  "hash": "93267fd174f4c2d95aefdc355e3287ad517078c255ebba16c42236618ce625a8",
+  "opis": "Tryby poniżej progów: tryb podstawowy, partnerstwo innowacyjne, negocjacje bez ogłoszenia, wolna ręka."
+ },
+ "sekcja:dzial-iii-rozdzial-4-oddzial-1": {
+  "hash": "2a10fcd6cdb48a6bce48bc9c14315a94a9469713dd2dfc67bd00fbff7e812f37",
+  "opis": "Tryb podstawowy (bez negocjacji, z możliwością negocjacji, z obowiązkowymi negocjacjami): SWZ, terminy, negocjacje, oferty dodatkowe."
+ },
+ "sekcja:dzial-iii-rozdzial-4-oddzial-2": {
+  "hash": "f226f6d05afea0d3ff349a61c184e2b32b1ade580e21775ea354d1bb2e0da1eb",
+  "opis": "Partnerstwo innowacyjne poniżej progów unijnych."
+ },
+ "sekcja:dzial-iii-rozdzial-4-oddzial-3": {
+  "hash": "06acc0781cea2fea93e53e8a9d97188d330b7a80dea43aaf99f96be3ea054307",
+  "opis": "Negocjacje bez ogłoszenia poniżej progów unijnych."
+ },
+ "sekcja:dzial-iii-rozdzial-4-oddzial-4": {
+  "hash": "2d613e5a069987f0889cc9037f207265795aea1930013e74d2d18deb36adc943",
+  "opis": "Zamówienie z wolnej ręki poniżej progów unijnych."
+ },
+ "sekcja:dzial-iii-rozdzial-5": {
+  "hash": "bf1fd1548a26ef010bad8b82540a3f27a5d65a6d950aadb225dfde117a68b625",
+  "opis": "Termin związania ofertą, termin zawarcia umowy, ogłoszenie o wyniku, unieważnienie poniżej progów."
+ },
+ "sekcja:dzial-iv": {
+  "hash": "6e8db8e46dc9ca013b2931f22c162a7147b20d30040402b066713da1e9f38052",
+  "opis": "Szczególne instrumenty: umowa ramowa, dynamiczny system zakupów, konkurs, usługi społeczne."
+ },
+ "sekcja:dzial-iv-rozdzial-1": {
+  "hash": "d815d93706dabf934a51dc9e2b13440166db34f239fa155f5541d6058caa6865",
+  "opis": "Umowa ramowa: zawarcie, okres, udzielanie zamówień wykonawczych."
+ },
+ "sekcja:dzial-iv-rozdzial-2": {
+  "hash": "b67e15f3190caba974095428f956b71dc1527b3834af68658aa155766aa53f61",
+  "opis": "Dynamiczny system zakupów: ustanowienie, dopuszczanie wykonawców, zamówienia."
+ },
+ "sekcja:dzial-iv-rozdzial-3": {
+  "hash": "8615ce02ea18db9ceba3a44b2c8a66b43e72aad6b4143ba5326da9db5e1ce347",
+  "opis": "Konkurs: zasady, regulamin, sąd konkursowy, procedury, zakończenie."
+ },
+ "sekcja:dzial-iv-rozdzial-3-oddzial-1": {
+  "hash": "e8ffd9170e29bbd95b32dfdb942ff4f62f0449dc251c82fa18d77e4c5dd0229c",
+  "opis": "Konkurs: cel, nagrody, rodzaje, anonimowość, uczestnicy."
+ },
+ "sekcja:dzial-iv-rozdzial-3-oddzial-2": {
+  "hash": "47a7a17212e0fd27a835d235e993141e40d635f30b12742303bbfcac28df740a",
+  "opis": "Regulamin konkursu."
+ },
+ "sekcja:dzial-iv-rozdzial-3-oddzial-3": {
+  "hash": "79a22d32755e67dea41a544c79f833c90ba41aa44a4af76eee8eb4fe5f3e61d8",
+  "opis": "Sąd konkursowy: skład, zadania, nadzór."
+ },
+ "sekcja:dzial-iv-rozdzial-3-oddzial-4": {
+  "hash": "7f2d4575e2b97c52a9811b12d347662ba06c451ed8d3ac2c27fc96e9d1efbbc9",
+  "opis": "Konkurs nieograniczony i ograniczony: wszczęcie, terminy, ocena prac, rozstrzygnięcie."
+ },
+ "sekcja:dzial-iv-rozdzial-3-oddzial-5": {
+  "hash": "cb585c7905d3bb42c7774ce952caa37b58a32ffe2cc2acf8839edb9e09d831df",
+  "opis": "Zakończenie konkursu: wyniki, unieważnienie, negocjacje z autorem, dokumentacja."
+ },
+ "sekcja:dzial-iv-rozdzial-4": {
+  "hash": "b5b643bb937321267b13da01ea5a34c3bad1b88853512f8d87e8eeb85339e44e",
+  "opis": "Zamówienia na usługi społeczne i inne szczególne usługi."
+ },
+ "sekcja:dzial-v": {
+  "hash": "c604151cd07d70dded053a5df5bbfcdaa950bc14715106c48fa6a0f24a0ac0c7",
+  "opis": "Zamówienia sektorowe: wyłączenia, ogłoszenia, system kwalifikowania, tryby, instrumenty, uprawnienia."
+ },
+ "sekcja:dzial-v-rozdzial-1": {
+  "hash": "52b879e215dd8ee7ca48b5a4ccffb10067068a5435a3a49e98d8d7331fb1837e",
+  "opis": "Zakres stosowania i wyłączenia zamówień sektorowych."
+ },
+ "sekcja:dzial-v-rozdzial-2": {
+  "hash": "1524db6e1c03177dc48c1d086bc26d304120e25163f12c0cd2799f80b7913994",
+  "opis": "Okresowe ogłoszenie informacyjne."
+ },
+ "sekcja:dzial-v-rozdzial-3": {
+  "hash": "fbd42c8d71a65358ab63ee636cfabd9c2a15432fdfb9417fa6e86ae35f3b71ac",
+  "opis": "System kwalifikowania wykonawców."
+ },
+ "sekcja:dzial-v-rozdzial-4": {
+  "hash": "659e6f2f8ff00ed8fe14570afd07058125dd04e5be3f8cc7526797c61a04dc8d",
+  "opis": "Tryby udzielania zamówień sektorowych."
+ },
+ "sekcja:dzial-v-rozdzial-5": {
+  "hash": "0bf5f530223c51315847cf5deafe00ab845e21daced353bc92754d501487ab7e",
+  "opis": "Umowa ramowa, dynamiczny system zakupów i usługi społeczne w zamówieniach sektorowych."
+ },
+ "sekcja:dzial-v-rozdzial-6": {
+  "hash": "c186dfda074479bc048bff23d11efeb232eb1e7d8b3c867852c1292c21f9cc2b",
+  "opis": "Odrzucenie ofert z produktami z państw trzecich; wniosek o wyłączenie działalności podlegającej konkurencji."
+ },
+ "sekcja:dzial-vi": {
+  "hash": "8b5ac28f1bdc45f7c605cd33432c98ecf65069c06632025917fc180893b56b5d",
+  "opis": "Zamówienia w dziedzinach obronności i bezpieczeństwa."
+ },
+ "sekcja:dzial-vi-rozdzial-1": {
+  "hash": "c8be52ef0f88c6dd76ae9579da601d67d5c38adeeef1509188479c7605eca8e4",
+  "opis": "Zakres stosowania przepisów o zamówieniach obronnych."
+ },
+ "sekcja:dzial-vi-rozdzial-2": {
+  "hash": "aeec155e455953d7d2d04ebfcd7b96015d36dcb7a73585b42bd1464aa5c46d8f",
+  "opis": "Postępowanie w zamówieniach obronnych: ogłoszenia, opis przedmiotu, wykonawcy, wykluczenie, bezpieczeństwo informacji i dostaw, podwykonawstwo."
+ },
+ "sekcja:dzial-vi-rozdzial-3": {
+  "hash": "666b9d048dba08c932be815c9c31d88b82460737d29bc2747819081f02a4dd7d",
+  "opis": "Tryby zamówień obronnych, kryteria oceny, unieważnienie, zaliczki, zawarcie umowy."
+ },
+ "sekcja:dzial-vi-rozdzial-4": {
+  "hash": "d5650e359836ab7ed79a4b4f391ce9195648fa081489b8bd491ecb1c840ddf65",
+  "opis": "Umowa ramowa w zamówieniach obronnych."
+ },
+ "sekcja:dzial-vi-rozdzial-5": {
+  "hash": "b4c8e0c5cde5bb95bfc02949183d997f8c68d6e2e042ccfd33391f45f9bc15da",
+  "opis": "Wymagania w zakresie podwykonawstwa w zamówieniach obronnych."
+ },
+ "sekcja:dzial-vii": {
+  "hash": "38c2e91fc014986520892ba9919d9e55f3c08d588fa7bf85ac555bb2fffd1c30",
+  "opis": "Umowa w sprawie zamówienia publicznego: treść, klauzule niedozwolone, waloryzacja, zabezpieczenie, zmiana, odstąpienie, unieważnienie, podwykonawstwo."
+ },
+ "sekcja:dzial-vii-rozdzial-1": {
+  "hash": "add330b20d3b6e016ce9800ee65a79a6dd197499aa56bea7277113313fe75d05",
+  "opis": "Przepisy ogólne o umowie: forma, klauzule niedozwolone, okres, treść, waloryzacja, opcje, zaliczki, raport z realizacji."
+ },
+ "sekcja:dzial-vii-rozdzial-2": {
+  "hash": "aebf25f25dd4ca7509e19c96f91f1a566be4e4cdf9083f06fff9525fcc58c805",
+  "opis": "Zabezpieczenie należytego wykonania umowy: formy, wysokość, zwrot."
+ },
+ "sekcja:dzial-vii-rozdzial-3": {
+  "hash": "fad574f5f375af329524c180c34ee53059d04496fd0b2e765c2e8398babf2349",
+  "opis": "Zmiana umowy: istotna zmiana i zmiany dopuszczalne."
+ },
+ "sekcja:dzial-vii-rozdzial-4": {
+  "hash": "cc55d1e7624d76f63d0b5373260dc5f6663e951f9220cc01a66082e246f033cb",
+  "opis": "Odstąpienie od umowy, unieważnienie umowy i jej zmiany."
+ },
+ "sekcja:dzial-vii-rozdzial-5": {
+  "hash": "c5002ba59ed9d5bd8664fdf121b565e4a3a2884400ed3f55af7ff8176f82af36",
+  "opis": "Podwykonawstwo: umowy o podwykonawstwo, zapłata podwykonawcom."
+ },
+ "sekcja:dzial-viii": {
+  "hash": "60ff5ee2e3a12ce46fc3c58b7505ac9926651091d47104c479f2718afbd199b9",
+  "opis": "Organy: Prezes Urzędu Zamówień Publicznych, Krajowa Izba Odwoławcza, Komitet do spraw Kontroli, Rada Zamówień Publicznych."
+ },
+ "sekcja:dzial-viii-rozdzial-1": {
+  "hash": "7abd2ad4a93c326a0a25f1863edf14113c407e2d5c91a37499b286942c5de22f",
+  "opis": "Prezes Urzędu Zamówień Publicznych: powołanie, zadania, opinie, wiceprezesi."
+ },
+ "sekcja:dzial-viii-rozdzial-2": {
+  "hash": "7ef7a3a56f20d9b8f57c803145752c8df401017efa0bc64656226f92a65f1811",
+  "opis": "Krajowa Izba Odwoławcza: ustrój, członkowie, zasady działania."
+ },
+ "sekcja:dzial-viii-rozdzial-2-oddzial-1": {
+  "hash": "4f81d4e6b43d572165bc0192a020c37687eed4a90aede40f050634fe06d30c36",
+  "opis": "Zadania i ustrój KIO: członkowie, organy, wynagrodzenie, odpowiedzialność dyscyplinarna."
+ },
+ "sekcja:dzial-viii-rozdzial-2-oddzial-2": {
+  "hash": "545dc4e61b7631aab55efb2373c2a7cc0d175673d34dc66ce1300f6103fcfa43",
+  "opis": "Zasady działania KIO: składy orzekające, przydział spraw, wyłączenie członków."
+ },
+ "sekcja:dzial-viii-rozdzial-3": {
+  "hash": "16db5470637b036c495dc79c3e5351236be7df4e18b8252153f6e12ef63cc55d",
+  "opis": "Komitet do spraw Kontroli w Zamówieniach Publicznych."
+ },
+ "sekcja:dzial-viii-rozdzial-4": {
+  "hash": "bdd3b2c7532f268c4faa4314eb18d53805e15745c0f9bdd8d37270548e7682d2",
+  "opis": "Rada Zamówień Publicznych."
+ },
+ "sekcja:dzial-ix": {
+  "hash": "4f14ffd743523bbf89204c867eef72e43b2961989d1f995883021715e4648e64",
+  "opis": "Środki ochrony prawnej: odwołanie do KIO, postępowanie odwoławcze, skarga do sądu zamówień publicznych."
+ },
+ "sekcja:dzial-ix-rozdzial-1": {
+  "hash": "a7eca3e33042527bc9e191f9980e13e184bd39731b72d16622432b108c5e25b7",
+  "opis": "Kto może korzystać ze środków ochrony prawnej."
+ },
+ "sekcja:dzial-ix-rozdzial-2": {
+  "hash": "8229ed3b105bca99e224313b2ed5902c76470b9b567c827b4998182098dc0f1a",
+  "opis": "Postępowanie odwoławcze przed KIO."
+ },
+ "sekcja:dzial-ix-rozdzial-2-oddzial-1": {
+  "hash": "9d363f9b6373b2bf99de9e1613641ef10daadd4ccbf054d868360ace1663e59d",
+  "opis": "Przepisy ogólne postępowania odwoławczego: język, pisma, zdalne rozprawy, terminy, pełnomocnicy."
+ },
+ "sekcja:dzial-ix-rozdzial-2-oddzial-2": {
+  "hash": "5fbf75cd017bdaa84601b6812b1ad2330921dce82eb14b93765ff285adccb879",
+  "opis": "Odwołanie: przedmiot, terminy, treść, wpis, braki, zwrot, cofnięcie, odpowiedź zamawiającego."
+ },
+ "sekcja:dzial-ix-rozdzial-2-oddzial-3": {
+  "hash": "b9b7a72a6e76a6d60b9063251b769e90c1d8db209deb3ea33621a78fbd33118b",
+  "opis": "Uwzględnienie odwołania przez zamawiającego i sprzeciw."
+ },
+ "sekcja:dzial-ix-rozdzial-2-oddzial-4": {
+  "hash": "d416ec6b4365977c95d30e552e4a77155a0d5f53212db04636d347411d3b3f88",
+  "opis": "Przystąpienie do postępowania odwoławczego i opozycja."
+ },
+ "sekcja:dzial-ix-rozdzial-2-oddzial-5": {
+  "hash": "f349490bddaf8fb43d14116a9331b10ba56747e9e83ff8497164231699c9f268",
+  "opis": "Odrzucenie odwołania."
+ },
+ "sekcja:dzial-ix-rozdzial-2-oddzial-6": {
+  "hash": "a59f8eb614b2977df65fd56f9876cdfaf806baf938b1e0fc82ae9a685c1441e6",
+  "opis": "Dowody w postępowaniu odwoławczym, ciężar dowodu rażąco niskiej ceny."
+ },
+ "sekcja:dzial-ix-rozdzial-2-oddzial-7": {
+  "hash": "b8d42b2fa3377291e733bbce1847d499ffad6f93e30663335148686d8eff29f6",
+  "opis": "Rozpoznanie odwołania: termin, jawność, informacje niejawne."
+ },
+ "sekcja:dzial-ix-rozdzial-2-oddzial-8": {
+  "hash": "94dcffbb431ff7babd34699917d5e7c4c21f8ba44243b382f2eca0786d36ad84",
+  "opis": "Rozprawa i posiedzenie przed KIO."
+ },
+ "sekcja:dzial-ix-rozdzial-2-oddzial-9": {
+  "hash": "188532c466a6ae0b5e6d89622f8de15f0cbe9235737441067ebe12f7a5a374f8",
+  "opis": "Orzeczenia KIO: wyrok, uzasadnienie, kary finansowe, umorzenie."
+ },
+ "sekcja:dzial-ix-rozdzial-2-oddzial-10": {
+  "hash": "82a8b565ad7da31e7c3b934f578b937884339ddb0a07e3623387fc5228c3e945",
+  "opis": "Protokół posiedzenia KIO."
+ },
+ "sekcja:dzial-ix-rozdzial-2-oddzial-11": {
+  "hash": "c48d421c3d43e105b4f6dcd92f5195611607cf464c05084206b03012770cdad4",
+  "opis": "Koszty postępowania odwoławczego."
+ },
+ "sekcja:dzial-ix-rozdzial-2-oddzial-12": {
+  "hash": "0d08a402f22e4a3e27fc1d09d18afd9471d3712aeeaabf1c21363c140e31ae45",
+  "opis": "Zakaz zawarcia umowy po wniesieniu odwołania i jego uchylenie."
+ },
+ "sekcja:dzial-ix-rozdzial-3": {
+  "hash": "4c3bb998cc207968511c4f34c826460e647f663cbb53b928e4381c78ab18cf93",
+  "opis": "Postępowanie skargowe przed sądem zamówień publicznych i skarga kasacyjna."
+ },
+ "sekcja:dzial-x": {
+  "hash": "0a9402b19ea8b834dc0bac035df743c8161e5ea1fc67cc679081df0584f18e94",
+  "opis": "Pozasądowe rozwiązywanie sporów: mediacja, Sąd Polubowny przy Prokuratorii Generalnej."
+ },
+ "sekcja:dzial-xi": {
+  "hash": "546de06c4e281f0a70607a8a7d556bd8242f2701d6e700dfa84203c8d649bac5",
+  "opis": "Kontrola udzielania zamówień: organy kontroli, kontrola doraźna i uprzednia Prezesa Urzędu."
+ },
+ "sekcja:dzial-xi-rozdzial-1": {
+  "hash": "72163a5210f9f7a2da7cdc9e172500a15f3043e626870c6c9fda651158a71472",
+  "opis": "Przepisy ogólne o kontroli: organy, analiza ryzyka, kwestionariusz, publikacja wyników."
+ },
+ "sekcja:dzial-xi-rozdzial-2": {
+  "hash": "d228ccf69407328c65dc8dfdf3245dafeba8a71e0a9220f6a9bcdaf2e8935463",
+  "opis": "Kontrola Prezesa Urzędu."
+ },
+ "sekcja:dzial-xi-rozdzial-2-oddzial-1": {
+  "hash": "b66e19d9cfd6964d2cb6ff987e72b3313f8b98c7c8c57bde4cfdcdd30195b8b3",
+  "opis": "Przepisy ogólne o kontroli Prezesa Urzędu."
+ },
+ "sekcja:dzial-xi-rozdzial-2-oddzial-2": {
+  "hash": "954203a11435c6cf1e34bc79314f38e48a2bc078051b66c11525738aa791b3b3",
+  "opis": "Kontrola doraźna."
+ },
+ "sekcja:dzial-xi-rozdzial-2-oddzial-3": {
+  "hash": "9c239f432ebf26870af2c0e20bc41bbb16d16b4ed4f5ca0a5883e0f008842933",
+  "opis": "Kontrola uprzednia."
+ },
+ "sekcja:dzial-xia": {
+  "hash": "2745a2560a647c046e7b925ebbc81bd1d36a5af2bb10808c207dd8075b96a8f8",
+  "opis": "Subsydia zagraniczne zakłócające rynek wewnętrzny w zamówieniach (rozporządzenie UE 2022/2560): uprawnienia Prezesa Urzędu."
+ },
+ "sekcja:dzial-xii": {
+  "hash": "6a9a4aa3364bc808f7e00fd1c5e25bc9f86afab28951f5a771b3661c599f9d80",
+  "opis": "Kary pieniężne nakładane na zamawiających przez Prezesa Urzędu."
+ },
+ "sekcja:dzial-xiii": {
+  "hash": "f78e6d42cb78679259506a5b7e6722ff504adb85501786992450f3916c48f815",
+  "opis": "Przepis końcowy: wejście w życie."
+ }
+}
