@@ -36,12 +36,13 @@ def canon(num):
 
 
 def norm_id(s):
-    """Przyjmuje: art-5a, 'Art. 5a', 5a, 39¹, 39^1, art-39-1."""
+    """Przyjmuje: art-5a, 'Art. 5a', 5a, 39¹, 39^1, art-39-1, '§ 12', par-12."""
+    par = s.strip().lower().startswith(("§", "par"))
     s = canon(s.lower().replace("^", "-").replace("(", "-").replace(")", ""))
     m = re.search(r"(\d+[a-z]*(?:-\d+)?)", s)
     if not m:
         raise SystemExit(f"Nie rozumiem numeru artykułu: {s!r}")
-    return f"art-{m.group(1)}"
+    return f"{'par' if par else 'art'}-{m.group(1)}"
 
 
 def load(slug):
@@ -51,9 +52,10 @@ def load(slug):
     dane = json.loads((folder / "_dane.json").read_text("utf-8"))
     text = (folder / "tekst.md").read_text("utf-8")
     blocks = {}
-    for m in re.finditer(r"^## Art\. (\S+)\n(.*?)(?=^## Art\. |\Z)", text, re.S | re.M):
-        first = re.match(rf"\d+[a-z]*[{SUPCH}]*", m.group(1))  # „164–179” (zwinięty zakres) -> art-164
-        blocks[f"art-{canon(first.group(0))}"] = f"## Art. {m.group(1)}\n{m.group(2).rstrip()}\n"
+    for m in re.finditer(r"^## (Art\.|§) (\S+)\n(.*?)(?=^## (?:Art\.|§) |\Z)", text, re.S | re.M):
+        first = re.match(rf"\d+[a-z]*[{SUPCH}]*", m.group(2))  # „164–179” (zwinięty zakres) -> art-164
+        prefix = "par" if m.group(1) == "§" else "art"
+        blocks[f"{prefix}-{canon(first.group(0))}"] = f"## {m.group(1)} {m.group(2)}\n{m.group(3).rstrip()}\n"
     return dane, blocks
 
 
@@ -66,6 +68,9 @@ def resolve_id(dane, blocks, i):
     """Numer z zwiniętego zakresu uchylonych artykułów (np. art-170 w „Art. 164–179”) -> id bloku."""
     if i in blocks:
         return i
+    other = ("par-" + i[4:]) if i.startswith("art-") else ("art-" + i[4:])
+    if other in blocks:  # „12” w rozporządzeniu to § 12
+        return other
     m = re.fullmatch(r"art-(\d+)", i)
     if m:
         n = int(m.group(1))

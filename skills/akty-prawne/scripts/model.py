@@ -12,7 +12,7 @@ class ImportError_(Exception):
 
 
 def clean(s):
-    return re.sub(r"\s+", " ", s.replace("\xa0", " ").replace("\xad", "")).strip()
+    return re.sub(r"\s+", " ", s.replace("\xa0", " ").replace("\xad", "").replace("\ufeff", "")).strip()
 
 
 def sha(s):
@@ -55,6 +55,9 @@ def render(node, depth, out, top=False):
     label = node["label"]
     first = not top
     for kind, val in node["items"]:
+        if kind == "tab":
+            out.extend([""] + val.splitlines() + [""])  # tabela Markdown bez wcięcia
+            continue
         if kind == "t":
             if not val:
                 continue
@@ -77,7 +80,7 @@ def article_md(a, sections):
     lines = []
     render(a["root"], 0, lines, top=True)
     a["body"] = "\n".join(lines)
-    md = f"## Art. {a['num']}\n\n"
+    md = f"## {'§' if a.get('jednostka') == 'par' else 'Art.'} {a['num']}\n\n"
     if a["path"]:
         md += "Położenie: " + " › ".join(
             f"{sections[s]['label']}" + (f" {sections[s]['tytul']}" if sections[s]["tytul"] else "")
@@ -116,7 +119,7 @@ SUB_RE = re.compile(
     r"(?:\s*(?:,|i|oraz|lub|albo)\s*(?!arts?\b)[\w\-–]+)*)+")
 CHAIN_RE = re.compile(rf"^\s*(?:,|i|oraz|lub|albo)\s*arts?\.\s*{RNG}(?:\s*(?:,|i|oraz|lub|albo)\s*{RNG})*")
 EXT_RE = re.compile(
-    r"^\s*,?\s*(?P<self>niniejszej\s+|tej\s+)?(?P<k>ustawy|rozporządzenia|dyrektywy|kodeksu|konstytucji|decyzji|traktatu)\b(?P<rest>.{0,60})",
+    r"^\s*,?\s*(?P<self>niniejszej\s+|niniejszego\s+|tej\s+)?(?P<k>ustawy|rozporządzenia|dyrektywy|kodeksu|konstytucji|decyzji|traktatu)\b(?P<rest>.{0,60})",
     re.I | re.S)
 AMEND_RE = re.compile(r"^(?:\d+\.\s*)?(?:W|w|Do)\s+(?:ustawie|rozporządzeniu|[Kk]odeksie)")
 OTHER_CODE = {"cywilnego", "pracy", "karnego", "rodzinnego", "postępowania", "spółek", "morskiego", "wykroczeń",
@@ -134,68 +137,83 @@ def own_code_rest(title):
     return clean(m.group(1)).lower() if m else None
 
 
-def extract_refs(body, ids, own_rest=None, collapsed=()):
+PAR_REF_RE = re.compile(rf"§§?\s*(?P<l>{RNG}(?:\s*(?:,|i|oraz|lub|albo)\s*{RNG})*)")
+SUB_NOPAR_RE = re.compile(
+    r"^(?:\s*(?:,|i|oraz|lub|albo)?\s*(?:ust\.|ustęp\w*|pkt|lit\.|zdani\w+)\s*(?!arts?\b)[\w\-–]+"
+    r"(?:\s*(?:,|i|oraz|lub|albo)\s*(?!arts?\b)[\w\-–]+)*)+")
+CHAIN_PAR_RE = re.compile(rf"^\s*(?:,|i|oraz|lub|albo)\s*§§?\s*{RNG}(?:\s*(?:,|i|oraz|lub|albo)\s*{RNG})*")
+
+
+def extract_refs(body, ids, own_rest=None, collapsed=(), unit="art"):
     """Zwraca (wewnętrzne_id, zewnętrzne_opisy, nierozwiązane, długie_zakresy).
-    collapsed: [(od, do, id)] — zwinięte zakresy uchylonych artykułów („Art. 164–179. (uchylone)”)."""
+    collapsed: [(od, do, id)] — zwinięte zakresy uchylonych artykułów („Art. 164–179. (uchylone)”).
+    unit: "art" (ustawa) albo "par" (rozporządzenie: wewnętrzne są „§ N”, a „art. N” wskazuje inny akt)."""
     amend = bool(AMEND_RE.match(body))
     internal, external, missing, ranges = [], [], [], []
-    for m in ART_RE.finditer(body):
-        rest = body[m.end(): m.end() + 300]
-        sm = SUB_RE.match(rest)
-        tail = rest[sm.end():] if sm else rest
-        while True:  # „art. 29 ust. 4a, art. 29a ust. 1 i art. 98 ust. 1 tej ustawy”: wspólne określenie aktu
-            cm = CHAIN_RE.match(tail)
-            if not cm:
-                break
-            tail = tail[cm.end():]
-            sm2 = SUB_RE.match(tail)
-            if sm2:
-                tail = tail[sm2.end():]
-        em = EXT_RE.match(tail)
-        is_self = bool(em and em.group("self"))
-        if is_self and em.group("self").strip().lower() == "tej":
-            # „tej ustawy” po wcześniej wymienionej w tym samym ustępie ustawie z dnia … dotyczy tamtego aktu
-            line = body[body.rfind("\n", 0, m.start()) + 1: m.start()]
-            if re.search(r"ustawy z dnia|rozporządzenia", line):
-                is_self = False
-        if em and own_rest and em.group("k").lower() == "kodeksu" and not is_self:
-            nxt = clean(em.group("rest")).lower()
-            if nxt.startswith(own_rest):
-                is_self = True
-            else:
-                w = re.match(r"\w+", nxt)
-                if not (w and w.group(0) in OTHER_CODE):
-                    is_self = True
-        toks = re.split(r"\s*(?:,|\bi\b|\boraz\b|\blub\b|\balbo\b)\s*", m.group("l"))
-        is_ext = (bool(em) and not is_self) or (amend and not is_self)
-        if is_ext:
-            ref_text = clean(body[m.start(): m.end() + (sm.end() if sm else 0)])
-            snip = re.match(r"\s*,?\s*ustawy z dnia [^,;()\n]{5,120}", tail)
-            what = clean(snip.group(0)).lstrip(", ") if snip else re.split(r"[;\n]", tail.strip())[0][:70]
-            if em and em.group("self") and em.group("self").strip().lower() == "tej":
+    if unit == "par":
+        specs = [(PAR_REF_RE, SUB_NOPAR_RE, CHAIN_PAR_RE, "par", False, "§"),
+                 (ART_RE, SUB_RE, CHAIN_RE, "art", True, "art.")]
+    else:
+        specs = [(ART_RE, SUB_RE, CHAIN_RE, "art", False, "art.")]
+    for rx, sub_re, chain_re, prefix, force_ext, word in specs:
+        for m in rx.finditer(body):
+            rest = body[m.end(): m.end() + 300]
+            sm = sub_re.match(rest)
+            tail = rest[sm.end():] if sm else rest
+            while True:  # „art. 29 ust. 4a, art. 29a ust. 1 i art. 98 ust. 1 tej ustawy”: wspólne określenie aktu
+                cm = chain_re.match(tail)
+                if not cm:
+                    break
+                tail = tail[cm.end():]
+                sm2 = sub_re.match(tail)
+                if sm2:
+                    tail = tail[sm2.end():]
+            em = EXT_RE.match(tail)
+            is_self = bool(em and em.group("self"))
+            if is_self and em.group("self").strip().lower() == "tej":
+                # „tej ustawy” po wcześniej wymienionej w tym samym ustępie ustawie z dnia … dotyczy tamtego aktu
                 line = body[body.rfind("\n", 0, m.start()) + 1: m.start()]
-                acts = re.findall(r"ustawy z dnia [^,;()\n]{5,120}", line)
-                if acts:
-                    what = clean(acts[-1]) + " (dalej: „tej ustawy”)"
-            external.append(f"{ref_text} {what}".strip())
-            continue
-        for t in toks:
-            r = re.split(r"\s*[–\-]\s*", t)
-            if len(r) == 2:
-                lo, hi = key(r[0]), key(r[1])
-                hit = [i for i in ids if lo <= key(i[4:]) <= hi]
-                if len(hit) > MAX_RANGE:
-                    ranges.append(f"art. {t}")
+                if re.search(r"ustawy z dnia|rozporządzenia", line):
+                    is_self = False
+            if em and own_rest and em.group("k").lower() == "kodeksu" and not is_self:
+                nxt = clean(em.group("rest")).lower()
+                if nxt.startswith(own_rest):
+                    is_self = True
                 else:
-                    internal += hit
-                if not hit:
-                    missing.append(t)
-            else:
-                tid = f"art-{canon(r[0])}"
-                if tid not in ids:
-                    n = key(r[0])
-                    tid = next((cid for lo, hi, cid in collapsed if lo <= n[0] <= hi and n[1:] == ("", 0)), tid)
-                (internal if tid in ids else missing).append(tid if tid in ids else r[0])
+                    w = re.match(r"\w+", nxt)
+                    if not (w and w.group(0) in OTHER_CODE):
+                        is_self = True
+            toks = re.split(r"\s*(?:,|\bi\b|\boraz\b|\blub\b|\balbo\b)\s*", m.group("l"))
+            is_ext = force_ext or (bool(em) and not is_self) or (amend and not is_self)
+            if is_ext:
+                ref_text = clean(body[m.start(): m.end() + (sm.end() if sm else 0)])
+                snip = re.match(r"\s*,?\s*ustawy z dnia [^,;()\n]{5,120}", tail)
+                what = clean(snip.group(0)).lstrip(", ") if snip else re.split(r"[;\n]", tail.strip())[0][:70]
+                if em and em.group("self") and em.group("self").strip().lower() == "tej":
+                    line = body[body.rfind("\n", 0, m.start()) + 1: m.start()]
+                    acts = re.findall(r"ustawy z dnia [^,;()\n]{5,120}", line)
+                    if acts:
+                        what = clean(acts[-1]) + " (dalej: „tej ustawy”)"
+                external.append(f"{ref_text} {what}".strip())
+                continue
+            own = [i for i in ids if i.startswith(prefix + "-")]
+            for t in toks:
+                r = re.split(r"\s*[–\-]\s*", t)
+                if len(r) == 2:
+                    lo, hi = key(r[0]), key(r[1])
+                    hit = [i for i in own if lo <= key(i[len(prefix) + 1:]) <= hi]
+                    if len(hit) > MAX_RANGE:
+                        ranges.append(f"{word} {t}")
+                    else:
+                        internal += hit
+                    if not hit:
+                        missing.append(t)
+                else:
+                    tid = f"{prefix}-{canon(r[0])}"
+                    if tid not in ids:
+                        n = key(r[0])
+                        tid = next((cid for lo, hi, cid in collapsed if lo <= n[0] <= hi and n[1:] == ("", 0)), tid)
+                    (internal if tid in ids else missing).append(tid if tid in ids else r[0])
     seen, uniq = set(), []
     for i in internal:
         if i not in seen:

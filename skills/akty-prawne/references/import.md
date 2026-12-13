@@ -31,11 +31,11 @@ Uruchom import ponownie z tym samym `--slug`. Teksty i odwołania zostaną nadpi
 
 ## Numeracja
 
-Identyfikator artykułu to `art-` i numer: `art-5a`; indeks górny (Art. 39¹) zapisuje się jako `art-39-1`. Zwinięty zakres uchylonych artykułów („Art. 164–179. (uchylone)”) jest jednym blokiem pod pierwszym numerem; `get_article.py` znajduje go także po numerach z wnętrza zakresu.
+Identyfikator artykułu to `art-` i numer: `art-5a`; w rozporządzeniach z paragrafami jako jednostką główną `par-` i numer (`par-12`, nagłówek `## § 12`), a `get_article.py` przyjmuje też „§ 12”; indeks górny (Art. 39¹) zapisuje się jako `art-39-1`. Zwinięty zakres uchylonych artykułów („Art. 164–179. (uchylone)”) jest jednym blokiem pod pierwszym numerem; `get_article.py` znajduje go także po numerach z wnętrza zakresu.
 
 ## Znane ograniczenia
 
-- Nieobsługiwane jeszcze: tabele i rozporządzenia z paragrafami jako jednostką główną (`§` zamiast `Art.`). Importer zgłosi to błędem albo ostrzeżeniem, nie pominie po cichu. Rozbudowę rób na konkretnym akcie, na którym widać strukturę.
-- Parser PDF opiera się na układzie oficjalnych PDF-ów Dz.U. (tekst 10 pt, przypisy 6 pt, pogrubione nagłówki artykułów). Przy innym układzie sprawdź uwagi parsera i raport porównania. Wyrazy przeniesione dywizem są łączone według słownika z tekstu wzorcowego; przypadki bez potwierdzenia są wypisane w uwagach.
+- Tabele są zapisywane jako tabele Markdown w miejscu, w którym stoją w tekście. Komórka scalona z sąsiednią ma treść „(scalona)”. Tabela przechodząca na następną stronę daje dwie tabele, a wzory z indeksami dolnymi tracą formatowanie (np. „Af,C”). Przy pytaniach o wartości z tabel porównaj je z PDF-em w ISAP.
+- Parser PDF opiera się na układzie oficjalnych PDF-ów Dz.U. (tekst 10 pt, przypisy 6 pt, pogrubione nagłówki artykułów). Przy innym układzie sprawdź uwagi parsera i raport porównania. Wyrazy przeniesione dywizem są łączone według słownika z tekstu wzorcowego (a bez niego według wyrazów z tego samego PDF-u); przypadki bez potwierdzenia są wypisane w uwagach.
 - Załączniki, które w ISAP są tylko PDF-em lub skanem, nie trafiają do bazy.
 - Odwołania wykrywa heurystyka (wyrażenia regularne). Odwołania względne („poprzedni artykuł”) nie są rozpoznawane. Nierozwiązane odwołania są oznaczane w spisie jako `NIEROZWIĄZANE`. W aktach o tytule „Kodeks …” wzmianka o „kodeksie” oznacza ten sam akt.

@@ -26,7 +26,7 @@ def main(slug):
         err.append("lista artykułów w _dane.json różni się od tekst.md")
     if dane["meta"]["liczba_artykulow"] != len(blocks):
         err.append("liczba artykułów niezgodna z metadanymi")
-    nums = {int(re.match(r"art-(\d+)", i).group(1)) for i in ids}
+    nums = {int(re.match(r"(?:art|par)-(\d+)", i).group(1)) for i in ids}
     for a in dane["articles"]:  # zwinięte zakresy uchylonych artykułów nie są lukami
         if a.get("zakres"):
             nums |= set(range(a["zakres"][0], a["zakres"][1] + 1))

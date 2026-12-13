@@ -84,8 +84,8 @@ def dual_version_warning(tekst_md):
     """Artykuły z dwiema wersjami w jednym tekście (przypis „Obowiązuje do wejścia w życie zmiany”):
     w tekście stoją obok siebie wersja obecna i przyszła, a w PDF mogą się przeplatać."""
     ids = []
-    for chunk in re.split(r"(?m)^(?=## Art\.)", tekst_md):
-        m = re.match(r"## (Art\.\s*\S+)", chunk)
+    for chunk in re.split(r"(?m)^(?=## (?:Art\.|§))", tekst_md):
+        m = re.match(r"## ((?:Art\.|§)\s*\S+)", chunk)
         if m and re.search(r"(?m)^> \[przypis \d+\] Obowiązuje do wejścia w życie", chunk):
             ids.append(m.group(1))
     if not ids:
@@ -171,7 +171,7 @@ def do_import(eli, slug, zrodlo, porownaj):
     for a in arts:
         article_md(a, sections)
         a["refs"], a["ext"], a["missing"], a["ranges"] = extract_refs(
-            a["body"], ids, own_code_rest(base_title), collapsed)
+            a["body"], ids, own_code_rest(base_title), collapsed, a.get("jednostka", "art"))
         a["refs"] = [r for r in a["refs"] if r != a["id"]]
         a["hash"] = sha(a["md"])
     tekst_md = (f"# {base_title}\n\n> {meta['displayAddress']} · stan na {meta.get('announcementDate')}"
@@ -189,6 +189,7 @@ def do_import(eli, slug, zrodlo, porownaj):
             "akt_bazowy_eli": base["ELI"] if base else meta["ELI"],
             "stan_na": meta.get("announcementDate"), "pobrano": datetime.date.today().isoformat(),
             "zrodlo": url, "format_zrodla": fmt, "liczba_artykulow": len(arts),
+            "jednostka": arts[0].get("jednostka", "art") if arts else "art",
             "tekst_sha256": sha(tekst_md), "ostrzezenia": warns, "pominiete": res["skipped"],
             "przypisy_tytulu": res["title_notes"], "uwagi_importu": res["uwagi"],
             "porownanie": None if cmp_res is None else {

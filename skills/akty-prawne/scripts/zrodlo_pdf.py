@@ -8,7 +8,7 @@ import re
 
 from model import (FROM_SUP, ImportError_, STRUCT_RE, SUPCH, canon, clean, make_section, to_sup)
 
-RANK = {"par": 1, "ust": 1, "pkt": 2, "lit": 3, "tir": 4}
+RANK = {"par": 1, "ust": 1, "pkt": 2, "lit": 3, "tir": 4, "tab": 5}
 HEADER_RE = re.compile(r"^Dziennik Ustaw\s*–\s*\d+\s*–\s*Poz\.\s*\d+$")
 MARK = r"(?P<mk>(?:\[przypis \d+\])*)"
 N = rf"\d+[a-z]{{0,2}}[{SUPCH}]*"
@@ -69,7 +69,7 @@ def page_rows(page):
     out = []
     for r in rows:
         its = sorted(r["items"], key=lambda x: x["x0"])
-        out.append({"x0": its[0]["x0"], "size": its[0]["size"], "bold": its[0]["bold"],
+        out.append({"y0": r["y0"], "x0": its[0]["x0"], "size": its[0]["size"], "bold": its[0]["bold"],
                     "text": clean(" ".join(i["text"] for i in its)),
                     "marks": [m for i in its for m in i["marks"]]})
     return out
@@ -123,8 +123,25 @@ def new_node(kind, label, row_text):
     return {"kind": kind, "label": label, "rows": [row_text] if row_text else [], "kids": [], "last": {}}
 
 
+def table_md(tab, page):
+    """Tabela z PDF jako tabela Markdown. Tekst komórki czytany z jej obszaru (zachowuje indeksy dolne
+    we wzorach, np. „Af,C”); komórka scalona z sąsiednią jest oznaczona „(scalona)”."""
+    import fitz
+    rows = []
+    for r in tab.rows:
+        rows.append(["(scalona)" if c is None else
+                     clean(page.get_text("text", clip=fitz.Rect(c))).replace("|", "\\|") for c in r.cells])
+    if not rows:
+        return ""
+    n = max(len(r) for r in rows)
+    rows = [r + [""] * (n - len(r)) for r in rows]
+    out = ["| " + " | ".join(rows[0]) + " |", "|" + " --- |" * n]
+    out += ["| " + " | ".join(r) + " |" for r in rows[1:]]
+    return "\n".join(out)
+
+
 def finalize(node, vocab, unc, where):
-    items = []
+    items = [("tab", node["table"])] if node.get("table") else []
     txt = join_rows(node["rows"], vocab, unc, where)
     if txt:
         items.append(("t", txt))
@@ -192,10 +209,26 @@ def parse_pdf(data, vocab=None, own_title=None):
     unc, uwagi = [], []
     all_rows, started = [], False
     foot_global = {}  # numeracja przypisów jest globalna: odwołanie może wracać do treści z wcześniejszej strony
+    find_tables = hasattr(fitz.Page, "find_tables")
+    unit = "art"
+    pages = [[r for r in page_rows(page) if not HEADER_RE.match(r["text"])] for page in doc]
+    if vocab is None:
+        # bez tekstu wzorcowego: słownik z wyrazów, które w tym samym PDF stoją w całości wewnątrz wiersza
+        vocab = set()
+        for prow in pages:
+            for r in prow:
+                ws = re.findall(r"[^\W\d_]+(?:-[^\W\d_]+)*", r["text"].lower())
+                vocab.update(ws[1:-1])
+        uwagi.append("dywizy: brak tekstu wzorcowego, słownik zbudowany z samego PDF")
     for pn, page in enumerate(doc):
-        rows = [r for r in page_rows(page) if not HEADER_RE.match(r["text"])]
+        rows = pages[pn]
         # przypisy: od pierwszego wiersza 6 pt zaczynającego się od „N)” do końca strony
-        cut = next((i for i, r in enumerate(rows) if r["size"] <= 6.1 and re.match(r"^\d+\)", r["text"])), None)
+        # (przypisy pod tabelą też są drobne, ale po nich wraca zwykły tekst — te zostają w treści)
+        # i numerowane od 1, a przypis strony ma numer przywołany na tej stronie)
+        last_big = max((i for i, r in enumerate(rows) if r["size"] > 9.5), default=-1)
+        page_marks = {m for r in rows for m in r["marks"]}
+        cut = next((i for i, r in enumerate(rows) if i > last_big and r["size"] <= 6.1
+                    and (m_ := re.match(r"^(\d+)\)", r["text"])) and m_.group(1) in page_marks), None)
         foot_rows = rows[cut:] if cut is not None else []
         rows = rows[:cut] if cut is not None else rows
         foot, cur = {}, None
@@ -208,6 +241,13 @@ def parse_pdf(data, vocab=None, own_title=None):
                 foot[cur].append(r["text"])
         foot = {k: join_rows(v, vocab, unc, f"przypis {k} (s. {pn + 1})") for k, v in foot.items()}
         foot_global.update(foot)
+        if find_tables:
+            for tb in page.find_tables().tables:
+                y0, y1 = tb.bbox[1] - 1, tb.bbox[3] + 1
+                rows = [r for r in rows if not y0 <= r["y0"] <= y1]
+                rows.append({"y0": tb.bbox[1], "x0": tb.bbox[0], "size": 10, "bold": False, "text": "",
+                             "marks": [], "table": table_md(tb, doc[pn])})
+            rows.sort(key=lambda r: r["y0"])
         for r in rows:
             r["page"] = pn + 1
             r["foot"] = {m: foot.get(m) or foot_global.get(m, "") for m in r["marks"]}
@@ -215,12 +255,21 @@ def parse_pdf(data, vocab=None, own_title=None):
                 uwagi.append(f"s. {pn + 1}: przypis {r['marks']} bez treści w całym dokumencie")
         for r in rows:
             if not started:
-                if r["bold"] and r["text"].startswith("USTAWA"):
+                if r["bold"] and r["text"].startswith(("USTAWA", "ROZPORZĄDZENIE")):
                     started = True
+                    unit = "par" if r["text"].startswith("ROZPORZĄDZENIE") else "art"
                 continue
             all_rows.append(r)
     if not started:
-        raise ImportError_("Nie znaleziono początku tekstu ustawy w PDF (wiersz „USTAWA”).")
+        raise ImportError_("Nie znaleziono początku tekstu aktu w PDF (wiersz „USTAWA” albo „ROZPORZĄDZENIE”).")
+    skipped = []
+    for i, r in enumerate(all_rows):  # załączniki (tabele, wzory, rysunki) nie trafiają do bazy
+        if re.match(r"^Załączniki do (rozporządzenia|ustawy)", r["text"]):
+            n = len({m for x in all_rows[i:] for m in re.findall(r"^Załącznik nr (\d+)", x["text"])})
+            skipped.append(f"Załączniki ({n}) od s. {r['page']}: w ISAP tylko jako PDF, nie zaimportowano")
+            all_rows = all_rows[:i]
+            break
+    top_re = PAR_RE if unit == "par" else ART_RE_
 
     sections, arts = {}, []
     path, cur_art, pending = [], None, None
@@ -228,7 +277,7 @@ def parse_pdf(data, vocab=None, own_title=None):
     def close_article():
         nonlocal cur_art
         if cur_art:
-            where = f"art. {cur_art['num']}"
+            where = ("§ " if unit == "par" else "art. ") + cur_art["num"]
             cur_art["root"] = finalize(cur_art["stack"][0], vocab, unc, where)
             del cur_art["stack"]
             arts.append(cur_art)
@@ -247,7 +296,7 @@ def parse_pdf(data, vocab=None, own_title=None):
     def try_marker(t):
         """Zwraca (kind, label, rest, num) lub None — z kontrolą kolejności numeracji."""
         stack = cur_art["stack"]
-        m = PAR_RE.match(t)
+        m = PAR_RE.match(t) if unit == "art" else None
         if m:
             return "par", f"§ {m['num']}.{m['mk']}", m["rest"], m["num"]
         m = PKT_RANGE_RE.match(t)
@@ -307,6 +356,18 @@ def parse_pdf(data, vocab=None, own_title=None):
             t = ""
 
     for row in all_rows:
+        if row.get("table") is not None:
+            if cur_art is None:
+                uwagi.append(f"s. {row['page']}: tabela poza jednostką pominięta")
+                continue
+            stack = cur_art["stack"]
+            while len(stack) > 1 and stack[-1]["kind"] == "tab":
+                stack.pop()
+            node = new_node("tab", "", "")
+            node["table"] = row["table"]
+            stack[-1]["kids"].append(node)
+            stack.append(node)
+            continue
         t = row["text"]
         ts = re.sub(r"(?:\[przypis \d+\])+$", "", t)  # „DZIAŁ XIA[przypis 73]”: dział dodany nowelizacją
         mstruct = STRUCT_RE.match(ts) if not row["bold"] and re.fullmatch(r"(Dział|DZIAŁ|Rozdział|Oddział)\s+\S+", ts) else None
@@ -324,7 +385,7 @@ def parse_pdf(data, vocab=None, own_title=None):
             path.append(sid)
             pending = sid
             continue
-        if pending and row["x0"] > 60 and not ART_RE_.match(t) and not ART_RANGE_RE.match(t) and (
+        if pending and row["x0"] > 60 and not top_re.match(t) and not ART_RANGE_RE.match(t) and (
                 row["bold"] or t.startswith("(uchyl")):  # tytuł działu; „DZIAŁ V (uchylony)” nie jest pogrubiony
             s = sections[pending]
             s["tytul"] = (s["tytul"] + " " + re.sub(r"\[przypis \d+\]", "", t)).strip()
@@ -341,12 +402,12 @@ def parse_pdf(data, vocab=None, own_title=None):
                 sections[path[-1]]["artykuly"].append(cur_art["id"])
             close_article()
             continue
-        ma = ART_RE_.match(t) if row["bold"] else None
+        ma = top_re.match(t) if row["bold"] else None
         if ma:
             close_article()
             root = new_node("art", "", "")
-            cur_art = {"id": f"art-{canon(ma['num'])}", "num": ma["num"], "path": list(path), "notes": {},
-                       "stack": [root], "page": row["page"]}
+            cur_art = {"id": f"{unit}-{canon(ma['num'])}", "num": ma["num"], "path": list(path), "notes": {},
+                       "stack": [root], "page": row["page"], "jednostka": unit}
             if path:
                 sections[path[-1]]["artykuly"].append(cur_art["id"])
             cur_art["notes"].update(row["foot"])
@@ -357,9 +418,12 @@ def parse_pdf(data, vocab=None, own_title=None):
                 uwagi.append(f"s. {row['page']}: wiersz poza artykułem pominięty: {t[:60]}")
             continue
         cur_art["notes"].update(row["foot"])
+        if cur_art["stack"][-1]["kind"] == "tab" and row["size"] < 9.5:
+            cur_art["stack"][-1]["rows"].append(t)  # legenda i przypisy tabeli: bez szukania znaczników
+            continue
         consume(t, row)
     close_article()
     arts = merge_dual_versions(arts, sections, uwagi)
     uniq = sorted(set(unc))
     uwagi += [f"dywiz: {u}" for u in uniq]
-    return {"articles": arts, "sections": sections, "skipped": [], "title_notes": {}, "uwagi": uwagi}
+    return {"articles": arts, "sections": sections, "skipped": skipped, "title_notes": {}, "uwagi": uwagi}

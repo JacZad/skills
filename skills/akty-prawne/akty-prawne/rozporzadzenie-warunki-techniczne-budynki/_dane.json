@@ -1,0 +1,6397 @@
+{
+ "meta": {
+  "slug": "rozporzadzenie-warunki-techniczne-budynki",
+  "tytul": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych",
+  "tekst": "Dz.U. 2026 poz. 1579",
+  "eli": "DU/2026/1579",
+  "akt_bazowy_eli": "DU/2026/1579",
+  "stan_na": "2026-11-20",
+  "pobrano": "2026-12-13",
+  "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2026/1579/text.pdf",
+  "format_zrodla": "pdf",
+  "liczba_artykulow": 395,
+  "jednostka": "par",
+  "tekst_sha256": "709bdc344820bdc14e5e5558f6106ef2a4edf7faff82f73fbf13be8c3a292350",
+  "ostrzezenia": [
+   "Tekst wyciągnięty z PDF (ISAP nie udostępnia HTML dla tego tekstu jednolitego); kontrola wierności słabsza niż dla HTML."
+  ],
+  "pominiete": [
+   "Załączniki (13) od s. 137: w ISAP tylko jako PDF, nie zaimportowano"
+  ],
+  "przypisy_tytulu": {},
+  "uwagi_importu": [
+   "dywizy: brak tekstu wzorcowego, słownik zbudowany z samego PDF",
+   "dywiz: przypis 1 (s. 1): „przestrzen-ne” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: przypis 3 (s. 1): „zmienia-jącego” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 10: „obsza-rów” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 10: „zwiększa-jących” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 119: „za-montowano” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 11: „nadbudo-wanej” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 11: „wyni-kają” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 123: „grawi-tacyjny” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 125: „spłuki-wania” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 127: „higie-nicznym” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 130: „kaflo-wych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 130: „miej-scowych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 130: „ogrzew-czego” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 131: „po-wrotnych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 132: „na-wiewnikami” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 133: „dzia-łającym” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 137: „stra-tami” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 141: „za-kłóceniem” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 144: „palenisko-wym” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 149: „intensywno-ści” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 149: „wyko-rzystywaniu” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 14: „za-projektowania” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 150: „tempe-raturowej” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 152: „przeciw-legła” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 152: „wystają-cych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 152: „środo-wisku” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 155: „podwyż-szonych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 155: „przy-stosowaną” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 156: „znajdu-jącymi” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 157: „współ-użytkowników” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 158: „po-wietrzno” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 159: „stu-dzienka” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 160: „sygnalizacyj-no” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 163: „wysoko-metanowy” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 164: „nie-uprawnionych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 167: „eli-minować” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 173: „prze-rwą” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 177: „od-dzielnego” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 182: „zbior-nikami” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 189: „nie-uprawnionych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 191: „zamocowania-mi” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 19: „odbiera-nia” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 19: „przemieszcza-nie” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 19: „trans-portowego” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 202: „nie-uprawnionych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 202: „odłącza-nia” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 202: „określa-jący” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 202: „wewnątrzbudyn-kowym” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 203: „charakte-rystykach” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 203: „często-tliwości” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 203: „nara-żona” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 203: „radio-wego” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 207: „oddyla-towany” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 217: „nad-budowywanej” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 217: „nadbudowy-wanej” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 217: „pod-legająca” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 218: „ura-towania” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 220: „cha-rakteryzowane” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 223: „nad-ziemne” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 227: „elewa-cyjna” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 227: „nie-mniejszym” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 227: „rdze-niem” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 227: „tworzywo-wych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 229: „obejmu-jących” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 229: „wenty-lującej” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 230: „hotelar-skie” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 230: „płoną-cych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 243: „ognio-odpornego” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 243: „zabezpieczo-nych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 246: „nie-otwieranego” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 251: „przeciw-panicznych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 252: „sygnalizowa-nie” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 254: „komu-nikacyjna” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 256: „rozprzestrze-nianiu” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 279: „nieroz-przestrzeniające” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 280: „ograniczni-ka” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 283: „miej-scowych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 283: „nieza-wierających” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 285: „doświet-lające” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 285: „jednorodzin-nymi” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 285: „ukształtowa-nym” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 296: „utrzy-maniu” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 2: „nadbu-dowywanej” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 304: „nisko-napięciowej” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 304: „za-działanie” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 305: „poża-rowym” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 307: „niezwiąza-nych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 309: „przynależ-nym” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 312: „zadziała-nie” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 315: „opa-kowań” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 318: „za-mocowany” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 320: „prawdo-podobnym” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 321: „zmie-niającym” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 326: „płasz-czyzn” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 326: „uzupełnie-nia” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 329: „pod-wyższeniem” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 331: „port-fenetru” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 333: „antyelektrosta-tycznych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 33: „projek-towanych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 341: „elimi-nujących” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 345: „podcią-gających” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 348: „nieśli-skich” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 354: „materiało-wą” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 354: „najnieko-rzystniejszych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 355: „utrudniają-cych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 379: „spraw-dza” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 383: „stwier-dzono” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 390: „zgło-szeniami” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 3: „pral-nię” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 3: „reprezenta-cyjną” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 42: „przemy-słowych” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 53: „do-świetlenie” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 56: „pla-stycznej” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 59: „nie-utrudniającego” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 6: „cha-rakter” -> razem (brak potwierdzenia w słowniku)",
+   "dywiz: § 6: „zajmu-jących” -> razem (brak potwierdzenia w słowniku)"
+  ],
+  "porownanie": null,
+  "sekcje": [
+   {
+    "id": "dzial-i",
+    "label": "Dział I",
+    "tytul": "Przepisy ogólne",
+    "poziom": 1,
+    "rodzic": null,
+    "artykuly": [
+     "par-1",
+     "par-2",
+     "par-3",
+     "par-4",
+     "par-5",
+     "par-6",
+     "par-7",
+     "par-8",
+     "par-9"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii",
+    "label": "Dział II",
+    "tytul": "Zabudowa i zagospodarowanie działki budowlanej",
+    "poziom": 1,
+    "rodzic": null,
+    "artykuly": [],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-1",
+    "label": "Rozdział 1",
+    "tytul": "Usytuowanie budynku",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "par-10",
+     "par-11",
+     "par-12"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-2",
+    "label": "Rozdział 2",
+    "tytul": "Dojścia i dojazdy",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "par-13",
+     "par-14"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-3",
+    "label": "Rozdział 3",
+    "tytul": "Stanowiska postojowe i garaże dla samochodów",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "par-15",
+     "par-16",
+     "par-17",
+     "par-18"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-4",
+    "label": "Rozdział 4",
+    "tytul": "Miejsca do czasowego gromadzenia odpadów stałych",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "par-19",
+     "par-20",
+     "par-21"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-5",
+    "label": "Rozdział 5",
+    "tytul": "Uzbrojenie techniczne działki budowlanej i odprowadzenie wód opadowych lub roztopowych",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "par-22",
+     "par-23",
+     "par-24"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-6",
+    "label": "Rozdział 6",
+    "tytul": "Studnie",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "par-25",
+     "par-26",
+     "par-27"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-7",
+    "label": "Rozdział 7",
+    "tytul": "Zbiorniki na nieczystości ciekłe",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "par-28",
+     "par-29",
+     "par-30",
+     "par-31"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-8",
+    "label": "Rozdział 8",
+    "tytul": "Zieleń i urządzenia rekreacyjne",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "par-32",
+     "par-33",
+     "par-34",
+     "par-35"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ii-rozdzial-9",
+    "label": "Rozdział 9",
+    "tytul": "Ogrodzenia",
+    "poziom": 2,
+    "rodzic": "dzial-ii",
+    "artykuly": [
+     "par-36",
+     "par-37",
+     "par-38"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iii",
+    "label": "Dział III",
+    "tytul": "Budynki i pomieszczenia",
+    "poziom": 1,
+    "rodzic": null,
+    "artykuly": [],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iii-rozdzial-1",
+    "label": "Rozdział 1",
+    "tytul": "Wymagania ogólne",
+    "poziom": 2,
+    "rodzic": "dzial-iii",
+    "artykuly": [
+     "par-39",
+     "par-40",
+     "par-41",
+     "par-42",
+     "par-43",
+     "par-44",
+     "par-45",
+     "par-46",
+     "par-47",
+     "par-48",
+     "par-49",
+     "par-50",
+     "par-51",
+     "par-52"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iii-rozdzial-2",
+    "label": "Rozdział 2",
+    "tytul": "Oświetlenie i nasłonecznienie",
+    "poziom": 2,
+    "rodzic": "dzial-iii",
+    "artykuly": [
+     "par-53",
+     "par-54",
+     "par-55",
+     "par-56"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iii-rozdzial-3",
+    "label": "Rozdział 3",
+    "tytul": "Wejścia do budynków i lokali mieszkalnych",
+    "poziom": 2,
+    "rodzic": "dzial-iii",
+    "artykuly": [
+     "par-57",
+     "par-58",
+     "par-59",
+     "par-60"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iii-rozdzial-4",
+    "label": "Rozdział 4",
+    "tytul": "Schody i pochylnie",
+    "poziom": 2,
+    "rodzic": "dzial-iii",
+    "artykuly": [
+     "par-61",
+     "par-62",
+     "par-63",
+     "par-64",
+     "par-65",
+     "par-66"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iii-rozdzial-5",
+    "label": "Rozdział 5",
+    "tytul": "Pomieszczenia przeznaczone na pobyt ludzi",
+    "poziom": 2,
+    "rodzic": "dzial-iii",
+    "artykuly": [
+     "par-67",
+     "par-68",
+     "par-69",
+     "par-70"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iii-rozdzial-6",
+    "label": "Rozdział 6",
+    "tytul": "Pomieszczenia higienicznosanitarne",
+    "poziom": 2,
+    "rodzic": "dzial-iii",
+    "artykuly": [
+     "par-71",
+     "par-72",
+     "par-73",
+     "par-74",
+     "par-75",
+     "par-76",
+     "par-77",
+     "par-78",
+     "par-79",
+     "par-80",
+     "par-81",
+     "par-82",
+     "par-83",
+     "par-84"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iii-rozdzial-7",
+    "label": "Rozdział 7",
+    "tytul": "Lokale mieszkalne w budynkach mieszkalnych wielorodzinnych",
+    "poziom": 2,
+    "rodzic": "dzial-iii",
+    "artykuly": [
+     "par-85",
+     "par-86",
+     "par-87",
+     "par-88",
+     "par-89",
+     "par-90"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iii-rozdzial-8",
+    "label": "Rozdział 8",
+    "tytul": "Lokale mieszkalne dostosowane dla osób niepełnosprawnych",
+    "poziom": 2,
+    "rodzic": "dzial-iii",
+    "artykuly": [
+     "par-91",
+     "par-92"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iii-rozdzial-9",
+    "label": "Rozdział 9",
+    "tytul": "Pomieszczenia techniczne i gospodarcze",
+    "poziom": 2,
+    "rodzic": "dzial-iii",
+    "artykuly": [
+     "par-93",
+     "par-94",
+     "par-95",
+     "par-96"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iii-rozdzial-10",
+    "label": "Rozdział 10",
+    "tytul": "Dojścia i przejścia do urządzeń technicznych",
+    "poziom": 2,
+    "rodzic": "dzial-iii",
+    "artykuly": [
+     "par-97",
+     "par-98",
+     "par-99"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iii-rozdzial-11",
+    "label": "Rozdział 11",
+    "tytul": "Garaże",
+    "poziom": 2,
+    "rodzic": "dzial-iii",
+    "artykuly": [
+     "par-100",
+     "par-101",
+     "par-102",
+     "par-103",
+     "par-104",
+     "par-105",
+     "par-106"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iii-rozdzial-12",
+    "label": "Rozdział 12",
+    "tytul": "Szczególne warunki dotyczące pomieszczeń inwentarskich",
+    "poziom": 2,
+    "rodzic": "dzial-iii",
+    "artykuly": [
+     "par-107",
+     "par-108",
+     "par-109"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iv",
+    "label": "Dział IV",
+    "tytul": "Wyposażenie techniczne budynków",
+    "poziom": 1,
+    "rodzic": null,
+    "artykuly": [],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iv-rozdzial-1",
+    "label": "Rozdział 1",
+    "tytul": "Instalacje wodociągowe zimnej i ciepłej wody użytkowej",
+    "poziom": 2,
+    "rodzic": "dzial-iv",
+    "artykuly": [
+     "par-110",
+     "par-111",
+     "par-112",
+     "par-113",
+     "par-114",
+     "par-115",
+     "par-116",
+     "par-117",
+     "par-118",
+     "par-119",
+     "par-120"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iv-rozdzial-2",
+    "label": "Rozdział 2",
+    "tytul": "Kanalizacja ściekowa i deszczowa",
+    "poziom": 2,
+    "rodzic": "dzial-iv",
+    "artykuly": [
+     "par-121",
+     "par-122",
+     "par-123",
+     "par-124",
+     "par-125",
+     "par-126"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iv-rozdzial-3",
+    "label": "Rozdział 3",
+    "tytul": "Wewnętrzne urządzenia do usuwania odpadów stałych",
+    "poziom": 2,
+    "rodzic": "dzial-iv",
+    "artykuly": [
+     "par-127",
+     "par-128",
+     "par-129"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iv-rozdzial-4",
+    "label": "Rozdział 4",
+    "tytul": "Instalacje ogrzewcze",
+    "poziom": 2,
+    "rodzic": "dzial-iv",
+    "artykuly": [
+     "par-130",
+     "par-131",
+     "par-132",
+     "par-133",
+     "par-134",
+     "par-135",
+     "par-136",
+     "par-137",
+     "par-138"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iv-rozdzial-5",
+    "label": "Rozdział 5",
+    "tytul": "Przewody kominowe",
+    "poziom": 2,
+    "rodzic": "dzial-iv",
+    "artykuly": [
+     "par-139",
+     "par-140",
+     "par-141",
+     "par-142",
+     "par-143",
+     "par-144",
+     "par-145"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iv-rozdzial-6",
+    "label": "Rozdział 6",
+    "tytul": "Wentylacja i klimatyzacja",
+    "poziom": 2,
+    "rodzic": "dzial-iv",
+    "artykuly": [
+     "par-146",
+     "par-147",
+     "par-148",
+     "par-149",
+     "par-150",
+     "par-151",
+     "par-152",
+     "par-153",
+     "par-154",
+     "par-155",
+     "par-156",
+     "par-157"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iv-rozdzial-7",
+    "label": "Rozdział 7",
+    "tytul": "Instalacja gazowa na paliwa gazowe",
+    "poziom": 2,
+    "rodzic": "dzial-iv",
+    "artykuly": [
+     "par-158",
+     "par-159",
+     "par-160",
+     "par-161",
+     "par-162",
+     "par-163",
+     "par-164",
+     "par-165",
+     "par-166",
+     "par-167",
+     "par-168",
+     "par-169",
+     "par-170",
+     "par-171",
+     "par-172",
+     "par-173",
+     "par-174",
+     "par-175",
+     "par-176",
+     "par-177",
+     "par-178",
+     "par-179",
+     "par-180",
+     "par-181",
+     "par-182"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iv-rozdzial-8",
+    "label": "Rozdział 8",
+    "tytul": "Instalacja elektryczna",
+    "poziom": 2,
+    "rodzic": "dzial-iv",
+    "artykuly": [
+     "par-183",
+     "par-184",
+     "par-185",
+     "par-186",
+     "par-187",
+     "par-188",
+     "par-189",
+     "par-190",
+     "par-191",
+     "par-192",
+     "par-193",
+     "par-194",
+     "par-195"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iv-rozdzial-9",
+    "label": "Rozdział 9",
+    "tytul": "Instalacja telekomunikacyjna",
+    "poziom": 2,
+    "rodzic": "dzial-iv",
+    "artykuly": [
+     "par-196",
+     "par-197",
+     "par-198",
+     "par-199",
+     "par-200",
+     "par-201",
+     "par-202",
+     "par-203"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-iv-rozdzial-10",
+    "label": "Rozdział 10",
+    "tytul": "Urządzenia dźwigowe",
+    "poziom": 2,
+    "rodzic": "dzial-iv",
+    "artykuly": [
+     "par-204",
+     "par-205",
+     "par-206",
+     "par-207",
+     "par-208",
+     "par-209",
+     "par-210",
+     "par-211",
+     "par-212",
+     "par-213"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-v",
+    "label": "Dział V",
+    "tytul": "Bezpieczeństwo konstrukcji",
+    "poziom": 1,
+    "rodzic": null,
+    "artykuly": [
+     "par-214",
+     "par-215",
+     "par-216"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-vi",
+    "label": "Dział VI",
+    "tytul": "Bezpieczeństwo pożarowe",
+    "poziom": 1,
+    "rodzic": null,
+    "artykuly": [],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-vi-rozdzial-1",
+    "label": "Rozdział 1",
+    "tytul": "Zasady ogólne",
+    "poziom": 2,
+    "rodzic": "dzial-vi",
+    "artykuly": [
+     "par-217",
+     "par-218",
+     "par-219",
+     "par-220",
+     "par-221",
+     "par-222"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-vi-rozdzial-2",
+    "label": "Rozdział 2",
+    "tytul": "Odporność pożarowa budynków",
+    "poziom": 2,
+    "rodzic": "dzial-vi",
+    "artykuly": [
+     "par-223",
+     "par-224",
+     "par-225",
+     "par-226",
+     "par-227",
+     "par-228",
+     "par-229",
+     "par-230",
+     "par-231",
+     "par-232",
+     "par-233",
+     "par-234",
+     "par-235",
+     "par-236",
+     "par-237"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-vi-rozdzial-3",
+    "label": "Rozdział 3",
+    "tytul": "Strefy pożarowe i oddzielenia przeciwpożarowe",
+    "poziom": 2,
+    "rodzic": "dzial-vi",
+    "artykuly": [
+     "par-238",
+     "par-239",
+     "par-240",
+     "par-241",
+     "par-242",
+     "par-243",
+     "par-244",
+     "par-245",
+     "par-246"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-vi-rozdzial-4",
+    "label": "Rozdział 4",
+    "tytul": "Drogi ewakuacyjne",
+    "poziom": 2,
+    "rodzic": "dzial-vi",
+    "artykuly": [
+     "par-247",
+     "par-248",
+     "par-249",
+     "par-250",
+     "par-251",
+     "par-252",
+     "par-253",
+     "par-254",
+     "par-255",
+     "par-256",
+     "par-257",
+     "par-258",
+     "par-259",
+     "par-260",
+     "par-261",
+     "par-262",
+     "par-263",
+     "par-264",
+     "par-265",
+     "par-266",
+     "par-267",
+     "par-268",
+     "par-269"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-vi-rozdzial-5",
+    "label": "Rozdział 5",
+    "tytul": "Warunki przeciwpożarowe dla elementów wykończenia wnętrz i wyposażenia stałego",
+    "poziom": 2,
+    "rodzic": "dzial-vi",
+    "artykuly": [
+     "par-270",
+     "par-271",
+     "par-272",
+     "par-273",
+     "par-274",
+     "par-275",
+     "par-276"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-vi-rozdzial-6",
+    "label": "Rozdział 6",
+    "tytul": "Warunki przeciwpożarowe dla palenisk i instalacji",
+    "poziom": 2,
+    "rodzic": "dzial-vi",
+    "artykuly": [
+     "par-277",
+     "par-278",
+     "par-279",
+     "par-280",
+     "par-281",
+     "par-282"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-vi-rozdzial-7",
+    "label": "Rozdział 7",
+    "tytul": "Usytuowanie budynków z uwagi na bezpieczeństwo pożarowe",
+    "poziom": 2,
+    "rodzic": "dzial-vi",
+    "artykuly": [
+     "par-283",
+     "par-284",
+     "par-285"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-vi-rozdzial-8",
+    "label": "Rozdział 8",
+    "tytul": "Warunki przeciwpożarowe dla garaży",
+    "poziom": 2,
+    "rodzic": "dzial-vi",
+    "artykuly": [
+     "par-286",
+     "par-287",
+     "par-288",
+     "par-289",
+     "par-290",
+     "par-291",
+     "par-292",
+     "par-293",
+     "par-294"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-vi-rozdzial-9",
+    "label": "Rozdział 9",
+    "tytul": "Warunki przeciwpożarowe dla budynków inwentarskich",
+    "poziom": 2,
+    "rodzic": "dzial-vi",
+    "artykuly": [
+     "par-295",
+     "par-296",
+     "par-297"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-vi-rozdzial-10",
+    "label": "Rozdział 10",
+    "tytul": "Warunki przeciwpożarowe dla budynków tymczasowych",
+    "poziom": 2,
+    "rodzic": "dzial-vi",
+    "artykuly": [
+     "par-298",
+     "par-299",
+     "par-300",
+     "par-301",
+     "par-302"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-vi-rozdzial-11",
+    "label": "Rozdział 11",
+    "tytul": "Warunki instalowania urządzeń fotowoltaicznych",
+    "poziom": 2,
+    "rodzic": "dzial-vi",
+    "artykuly": [
+     "par-303",
+     "par-304",
+     "par-305",
+     "par-306",
+     "par-307",
+     "par-308",
+     "par-309",
+     "par-310"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-vi-rozdzial-12",
+    "label": "Rozdział 12",
+    "tytul": "Warunki instalowania magazynów energii elektrycznej o pojemności nominalnej większej niż 2 kWh",
+    "poziom": 2,
+    "rodzic": "dzial-vi",
+    "artykuly": [
+     "par-311",
+     "par-312",
+     "par-313",
+     "par-314",
+     "par-315",
+     "par-316",
+     "par-317",
+     "par-318",
+     "par-319"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-vii",
+    "label": "Dział VII",
+    "tytul": "Bezpieczeństwo użytkowania",
+    "poziom": 1,
+    "rodzic": null,
+    "artykuly": [
+     "par-320",
+     "par-321",
+     "par-322",
+     "par-323",
+     "par-324",
+     "par-325",
+     "par-326",
+     "par-327",
+     "par-328",
+     "par-329",
+     "par-330",
+     "par-331",
+     "par-332",
+     "par-333",
+     "par-334",
+     "par-335",
+     "par-336"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-viii",
+    "label": "Dział VIII",
+    "tytul": "Higiena i zdrowie",
+    "poziom": 1,
+    "rodzic": null,
+    "artykuly": [],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-viii-rozdzial-1",
+    "label": "Rozdział 1",
+    "tytul": "Warunki ogólne",
+    "poziom": 2,
+    "rodzic": "dzial-viii",
+    "artykuly": [
+     "par-337"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-viii-rozdzial-2",
+    "label": "Rozdział 2",
+    "tytul": "Ochrona czystości powietrza",
+    "poziom": 2,
+    "rodzic": "dzial-viii",
+    "artykuly": [
+     "par-338",
+     "par-339",
+     "par-340"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-viii-rozdzial-3",
+    "label": "Rozdział 3",
+    "tytul": "Ochrona przed promieniowaniem jonizującym i polami elektromagnetycznymi",
+    "poziom": 2,
+    "rodzic": "dzial-viii",
+    "artykuly": [
+     "par-341",
+     "par-342"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-viii-rozdzial-4",
+    "label": "Rozdział 4",
+    "tytul": "Ochrona przed zawilgoceniem i korozją biologiczną",
+    "poziom": 2,
+    "rodzic": "dzial-viii",
+    "artykuly": [
+     "par-343",
+     "par-344",
+     "par-345",
+     "par-346",
+     "par-347",
+     "par-348",
+     "par-349",
+     "par-350"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-ix",
+    "label": "Dział IX",
+    "tytul": "Ochrona przed hałasem i drganiami",
+    "poziom": 1,
+    "rodzic": null,
+    "artykuly": [
+     "par-351",
+     "par-352",
+     "par-353",
+     "par-354",
+     "par-355"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-x",
+    "label": "Dział X",
+    "tytul": "Oszczędność energii i izolacyjność cieplna",
+    "poziom": 1,
+    "rodzic": null,
+    "artykuly": [
+     "par-356",
+     "par-357"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-xi",
+    "label": "Dział XI",
+    "tytul": "Wykorzystanie energii promieniowania słonecznego",
+    "poziom": 1,
+    "rodzic": null,
+    "artykuly": [
+     "par-358"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-xii",
+    "label": "Dział XII",
+    "tytul": "Użytkowanie budynków mieszkalnych",
+    "poziom": 1,
+    "rodzic": null,
+    "artykuly": [],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-xii-rozdzial-1",
+    "label": "Rozdział 1",
+    "tytul": "Przepisy ogólne",
+    "poziom": 2,
+    "rodzic": "dzial-xii",
+    "artykuly": [
+     "par-359",
+     "par-360"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-xii-rozdzial-2",
+    "label": "Rozdział 2",
+    "tytul": "Ogólne warunki użytkowania budynku mieszkalnego i lokalu mieszkalnego",
+    "poziom": 2,
+    "rodzic": "dzial-xii",
+    "artykuly": [
+     "par-361",
+     "par-362",
+     "par-363",
+     "par-364"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-xii-rozdzial-3",
+    "label": "Rozdział 3",
+    "tytul": "Ogólne warunki użytkowania instalacji i urządzeń w budynku mieszkalnym i lokalu mieszkalnym",
+    "poziom": 2,
+    "rodzic": "dzial-xii",
+    "artykuly": [
+     "par-365",
+     "par-366"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-xii-rozdzial-4",
+    "label": "Rozdział 4",
+    "tytul": "Warunki użytkowania instalacji i urządzeń w budynku mieszkalnym i lokalu mieszkalnym",
+    "poziom": 2,
+    "rodzic": "dzial-xii",
+    "artykuly": [
+     "par-367",
+     "par-368",
+     "par-369",
+     "par-370",
+     "par-371",
+     "par-372",
+     "par-373",
+     "par-374",
+     "par-375",
+     "par-376",
+     "par-377",
+     "par-378",
+     "par-379",
+     "par-380",
+     "par-381",
+     "par-382",
+     "par-383",
+     "par-384",
+     "par-385"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-xii-rozdzial-5",
+    "label": "Rozdział 5",
+    "tytul": "Remont i bieżąca konserwacja budynku mieszkalnego",
+    "poziom": 2,
+    "rodzic": "dzial-xii",
+    "artykuly": [
+     "par-386",
+     "par-387",
+     "par-388",
+     "par-389"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-xii-rozdzial-6",
+    "label": "Rozdział 6",
+    "tytul": "Kontrole okresowe budynku mieszkalnego",
+    "poziom": 2,
+    "rodzic": "dzial-xii",
+    "artykuly": [
+     "par-390",
+     "par-391",
+     "par-392"
+    ],
+    "przypisy": {}
+   },
+   {
+    "id": "dzial-xiii",
+    "label": "Dział XIII",
+    "tytul": "Przepisy przejściowe i końcowe",
+    "poziom": 1,
+    "rodzic": null,
+    "artykuly": [
+     "par-393",
+     "par-394",
+     "par-395"
+    ],
+    "przypisy": {}
+   }
+  ]
+ },
+ "articles": [
+  {
+   "id": "par-1",
+   "hash": "ea66c40a4eb6f7c244ee792053344c6972b650fdf7f90c86b3b85e1ccaecc973",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "par-2",
+   "hash": "9343c8e67c391d0c9ae6070524db9980f61c5769ca85bb72a7b8129d533e5229",
+   "refs": [
+    "par-134",
+    "par-146",
+    "par-217"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "par-3",
+   "hash": "157ae794940fc1295828706b0da05c487d873f1ef04b624aeced111e7366efe4",
+   "refs": [],
+   "ext": [
+    "art. 2 pkt 34 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "par-4",
+   "hash": "8f382869d88e6752cb71316f1ad19eef8047d7470a08fad554a465f3c829ebf7",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "par-5",
+   "hash": "7c71089f707bb3c2d63c3ca303f3cec39bbd61e15a21b9d05896e091e1428660",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "par-6",
+   "hash": "ab36355e26962ee558ce4c20b6f5beb73b59e5dca6b4fe53d357c05f974911bf",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "par-7",
+   "hash": "eeb8b519b33035c7896ae8cb1caab63ed27c4ac467708771358c4c891f63df98",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "par-8",
+   "hash": "2e91b18d010e83bbd845a32b558d65e1e1d2218b3376871c6856d06e6d3723f5",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "par-9",
+   "hash": "cdab7a61f406721442e3601ad21c75ab0af16a69156179f3e271a307d3a8e174",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-i"
+   ]
+  },
+  {
+   "id": "par-10",
+   "hash": "dc09232919b960541cf33f1418e22f518b0668b5e27cd0bbeefaca1ebe1531ee",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-11",
+   "hash": "a5395119e1cd4289e8930f1b64726aa0f776416c91ff97cfd33cb0d2aa462ee4",
+   "refs": [
+    "par-12",
+    "par-16",
+    "par-20",
+    "par-29",
+    "par-34",
+    "par-35",
+    "par-56",
+    "par-283",
+    "par-284",
+    "par-285"
+   ],
+   "ext": [
+    "art. 3 pkt 20 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane.",
+    "art. 30 ust. 5aa ustawy z dnia 7 lipca 1994 r. – Prawo budowlane",
+    "art. 30 ust. 5aa ustawy z dnia 7 lipca 1994 r. – Prawo budowlane."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-12",
+   "hash": "d27c662b9ab52d60b02e6c278a8bbdb53880469de730d789459223f5fe58722d",
+   "refs": [
+    "par-53",
+    "par-56"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-13",
+   "hash": "ed4d86c6d98950ab17abe9961087386b2db48e9e02a50ce81d2451b240307bfd",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-14",
+   "hash": "e346cd6c076c7f0e33e9872e28dbcf0671573cd294c8f3712eda0d5f3bbf81cf",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-15",
+   "hash": "5b574555fd66018e71cfcd97a2e000e19a90f8f967f64c50e7ad6b37cb734f03",
+   "refs": [],
+   "ext": [
+    "art. 12a ustawy z dnia 11 stycznia 2018 r. o elektromobilności i paliwach alternatywnych"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-16",
+   "hash": "eaa078b17156a121df009040d2a0165dd8d936a4ff594cd791345d4296708f29",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-17",
+   "hash": "76da9b55b9d896ce65302cf284f0312409ef3a1a625967027a511b7336d262aa",
+   "refs": [
+    "par-15"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-18",
+   "hash": "7bdff1715a0f6c18a2a01454a4549dab8d37cbdf2bc1cc42c50f5a396e35567a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-19",
+   "hash": "69861581aab014381ae15f8343422fa4237e11f15f4d8f2ae85dc26a94170627",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-20",
+   "hash": "7c59e2b6d8027f3a82fc2b733f84a3177dc7bb8ae26ad9bab56f417aa28c350d",
+   "refs": [
+    "par-19",
+    "par-34",
+    "par-35"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-21",
+   "hash": "15c651c220bcd9719b850c08fffbd170d7b9b266d825e3155ae8a472b0abb222",
+   "refs": [
+    "par-20"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-22",
+   "hash": "fd1a2ccb21601a362797fa525100a10c29fd923701a948eb9fe68bc7dea0b0e3",
+   "refs": [
+    "par-24"
+   ],
+   "ext": [
+    "art. 33 ust. 4 pkt 1 ustawy z dnia 20 lipca 2017 r. – Prawo wodne",
+    "art. 33 ust. 4 pkt 2 ustawy z dnia 20 lipca 2017 r. – Prawo wodne"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-23",
+   "hash": "2b73a05be798e04edfeb219293b915519960ac28d3a0ba8e6a4d2e3750cba5fd",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-24",
+   "hash": "135ade4f0eefa73a6d4a8233c66abdcfe60ef18439b7a76fe1f8433a498e8a5a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-25",
+   "hash": "54b7c29e2397d71e5c2c1803d79213624b366c5034060a99d672027f2db83041",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-26",
+   "hash": "657052eb4d9191dd139d9f49406e3e7554b548989ff9ebe9fff54d7169d76acd",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-27",
+   "hash": "eea8d3d98b1d72b8a7f279dceb488460d9ea0702f20e14b3a2e112965e56ffed",
+   "refs": [
+    "par-26"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-28",
+   "hash": "97f8451f42e135d6e30911d2620cfdfc01c96b0b63a68ecd4a446f0c4844799d",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-29",
+   "hash": "9286157796cf9a01ed49ed212603ab672a309b9b465475d62a3181b30564b74b",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-30",
+   "hash": "be681210445801c25294176760050a96d61553aa200290fddf2c1068b5f52bb6",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-31",
+   "hash": "8de07a44fff513e797e49b1e9dfbb24d6241971c0ba9a57706030c7c9d17cf87",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-32",
+   "hash": "368ce45eec15457edbc6337ae0533debc0a1732111b21a90988ac6f08303074a",
+   "refs": [],
+   "ext": [
+    "art. 2 pkt 28 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-33",
+   "hash": "da80d1659d60679ec07eacd7a37aeb9104d99eb7a1e822d1035577118595ec99",
+   "refs": [
+    "par-36"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-34",
+   "hash": "c9d2e6059c2af81ab77fef5d871c0e85d33b72c30ff54aa815d583dbc5421086",
+   "refs": [
+    "par-33"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-35",
+   "hash": "5252169b27e5b7b2ade273ebfc34f39a79a197bf4237720be95d018392c42e9d",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-36",
+   "hash": "815e5e5d5158f1ae5c8f2cc45c7adac689dcece5d6d74223b9cc187e34402939",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-9"
+   ]
+  },
+  {
+   "id": "par-37",
+   "hash": "9ca73fb6551250818a64002fa91a4bef99a7bee0f441818f2f93ec62088dee7d",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-9"
+   ]
+  },
+  {
+   "id": "par-38",
+   "hash": "99f521e54a6338e77806d5ce70217cf676b3bd8bc1a9f2376e47fefd4f45e467",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ii",
+    "dzial-ii-rozdzial-9"
+   ]
+  },
+  {
+   "id": "par-39",
+   "hash": "a6335d77fd7807db35f2dc2fb296f52e9ee92673dfdd1cbf2e2714457fb00283",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-40",
+   "hash": "aa15b10529307e7e6512429aa9be714f525a3325915d1ef1f30ad9f87930f039",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-41",
+   "hash": "e58e3692f2f4acab3fc1c44ac4d9bcc4e80c5fb5d6dfd141f8cf1e6bc4af9fd9",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-42",
+   "hash": "484749c675608c6ce1e678083c63c4d413cccc34541a6b2851bee6a132da61ed",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-43",
+   "hash": "48540d4172b434ba961405cd02a829ad4da66cb8f5409571221c99542e439934",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-44",
+   "hash": "df2984db028895e746d5710f3ec073233cac9556c218edb633690b0fc05561e3",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-45",
+   "hash": "cb4712c95d57ed6b6939174cffa0c1e59978b15a9a1f6ea622ccc0fdf3f358e6",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-46",
+   "hash": "8b894efbcf736b156ddb5f5038fe77a38e53d549839f320950ef9c9abd8e4a71",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-47",
+   "hash": "2c9fd1319eb0d4bfd11815387298a31ad1ec87268015b3e61da9b100a4420d52",
+   "refs": [
+    "par-158",
+    "par-159"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-48",
+   "hash": "ec2a3830072c32ad121447248992e4d41c09856067afe8f0b0b1906a571acd6b",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-49",
+   "hash": "62b859c38f1df2edd5329c07ac3de815f2994cd6213b502a17a9e34e6a3be524",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-50",
+   "hash": "ab9738d65bfb12daf1606591f390ef130d45771f87aa9a729bb11685a127fc71",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-51",
+   "hash": "488aa12e0f2f9418f2a5eea81d63ce4a5747cf003e228ebc644772aaf5123778",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-52",
+   "hash": "232580c173894cab64e73a8bf45b2627317f176c989fb189a8a0691e9980a5bb",
+   "refs": [],
+   "ext": [
+    "art. 30 ust. 5aa ustawy z dnia 7 lipca 1994 r. – Prawo budowlane."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-53",
+   "hash": "15f995cbcd2fba326b0087612494063921f2ce7bba8537385220ed4e155123bd",
+   "refs": [
+    "par-12"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-54",
+   "hash": "bb4f02b92bbd4dcec7dfae618dc0026a25604e0bd58bc69c3a3f5f48e033be43",
+   "refs": [
+    "par-53"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-55",
+   "hash": "dc295d2155643c1f20b3a65c9f58718839354c7429a3b7a26baf29e82cd654cc",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-56",
+   "hash": "fddf46ca1ac950c82903beaf25a8687960a029d4a708412f83f306d8f09b8892",
+   "refs": [
+    "par-53"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-57",
+   "hash": "cf87fd2ceda0346c79059d57d427493b852a53194036bc6838a732f2a5366dc2",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-58",
+   "hash": "f4d3d73b8f00b8d77f01c6a7e01d5874b5f469d9b647a36a8733990154d3a60b",
+   "refs": [
+    "par-251"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-59",
+   "hash": "a5a923607751a075bea04af5ffab09cb6ee6e86137f0b66cfa9d3b022ab1f674",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-60",
+   "hash": "b08d20877071f2b01442a6aba87311d33d52f1eeacd344ff31861a9066efdf74",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-61",
+   "hash": "b5a0efe9df657fd2d45ceed8c629a8cf16f883c53508cf1f990bef0682c303c4",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-62",
+   "hash": "bf8235933f7468a56e4698a9867fe00f3587c2294ec940d1827576a7a7f5c4ed",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-63",
+   "hash": "9fe2f4889431d8267212c12fabba97417efad4ce1bf30c170ebcae4184f39cfd",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-64",
+   "hash": "a5ed1b912c42f5a821ecd2ea9f32e35e49fc195d2bf9e710fe832b7b12ca268b",
+   "refs": [
+    "par-63",
+    "par-273"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-65",
+   "hash": "6c1a7f4033fc024a955b50e2d06493971a898f83e74b43814ad38f096aceb283",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-66",
+   "hash": "1085839a82aaad338f0413d7164859b09858ab6a756206d5850502914f0bb3c5",
+   "refs": [
+    "par-324"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-67",
+   "hash": "e79a2d79fd913bbe2be3060557eca8bc88ad0e162baa81403755cfcd5b4d7f13",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-68",
+   "hash": "52ca68ef4ecb03e35c37189729ad9a2f41d38cae4b5f9648fb61ca28d60e9a5f",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-69",
+   "hash": "3d4db8ca22b7c03a01469d71bac0fc1fbdd431b6ba098c6bea1c8cc17339ce95",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-70",
+   "hash": "1a13f7c244d41ca3a448570de94968732971e8ae1dbdb2c239e7c054e9c76830",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-71",
+   "hash": "1045bf840a7b4dbee653eee43171d081e92419323dae5e99d7f5b6d30993ed43",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-72",
+   "hash": "95337e1555e80599f7eda87b832a9ea2b2de80131bf08e4b3ad46b29629007bd",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-73",
+   "hash": "f51273b65a59c7556715c38d500eb23658785af81c4b314ea846b734931976b3",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-74",
+   "hash": "ed8dd3b70cb850847741c6bc07cbd0b2f6ba2f8132a5d0f05a050ab454b7118d",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-75",
+   "hash": "1ee7999fb056c3a0346d13c1679486f2ed49cbe820aa481cc4d36907f6a7a815",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-76",
+   "hash": "1e8dc7f8bc4c836fc0893ca9575ac6d000ea44d031c60a9db07ce1037c845511",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-77",
+   "hash": "a1dcb1a2e2d010934f30c583935e3d817e1fef9eeb2212575cf1eac2d82babfa",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-78",
+   "hash": "142e3308056dfbb1fc6e0883116deea2efec307a78daa09afd7597d2d86f0f0f",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-79",
+   "hash": "0acd3bde9cb13a64b30ffd6d7d2a5bab03a2747d44bb9b57e8f054ec6fdd8080",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-80",
+   "hash": "c37b87c4b74bf4ec349fc8c3d874c32316a10fef07da575f7b9c50aecd4f8007",
+   "refs": [
+    "par-79"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-81",
+   "hash": "47465096937bcc5ecba342626261961fe6a28a872055e1e5246d1881fa3e2d80",
+   "refs": [],
+   "ext": [
+    "art. 30 ust. 5aa ustawy z dnia 7 lipca 1994 r. – Prawo budowlane"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-82",
+   "hash": "bfef485e68c58c127a9de1e12d161db83e2e1a98195369d8d679930cdb39afb1",
+   "refs": [
+    "par-79",
+    "par-80"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-83",
+   "hash": "429832f88167dc83260f931bfa303a166e51e23f031042cb1b03840620c5af78",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-84",
+   "hash": "5a6d65a0f20c7aed140cfffca3846f1397bd15ab3abb776e12ff4a25338031dc",
+   "refs": [
+    "par-68",
+    "par-70",
+    "par-74",
+    "par-76",
+    "par-77",
+    "par-71"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-85",
+   "hash": "4f2d349cfafe0e93916d3890734ce92f4936ac6c662ff7f48db0d4b13cbad237",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-86",
+   "hash": "396fbf601b2bac97c08e3f1e6675edb7c5c2f1bc818150090c48bc3e2e45122d",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-87",
+   "hash": "c084c399526d34ddaf33c6a15979bb641f5f92573f047df75a2fcbedf7c9af24",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-88",
+   "hash": "c74f62d3bb3c927d3e8a28d88fc46ed9792197618e95544055e72e00b9961e88",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-89",
+   "hash": "b36b40063785f64eca6ed6d2dac4cbb817e65352c8db4e7ca420515258662d02",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-90",
+   "hash": "570d3d7d57fa284cb02686274e3743f3d8ffa6c40262bc511042769b6ed11aa4",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-91",
+   "hash": "fa18e275ae41e1c88a07cf95d749f22e3020fc767865514723db827bde24deb0",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-92",
+   "hash": "a277407f6fba04015ef60948c1b37c201900c22914a37132de86b76da9a401a3",
+   "refs": [
+    "par-91",
+    "par-85",
+    "par-86",
+    "par-87",
+    "par-88",
+    "par-89",
+    "par-90"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-93",
+   "hash": "a62a696146483913da9ff3f6b4bc2bf1a8a6fafffd12bb59a7a965bad73116c1",
+   "refs": [
+    "par-351",
+    "par-355"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-9"
+   ]
+  },
+  {
+   "id": "par-94",
+   "hash": "6cea47914eab66e848cfd1cb44f0cafbad3853bc3383e298d774a4cd7972a234",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-9"
+   ]
+  },
+  {
+   "id": "par-95",
+   "hash": "9a74ebd7826be499168e4cb88ab4fc4de07907781fb404d0bde4ae83bd5cb71a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-9"
+   ]
+  },
+  {
+   "id": "par-96",
+   "hash": "85fe4eac42a4f0c2d523720182b58ff828e33529bd9056d81745b9c118f76a17",
+   "refs": [
+    "par-204",
+    "par-65"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-9"
+   ]
+  },
+  {
+   "id": "par-97",
+   "hash": "30bd6aecf7a1a622eac4b9a70e019f5cb47c17ea1ffca0d00611aa0ae4b2cbd0",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-10"
+   ]
+  },
+  {
+   "id": "par-98",
+   "hash": "4a943c1032742a6474710362c66f40300db51b09427454765f7680010fbf2d57",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-10"
+   ]
+  },
+  {
+   "id": "par-99",
+   "hash": "42db044371c11b036563898d260c9dfd11e2762878ae10a22058e9ebfe45ea3a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-10"
+   ]
+  },
+  {
+   "id": "par-100",
+   "hash": "6cd8f1247ae4fa044c4b2bb6ea5dc0fc6e2252e941a064b61e77b8e41255ba35",
+   "refs": [
+    "par-106"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-11"
+   ]
+  },
+  {
+   "id": "par-101",
+   "hash": "291c7a68f4ecf734556dc199c191ccd4bc55926251ed3596e938d5ae2d8d7fca",
+   "refs": [
+    "par-65"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-11"
+   ]
+  },
+  {
+   "id": "par-102",
+   "hash": "e217a1ff6c8387617430ee3468a80a015f84023539bd6367889f072f315fa6d5",
+   "refs": [
+    "par-18"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-11"
+   ]
+  },
+  {
+   "id": "par-103",
+   "hash": "c0e023dba1fb0c06e180c2830408fc7d935f9f2b2aae60ab1e232ae71f2e4e80",
+   "refs": [
+    "par-63",
+    "par-64"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-11"
+   ]
+  },
+  {
+   "id": "par-104",
+   "hash": "63f92a70f09628e06f1ed5dafa03839141544531fcd41fd6bb7065b52865fdd3",
+   "refs": [
+    "par-351",
+    "par-229"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-11"
+   ]
+  },
+  {
+   "id": "par-105",
+   "hash": "962071b8676b16467b30764dce3cec710a7a07238f4da231837273ca01944f68",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-11"
+   ]
+  },
+  {
+   "id": "par-106",
+   "hash": "4a10734bcbf67053a5694d7f1f8bcf70043d7c92cecbeff22dcf15a5f1dc7c8c",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-11"
+   ]
+  },
+  {
+   "id": "par-107",
+   "hash": "a5f2a51596241583281f34bc87c5a8729fa0c367f23475ac5ad4f79072b2aac9",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-12"
+   ]
+  },
+  {
+   "id": "par-108",
+   "hash": "1a0430b1b25e5f998cb427716245a452bc702af9abfb6c17c6ebe01b05b1faa9",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-12"
+   ]
+  },
+  {
+   "id": "par-109",
+   "hash": "b02cc9549c1c8003d2f7bbbed7e4a074f2cd84bf3c8903eb6fc3e75e73b707d7",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iii",
+    "dzial-iii-rozdzial-12"
+   ]
+  },
+  {
+   "id": "par-110",
+   "hash": "1b3a3174594d601e5c49087fe2154299f854daf22d7dd7ad27eaa34debdbdf37",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-111",
+   "hash": "824e84847f70d1a7098a9505685feb85c1bee0d6133a88e80967e7db870ce14b",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-112",
+   "hash": "ac2320964c6e55d4ad8ebe4f597f08c4fee69cb8c2a1cd72fa6e97a1c87ff489",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-113",
+   "hash": "bf3f408a5c01b4323ff00c845bc26610654efe9a30b8e11d0f5355dcb07ab6d1",
+   "refs": [
+    "par-110"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-114",
+   "hash": "106e37003993cd85f2224295384fd808ce4e7d75d1854208b5335183a509dac1",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-115",
+   "hash": "01e20ef46e7dae332b3282e275b05ac1aa949d6e39d8dd27b16883c2dd0e55b2",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-116",
+   "hash": "1dabc669488b7162349ccdb60d88a906510ee964f93fa7b687ff0db980296663",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-117",
+   "hash": "34738c303920b3d6ea2c3bd1cd8a481bab4685117f9308af2e32b610112db1a7",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-118",
+   "hash": "fb38cdc5b82c23aa3e98e5116d3af9c6bca83abdb10215877ea1dc6ad7452da9",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-119",
+   "hash": "f03d5e8b803a10ec057a01865cdfb8ced6e76ce666125907ca576d60b3ffd201",
+   "refs": [
+    "par-279"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-120",
+   "hash": "680c18bfb434b31ef931f5be6c7442d986afa704cdaaf64abba5f7eab9bb58f4",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-121",
+   "hash": "d42fc0c461de91d29921ad6883fbdff9953a50b6822dc5a07066f5750d6d61d9",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-122",
+   "hash": "4613ae98542678c44754ebeb71db15ac08c2e80cee005470a39f39076a5ab403",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-123",
+   "hash": "7c89d4c91bf7628696e3daaa4c893830e10ba7422f7723164f584878a470d3e6",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-124",
+   "hash": "d998fd199497c1547714a6242c5ae45087159ad313b46c172d865c11ae4e26ba",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-125",
+   "hash": "6977a69a971dee0b8cf591ade9a539ebacd1a232a7a567a80da62ec9a7463d3b",
+   "refs": [
+    "par-22",
+    "par-24"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-126",
+   "hash": "e2442aef44c3e2aafd959d7ef6d290171341b174cc4decfc54bf97d2c9756c5d",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-127",
+   "hash": "6a0b8601f7c9a9364fdca7e6d86f69a6863b86da1ae0ee357eeb4c6e245875f5",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-128",
+   "hash": "2b4cead437dec4b74807c843a65a532ed157fa355e107672839a5457c355b015",
+   "refs": [
+    "par-227"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-129",
+   "hash": "0bb63fbc4405349fd7ce7f6721e345f30378b863cb0fa74d1b0bf6a230a7d642",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-130",
+   "hash": "ff8f46453d5af782d6aabf406d2fcf0fabc19b66af245c3e340adf1de269d0f0",
+   "refs": [
+    "par-149",
+    "par-139",
+    "par-144",
+    "par-278"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-131",
+   "hash": "e9d7d913b65054ad13829e9919fb86192ff1da26638e993390b845cb6264a558",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-132",
+   "hash": "e9817a767b96cf9af64520dbe9cc6535b67502272513af6225ab49ee4214c027",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-133",
+   "hash": "13ca085e454a791159a0778a4ccc480ff88997f8a816ef6745dc11943de3a80d",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-134",
+   "hash": "0e92c4ec671100014dbfc326a5e93af1f1ccc72a239a18affb7dccf54b0fc391",
+   "refs": [
+    "par-279",
+    "par-190"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-135",
+   "hash": "845278671eb73f4083bacc40657176f15846a9040e9eb653bee69857c3013ac5",
+   "refs": [
+    "par-130",
+    "par-149",
+    "par-139",
+    "par-144",
+    "par-278",
+    "par-4",
+    "par-176"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-136",
+   "hash": "64adcd216d8f172070709b7a00dd9a5d36e63cf6e7c37cc78cd6226933e5e8f7",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-137",
+   "hash": "5edc4b43307bea9352ec3a0fd9de0b4b28b6c9878fcb029a105eaadcc01b3357",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-138",
+   "hash": "61f8f354cac4e03e719ed227276689290082afe1ef41e9797dff43231ec35f26",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-139",
+   "hash": "e4d5a09c34bea5fce53162415acbc0e18b821cea2f9c1f70c7cc586038010bdc",
+   "refs": [
+    "par-278"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-140",
+   "hash": "0fa771fea80f228c6157822d84d8d4c15f38eb44fa90d5101e415cb23079ded4",
+   "refs": [
+    "par-144",
+    "par-176"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-141",
+   "hash": "d56b21cc20c25a3c32e2c69b96d3d50cf786b8232c3c5125516538869623b7e8",
+   "refs": [
+    "par-177"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-142",
+   "hash": "010b41ab82547e9c8b0f26e285636c40f34d8411a51673cde79ee56590ae900b",
+   "refs": [
+    "par-336"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-143",
+   "hash": "6d7d35e45bf7eaba1f6ead4d89937407d85a83a1807d5bcfae7ec68974ca446a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-144",
+   "hash": "4f0f900464db38f004cb7f05356cea95c6c584350660f626cf0b872e60c0f176",
+   "refs": [
+    "par-176",
+    "par-177"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-145",
+   "hash": "752fa609b4e551e33f7c20d10f2298b489133a5550eac97fd8637ba9d1731ee2",
+   "refs": [
+    "par-336"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-146",
+   "hash": "1338589a3ebdea781114ee6530edcb730cf27a9a32d921acd11aba863e0c6ce7",
+   "refs": [
+    "par-190"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-147",
+   "hash": "7505dc8725087fe1f26c5cc504e09f0d0e7e2a94d5476e883645dc7ed04034fe",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-148",
+   "hash": "64ed942d335cfbe74b50ebd49f362e77ae162d687424c76e35196017bcb800a1",
+   "refs": [
+    "par-133"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-149",
+   "hash": "f96d439f0f53e5865ae18a967a02b3f16a24b789e9c58074927f467681ac4ace",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-150",
+   "hash": "7c51da0eca85091094e58b0720927a3cf3e94128505752595c7e2a37d87be431",
+   "refs": [
+    "par-148"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-151",
+   "hash": "ff8f2edf053174c06d0729b2982a931de04dbe253c8883e5567465207534436b",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-152",
+   "hash": "6e38956029eee6f644b93485fe427172d2d432ef93dd429a1d5ec2d6d73ddb0c",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-153",
+   "hash": "9f0760fc89aa5ec1bf77d78e25e3b966ee8f0a97bb77417b845d92077f40411e",
+   "refs": [
+    "par-152"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-154",
+   "hash": "6c4dfdc31284b359c54cf947e20202ce83b3cdb3cd2a8040efd6fdb29214573a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-155",
+   "hash": "c1f054a98df3ceb9c9a87cf343f17e1d5b4cbfb637ecfb02806c557149450cc0",
+   "refs": [
+    "par-279"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-156",
+   "hash": "26eda9230095745f212e159569efd2b27ff0e51c162c8d0ec573b4aa2db01970",
+   "refs": [
+    "par-279"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-157",
+   "hash": "e8ef607e3070ee8374a541f81e9708ae84bbd358a0eae7664cbe4bf3ca41def7",
+   "refs": [
+    "par-53"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-158",
+   "hash": "9095ba92f8e0f65c97f9add3a397feecd81e873d2c7b3840de56bc1f30a78801",
+   "refs": [
+    "par-166",
+    "par-169",
+    "par-170"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-159",
+   "hash": "b4c729bded5e6293baad5d5ad101a82873033a6b4597023f2ed39e4ef4798c55",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-160",
+   "hash": "33fc77542ee55fcf23d4c9649b168584bfd025857186b54461f64ca8ecc18d5b",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-161",
+   "hash": "94c07728b71f9d99c89a26aa86d72efc5c0e2b1d764e8c82a98e700ecdc88c54",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-162",
+   "hash": "b1adf4a6d80d48549a84f268432862224c62ca6922b628cf4018e771e7c7130c",
+   "refs": [
+    "par-160"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-163",
+   "hash": "25318c7d109f9d31928e00d2bc6c535263e21867e6d35ca772731dec768dba30",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-164",
+   "hash": "468f278923f1e1110ca521a870e6f76f4b271e6c6c935acc0546ccb05cb33e37",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-165",
+   "hash": "f21b023a5657d91f135a3fa4e5795e826a3740b8fa74f66c6f071d449cbe2626",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-166",
+   "hash": "a8755771625d0b9c11989f7944685c229852afa833d5f75984403fcfb17a2eee",
+   "refs": [
+    "par-172"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-167",
+   "hash": "7b9852f48638fde59412478679c4114d589423316bea5957400452e648bbec55",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-168",
+   "hash": "4489da534a6fd57c61cc8ff90e0d30caff16a4e14d09f19f4efacbdd384fb8d5",
+   "refs": [
+    "par-161",
+    "par-162"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-169",
+   "hash": "fb917beae120300361db6ce29b72aebcd506ad1684a8a5b9ab6b0033c58f6eec",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-170",
+   "hash": "2da56ea7fd997369306c138f7c8e43b42a9bcf8b563b003e02270d1d93d9c8fa",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-171",
+   "hash": "dde24a156e7ddd75453d24bea41512111aca6be1e1f2831b209bb31b9c687201",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-172",
+   "hash": "28e216474c5c9559886b02383de0f242e561ffe2bcc69c224842fd7f87919f04",
+   "refs": [
+    "par-87",
+    "par-177"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-173",
+   "hash": "60293afc23909288e58e76d76aaa5470348d4f32dc683a80b792435a034f63b3",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-174",
+   "hash": "38fdbdbbadd3a828b7f4364ae2b153f39cbc20673c4dc6a4e66898c2bef9045a",
+   "refs": [
+    "par-172"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-175",
+   "hash": "0d8cccfb7e6ddfbcf0295b848fad43f723b10594a45decfa89c3f6b3235b5f52",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-176",
+   "hash": "4299a7dbe916d0d6de20671612177a0e4882c9807b4059d302e216bdec8c2918",
+   "refs": [
+    "par-179"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-177",
+   "hash": "d4c7debd435536b6e2a7e29d3bba0a2fd00efbb22b084eab6ab64fd20738edcc",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-178",
+   "hash": "1e2013b37b098937241fc02093813e0609cecb6816825c72b4498b3c3fe9fb79",
+   "refs": [
+    "par-174",
+    "par-231"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-179",
+   "hash": "b1181b7024a0db6b3632350afec778cdad7bf8d08262c5830d572bf95c012b6d",
+   "refs": [
+    "par-174",
+    "par-178",
+    "par-160"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-180",
+   "hash": "737e3aa03b6c16c49691e1264d8619f7dba6c11c2564d1e8dbb0db23d16444c5",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-181",
+   "hash": "c0fb53d8bc05f6a45680f6dd26dcd63316f5c602c5134049e1c1ef4edd89488d",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-182",
+   "hash": "1c21e8175007cb407bf690a66a3b154cd2cb6dcafbe33cdbf6d083ba9fb648bd",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-183",
+   "hash": "f5935e2098515acc3cbb504b02a805b3d526185b7c867019f6161e44638a42e5",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-184",
+   "hash": "7837130d23fd4f42ce4d7608f6f2c2987c7daee6c90a9861dcdb0f0740e77e41",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-185",
+   "hash": "109db1bf4d99e4e90918460b90469025ace6ba406a949b228a01f952d0564f81",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-186",
+   "hash": "3b3edbcb16027a3eac09268141b715901912206a9113cc4717c842ebb317453f",
+   "refs": [
+    "par-93"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-187",
+   "hash": "1ce9f9bb92f3a98acc819fee0e0afcdb53af55aff43f9ad7e858d1e517b3df6c",
+   "refs": [
+    "par-224"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-188",
+   "hash": "706ecbefdb5b994bdef0f4ce933dd0506bdcb038502b4a8a24b1c8238b77b7dd",
+   "refs": [
+    "par-48"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-189",
+   "hash": "3ca79ac56f08e3bf107d0082529c2e6fcb0cd679ef314835f023e11a25877799",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-190",
+   "hash": "8523225f947899b26dec44df99b2dab8621ba1395fb66d4598fd1ffe09a8a909",
+   "refs": [
+    "par-166",
+    "par-134",
+    "par-146"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-191",
+   "hash": "59bf5fa8bc1267939df78245da1c773064766b7cb701a51230012c02c15b02cf",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-192",
+   "hash": "2f2cd05a9a1dcc2b6622f86760e786b951793544e3f3502c4cf1d0724ac17866",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-193",
+   "hash": "d53e79bccdbd921326c142372459a3413e7d4babe2b19a56bf0d8c75d52a0f7e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-194",
+   "hash": "77bdad9b6b15d229d651260fcb9910bd336e387b9f94fff6ae58e17a9cb18652",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-195",
+   "hash": "bf243d517eede72c9cedfa185e9766d6cf09bdd2a494df11f72526b93742d415",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-196",
+   "hash": "f43c527bf4ef1f9f0f155793f203af7dd94c55e54121333bf66d6f387cd89e0f",
+   "refs": [
+    "par-51"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-9"
+   ]
+  },
+  {
+   "id": "par-197",
+   "hash": "a8d4a2797f8d82418a74680cc455decc014c8809dbd72d23b2ea774de4f26ca4",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-9"
+   ]
+  },
+  {
+   "id": "par-198",
+   "hash": "4ccad91c27949a5a572a05235739d96ae8fa3d996f316ad623efb8f1c6374e94",
+   "refs": [
+    "par-197"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-9"
+   ]
+  },
+  {
+   "id": "par-199",
+   "hash": "28f027def999d5b2f778b5a1ba07324995c1c6178f52d2e3aa6146c07ee3b8cf",
+   "refs": [
+    "par-197",
+    "par-198"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-9"
+   ]
+  },
+  {
+   "id": "par-200",
+   "hash": "a4182d651cd75b776e0efc9c229a9a34846db93dba1b01a4bcf18c4edcb9351b",
+   "refs": [
+    "par-197",
+    "par-198",
+    "par-199"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-9"
+   ]
+  },
+  {
+   "id": "par-201",
+   "hash": "8e75e47c586c4dc863803e7b56f3e3d4102d23e31d28c7932d070e427cfd768c",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-9"
+   ]
+  },
+  {
+   "id": "par-202",
+   "hash": "2e1ceb4449ca93af48b9395e2e1b22894f84b8b6ce3ebb0d05744fc8048721ae",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-9"
+   ]
+  },
+  {
+   "id": "par-203",
+   "hash": "581ebb92960816d62462ce494ef2b306d652eb0b561bda85e552b19e877eac4b",
+   "refs": [
+    "par-191",
+    "par-188",
+    "par-197",
+    "par-198",
+    "par-199"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-9"
+   ]
+  },
+  {
+   "id": "par-204",
+   "hash": "0184a20524ad2bae59fc1aacbd28d06466074f61711b553f15754a6bb04bd6f4",
+   "refs": [
+    "par-49",
+    "par-267"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-10"
+   ]
+  },
+  {
+   "id": "par-205",
+   "hash": "49bf7cd1d4ebb301bde44423a7cb76737532e5c1524d6996df3243e66902330f",
+   "refs": [
+    "par-49"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-10"
+   ]
+  },
+  {
+   "id": "par-206",
+   "hash": "05a8dda7c3099214d32fcbc83eda3a1eaa5eb99731bf46c47365ee685bcf99a1",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-10"
+   ]
+  },
+  {
+   "id": "par-207",
+   "hash": "8d7964be792386eab10617bb58d56a0f10c31a28cb100610464d9892c057194a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-10"
+   ]
+  },
+  {
+   "id": "par-208",
+   "hash": "8ac9d2e64ba4dfaa67406addcd1674476195185c422c5754a056e606489d88c5",
+   "refs": [
+    "par-93"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-10"
+   ]
+  },
+  {
+   "id": "par-209",
+   "hash": "5dafa7b3e507181732af7f8de72f5012d426723402ea296e769d322380312e78",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-10"
+   ]
+  },
+  {
+   "id": "par-210",
+   "hash": "c9c2f737718ef0a42f5a45f861523203b50e030d926d37345180b3b321e67161",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-10"
+   ]
+  },
+  {
+   "id": "par-211",
+   "hash": "bd74fd0a080b2a4c63211a6c0ba3bd3356808cf48bb60fa338d337bed1919610",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-10"
+   ]
+  },
+  {
+   "id": "par-212",
+   "hash": "3f868d042e26b7f51a31101d68d8aac5aeb789b7847af2784a2b57afd208eb7b",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-10"
+   ]
+  },
+  {
+   "id": "par-213",
+   "hash": "7b88aa9338df8c7b84278060a957a98a7bc377088f8cc7561a6f145647609b4a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-iv",
+    "dzial-iv-rozdzial-10"
+   ]
+  },
+  {
+   "id": "par-214",
+   "hash": "4f887826424f89afe3689779d6d86155e3e0a7ad46a34e81967053b244db4817",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-v"
+   ]
+  },
+  {
+   "id": "par-215",
+   "hash": "084c4d4be0f389e4b44aa79034165b3cf35037b2a64c1edf9b970e5e1eacc456",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-v"
+   ]
+  },
+  {
+   "id": "par-216",
+   "hash": "ab912284a53474d3fb5034519f244f6caa37b5661ec8962ea8d852b953d2cfec",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-v"
+   ]
+  },
+  {
+   "id": "par-217",
+   "hash": "9d5e856bf59a398c4219f02c23e780147b19a232d5156110a3b4fe79b923d94a",
+   "refs": [
+    "par-63",
+    "par-185"
+   ],
+   "ext": [
+    "art. 13 ust. 1 i 2 ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej",
+    "art. 13 ust. 1 i 2 ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-218",
+   "hash": "0069291e65bf5d03ea6f78b43d23a4c9e205d371b0dd171776c067710691d3c0",
+   "refs": [],
+   "ext": [
+    "art. 6a ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej oraz art. 9 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane",
+    "art. 9 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-219",
+   "hash": "a955351e8a1463f0c18774ae2118763a906cc4d3ba543fa1d880d1c700d0e3cd",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-220",
+   "hash": "0dbaa0d64df4d539b464f10434c645e364fab473472ba5bc203653974a574179",
+   "refs": [
+    "par-238"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-221",
+   "hash": "ed288017a30a000f9d5ef2f3c610f9b94b1fefda4176e7aa2ef2c14d76cfe4d0",
+   "refs": [
+    "par-283"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-222",
+   "hash": "af55ef0c480afe607bb4ac1b98da7127f1f085e05acd78f32f67bdddc67d0999",
+   "refs": [
+    "par-255",
+    "par-256",
+    "par-259",
+    "par-268",
+    "par-247",
+    "par-250"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-223",
+   "hash": "b526bf9e54172aa8d0c519f749f6cf6ce9ff36ddcc8d4d09f0986233bdf7fa2c",
+   "refs": [
+    "par-240",
+    "par-227"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-224",
+   "hash": "4015f98f6b430c9312b57e7a3ac711cf10cfa771146e3615ff328a85837e3d5a",
+   "refs": [
+    "par-223",
+    "par-227",
+    "par-283"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-225",
+   "hash": "0b85c33f7bb93e8a20ebc9fe8878ea115da291f9c2213fb476bcd02530909386",
+   "refs": [
+    "par-223"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-226",
+   "hash": "587c63812d1c00a54637722e653f1875e7a5b4eac1ac6a4086d8a6447a40ca9e",
+   "refs": [
+    "par-225",
+    "par-243"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-227",
+   "hash": "4f0d05193de482fa4e14f9d6aadbfa38ca72c1c12174008cca3af819c76d0308",
+   "refs": [
+    "par-229",
+    "par-225",
+    "par-224"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-228",
+   "hash": "79022f526148f379ef6c6d3452c1aec11284d7c3d9efc682229aad217f239872",
+   "refs": [
+    "par-227"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-229",
+   "hash": "99dbdca9f26e4eca1907246e09491d0861550c182f29341575b2cf652d985dc9",
+   "refs": [
+    "par-285"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-230",
+   "hash": "4f49ed02fa4eb32a96055fb6f73e8c4014c007b696e68d24e5884b5b7a20ec0c",
+   "refs": [
+    "par-227",
+    "par-224"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-231",
+   "hash": "3f28f156d6c04e32209c5123cdb01a71bc4369aeea7966c32aae290f1e917613",
+   "refs": [
+    "par-227",
+    "par-283"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-232",
+   "hash": "ee1dbdea603aa09346cef77d3de48c89f80eb749a9b7ca45bbafeba84fb969c5",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-233",
+   "hash": "5491281274b5b02a4dd164c8c3592b4420c47b9dd58b6f301e7ce99046120e29",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-234",
+   "hash": "cc2dfbe0b4419223814b0a0dacfec12d4112e951d0d89fc4d148149c08587fa0",
+   "refs": [
+    "par-235"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-235",
+   "hash": "eac2229068bffc52757759bf0e1d415de38af3e7ecc87dce4185412f14f1974f",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-236",
+   "hash": "dab894e129ace97394efea93d64a4d8cfdb51dbb07374dffa2a55423ec603697",
+   "refs": [
+    "par-234",
+    "par-235",
+    "par-243"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-237",
+   "hash": "9f3c4b6e930984f1a0862f0faf65c11b69cb90975e9976d018a42080bcd634f6",
+   "refs": [
+    "par-227"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-238",
+   "hash": "c4e999f20624fed2b02ce0d946ca1d10d93b17b1926b32ad4c06f77201892a47",
+   "refs": [
+    "par-243",
+    "par-283",
+    "par-268"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-239",
+   "hash": "f0c5db23c61c521449d55e3c15c76693110b22c364dd5a0492e6c57b54288d80",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-240",
+   "hash": "a23df97c06b4394c5d5e1213fc4c85aa7a9cdebd707828067b3bbeb6d00ba534",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-241",
+   "hash": "9aa3d8f81d89fea82d15762e2ab53e118aa34162933cd1b6794d7c0348a40fb0",
+   "refs": [
+    "par-240"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-242",
+   "hash": "e9b2287f319f5e4258cc540e90b1652b27cb048cb9c1f818330cf380add0544a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-243",
+   "hash": "73c1438fe2188e73a67271482dd7a9f7ae0cf4006537be87cb7139ee5579458b",
+   "refs": [
+    "par-224",
+    "par-246",
+    "par-236",
+    "par-245",
+    "par-280",
+    "par-191"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-244",
+   "hash": "a0dc601738ab42f5e301295adf07c39db71f87e2105b7a875487978a42577b7f",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-245",
+   "hash": "1aed0725f1a1fdab5181fd5f224e3ebfe67c1d34f143b385530bd23204b081a0",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-246",
+   "hash": "17c839c83ad4e83e2eb60465cb6a322b5acf7faf317d86e1e9fc6e9435872a58",
+   "refs": [
+    "par-259",
+    "par-260",
+    "par-268"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-247",
+   "hash": "1478cbeb018c1bdf150205af5991a90d0e3d9b834b057759d4f29bc6ccf7916a",
+   "refs": [
+    "par-97",
+    "par-251"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-248",
+   "hash": "f0d8f6b212414094946db2296a0f7b68b8bb5990ed80b97276a58d8cd5c9e039",
+   "refs": [
+    "par-247",
+    "par-227",
+    "par-273"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-249",
+   "hash": "993cf389243af83c757010f1247ac90eb8f049b545dea851691f87c9db3a0445",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-250",
+   "hash": "1629671c588d63b6c1b64e1b760fcedaf657adffff3a16e41529ab4e5e29d6ed",
+   "refs": [
+    "par-243",
+    "par-63",
+    "par-255",
+    "par-58"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-251",
+   "hash": "7ebc81822cea72693ea22974db07f2b404fd78d95f8ceb0cdf970a6852d915ad",
+   "refs": [
+    "par-250"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-252",
+   "hash": "ae17243c487321aa9df30e579fc683cdfbf76e47da32af995377a836e962d712",
+   "refs": [
+    "par-259",
+    "par-260",
+    "par-268",
+    "par-247"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-253",
+   "hash": "5f11431199003ed9891c71cc7c4c72c1c32e588392eb79b6b94ae57f426524da",
+   "refs": [
+    "par-227",
+    "par-243",
+    "par-252"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-254",
+   "hash": "a67c7f1fe3b2721a6656bc5940661c4e582f064695a623800a57a5ac34ba1dfc",
+   "refs": [
+    "par-227",
+    "par-228",
+    "par-243",
+    "par-263",
+    "par-268",
+    "par-261"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-255",
+   "hash": "ece2d1e33fe7e112808bb4f517e57dd3fb4fc5744fede189a37476f8492ff806",
+   "refs": [
+    "par-268"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-256",
+   "hash": "09c919da49d32269a3074b6e98015f4b24fe417d872bdd842c9f1c368e16a17c",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-257",
+   "hash": "0bbccb8cff919235771bc1a06414f8e2e580fdcea9342e0e4fa9cb99bd1174e4",
+   "refs": [
+    "par-64"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-258",
+   "hash": "dbf90668ff4d992b55be982e0f65faa270412900b3dbe85d6b89974484873b6b",
+   "refs": [
+    "par-253",
+    "par-268",
+    "par-252",
+    "par-247",
+    "par-13"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-259",
+   "hash": "3083e539678e9dc694046f24c4dce9c0574cc251ce69b1d244cfe1876f56aa5b",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-260",
+   "hash": "e2b0208e8fc21f9e80d3af6c5e2f67fe238ff3fac93492a67eab1e47a53eaeb1",
+   "refs": [
+    "par-243"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-261",
+   "hash": "c4c35520011f16fd36ad5099ad703ea4db2ab448da4eb7c64c2e466df40a8b8b",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-262",
+   "hash": "03b0c774ecd0ee34dcb048a816640077f35a552ff54a6d0c3a14d6b749241142",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-263",
+   "hash": "ac8846f79d4e0d12032dd5b958d7882f261fad15cbb258b5b29c8ea5e5339e81",
+   "refs": [
+    "par-259",
+    "par-260",
+    "par-268",
+    "par-227",
+    "par-298",
+    "par-270",
+    "par-283"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-264",
+   "hash": "5c9bba6192ea1bcb237aa557eee42af8527730c26199df989dd017b76d796109",
+   "refs": [
+    "par-243"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-265",
+   "hash": "6dd9ec29f1a08142c31bb43aefd3ad71049cbf6334b9176ed20f45a63a065181",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-266",
+   "hash": "b4187622579336665ff386abbb93d255f57d8b0d800207dc298e3ea6ddda40dd",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-267",
+   "hash": "842fd5a72aad50841e84c4ff0cbfb8f6848f224efdf557090ef36fbdb6847a1b",
+   "refs": [
+    "par-243",
+    "par-227"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-268",
+   "hash": "1fc0f097dc39f1b0d6dc588055c473007355d44bb28a1238199f1fe68b654049",
+   "refs": [
+    "par-260",
+    "par-263",
+    "par-259",
+    "par-255",
+    "par-250"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-269",
+   "hash": "b79de9f783a1492763a03c955b1587cf640c348231186cb07e0ec0535fd9f17b",
+   "refs": [
+    "par-99"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-270",
+   "hash": "232191865a2692889623c86dfe8e0a26ef83b3d591de622fbad5355d8620ecd9",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-271",
+   "hash": "6d31647a87b4205c148e67261b282a11bc31438190ba4c059fba9d59fbd2171c",
+   "refs": [
+    "par-97"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-272",
+   "hash": "391ef92c5e0dc384e406fc9188322dcd9ee0ca0d35fe81eadf816a3c07f197fe",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-273",
+   "hash": "21ffa2bafe1a7b2a459fcfe7f36305c297c4c5515209b3c602437acd6a751045",
+   "refs": [
+    "par-270"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-274",
+   "hash": "a49281a4ff901f57595f521d3a297ba26703a6ecc4c88021d28ea85807d06a4f",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-275",
+   "hash": "9b888815f3ecb95b458efe1e6e9d3e4321549c6074a44cdaf0a6ad592c17c510",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-276",
+   "hash": "46154391593e739c32ac45b587db24b2f0a517d692fc2b45b2f6fddeb1cbb127",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-277",
+   "hash": "962e31f48083c466364a36d2ae13c0bf89c2b8e3d7d18a9c13ea0e40b890722e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-278",
+   "hash": "54c3324c6bb764c5935a04a196d92ab634d8296ba9500dc1acd40e70af62f5b3",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-279",
+   "hash": "500585a8ba432ef90b490088cd3f427b227fcd27f4d62c9432ca0591f852b9d3",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-280",
+   "hash": "a9009ec4d29e8a7014a9e5cba9bc05050c45930a69dc6ed53561f9523f345490",
+   "refs": [
+    "par-245"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-281",
+   "hash": "e158a0f2ea90dbea77237506aa3db4f47fb271a1bf5d3c780e0e1e0516caf12d",
+   "refs": [
+    "par-243"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-282",
+   "hash": "c659e59457e958b683ba604c6f47550e2989a194ca8abeee25e75a0cb158a51a",
+   "refs": [
+    "par-227"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-283",
+   "hash": "c590a5f82427922896ab09ba6a50652d7ee46ab6f05b127cd0fccd5ce6482beb",
+   "refs": [
+    "par-227",
+    "par-224",
+    "par-223",
+    "par-311",
+    "par-317",
+    "par-284",
+    "par-303"
+   ],
+   "ext": [
+    "art. 1 lit. a ustawy z dnia 21 grudnia 2001 r. o zmianie ustawy o zagospodarowaniu przestrzennym",
+    "art. 87 ust. 3 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-284",
+   "hash": "5165143c572a925c338a2045ee3cbfb3bec9345f728d85785eff7a61cbdc85cb",
+   "refs": [
+    "par-283",
+    "par-11",
+    "par-243"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-285",
+   "hash": "4af4afa94484aad36e07de218b04234a64935f24bfbdb87b520af12e86a60e5b",
+   "refs": [
+    "par-263",
+    "par-227"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-7"
+   ]
+  },
+  {
+   "id": "par-286",
+   "hash": "da94bf3ef4263e7d79915c567bf6d02d81323b4ad1b38bc941f9c08ae37f26a8",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-287",
+   "hash": "abfff77b0683e7453ec560a9843055691f2f18428276c71d44269c04ad8a1a49",
+   "refs": [
+    "par-286"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-288",
+   "hash": "77568f5f85be09537f48f68ee99ce3e61174ca5bb0d1b61e54f01a53fb0b8c2c",
+   "refs": [
+    "par-283"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-289",
+   "hash": "27f998266539b04b32248d9a0fa12c56abf328d88123e9c62f323c96103ae89d",
+   "refs": [
+    "par-282"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-290",
+   "hash": "b669017f97aa244e0d04a6917ae75080fdfd0d8f3b6c9346fca234c6b6a9d0a7",
+   "refs": [
+    "par-247"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-291",
+   "hash": "73897401a878024719c3b70faab1923b5031bb644fbccb416b2f54692c5b5836",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-292",
+   "hash": "483a8a400883a9632b326f84aa22ae14f7b9bf05857e92b00817397b1c0f9de4",
+   "refs": [
+    "par-243"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-293",
+   "hash": "929f133f632bede84148acc42bb2b2f171e594d53f5cbf4d163705c3d57d9a30",
+   "refs": [
+    "par-245",
+    "par-280"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-294",
+   "hash": "49184151085048bf2c25a0f441c40ac87ed39410f13c7a962a91671066807449",
+   "refs": [
+    "par-166"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-8"
+   ]
+  },
+  {
+   "id": "par-295",
+   "hash": "150943f0a9c666a6497af3bb74fdf168db95f20d2a78cbd0f7aa4e09c9b90faf",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-9"
+   ]
+  },
+  {
+   "id": "par-296",
+   "hash": "aeb7db41a9c36e555a33b7c376f7703596ea684f464dfcefb2adc347634cfabd",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-9"
+   ]
+  },
+  {
+   "id": "par-297",
+   "hash": "1c19c2f3071b96dd5de48647e5118625d81151babb195662dbfb37660d47a2e3",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-9"
+   ]
+  },
+  {
+   "id": "par-298",
+   "hash": "f510933c3d437ec03fe7cbed431304d4a6f186306b0c0ec621211d21a842911a",
+   "refs": [
+    "par-283",
+    "par-285",
+    "par-299",
+    "par-300",
+    "par-265"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-10"
+   ]
+  },
+  {
+   "id": "par-299",
+   "hash": "7c668b954d877f7a9d5725d17523af99fe4e682d3482bc524334e77f501a6b9f",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-10"
+   ]
+  },
+  {
+   "id": "par-300",
+   "hash": "982f8bfdde0702d67b50ab1402011e251a74b6d307f1c1564e6939cd51d162bd",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-10"
+   ]
+  },
+  {
+   "id": "par-301",
+   "hash": "02a1d81448915fe03bf02e5dfe6a1b6c0d8e75b84d4f69601dbbf599693959c6",
+   "refs": [
+    "par-300",
+    "par-273"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-10"
+   ]
+  },
+  {
+   "id": "par-302",
+   "hash": "8c63486df7780bf14930d913b1b8be5db3f3aa901b947187a465f19337156468",
+   "refs": [
+    "par-300",
+    "par-301"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-10"
+   ]
+  },
+  {
+   "id": "par-303",
+   "hash": "72f9bb58e0507b7f9e2f12c4975c5e134c8f5da507f87018a7e2f78a35f02aa8",
+   "refs": [
+    "par-224",
+    "par-48",
+    "par-188"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-11"
+   ]
+  },
+  {
+   "id": "par-304",
+   "hash": "19e3d098d9d77af8ac075ded41106bbcd122b768dabc49afd6d05f97364a51b8",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-11"
+   ]
+  },
+  {
+   "id": "par-305",
+   "hash": "69e92a76536f74b5a6ea3a0afaffdb6631d16aba4d62a986760c6039b4c2b7e4",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-11"
+   ]
+  },
+  {
+   "id": "par-306",
+   "hash": "038b8240d7e69c5644136d9afd209c2b665b6ec63508122feae95530d78b45e1",
+   "refs": [
+    "par-224",
+    "par-228",
+    "par-336"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-11"
+   ]
+  },
+  {
+   "id": "par-307",
+   "hash": "0eb07b295953be50edf30cd2326c52e432430c3044bdc63385a35e6450b0ec6d",
+   "refs": [
+    "par-224",
+    "par-236",
+    "par-246",
+    "par-227"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-11"
+   ]
+  },
+  {
+   "id": "par-308",
+   "hash": "2f76c0ec0d1b476a4ba57ff7d673cc958e658580fc05c0b6e7b3cf24692888b7",
+   "refs": [
+    "par-227",
+    "par-237"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-11"
+   ]
+  },
+  {
+   "id": "par-309",
+   "hash": "07102608d141812074c0eb4571e8e1712578a394516a3659d22e26537a3112d8",
+   "refs": [
+    "par-183",
+    "par-187",
+    "par-192",
+    "par-303",
+    "par-305"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-11"
+   ]
+  },
+  {
+   "id": "par-310",
+   "hash": "67c1c2256d1587fabaa121a00a5d57373ed1a4423294518b098dffcad850a2ad",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-11"
+   ]
+  },
+  {
+   "id": "par-311",
+   "hash": "d7705f319de280bf9423fe922f92d62dfb5a99e26bbd4460e631ec763d52d3b2",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-12"
+   ]
+  },
+  {
+   "id": "par-312",
+   "hash": "313774a7a740177313612da87fbd1279985bd2477ee01483ac11fe91d7627fd6",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-12"
+   ]
+  },
+  {
+   "id": "par-313",
+   "hash": "ae93dd4be0ab3340e053f6c8dd36d1455a3d9382dd3f9549c4e04b7855d8ae15",
+   "refs": [
+    "par-318"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-12"
+   ]
+  },
+  {
+   "id": "par-314",
+   "hash": "c00f1d472283cd049748a24b2830c75c3bdc16bf6cf108e9c9e959761cbde27b",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-12"
+   ]
+  },
+  {
+   "id": "par-315",
+   "hash": "d717274f7cccb344134283d0a376ddbcd3af631fc3e0977f70889ebe5b7d51b2",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-12"
+   ]
+  },
+  {
+   "id": "par-316",
+   "hash": "e1250c06c6684f8ff9cb5349094f4490a057fea6c7d7890b6b2c74ba0dd873d2",
+   "refs": [
+    "par-315"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-12"
+   ]
+  },
+  {
+   "id": "par-317",
+   "hash": "5b4e286d4991c80ac48c4b64e7b30f51ab81e6b99530fda711a62ed0c447cf52",
+   "refs": [
+    "par-224",
+    "par-287",
+    "par-318",
+    "par-336",
+    "par-236",
+    "par-246"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-12"
+   ]
+  },
+  {
+   "id": "par-318",
+   "hash": "e457c085121c42e85579343e27075089d67cc28659e50a07a932d9ed958f3b63",
+   "refs": [
+    "par-314",
+    "par-317",
+    "par-183",
+    "par-187",
+    "par-192"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-12"
+   ]
+  },
+  {
+   "id": "par-319",
+   "hash": "0083d7211435c4fa79380531dd2605370472a82595f2adf14c88cd4a42b76523",
+   "refs": [
+    "par-311",
+    "par-313",
+    "par-317"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vi",
+    "dzial-vi-rozdzial-12"
+   ]
+  },
+  {
+   "id": "par-320",
+   "hash": "9beb0595d5abe7e0c3cd00d62968095e4063e03c2e78504412bef5057ecc05a8",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vii"
+   ]
+  },
+  {
+   "id": "par-321",
+   "hash": "7dafc42d487ac7bb1469f9de77f7372c7faf0fdbfbb68522b32161bc2cf41586",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vii"
+   ]
+  },
+  {
+   "id": "par-322",
+   "hash": "a1d1f390144a2b15972204aac273a4ada092bc974959b897d37d87988f71f3e5",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vii"
+   ]
+  },
+  {
+   "id": "par-323",
+   "hash": "45b4e407953e0b53bdfa6c423e198f6947866d96cb5d8824670929d30eb599fd",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vii"
+   ]
+  },
+  {
+   "id": "par-324",
+   "hash": "11cd73227fa1a7254054819e4be7dfbd934a914589d0776f1cfee1df4d6a7397",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vii"
+   ]
+  },
+  {
+   "id": "par-325",
+   "hash": "bd429734ed0d0097bcd345aacfe2c628b7ad43554a14ff30d8c6c1e5e0126508",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vii"
+   ]
+  },
+  {
+   "id": "par-326",
+   "hash": "73d00eb786b403d1ba94d72f3f92eea29c0fcee5a7f9c5fa552851355929d728",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vii"
+   ]
+  },
+  {
+   "id": "par-327",
+   "hash": "53622efa71758907fcfc5eb623445f36d305f79abc13f18452e96031137c6394",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vii"
+   ]
+  },
+  {
+   "id": "par-328",
+   "hash": "2cf9dfd22205b47fd56b3606aed60b60c1f37e61153c8b0dd97cbde44989da4c",
+   "refs": [
+    "par-250"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vii"
+   ]
+  },
+  {
+   "id": "par-329",
+   "hash": "e4f123719e7ffef72c22ef589499025b5a970e99e0f90d790fff91db1273b0d8",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vii"
+   ]
+  },
+  {
+   "id": "par-330",
+   "hash": "11e11da4e0ebbcb4b3c5e3d4ab222861e3ff650b66c9024cfd591af707bdf014",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vii"
+   ]
+  },
+  {
+   "id": "par-331",
+   "hash": "3a2f8f13d606c82a7084549a52db3c55fc85bf71f60c7926c9722348cd767048",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vii"
+   ]
+  },
+  {
+   "id": "par-332",
+   "hash": "44e657297f0b16ca6581260cdc5d9f502cec5d512e084d4361b287de7d3d5ceb",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vii"
+   ]
+  },
+  {
+   "id": "par-333",
+   "hash": "c1ee34fbadda6a59d1d3559bde919c9e1268f1accf5368461f7c277ddd81bd5c",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vii"
+   ]
+  },
+  {
+   "id": "par-334",
+   "hash": "4ededa58fc9b50eb2d40a7d204972fda97806ffd05c93de84b04ee178fda3447",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vii"
+   ]
+  },
+  {
+   "id": "par-335",
+   "hash": "ccaeafc614aa96000117a91691e56a5d3b89a607fbe01babdbe47a69113cf963",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vii"
+   ]
+  },
+  {
+   "id": "par-336",
+   "hash": "b07d9c500bafeac8813bc57cd5361ab15b41451263f79cfa12aa92c4bb259128",
+   "refs": [
+    "par-99"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-vii"
+   ]
+  },
+  {
+   "id": "par-337",
+   "hash": "61c3fcb6237cdc68c866758e326d070591b27b0285827afe829cdb923f9dd15d",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-viii",
+    "dzial-viii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-338",
+   "hash": "6ed8cab3791b5a8cecf66283e3bdcf39bee004d9073bf5a363212042184d639d",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-viii",
+    "dzial-viii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-339",
+   "hash": "f0add2346e00f21002aa0b3f1d4f740d64b0e66ab48abb0463726de9b675b8d3",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-viii",
+    "dzial-viii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-340",
+   "hash": "f23564968887076af374e9bba1efed54a381438737a33349010f69835630e221",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-viii",
+    "dzial-viii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-341",
+   "hash": "49b74e5b4414cf6b0339113a44f99868cfc3625317e026dce344193f2ad82304",
+   "refs": [],
+   "ext": [
+    "art. 23b ustawy z dnia 29 listopada 2000 r. – Prawo atomowe.",
+    "art. 23c ust. 7 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-viii",
+    "dzial-viii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-342",
+   "hash": "5792dfa3b7f0e46415d5da6448aaa5894ee8831aea94977f4ef344e95e762eec",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-viii",
+    "dzial-viii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-343",
+   "hash": "2885655c0de0443fdf0eea32e7340c6c9c5be51186e1bd3cc325769a3ed06912",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-viii",
+    "dzial-viii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-344",
+   "hash": "a6810e13049558464b17eadddbed6e370430bc29d8190cd1bb85a0d2d8d5faf4",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-viii",
+    "dzial-viii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-345",
+   "hash": "be111f1c17bcdc1c924ed158ae00d2eb25b5a58fdb5d7a4c1b0a860f17ccc886",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-viii",
+    "dzial-viii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-346",
+   "hash": "256438900da614cf2d20d43cc635270f2e091f17e85fff5a0ceb52cfa5b810ff",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-viii",
+    "dzial-viii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-347",
+   "hash": "819aaff7dfdd48dfe20121d22005f1b5c0a1582c186ec7a46c4b6a6079be24a3",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-viii",
+    "dzial-viii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-348",
+   "hash": "737dbbddacbab5d87af20874b10d4f00081a6c44e6d7e83d29386745c8a7154c",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-viii",
+    "dzial-viii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-349",
+   "hash": "7b4868700ed0ac0c23b325566927764210f0fae1c2ff06d395d3740f4ed426d6",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-viii",
+    "dzial-viii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-350",
+   "hash": "e4eb0e0dcd60abac65f7f74efb2aa46102a991eaa0901319c12d6272c50b4589",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-viii",
+    "dzial-viii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-351",
+   "hash": "85327d07e02d0df8fca2c2ea20543fc9ad89bec9f97328f106c104fec4a84c86",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ix"
+   ]
+  },
+  {
+   "id": "par-352",
+   "hash": "59ecf2165f2a75a403c9ec0c2840243c933455f0464957effeafdb92dc5ce545",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ix"
+   ]
+  },
+  {
+   "id": "par-353",
+   "hash": "810a5fcd303e369df96bf142b8d138502f47fe20de0d429544b0f7188c701a0a",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ix"
+   ]
+  },
+  {
+   "id": "par-354",
+   "hash": "3111bd821c0cf7d5eeb190eefb47b64affbb15c38bc379333b26949530f23bd3",
+   "refs": [],
+   "ext": [
+    "art. 34 ust. 6 pkt 1 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ix"
+   ]
+  },
+  {
+   "id": "par-355",
+   "hash": "ee3a11644a1089c29409e73982b0d706e9f2348894325a1ea92de08530b48a04",
+   "refs": [
+    "par-207",
+    "par-208"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-ix"
+   ]
+  },
+  {
+   "id": "par-356",
+   "hash": "670e009eb31b673a788effbccc289e9a11372aed9d1567617c7bbb37ffaabb56",
+   "refs": [
+    "par-357"
+   ],
+   "ext": [
+    "art. 15 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków",
+    "art. 2 pkt 15a ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii",
+    "art. 2 pkt 22 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii",
+    "art. 2 pkt 27a–27c ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii",
+    "art. 2 pkt 33a ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii",
+    "art. 3 pkt 13f ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne",
+    "art. 7b ust. 4 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-x"
+   ]
+  },
+  {
+   "id": "par-357",
+   "hash": "b52e41d3e9a484662e39c2da48f8b14f1364d72fb5b08aa9be1bfa87007349b7",
+   "refs": [
+    "par-356"
+   ],
+   "ext": [
+    "art. 15 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków [m²]",
+    "art. 15 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-x"
+   ]
+  },
+  {
+   "id": "par-358",
+   "hash": "faab55fb195dab9db5479e61946c289484d711767a0a31cd58d6061bf48bb425",
+   "refs": [],
+   "ext": [
+    "art. 5 ust. 2b ustawy z dnia 7 lipca 1994 r. – Prawo budowlane."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xi"
+   ]
+  },
+  {
+   "id": "par-359",
+   "hash": "5aac640f072d14175b989a8df795cf1b208642fea444ebf0e7e548c0fd8945fb",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-360",
+   "hash": "ade20d7cd20e96b1a1c758257078f357486a8c5cf5d2b9263a848a24e18e36a6",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-1"
+   ]
+  },
+  {
+   "id": "par-361",
+   "hash": "24ff1bdf96e22e536cf7732929a21627fc72700c82f9c36e1dc2418020ca29e4",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-362",
+   "hash": "89e4864f951452393c672dd27029c1118d5ea1c803464c58060f94113264c3c9",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-363",
+   "hash": "206cd5da8d133cee3f04a4f45cc87f86626104c6a9fa80b9680b8c7398cf7aec",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-364",
+   "hash": "f7e5ba8708e7815029fe0326756adcd71534190cd557fd3faa003a81ee457413",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-2"
+   ]
+  },
+  {
+   "id": "par-365",
+   "hash": "9945f1b011aee1a05d050ac083039ab1120453b1d9ed8d3b9b6c470c5842bb0f",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-366",
+   "hash": "505603551f5963d2cb6c79cb50b8befb02cbfa85574d5012a51068c6dd1fc17b",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-3"
+   ]
+  },
+  {
+   "id": "par-367",
+   "hash": "e175b65571989d7b147e538ca02347ea6b132016fd8800a12460753ac7c1f499",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-368",
+   "hash": "2de6d1d3635665c5cc52161b90a537afa3e98e641294bad7bdb89ea8688220bc",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-369",
+   "hash": "d077668a24a7e135f18eec847f49f8547210641e19153e5a4c6a05dc945ebb4b",
+   "refs": [
+    "par-119"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-370",
+   "hash": "daa496e06bc85b888aa58e56956087ea548d7bb6433838d14f98df7a5e328d98",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-371",
+   "hash": "12a25055f55023c4cf4e2f696218f8f89d2f70c6fac818df6e95f6151b8fe9a7",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-372",
+   "hash": "d7a6289130ca3f68b8b71e66f55f898e88b9d491c82a42c23ec391d5f03e2ff6",
+   "refs": [
+    "par-133"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-373",
+   "hash": "0aac2cc23926e83c55c83dcd5ca86bd4443cab32542c675db16d18e5099be6d4",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-374",
+   "hash": "f95dd543a3b1cf967c2a4f53919db4d2f2052a4b4f738efd97f797b7880adbc8",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-375",
+   "hash": "47bde625030f97e794ea72c1b0841bdd7c1f1fbd3cc4f2b478d7d8cb55c0dfdd",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-376",
+   "hash": "51cc492b7a9046040984b3ac22c375eb083aa70f662b62cfb5fcfdcc204782da",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-377",
+   "hash": "633acedfb0fb760193ae95ef971d9f121ad54374902d96e0dcef0a232aa4893a",
+   "refs": [
+    "par-373",
+    "par-378"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-378",
+   "hash": "58d86c9e7f29c0fc5d0e01d7bb2c9df37192f7aa435ccfbc9472684edba5062f",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-379",
+   "hash": "78dbd8f27adcf3f134009aee9a0fe4002ce214bea6ffa7fe31dba352462ae6fc",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-380",
+   "hash": "37d2a71c17ed8c915ae83838a71097e4508af55cbc9ddbf8e22f4b5273f7bfe7",
+   "refs": [
+    "par-373"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-381",
+   "hash": "f6bfa385db7aaa6e33bf7f186cc96791ef52c3f0bea1c34bfa853ee5948cd853",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-382",
+   "hash": "b16115a8b125c3cc68d3e732322893e40f85bf01398a04bd9cf9400ed88e0b99",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-383",
+   "hash": "cb40e6341a6feaddf5a03d7527607c240de2baf30866648bdd05d1cea9a2aa21",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-384",
+   "hash": "7d95b921670269f6017e0fb353909d347e0ffbef4594b2d82c1b48dc8083364e",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-385",
+   "hash": "2519f51c268aee3d947968ad975ce69ec764d2bf181d21436cbb7b9d6711768b",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-4"
+   ]
+  },
+  {
+   "id": "par-386",
+   "hash": "13b36f848d612acfc00dc6eef3d996cb55654b5f4c7c2b39e159a154c524d5df",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-387",
+   "hash": "bdc2f6e001b1e5f227e1478e8d3981de7b811a2cf1874e7f8e30e3b2d8d35fba",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-388",
+   "hash": "9ca960ddea10b86a927109416ddc0ea9d32f0aac4932c4475e6c89b7ca1c0d8f",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-389",
+   "hash": "d9da792d46595193e60b79720aedf83310c44c9543d741776b5b92779f7492ba",
+   "refs": [],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-5"
+   ]
+  },
+  {
+   "id": "par-390",
+   "hash": "1152136dbfd0c1b95bd9aeb72e0ac726495559e3adcd767fc7275b37b43a6db1",
+   "refs": [],
+   "ext": [
+    "art. 64 ust. 3 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane oraz:"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-391",
+   "hash": "6ccf5de5c626d5f4d017a49cca3f1d840587e95239dcfd8158625d67f857af9a",
+   "refs": [],
+   "ext": [
+    "art. 62 ust. 1 pkt 1 lit. a ustawy z dnia 7 lipca 1994 r. – Prawo budowlane"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-392",
+   "hash": "7a1f3290e91268c37c13dbe7f9840cc1ec91cb38223bb2c65f826ca55b070637",
+   "refs": [],
+   "ext": [
+    "art. 62a ust. 3 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xii",
+    "dzial-xii-rozdzial-6"
+   ]
+  },
+  {
+   "id": "par-393",
+   "hash": "16a9702a4ddf98b607364f25d8109ebe8357b2b53744827893724693b00e6181",
+   "refs": [],
+   "ext": [
+    "art. 30 ust. 5aa ustawy z dnia 7 lipca 1994 r. – Prawo budowlane."
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xiii"
+   ]
+  },
+  {
+   "id": "par-394",
+   "hash": "a9878a90b0b55f918ab7a4869ae7d5d62b5526f86bf9b45c2d7e4ea1776129eb",
+   "refs": [],
+   "ext": [
+    "art. 49 ust. 4 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane",
+    "art. 50 ust. 1 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane",
+    "art. 51 ust. 4 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane"
+   ],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xiii"
+   ]
+  },
+  {
+   "id": "par-395",
+   "hash": "c4115c735cdb18815ea1fd64b9a533f84398cdd12ccacd0d332100425c8d7fb8",
+   "refs": [
+    "par-358"
+   ],
+   "ext": [],
+   "missing": [],
+   "ranges": [],
+   "sciezka": [
+    "dzial-xiii"
+   ]
+  }
+ ]
+}

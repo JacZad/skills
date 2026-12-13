@@ -1,0 +1,1846 @@
+{
+ "par-1": {
+  "hash": "ea66c40a4eb6f7c244ee792053344c6972b650fdf7f90c86b3b85e1ccaecc973",
+  "opis": "Zakres rozporządzenia: warunki techniczne budynków, urządzeń budowlanych, ich usytuowania na działce oraz warunki techniczne użytkowania budynków mieszkalnych."
+ },
+ "par-2": {
+  "hash": "9343c8e67c391d0c9ae6070524db9980f61c5769ca85bb72a7b8129d533e5229",
+  "opis": "Kiedy stosuje się przepisy: projektowanie, budowa, przebudowa, rozbudowa, nadbudowa, zmiana sposobu użytkowania; dział XII przy użytkowaniu budynku mieszkalnego."
+ },
+ "par-3": {
+  "hash": "157ae794940fc1295828706b0da05c487d873f1ef04b624aeced111e7366efe4",
+  "opis": "Słowniczek: definicje m.in. aneksu kuchennego, antresoli, budynku mieszkalnego, użyteczności publicznej, zamieszkania zbiorowego, kondygnacji, lokalu, pomieszczeń, poziomu terenu, osób ze szczególnymi potrzebami."
+ },
+ "par-4": {
+  "hash": "8f382869d88e6752cb71316f1ad19eef8047d7470a08fad554a465f3c829ebf7",
+  "opis": "Obowiązek uwzględniania zasad wiedzy technicznej, w tym Polskich Norm z załącznika nr 1."
+ },
+ "par-5": {
+  "hash": "7c71089f707bb3c2d63c3ca303f3cec39bbd61e15a21b9d05896e091e1428660",
+  "opis": "Podział pomieszczeń przeznaczonych na pobyt ludzi: na stały i czasowy pobyt."
+ },
+ "par-6": {
+  "hash": "ab36355e26962ee558ce4c20b6f5beb73b59e5dca6b4fe53d357c05f974911bf",
+  "opis": "Pomieszczenia, które nie są przeznaczone na pobyt ludzi (krótkotrwały pobyt, obsługa urządzeń)."
+ },
+ "par-7": {
+  "hash": "eeb8b519b33035c7896ae8cb1caab63ed27c4ac467708771358c4c891f63df98",
+  "opis": "Sposób mierzenia wysokości budynku."
+ },
+ "par-8": {
+  "hash": "2e91b18d010e83bbd845a32b558d65e1e1d2218b3376871c6856d06e6d3723f5",
+  "opis": "Grupy wysokości budynków: niskie (N), średniowysokie (SW), wysokie (W), wysokościowe (WW); kondygnacja nadziemna i poziom przylegającego terenu."
+ },
+ "par-9": {
+  "hash": "cdab7a61f406721442e3601ad21c75ab0af16a69156179f3e271a307d3a8e174",
+  "opis": "Wymiary w świetle wykończenia, szerokość drzwi z okuciami, mierzenie odległości budynku od granicy działki i innych obiektów."
+ },
+ "par-10": {
+  "hash": "dc09232919b960541cf33f1418e22f518b0668b5e27cd0bbeefaca1ebe1531ee",
+  "opis": "Sytuowanie budynku z pomieszczeniami na pobyt ludzi poza zasięgiem zagrożeń i uciążliwości (hałas, wibracje, zanieczyszczenia, promieniowanie)."
+ },
+ "par-11": {
+  "hash": "a5395119e1cd4289e8930f1b64726aa0f776416c91ff97cfd33cb0d2aa462ee4",
+  "opis": "Odległość budynku od granicy działki: co najmniej 3 m, a dla budynku wielorodzinnego ponad czterokondygnacyjnego 4 m; odstępstwa, sytuowanie bliżej lub na granicy."
+ },
+ "par-12": {
+  "hash": "d27c662b9ab52d60b02e6c278a8bbdb53880469de730d789459223f5fe58722d",
+  "opis": "Odległość budynku od innych obiektów zapewniająca naturalne oświetlenie (przesłanianie w kącie 60°), wysokość przesłaniania, odstępstwa."
+ },
+ "par-13": {
+  "hash": "ed4d86c6d98950ab17abe9961087386b2db48e9e02a50ce81d2451b240307bfd",
+  "opis": "Dojście i dojazd do działki i budynku: szerokość dojazdu i dojścia, dojazd dla straży pożarnej."
+ },
+ "par-14": {
+  "hash": "e346cd6c076c7f0e33e9872e28dbcf0671573cd294c8f3712eda0d5f3bbf81cf",
+  "opis": "Dojście do wejścia budynku wielorodzinnego, zamieszkania zbiorowego i użyteczności publicznej dostępne dla osób ze szczególnymi potrzebami, szerokość dojścia."
+ },
+ "par-15": {
+  "hash": "5b574555fd66018e71cfcd97a2e000e19a90f8f967f64c50e7ad6b37cb734f03",
+  "opis": "Zagospodarowanie działki: stanowiska postojowe, miejsca dla rowerów, miejsca postojowe dla osób niepełnosprawnych, zieleń, odpady."
+ },
+ "par-16": {
+  "hash": "eaa078b17156a121df009040d2a0165dd8d936a4ff594cd791345d4296708f29",
+  "opis": "Odległości stanowisk postojowych i garaży od okien i granicy działki."
+ },
+ "par-17": {
+  "hash": "76da9b55b9d896ce65302cf284f0312409ef3a1a625967027a511b7336d262aa",
+  "opis": "Stanowiska postojowe dla osób niepełnosprawnych: liczba, wymiary, dostęp do chodnika."
+ },
+ "par-18": {
+  "hash": "7bdff1715a0f6c18a2a01454a4549dab8d37cbdf2bc1cc42c50f5a396e35567a",
+  "opis": "Wymiary stanowisk postojowych i drogi manewrowej, nawierzchnia."
+ },
+ "par-19": {
+  "hash": "69861581aab014381ae15f8343422fa4237e11f15f4d8f2ae85dc26a94170627",
+  "opis": "Miejsca do czasowego gromadzenia odpadów stałych na działce: rodzaje, segregacja, dojście i dojazd."
+ },
+ "par-20": {
+  "hash": "7c59e2b6d8027f3a82fc2b733f84a3177dc7bb8ae26ad9bab56f417aa28c350d",
+  "opis": "Odległość miejsca gromadzenia odpadów od okien, drzwi i granicy działki; długość dojścia."
+ },
+ "par-21": {
+  "hash": "15c651c220bcd9719b850c08fffbd170d7b9b266d825e3155ae8a472b0abb222",
+  "opis": "Zbiornik na odpady stałe na działce niezabudowanej."
+ },
+ "par-22": {
+  "hash": "fd1a2ccb21601a362797fa525100a10c29fd923701a948eb9fe68bc7dea0b0e3",
+  "opis": "Zaopatrzenie działki w wodę, odprowadzanie ścieków i wód opadowych (sieć, studnia, zbiornik, oczyszczalnia, retencja)."
+ },
+ "par-23": {
+  "hash": "2b73a05be798e04edfeb219293b915519960ac28d3a0ba8e6a4d2e3750cba5fd",
+  "opis": "Zabudowa zagrodowa i rekreacyjna na działce bez sieci wodociągowej i kanalizacyjnej."
+ },
+ "par-24": {
+  "hash": "135ade4f0eefa73a6d4a8233c66abdcfe60ef18439b7a76fe1f8433a498e8a5a",
+  "opis": "Zakaz zmiany naturalnego spływu wód opadowych na sąsiednią działkę."
+ },
+ "par-25": {
+  "hash": "54b7c29e2397d71e5c2c1803d79213624b366c5034060a99d672027f2db83041",
+  "opis": "Odległości studni z wodą do picia od zbiorników na nieczystości, budynków inwentarskich i granicy działki; studnia wspólna."
+ },
+ "par-26": {
+  "hash": "657052eb4d9191dd139d9f49406e3e7554b548989ff9ebe9fff54d7169d76acd",
+  "opis": "Wykonanie studni kopanej: obudowa, wysokość części nadziemnej, otoczenie."
+ },
+ "par-27": {
+  "hash": "eea8d3d98b1d72b8a7f279dceb488460d9ea0702f20e14b3a2e112965e56ffed",
+  "opis": "Zabezpieczenie terenu wokół studni wierconej."
+ },
+ "par-28": {
+  "hash": "97f8451f42e135d6e30911d2620cfdfc01c96b0b63a68ecd4a446f0c4844799d",
+  "opis": "Zbiorniki na nieczystości ciekłe i oczyszczalnie: szczelność, wentylacja, dostęp do opróżniania."
+ },
+ "par-29": {
+  "hash": "9286157796cf9a01ed49ed212603ab672a309b9b465475d62a3181b30564b74b",
+  "opis": "Odległości zbiorników na nieczystości ciekłe od okien, drzwi, granicy działki i drogi."
+ },
+ "par-30": {
+  "hash": "be681210445801c25294176760050a96d61553aa200290fddf2c1068b5f52bb6",
+  "opis": "Osadnik podziemny indywidualnej oczyszczalni ścieków: odległości."
+ },
+ "par-31": {
+  "hash": "8de07a44fff513e797e49b1e9dfbb24d6241971c0ba9a57706030c7c9d17cf87",
+  "opis": "Odległości osadników, neutralizatorów i podobnych urządzeń."
+ },
+ "par-32": {
+  "hash": "368ce45eec15457edbc6337ae0533debc0a1732111b21a90988ac6f08303074a",
+  "opis": "Udział powierzchni biologicznie czynnej na działkach różnego przeznaczenia i placach publicznych."
+ },
+ "par-33": {
+  "hash": "da80d1659d60679ec07eacd7a37aeb9104d99eb7a1e822d1035577118595ec99",
+  "opis": "Plac zabaw dla dzieci przy budynkach mieszkalnych wielorodzinnych: obowiązek, wielkość, nasłonecznienie, zacienienie, ogrodzenie, dostępność."
+ },
+ "par-34": {
+  "hash": "c9d2e6059c2af81ab77fef5d871c0e85d33b72c30ff54aa815d583dbc5421086",
+  "opis": "Odległość placów zabaw i boisk od ulic, okien, miejsc postojowych i odpadów."
+ },
+ "par-35": {
+  "hash": "5252169b27e5b7b2ade273ebfc34f39a79a197bf4237720be95d018392c42e9d",
+  "opis": "Odległość miejsc rekreacyjnych od ulic i okien."
+ },
+ "par-36": {
+  "hash": "815e5e5d5158f1ae5c8f2cc45c7adac689dcece5d6d74223b9cc187e34402939",
+  "opis": "Ogrodzenia: bezpieczeństwo, zakaz ostrych elementów poniżej 2,2 m, wyjątki."
+ },
+ "par-37": {
+  "hash": "9ca73fb6551250818a64002fa91a4bef99a7bee0f441818f2f93ec62088dee7d",
+  "opis": "Bramy i furtki: kierunek otwierania, furtka dostępna dla osób niepełnosprawnych."
+ },
+ "par-38": {
+  "hash": "99f521e54a6338e77806d5ce70217cf676b3bd8bc1a9f2376e47fefd4f45e467",
+  "opis": "Szerokość bramy (co najmniej 2,6 m) i furtki."
+ },
+ "par-39": {
+  "hash": "a6335d77fd7807db35f2dc2fb296f52e9ee92673dfdd1cbf2e2714457fb00283",
+  "opis": "Wymaganie ogólne: układ, konstrukcja i rozwiązania budynku mają odpowiadać jego usytuowaniu, przeznaczeniu oraz przepisom."
+ },
+ "par-40": {
+  "hash": "aa15b10529307e7e6512429aa9be714f525a3325915d1ef1f30ad9f87930f039",
+  "opis": "Zaopatrzenie budynku w wodę do spożycia, do celów przeciwpożarowych i innych."
+ },
+ "par-41": {
+  "hash": "e58e3692f2f4acab3fc1c44ac4d9bcc4e80c5fb5d6dfd141f8cf1e6bc4af9fd9",
+  "opis": "Instalacja ciepłej wody użytkowej: w jakie przybory wyposaża się budynki."
+ },
+ "par-42": {
+  "hash": "484749c675608c6ce1e678083c63c4d413cccc34541a6b2851bee6a132da61ed",
+  "opis": "Odprowadzanie ścieków z budynku wyposażonego w instalację wodociągową."
+ },
+ "par-43": {
+  "hash": "48540d4172b434ba961405cd02a829ad4da66cb8f5409571221c99542e439934",
+  "opis": "Miejsca do czasowego gromadzenia odpadów w budynku lub otoczeniu, zsypy (zakaz w WW i szpitalach), dostęp dla osób niepełnosprawnych."
+ },
+ "par-44": {
+  "hash": "df2984db028895e746d5710f3ec073233cac9556c218edb633690b0fc05561e3",
+  "opis": "Instalacja ogrzewania pomieszczeń w budynku; wyjątki dla budynków sezonowych."
+ },
+ "par-45": {
+  "hash": "cb4712c95d57ed6b6939174cffa0c1e59978b15a9a1f6ea622ccc0fdf3f358e6",
+  "opis": "Odprowadzanie spalin z palenisk i komór spalania."
+ },
+ "par-46": {
+  "hash": "8b894efbcf736b156ddb5f5038fe77a38e53d549839f320950ef9c9abd8e4a71",
+  "opis": "Wentylacja lub klimatyzacja budynków i pomieszczeń."
+ },
+ "par-47": {
+  "hash": "2c9fd1319eb0d4bfd11815387298a31ad1ec87268015b3e61da9b100a4420d52",
+  "opis": "Zaopatrzenie budynku w gaz (sieć, butle, zbiornik)."
+ },
+ "par-48": {
+  "hash": "ec2a3830072c32ad121447248992e4d41c09856067afe8f0b0b1906a571acd6b",
+  "opis": "Instalacja elektryczna i piorunochronna budynku."
+ },
+ "par-49": {
+  "hash": "62b859c38f1df2edd5329c07ac3de815f2994cd6213b502a17a9e34e6a3be524",
+  "opis": "Obowiązek dźwigu osobowego (użyteczność publiczna i zamieszkanie zbiorowe od 2 kondygnacji, wielorodzinne od 3), dostęp osób niepełnosprawnych na wszystkie kondygnacje."
+ },
+ "par-50": {
+  "hash": "ab9738d65bfb12daf1606591f390ef130d45771f87aa9a729bb11685a127fc71",
+  "opis": "Budynek wielorodzinny bez dźwigu: dostępność dla osób niepełnosprawnych, wyjątki."
+ },
+ "par-51": {
+  "hash": "488aa12e0f2f9418f2a5eea81d63ce4a5747cf003e228ebc644772aaf5123778",
+  "opis": "Instalacja telekomunikacyjna w budynkach mieszkalnych (poza jednorodzinnymi wolno stojącymi), zamieszkania zbiorowego i użyteczności publicznej."
+ },
+ "par-52": {
+  "hash": "232580c173894cab64e73a8bf45b2627317f176c989fb189a8a0691e9980a5bb",
+  "opis": "Minimalna powierzchnia lokalu użytkowego (25 m²) i wyjątki."
+ },
+ "par-53": {
+  "hash": "15f995cbcd2fba326b0087612494063921f2ce7bba8537385220ed4e155123bd",
+  "opis": "Oświetlenie dzienne pomieszczeń na stały pobyt ludzi: stosunek powierzchni okien do podłogi (1:8), wyjątki."
+ },
+ "par-54": {
+  "hash": "bb4f02b92bbd4dcec7dfae618dc0026a25604e0bd58bc69c3a3f5f48e033be43",
+  "opis": "Oświetlenie pomieszczenia częściowo światłem pośrednim."
+ },
+ "par-55": {
+  "hash": "dc295d2155643c1f20b3a65c9f58718839354c7429a3b7a26baf29e82cd654cc",
+  "opis": "Oświetlenie sztuczne pomieszczeń na pobyt ludzi i do ruchu ogólnego."
+ },
+ "par-56": {
+  "hash": "fddf46ca1ac950c82903beaf25a8687960a029d4a708412f83f306d8f09b8892",
+  "opis": "Nasłonecznienie pomieszczeń mieszkalnych (3 godziny) i pomieszczeń dla dzieci; zabudowa śródmiejska."
+ },
+ "par-57": {
+  "hash": "cf87fd2ceda0346c79059d57d427493b852a53194036bc6838a732f2a5366dc2",
+  "opis": "Wejście do budynku dostępne dla osób ze szczególnymi potrzebami, pomieszczenia wejściowe."
+ },
+ "par-58": {
+  "hash": "f4d3d73b8f00b8d77f01c6a7e01d5874b5f469d9b647a36a8733990154d3a60b",
+  "opis": "Drzwi wejściowe: szerokość i wysokość, drzwi obrotowe i wahadłowe, progi."
+ },
+ "par-59": {
+  "hash": "a5a923607751a075bea04af5ffab09cb6ee6e86137f0b66cfa9d3b022ab1f674",
+  "opis": "Ochrona wejścia przed opadami i napływem zimnego powietrza (daszek, przedsionek)."
+ },
+ "par-60": {
+  "hash": "b08d20877071f2b01442a6aba87311d33d52f1eeacd344ff31861a9066efdf74",
+  "opis": "Oświetlenie zewnętrzne wejścia do budynku."
+ },
+ "par-61": {
+  "hash": "b5a0efe9df657fd2d45ceed8c629a8cf16f883c53508cf1f990bef0682c303c4",
+  "opis": "Schody, pochylnie i urządzenia dźwigowe do komunikacji między poziomami."
+ },
+ "par-62": {
+  "hash": "bf8235933f7468a56e4698a9867fe00f3587c2294ec940d1827576a7a7f5c4ed",
+  "opis": "Schody ruchome nie zastępują schodów stałych i pochylni."
+ },
+ "par-63": {
+  "hash": "9fe2f4889431d8267212c12fabba97417efad4ce1bf30c170ebcae4184f39cfd",
+  "opis": "Graniczne wymiary schodów (tabela: szerokość biegu, spocznika, wysokość stopni), schody zewnętrzne, pomiar szerokości."
+ },
+ "par-64": {
+  "hash": "a5ed1b912c42f5a821ecd2ea9f32e35e49fc195d2bf9e710fe832b7b12ca268b",
+  "opis": "Liczba stopni w biegu, wysokość i szerokość stopni (wzór 2h + s)."
+ },
+ "par-65": {
+  "hash": "6c1a7f4033fc024a955b50e2d06493971a898f83e74b43814ad38f096aceb283",
+  "opis": "Maksymalne nachylenie pochylni (tabela), pochylnie dla osób niepełnosprawnych."
+ },
+ "par-66": {
+  "hash": "1085839a82aaad338f0413d7164859b09858ab6a756206d5850502914f0bb3c5",
+  "opis": "Pochylnia dla osób ze szczególnymi potrzebami: szerokość, poręcze, krawężniki, płaszczyzny ruchu, spoczniki."
+ },
+ "par-67": {
+  "hash": "e79a2d79fd913bbe2be3060557eca8bc88ad0e162baa81403755cfcd5b4d7f13",
+  "opis": "Wysokość pomieszczeń na pobyt ludzi (tabela), pomieszczenia z antresolą i skosami."
+ },
+ "par-68": {
+  "hash": "52ca68ef4ecb03e35c37189729ad9a2f41d38cae4b5f9648fb61ca28d60e9a5f",
+  "opis": "Pomieszczenia na stały pobyt ludzi przy ścianie zewnętrznej i poniżej poziomu terenu."
+ },
+ "par-69": {
+  "hash": "3d4db8ca22b7c03a01469d71bac0fc1fbdd431b6ba098c6bea1c8cc17339ce95",
+  "opis": "Korytarze w budynkach użyteczności publicznej i zamieszkania zbiorowego: szerokość i wysokość."
+ },
+ "par-70": {
+  "hash": "1a13f7c244d41ca3a448570de94968732971e8ae1dbdb2c239e7c054e9c76830",
+  "opis": "Drzwi wewnętrzne: szerokość i wysokość, bez progów."
+ },
+ "par-71": {
+  "hash": "1045bf840a7b4dbee653eee43171d081e92419323dae5e99d7f5b6d30993ed43",
+  "opis": "Pomieszczenia higienicznosanitarne: wentylacja, wysokość."
+ },
+ "par-72": {
+  "hash": "95337e1555e80599f7eda87b832a9ea2b2de80131bf08e4b3ad46b29629007bd",
+  "opis": "Ściany pomieszczeń higienicznosanitarnych: powierzchnie zmywalne do wysokości 2 m."
+ },
+ "par-73": {
+  "hash": "f51273b65a59c7556715c38d500eb23658785af81c4b314ea846b734931976b3",
+  "opis": "Posadzki w łazienkach, pralniach i ustępach: zmywalne, nienasiąkliwe, nieśliskie."
+ },
+ "par-74": {
+  "hash": "ed8dd3b70cb850847741c6bc07cbd0b2f6ba2f8132a5d0f05a050ab454b7118d",
+  "opis": "Drzwi do łazienki i ustępu: kierunek otwierania, szerokość, otwór wentylacyjny, drzwi przesuwne."
+ },
+ "par-75": {
+  "hash": "1ee7999fb056c3a0346d13c1679486f2ed49cbe820aa481cc4d36907f6a7a815",
+  "opis": "Powierzchnia kabin natryskowych, w tym dla osób niepełnosprawnych; szatnie przy natryskach."
+ },
+ "par-76": {
+  "hash": "1e8dc7f8bc4c836fc0893ca9575ac6d000ea44d031c60a9db07ce1037c845511",
+  "opis": "Wyposażenie łazienek w budynkach zamieszkania zbiorowego, łazienki wspólne."
+ },
+ "par-77": {
+  "hash": "a1dcb1a2e2d010934f30c583935e3d817e1fef9eeb2212575cf1eac2d82babfa",
+  "opis": "Wymiary kabin ustępowych nieprzeznaczonych dla osób niepełnosprawnych."
+ },
+ "par-78": {
+  "hash": "142e3308056dfbb1fc6e0883116deea2efec307a78daa09afd7597d2d86f0f0f",
+  "opis": "Ustępy ogólnodostępne w budynkach użyteczności publicznej i zakładach pracy: obowiązek, liczba misek i pisuarów, odległości."
+ },
+ "par-79": {
+  "hash": "0acd3bde9cb13a64b30ffd6d7d2a5bab03a2747d44bb9b57e8f054ec6fdd8080",
+  "opis": "Wejście i wyposażenie ustępów ogólnodostępnych (przedsionki, kabiny, umywalki)."
+ },
+ "par-80": {
+  "hash": "c37b87c4b74bf4ec349fc8c3d874c32316a10fef07da575f7b9c50aecd4f8007",
+  "opis": "Ustęp ogólnodostępny dla osób niepełnosprawnych: obowiązek na kondygnacji dostępnej, wymiary, wyposażenie."
+ },
+ "par-81": {
+  "hash": "47465096937bcc5ecba342626261961fe6a28a872055e1e5246d1881fa3e2d80",
+  "opis": "Pomieszczenie do karmienia i przewijania dzieci w dużych budynkach handlu, usług, gastronomii i stacjach paliw; dodatkowe pomieszczenia w dużych budynkach administracji, kultury, transportu."
+ },
+ "par-82": {
+  "hash": "bfef485e68c58c127a9de1e12d161db83e2e1a98195369d8d679930cdb39afb1",
+  "opis": "Ustępy publiczne: sieci, usytuowanie, wyposażenie, dostęp dla osób niepełnosprawnych."
+ },
+ "par-83": {
+  "hash": "429832f88167dc83260f931bfa303a166e51e23f031042cb1b03840620c5af78",
+  "opis": "Wejście do ustępu publicznego i odległości od okien pomieszczeń na pobyt ludzi."
+ },
+ "par-84": {
+  "hash": "5a6d65a0f20c7aed140cfffca3846f1397bd15ab3abb776e12ff4a25338031dc",
+  "opis": "Wyłączenia przepisów o pomieszczeniach higienicznosanitarnych przy przebudowie i w niektórych budynkach."
+ },
+ "par-85": {
+  "hash": "4f2d349cfafe0e93916d3890734ce92f4936ac6c662ff7f48db0d4b13cbad237",
+  "opis": "Przewietrzanie lokalu mieszkalnego na przestrzał lub narożnik."
+ },
+ "par-86": {
+  "hash": "396fbf601b2bac97c08e3f1e6675edb7c5c2f1bc818150090c48bc3e2e45122d",
+  "opis": "Wyposażenie lokalu mieszkalnego: pokój, kuchnia lub aneks, łazienka, ustęp; urządzenia i dostęp do nich."
+ },
+ "par-87": {
+  "hash": "c084c399526d34ddaf33c6a15979bb641f5f92573f047df75a2fcbedf7c9af24",
+  "opis": "Oświetlenie dzienne pomieszczeń mieszkalnych i kuchni; kuchnie bez okna i aneksy kuchenne."
+ },
+ "par-88": {
+  "hash": "c74f62d3bb3c927d3e8a28d88fc46ed9792197618e95544055e72e00b9961e88",
+  "opis": "Minimalna powierzchnia użytkowa lokalu mieszkalnego: 25 m²."
+ },
+ "par-89": {
+  "hash": "b36b40063785f64eca6ed6d2dac4cbb817e65352c8db4e7ca420515258662d02",
+  "opis": "Przedpokój i korytarze w mieszkaniu: przeniesienie chorego na noszach, manewr wózkiem, szerokość 1,2 m."
+ },
+ "par-90": {
+  "hash": "570d3d7d57fa284cb02686274e3743f3d8ffa6c40262bc511042769b6ed11aa4",
+  "opis": "Przegrody między balkonami i loggiami sąsiednich mieszkań."
+ },
+ "par-91": {
+  "hash": "fa18e275ae41e1c88a07cf95d749f22e3020fc767865514723db827bde24deb0",
+  "opis": "Minimalny udział mieszkań dostępnych dla osób niepełnosprawnych w budynkach wielorodzinnych."
+ },
+ "par-92": {
+  "hash": "a277407f6fba04015ef60948c1b37c201900c22914a37132de86b76da9a401a3",
+  "opis": "Dodatkowe wymagania dla mieszkań dostępnych dla osób niepełnosprawnych (progi, drzwi balkonowe, okna i inne)."
+ },
+ "par-93": {
+  "hash": "a62a696146483913da9ff3f6b4bc2bf1a8a6fafffd12bb59a7a965bad73116c1",
+  "opis": "Pomieszczenia techniczne z urządzeniami emitującymi hałas lub drgania: usytuowanie i izolacja."
+ },
+ "par-94": {
+  "hash": "6cea47914eab66e848cfd1cb44f0cafbad3853bc3383e298d774a4cd7972a234",
+  "opis": "Wysokość pomieszczeń technicznych i gospodarczych, kanałów instalacyjnych, odległości włazów."
+ },
+ "par-95": {
+  "hash": "9a74ebd7826be499168e4cb88ab4fc4de07907781fb404d0bde4ae83bd5cb71a",
+  "opis": "Podłogi i instalacje elektryczne w pomieszczeniach technicznych i gospodarczych."
+ },
+ "par-96": {
+  "hash": "85fe4eac42a4f0c2d523720182b58ff828e33529bd9056d81745b9c118f76a17",
+  "opis": "Pomieszczenia gospodarcze na rowery i wózki w budynkach wielorodzinnych."
+ },
+ "par-97": {
+  "hash": "30bd6aecf7a1a622eac4b9a70e019f5cb47c17ea1ffca0d00611aa0ae4b2cbd0",
+  "opis": "Dojścia i przejścia do urządzeń technicznych, w tym dźwigów."
+ },
+ "par-98": {
+  "hash": "4a943c1032742a6474710362c66f40300db51b09427454765f7680010fbf2d57",
+  "opis": "Wymiary i wykonanie dojść do urządzeń technicznych: wysokość, nawierzchnia, balustrady."
+ },
+ "par-99": {
+  "hash": "42db044371c11b036563898d260c9dfd11e2762878ae10a22058e9ebfe45ea3a",
+  "opis": "Drabiny i klamry jako dojście do urządzeń technicznych: wymiary, spoczniki, osłony."
+ },
+ "par-100": {
+  "hash": "6cd8f1247ae4fa044c4b2bb6ea5dc0fc6e2252e941a064b61e77b8e41255ba35",
+  "opis": "Garaże dla samochodów osobowych: zakres przepisów (garaże samodzielne i wbudowane)."
+ },
+ "par-101": {
+  "hash": "291c7a68f4ecf734556dc199c191ccd4bc55926251ed3596e938d5ae2d8d7fca",
+  "opis": "Pochylnie dojazdowe do garaży: maksymalne nachylenie, szerokość, garaże dla więcej i mniej niż 25 samochodów, dźwigi samochodowe."
+ },
+ "par-102": {
+  "hash": "e217a1ff6c8387617430ee3468a80a015f84023539bd6367889f072f315fa6d5",
+  "opis": "Droga manewrowa w garażu: szerokość, dostęp do stanowisk, wymiary stanowisk, odległości od ścian i słupów."
+ },
+ "par-103": {
+  "hash": "c0e023dba1fb0c06e180c2830408fc7d935f9f2b2aae60ab1e232ae71f2e4e80",
+  "opis": "Dojścia piesze w garażach: schody, pochylnie z pasem ruchu pieszego, dźwigi w garażach wielopoziomowych."
+ },
+ "par-104": {
+  "hash": "63f92a70f09628e06f1ed5dafa03839141544531fcd41fd6bb7065b52865fdd3",
+  "opis": "Garaż w budynku o innym przeznaczeniu: izolacja ścian i stropów, kondygnacje z pobytem ludzi nad garażem otwartym."
+ },
+ "par-105": {
+  "hash": "962071b8676b16467b30764dce3cec710a7a07238f4da231837273ca01944f68",
+  "opis": "Posadzka w garażu: spadki do wpustu, odbojnice przy krawędziach."
+ },
+ "par-106": {
+  "hash": "4a10734bcbf67053a5694d7f1f8bcf70043d7c92cecbeff22dcf15a5f1dc7c8c",
+  "opis": "Wentylacja garaży zamkniętych i otwartych."
+ },
+ "par-107": {
+  "hash": "a5f2a51596241583281f34bc87c5a8729fa0c367f23475ac5ad4f79072b2aac9",
+  "opis": "Pomieszczenia do chowu i hodowli zwierząt: wymaganie ogólne."
+ },
+ "par-108": {
+  "hash": "1a0430b1b25e5f998cb427716245a452bc702af9abfb6c17c6ebe01b05b1faa9",
+  "opis": "Wyposażenie pomieszczeń do chowu zwierząt (wentylacja, oświetlenie, odprowadzanie nieczystości)."
+ },
+ "par-109": {
+  "hash": "b02cc9549c1c8003d2f7bbbed7e4a074f2cd84bf3c8903eb6fc3e75e73b707d7",
+  "opis": "Odstępstwo dla pomieszczeń inwentarskich użytkowanych okresowo."
+ },
+ "par-110": {
+  "hash": "1b3a3174594d601e5c49087fe2154299f854daf22d7dd7ad27eaa34debdbdf37",
+  "opis": "Instalacja wodociągowa: wymagania ogólne, jakość wody, dobór materiałów, ochrona przed wtórnym zanieczyszczeniem."
+ },
+ "par-111": {
+  "hash": "824e84847f70d1a7098a9505685feb85c1bee0d6133a88e80967e7db870ce14b",
+  "opis": "Ciśnienie wody w instalacji wodociągowej (minimalne i maksymalne), urządzenia do podnoszenia ciśnienia."
+ },
+ "par-112": {
+  "hash": "ac2320964c6e55d4ad8ebe4f597f08c4fee69cb8c2a1cd72fa6e97a1c87ff489",
+  "opis": "Pomiar zużycia wody do rozliczeń."
+ },
+ "par-113": {
+  "hash": "bf3f408a5c01b4323ff00c845bc26610654efe9a30b8e11d0f5355dcb07ab6d1",
+  "opis": "Wodomierz główny i zabezpieczenia przed przepływem zwrotnym na połączeniu z siecią."
+ },
+ "par-114": {
+  "hash": "106e37003993cd85f2224295384fd808ce4e7d75d1854208b5335183a509dac1",
+  "opis": "Umieszczenie zestawu wodomierza głównego (pomieszczenie, studzienka), połączenia wyrównawcze."
+ },
+ "par-115": {
+  "hash": "01e20ef46e7dae332b3282e275b05ac1aa949d6e39d8dd27b16883c2dd0e55b2",
+  "opis": "Pomieszczenie i studzienka wodomierza głównego: wpust, ochrona przed wodą, dostęp."
+ },
+ "par-116": {
+  "hash": "1dabc669488b7162349ccdb60d88a906510ee964f93fa7b687ff0db980296663",
+  "opis": "Instalacja ciepłej wody: zabezpieczenia zależnie od sposobu przygotowania wody."
+ },
+ "par-117": {
+  "hash": "34738c303920b3d6ea2c3bd1cd8a481bab4685117f9308af2e32b610112db1a7",
+  "opis": "Ciepła woda użytkowa: ograniczenie zużycia i strat ciepła, izolacja cieplna przewodów."
+ },
+ "par-118": {
+  "hash": "fb38cdc5b82c23aa3e98e5116d3af9c6bca83abdb10215877ea1dc6ad7452da9",
+  "opis": "Przygotowanie ciepłej wody z instalacji ogrzewczej poza sezonem grzewczym."
+ },
+ "par-119": {
+  "hash": "f03d5e8b803a10ec057a01865cdfb8ced6e76ce666125907ca576d60b3ffd201",
+  "opis": "Cyrkulacja ciepłej wody poza domami jednorodzinnymi, temperatura w punktach czerpalnych (co najmniej 55 °C), dezynfekcja termiczna."
+ },
+ "par-120": {
+  "hash": "680c18bfb434b31ef931f5be6c7442d986afa704cdaaf64abba5f7eab9bb58f4",
+  "opis": "Wodomierze w lokalach budynków wielorodzinnych, zamieszkania zbiorowego i użyteczności publicznej."
+ },
+ "par-121": {
+  "hash": "d42fc0c461de91d29921ad6883fbdff9953a50b6822dc5a07066f5750d6d61d9",
+  "opis": "Instalacja kanalizacyjna: definicja i wymagania ogólne."
+ },
+ "par-122": {
+  "hash": "4613ae98542678c44754ebeb71db15ac08c2e80cee005470a39f39076a5ab403",
+  "opis": "Podczyszczanie ścieków przed odprowadzeniem do kanalizacji."
+ },
+ "par-123": {
+  "hash": "7c89d4c91bf7628696e3daaa4c893830e10ba7422f7723164f584878a470d3e6",
+  "opis": "Zabezpieczenie przed cofnięciem ścieków z sieci: przepompownia lub zamknięcie przeciwzalewowe."
+ },
+ "par-124": {
+  "hash": "d998fd199497c1547714a6242c5ae45087159ad313b46c172d865c11ae4e26ba",
+  "opis": "Piony kanalizacyjne: wentylacja ponad dach, zawory napowietrzające, wysokie piony."
+ },
+ "par-125": {
+  "hash": "6977a69a971dee0b8cf591ade9a539ebacd1a232a7a567a80da62ec9a7463d3b",
+  "opis": "Odprowadzanie wód opadowych z dachów i tarasów; wykorzystanie deszczówki do spłukiwania."
+ },
+ "par-126": {
+  "hash": "e2442aef44c3e2aafd959d7ef6d290171341b174cc4decfc54bf97d2c9756c5d",
+  "opis": "Przyłączanie drenażu do kanalizacji."
+ },
+ "par-127": {
+  "hash": "6a0b8601f7c9a9364fdca7e6d86f69a6863b86da1ae0ee357eeb4c6e245875f5",
+  "opis": "Urządzenia zsypowe: wymagania ogólne."
+ },
+ "par-128": {
+  "hash": "2b4cead437dec4b74807c843a65a532ed157fa355e107672839a5457c355b015",
+  "opis": "Warunki techniczne urządzeń zsypowych (przewód, otwory wsypowe)."
+ },
+ "par-129": {
+  "hash": "0bb63fbc4405349fd7ce7f6721e345f30378b863cb0fa74d1b0bf6a230a7d642",
+  "opis": "Komory zsypu: górna i dolna, wyposażenie."
+ },
+ "par-130": {
+  "hash": "ff8f46453d5af782d6aabf406d2fcf0fabc19b66af245c3e340adf1de269d0f0",
+  "opis": "Instalacja ogrzewcza: obowiązek, piece i trzony kuchenne, kominki, ogrzewacze na biomasę."
+ },
+ "par-131": {
+  "hash": "e9d7d913b65054ad13829e9919fb86192ff1da26638e993390b845cb6264a558",
+  "opis": "Instalacja ogrzewcza wodna: zabezpieczenia, materiały, woda uzupełniająca."
+ },
+ "par-132": {
+  "hash": "e9817a767b96cf9af64520dbe9cc6535b67502272513af6225ab49ee4214c027",
+  "opis": "Instalacja ogrzewcza powietrzna: definicja, straty ciepła, czyszczenie przewodów."
+ },
+ "par-133": {
+  "hash": "13ca085e454a791159a0778a4ccc480ff88997f8a816ef6745dc11943de3a80d",
+  "opis": "Szczytowa moc cieplna, temperatury obliczeniowe zewnętrzne, regulatory przy grzejnikach, automatyka ogrzewania."
+ },
+ "par-134": {
+  "hash": "0e92c4ec671100014dbfc326a5e93af1f1ccc72a239a18affb7dccf54b0fc391",
+  "opis": "Aparatura kontrolna, węzły cieplne, kotłownie dla wielu lokali, izolacja przewodów grzewczych."
+ },
+ "par-135": {
+  "hash": "845278671eb73f4083bacc40657176f15846a9040e9eb653bee69857c3013ac5",
+  "opis": "Kotły na paliwo stałe i olej: gdzie i jak je instalować zależnie od mocy (kotłownie)."
+ },
+ "par-136": {
+  "hash": "64adcd216d8f172070709b7a00dd9a5d36e63cf6e7c37cc78cd6226933e5e8f7",
+  "opis": "Magazynowanie oleju opałowego: zbiorniki, odpowietrzenie, wanny wychwytujące."
+ },
+ "par-137": {
+  "hash": "5edc4b43307bea9352ec3a0fd9de0b4b28b6c9878fcb029a105eaadcc01b3357",
+  "opis": "Obudowy przewodów ogrzewczych i ochrona przed zamarzaniem."
+ },
+ "par-138": {
+  "hash": "61f8f354cac4e03e719ed227276689290082afe1ef41e9797dff43231ec35f26",
+  "opis": "Pompy ciepła: zewnętrzna część co najmniej 3 m od granicy działki."
+ },
+ "par-139": {
+  "hash": "e4d5a09c34bea5fce53162415acbc0e18b821cea2f9c1f70c7cc586038010bdc",
+  "opis": "Przewody kominowe (wentylacyjne, spalinowe, dymowe): wymiary, szczelność, wentylacja grawitacyjna."
+ },
+ "par-140": {
+  "hash": "0fa771fea80f228c6157822d84d8d4c15f38eb44fa90d5101e415cb23079ded4",
+  "opis": "Zakaz zbiorczych przewodów spalinowych i wentylacji grawitacyjnej oraz wentylatorów wyciągowych przy wlotach spalinowych."
+ },
+ "par-141": {
+  "hash": "d56b21cc20c25a3c32e2c69b96d3d50cf786b8232c3c5125516538869623b7e8",
+  "opis": "Wyprowadzanie przewodów kominowych ponad dach; wyrzut spalin przez ścianę."
+ },
+ "par-142": {
+  "hash": "010b41ab82547e9c8b0f26e285636c40f34d8411a51673cde79ee56590ae900b",
+  "opis": "Nasady kominowe w strefach wiatrowych."
+ },
+ "par-143": {
+  "hash": "6d7d35e45bf7eaba1f6ead4d89937407d85a83a1807d5bcfae7ec68974ca446a",
+  "opis": "Obciążanie ścian z przewodami kominowymi i trzonów kominowych."
+ },
+ "par-144": {
+  "hash": "4f0f900464db38f004cb7f05356cea95c6c584350660f626cf0b872e60c0f176",
+  "opis": "Przyłączanie palenisk, pieców i urządzeń gazowych do przewodów kominowych."
+ },
+ "par-145": {
+  "hash": "752fa609b4e551e33f7c20d10f2298b489133a5550eac97fd8637ba9d1731ee2",
+  "opis": "Dostęp do przewodów kominowych w celu czyszczenia, otwory rewizyjne."
+ },
+ "par-146": {
+  "hash": "1338589a3ebdea781114ee6530edcb730cf27a9a32d921acd11aba863e0c6ce7",
+  "opis": "Wentylacja i klimatyzacja: jakość środowiska wewnętrznego, kiedy wymagane, wyposażenie instalacji."
+ },
+ "par-147": {
+  "hash": "7505dc8725087fe1f26c5cc504e09f0d0e7e2a94d5476e883645dc7ed04034fe",
+  "opis": "Wentylacja mechaniczna w budynkach wysokich, odciągi miejscowe, współpraca z wentylacją grawitacyjną."
+ },
+ "par-148": {
+  "hash": "64ed942d335cfbe74b50ebd49f362e77ae162d687424c76e35196017bcb800a1",
+  "opis": "Ilość powietrza zewnętrznego, filtrowanie, wentylacja mechaniczna pomieszczeń na stały pobyt ludzi."
+ },
+ "par-149": {
+  "hash": "f96d439f0f53e5865ae18a967a02b3f16a24b789e9c58074927f467681ac4ace",
+  "opis": "Przepływ powietrza między pomieszczeniami, łączenie przewodów wentylacyjnych."
+ },
+ "par-150": {
+  "hash": "7c51da0eca85091094e58b0720927a3cf3e94128505752595c7e2a37d87be431",
+  "opis": "Odzysk ciepła z powietrza wywiewanego (sprawność 73 % lub 68 %) i recyrkulacja."
+ },
+ "par-151": {
+  "hash": "ff8f2edf053174c06d0729b2982a931de04dbe253c8883e5567465207534436b",
+  "opis": "Czerpnie powietrza: usytuowanie i zabezpieczenie."
+ },
+ "par-152": {
+  "hash": "6e38956029eee6f644b93485fe427172d2d432ef93dd429a1d5ec2d6d73ddb0c",
+  "opis": "Wyrzutnie powietrza: usytuowanie i oczyszczanie powietrza wywiewanego."
+ },
+ "par-153": {
+  "hash": "9f0760fc89aa5ec1bf77d78e25e3b966ee8f0a97bb77417b845d92077f40411e",
+  "opis": "Zblokowane urządzenia z czerpnią i wyrzutnią."
+ },
+ "par-154": {
+  "hash": "6c4dfdc31284b359c54cf947e20202ce83b3cdb3cd2a8040efd6fdb29214573a",
+  "opis": "Odległości czerpni i wyrzutni na dachu od siebie, okien i stref zagrożenia wybuchem."
+ },
+ "par-155": {
+  "hash": "c1f054a98df3ceb9c9a87cf343f17e1d5b4cbfb637ecfb02806c557149450cc0",
+  "opis": "Przewody i urządzenia wentylacji mechanicznej: szczelność, materiały, czyszczenie, ochrona."
+ },
+ "par-156": {
+  "hash": "26eda9230095745f212e159569efd2b27ff0e51c162c8d0ec573b4aa2db01970",
+  "opis": "Urządzenia wentylacji i klimatyzacji: efektywność energetyczna, pomiary, dostęp serwisowy, centrale na zewnątrz."
+ },
+ "par-157": {
+  "hash": "e8ef607e3070ee8374a541f81e9708ae84bbd358a0eae7664cbe4bf3ca41def7",
+  "opis": "Nawiew powietrza przy wentylacji grawitacyjnej i wywiewnej: nawietrzaki, okna rozszczelniane."
+ },
+ "par-158": {
+  "hash": "9095ba92f8e0f65c97f9add3a397feecd81e873d2c7b3840de56bc1f30a78801",
+  "opis": "Instalacja gazowa: wymagania ogólne, zasilanie z sieci, ze zbiorników i butli LPG."
+ },
+ "par-159": {
+  "hash": "b4c729bded5e6293baad5d5ad101a82873033a6b4597023f2ed39e4ef4798c55",
+  "opis": "Ciśnienie gazu w budynkach, urządzenia na dachu, zakaz instalacji gazowej powyżej 25 m."
+ },
+ "par-160": {
+  "hash": "33fc77542ee55fcf23d4c9649b168584bfd025857186b54461f64ca8ecc18d5b",
+  "opis": "Instalacja sygnalizująca stężenie gazu i zawory odcinające."
+ },
+ "par-161": {
+  "hash": "94c07728b71f9d99c89a26aa86d72efc5c0e2b1d764e8c82a98e700ecdc88c54",
+  "opis": "Kurek główny gazu: umieszczenie i szafki."
+ },
+ "par-162": {
+  "hash": "b1adf4a6d80d48549a84f268432862224c62ca6922b628cf4018e771e7c7130c",
+  "opis": "Zawory odcinające przy wielu budynkach zasilanych z jednego przyłącza."
+ },
+ "par-163": {
+  "hash": "25318c7d109f9d31928e00d2bc6c535263e21867e6d35ca772731dec768dba30",
+  "opis": "Zabezpieczenia instalacji gazowej przy zasilaniu z sieci do 500 kPa."
+ },
+ "par-164": {
+  "hash": "468f278923f1e1110ca521a870e6f76f4b271e6c6c935acc0546ccb05cb33e37",
+  "opis": "Urządzenia redukcyjne gazu: tylko na zewnątrz budynku."
+ },
+ "par-165": {
+  "hash": "f21b023a5657d91f135a3fa4e5795e826a3740b8fa74f66c6f071d449cbe2626",
+  "opis": "Prowadzenie przewodów gazowych w gruncie i w budynku, materiały i połączenia."
+ },
+ "par-166": {
+  "hash": "a8755771625d0b9c11989f7944685c229852afa833d5f75984403fcfb17a2eee",
+  "opis": "Zakazy i odległości przy prowadzeniu przewodów gazowych przez pomieszczenia."
+ },
+ "par-167": {
+  "hash": "7b9852f48638fde59412478679c4114d589423316bea5957400452e648bbec55",
+  "opis": "Kompensacja wydłużeń, prowadzenie przewodów w piwnicy, ochrona antykorozyjna."
+ },
+ "par-168": {
+  "hash": "4489da534a6fd57c61cc8ff90e0d30caff16a4e14d09f19f4efacbdd384fb8d5",
+  "opis": "Gazomierze: dostęp, zawór odcinający, gdzie je instalować."
+ },
+ "par-169": {
+  "hash": "fb917beae120300361db6ce29b72aebcd506ad1684a8a5b9ab6b0033c58f6eec",
+  "opis": "Miejsca, w których nie instaluje się gazomierzy."
+ },
+ "par-170": {
+  "hash": "2da56ea7fd997369306c138f7c8e43b42a9bcf8b563b003e02270d1d93d9c8fa",
+  "opis": "Wysokość montażu gazomierza i odległości od urządzeń elektrycznych."
+ },
+ "par-171": {
+  "hash": "dde24a156e7ddd75453d24bea41512111aca6be1e1f2831b209bb31b9c687201",
+  "opis": "Połączenie gazomierza i urządzeń gazowych z instalacją (rozłączalność)."
+ },
+ "par-172": {
+  "hash": "28e216474c5c9559886b02383de0f242e561ffe2bcc69c224842fd7f87919f04",
+  "opis": "Pomieszczenia do instalowania urządzeń gazowych; urządzenia typu A, B i C."
+ },
+ "par-173": {
+  "hash": "60293afc23909288e58e76d76aaa5470348d4f32dc683a80b792435a034f63b3",
+  "opis": "Urządzenia gazowe bez stałego dozoru: zabezpieczenia."
+ },
+ "par-174": {
+  "hash": "38fdbdbbadd3a828b7f4364ae2b153f39cbc20673c4dc6a4e66898c2bef9045a",
+  "opis": "Kubatura i wysokość pomieszczeń z urządzeniami gazowymi (tabela obciążeń cieplnych)."
+ },
+ "par-175": {
+  "hash": "0d8cccfb7e6ddfbcf0295b848fad43f723b10594a45decfa89c3f6b3235b5f52",
+  "opis": "Warunki instalowania urządzeń gazowych: połączenie z instalacją, zawór odcinający, kuchenki."
+ },
+ "par-176": {
+  "hash": "4299a7dbe916d0d6de20671612177a0e4882c9807b4059d302e216bdec8c2918",
+  "opis": "Odprowadzanie spalin z gazowych urządzeń grzewczych: przewody, systemy powietrzno-spalinowe."
+ },
+ "par-177": {
+  "hash": "d4c7debd435536b6e2a7e29d3bba0a2fd00efbb22b084eab6ab64fd20738edcc",
+  "opis": "Wyprowadzanie przewodów powietrzno-spalinowych przez ścianę zewnętrzną."
+ },
+ "par-178": {
+  "hash": "1e2013b37b098937241fc02093813e0609cecb6816825c72b4498b3c3fe9fb79",
+  "opis": "Kotłownie gazowe: gdzie instalować kotły zależnie od mocy (do 60 kW, do 2000 kW, powyżej)."
+ },
+ "par-179": {
+  "hash": "b1181b7024a0db6b3632350afec778cdad7bf8d08262c5830d572bf95c012b6d",
+  "opis": "Kubatura i wymagania dla pomieszczeń z kotłami gazowymi."
+ },
+ "par-180": {
+  "hash": "737e3aa03b6c16c49691e1264d8619f7dba6c11c2564d1e8dbb0db23d16444c5",
+  "opis": "Zasilanie urządzeń gazowych z indywidualnej butli LPG."
+ },
+ "par-181": {
+  "hash": "c0fb53d8bc05f6a45680f6dd26dcd63316f5c602c5134049e1c1ef4edd89488d",
+  "opis": "Zasilanie instalacji z baterii butli LPG."
+ },
+ "par-182": {
+  "hash": "1c21e8175007cb407bf690a66a3b154cd2cb6dcafbe33cdbf6d083ba9fb648bd",
+  "opis": "Zbiorniki gazu płynnego LPG: liczba, pojemność, odległości od budynków (tabela)."
+ },
+ "par-183": {
+  "hash": "f5935e2098515acc3cbb504b02a805b3d526185b7c867019f6161e44638a42e5",
+  "opis": "Instalacja elektryczna: wymagania ogólne; klasy reakcji na ogień kabli (załącznik nr 8)."
+ },
+ "par-184": {
+  "hash": "7837130d23fd4f42ce4d7608f6f2c2987c7daee6c90a9861dcdb0f0740e77e41",
+  "opis": "Oświetlenie w budynkach użyteczności publicznej zgodnie z Polską Normą."
+ },
+ "par-185": {
+  "hash": "109db1bf4d99e4e90918460b90469025ace6ba406a949b228a01f952d0564f81",
+  "opis": "Oświetlenie awaryjne: zapasowe i ewakuacyjne, kiedy wymagane."
+ },
+ "par-186": {
+  "hash": "3b3edbcb16027a3eac09268141b715901912206a9113cc4717c842ebb317453f",
+  "opis": "Stacje transformatorowe w budynkach."
+ },
+ "par-187": {
+  "hash": "1ce9f9bb92f3a98acc819fee0e0afcdb53af55aff43f9ad7e858d1e517b3df6c",
+  "opis": "Elementy instalacji elektrycznej (złącze, przewody ochronne, wyłączniki różnicowoprądowe, połączenia wyrównawcze), przeciwpożarowy wyłącznik prądu."
+ },
+ "par-188": {
+  "hash": "706ecbefdb5b994bdef0f4ce933dd0506bdcb038502b4a8a24b1c8238b77b7dd",
+  "opis": "Uziomy i instalacja piorunochronna."
+ },
+ "par-189": {
+  "hash": "3ca79ac56f08e3bf107d0082529c2e6fcb0cd679ef314835f023e11a25877799",
+  "opis": "Liczniki energii elektrycznej w budynkach i lokalach."
+ },
+ "par-190": {
+  "hash": "8523225f947899b26dec44df99b2dab8621ba1395fb66d4598fd1ffe09a8a909",
+  "opis": "Prowadzenie instalacji elektrycznej w budynku: kolizje z innymi instalacjami, ciągi główne poza lokalami."
+ },
+ "par-191": {
+  "hash": "59bf5fa8bc1267939df78245da1c773064766b7cb701a51230012c02c15b02cf",
+  "opis": "Układanie kabli (wymienialność, tynk), zespoły kablowe i ich odporność ogniowa."
+ },
+ "par-192": {
+  "hash": "2f2cd05a9a1dcc2b6622f86760e786b951793544e3f3502c4cf1d0724ac17866",
+  "opis": "Obwody elektryczne w lokalu mieszkalnym."
+ },
+ "par-193": {
+  "hash": "d53e79bccdbd921326c142372459a3413e7d4babe2b19a56bf0d8c75d52a0f7e",
+  "opis": "Sygnalizacja dzwonkowa i domofonowa w mieszkaniach budynków wielorodzinnych."
+ },
+ "par-194": {
+  "hash": "77bdad9b6b15d229d651260fcb9910bd336e387b9f94fff6ae58e17a9cb18652",
+  "opis": "Wypusty oświetleniowe i gniazda w mieszkaniu, łączniki."
+ },
+ "par-195": {
+  "hash": "bf243d517eede72c9cedfa185e9766d6cf09bdd2a494df11f72526b93742d415",
+  "opis": "Oświetlenie części wspólnych budynków wielorodzinnych."
+ },
+ "par-196": {
+  "hash": "f43c527bf4ef1f9f0f155793f203af7dd94c55e54121333bf66d6f387cd89e0f",
+  "opis": "Instalacja telekomunikacyjna: definicja."
+ },
+ "par-197": {
+  "hash": "a8d4a2797f8d82418a74680cc455decc014c8809dbd72d23b2ea774de4f26ca4",
+  "opis": "Elementy instalacji telekomunikacyjnej w budynkach zamieszkania zbiorowego i użyteczności publicznej."
+ },
+ "par-198": {
+  "hash": "4ccad91c27949a5a572a05235739d96ae8fa3d996f316ad623efb8f1c6374e94",
+  "opis": "Elementy instalacji telekomunikacyjnej w budynkach mieszkalnych."
+ },
+ "par-199": {
+  "hash": "28f027def999d5b2f778b5a1ba07324995c1c6178f52d2e3aa6146c07ee3b8cf",
+  "opis": "Elementy instalacji telekomunikacyjnej w budynkach wielorodzinnych."
+ },
+ "par-200": {
+  "hash": "a4182d651cd75b776e0efc9c229a9a34846db93dba1b01a4bcf18c4edcb9351b",
+  "opis": "Wymienialność elementów instalacji telekomunikacyjnej."
+ },
+ "par-201": {
+  "hash": "8e75e47c586c4dc863803e7b56f3e3d4102d23e31d28c7932d070e427cfd768c",
+  "opis": "Kanalizacja telekomunikacyjna budynku do granicy działki i do przełącznicy światłowodowej."
+ },
+ "par-202": {
+  "hash": "2e1ceb4449ca93af48b9395e2e1b22894f84b8b6ce3ebb0d05744fc8048721ae",
+  "opis": "Światłowodowa przełącznica budynkowa i szafki telekomunikacyjne: usytuowanie i dostęp."
+ },
+ "par-203": {
+  "hash": "581ebb92960816d62462ce494ef2b306d652eb0b561bda85e552b19e877eac4b",
+  "opis": "Wykonanie instalacji telekomunikacyjnej: kolizje, ochrona przepięciowa, wymagania techniczne."
+ },
+ "par-204": {
+  "hash": "0184a20524ad2bae59fc1aacbd28d06466074f61711b553f15754a6bb04bd6f4",
+  "opis": "Dźwigi: liczba i parametry, dźwig dostępny dla osób niepełnosprawnych, wymiary kabiny."
+ },
+ "par-205": {
+  "hash": "49bf7cd1d4ebb301bde44423a7cb76737532e5c1524d6996df3243e66902330f",
+  "opis": "Dostęp do dźwigu z każdej kondygnacji użytkowej, dokładność zatrzymania kabiny."
+ },
+ "par-206": {
+  "hash": "05a8dda7c3099214d32fcbc83eda3a1eaa5eb99731bf46c47365ee685bcf99a1",
+  "opis": "Przestrzeń przed drzwiami przystankowymi dźwigu."
+ },
+ "par-207": {
+  "hash": "8d7964be792386eab10617bb58d56a0f10c31a28cb100610464d9892c057194a",
+  "opis": "Dylatacja szybów dźwigowych w budynkach mieszkalnych od ścian pomieszczeń mieszkalnych."
+ },
+ "par-208": {
+  "hash": "8ac9d2e64ba4dfaa67406addcd1674476195185c422c5754a056e606489d88c5",
+  "opis": "Napęd i maszynownia dźwigu: drgania, zakaz sąsiedztwa z pomieszczeniami mieszkalnymi."
+ },
+ "par-209": {
+  "hash": "5dafa7b3e507181732af7f8de72f5012d426723402ea296e769d322380312e78",
+  "opis": "Szyb i maszynownia poza budynkiem, materiały niepylące."
+ },
+ "par-210": {
+  "hash": "c9c2f737718ef0a42f5a45f861523203b50e030d926d37345180b3b321e67161",
+  "opis": "Zakaz dróg komunikacyjnych i pomieszczeń z ludźmi pod szybami dźwigowymi (wyjątki)."
+ },
+ "par-211": {
+  "hash": "bd74fd0a080b2a4c63211a6c0ba3bd3356808cf48bb60fa338d337bed1919610",
+  "opis": "Odrębne szyby dla dźwigów w szpitalach i budynkach opieki społecznej."
+ },
+ "par-212": {
+  "hash": "3f868d042e26b7f51a31101d68d8aac5aeb789b7847af2784a2b57afd208eb7b",
+  "opis": "W szybie dźwigowym tylko urządzenia dźwigu."
+ },
+ "par-213": {
+  "hash": "7b88aa9338df8c7b84278060a957a98a7bc377088f8cc7561a6f145647609b4a",
+  "opis": "Odesłanie do przepisów szczególnych o dźwigach, schodach i pochylniach ruchomych."
+ },
+ "par-214": {
+  "hash": "4f887826424f89afe3689779d6d86155e3e0a7ad46a34e81967053b244db4817",
+  "opis": "Bezpieczeństwo konstrukcji: odporność budynku na obciążenia w czasie budowy i użytkowania."
+ },
+ "par-215": {
+  "hash": "084c4d4be0f389e4b44aa79034165b3cf35037b2a64c1edf9b970e5e1eacc456",
+  "opis": "Stany graniczne nośności i użytkowalności konstrukcji budynku."
+ },
+ "par-216": {
+  "hash": "ab912284a53474d3fb5034519f244f6caa37b5661ec8962ea8d852b953d2cfec",
+  "opis": "Zabezpieczenie konstrukcji na terenach szkód górniczych."
+ },
+ "par-217": {
+  "hash": "9d5e856bf59a398c4219f02c23e780147b19a232d5156110a3b4fe79b923d94a",
+  "opis": "Bezpieczeństwo pożarowe: zakres stosowania działu, uwzględnianie przepisów przeciwpożarowych, ocena rozprzestrzeniania ognia."
+ },
+ "par-218": {
+  "hash": "0069291e65bf5d03ea6f78b43d23a4c9e205d371b0dd171776c067710691d3c0",
+  "opis": "Wymagania ogólne bezpieczeństwa pożarowego: ograniczenie powstania i rozprzestrzeniania pożaru, ewakuacja, ratownictwo."
+ },
+ "par-219": {
+  "hash": "a955351e8a1463f0c18774ae2118763a906cc4d3ba543fa1d880d1c700d0e3cd",
+  "opis": "Oznaczenia NRO i SRO (załącznik nr 9), klasy EI drzwi, dymoszczelność Sa i S200."
+ },
+ "par-220": {
+  "hash": "0dbaa0d64df4d539b464f10434c645e364fab473472ba5bc203653974a574179",
+  "opis": "Kategorie zagrożenia ludzi ZL I–ZL V oraz budynki PM i IN."
+ },
+ "par-221": {
+  "hash": "ed288017a30a000f9d5ef2f3c610f9b94b1fefda4176e7aa2ef2c14d76cfe4d0",
+  "opis": "Kiedy części budynku traktuje się jako odrębne budynki."
+ },
+ "par-222": {
+  "hash": "af55ef0c480afe607bb4ac1b98da7127f1f085e05acd78f32f67bdddc67d0999",
+  "opis": "Wyłączenia przepisów pożarowych dla aresztów i zakładów karnych oraz terenów zamkniętych."
+ },
+ "par-223": {
+  "hash": "b526bf9e54172aa8d0c519f749f6cf6ce9ff36ddcc8d4d09f0986233bdf7fa2c",
+  "opis": "Klasy odporności pożarowej budynków A–E (tabela wymaganych klas dla ZL), obniżanie klasy."
+ },
+ "par-224": {
+  "hash": "4015f98f6b430c9312b57e7a3ac711cf10cfa771146e3615ff328a85837e3d5a",
+  "opis": "Budynki zwolnione z wymagań klas odporności pożarowej i ogniowej (m.in. jednorodzinne do 3 kondygnacji)."
+ },
+ "par-225": {
+  "hash": "0b85c33f7bb93e8a20ebc9fe8878ea115da291f9c2213fb476bcd02530909386",
+  "opis": "Obniżenie klasy odporności pożarowej przy tryskaczach (nie dla ZL II)."
+ },
+ "par-226": {
+  "hash": "587c63812d1c00a54637722e653f1875e7a5b4eac1ac6a4086d8a6447a40ca9e",
+  "opis": "Klasa „E” dla parterowych budynków PM o obciążeniu ogniowym 500–4000 MJ/m² i warunki obniżania klasy."
+ },
+ "par-227": {
+  "hash": "4f0d05193de482fa4e14f9d6aadbfa38ca72c1c12174008cca3af819c76d0308",
+  "opis": "Klasy odporności ogniowej elementów budynku w zależności od klasy odporności pożarowej (tabela), wymaganie NRO, izolacje."
+ },
+ "par-228": {
+  "hash": "79022f526148f379ef6c6d3452c1aec11284d7c3d9efc682229aad217f239872",
+  "opis": "Odporność ogniowa ścian i drzwi oddzielających mieszkania w strefie ZL V od siebie i od komunikacji ogólnej; ściany między domami jednorodzinnymi."
+ },
+ "par-229": {
+  "hash": "99dbdca9f26e4eca1907246e09491d0861550c182f29341575b2cf652d985dc9",
+  "opis": "Przekrycie dachu budynku niższego przy ścianie budynku wyższego."
+ },
+ "par-230": {
+  "hash": "4f49ed02fa4eb32a96055fb6f73e8c4014c007b696e68d24e5884b5b7a20ec0c",
+  "opis": "Przekrycia dachów powyżej 1000 m² (NRO, RE 15), oddzielenia w budynkach ZL."
+ },
+ "par-231": {
+  "hash": "3f28f156d6c04e32209c5123cdb01a71bc4369aeea7966c32aae290f1e917613",
+  "opis": "Wydzielenie kotłowni, składów paliwa i magazynów oleju (tabela klas odporności)."
+ },
+ "par-232": {
+  "hash": "ee1dbdea603aa09346cef77d3de48c89f80eb749a9b7ca45bbafeba84fb969c5",
+  "opis": "Pomieszczenia zagrożone wybuchem: lekki dach, powierzchnie odciążające, ściany oddzielające."
+ },
+ "par-233": {
+  "hash": "5491281274b5b02a4dd164c8c3592b4420c47b9dd58b6f301e7ce99046120e29",
+  "opis": "Usytuowanie pomieszczeń zagrożonych wybuchem na najwyższej kondygnacji."
+ },
+ "par-234": {
+  "hash": "cc2dfbe0b4419223814b0a0dacfec12d4112e951d0d89fc4d148149c08587fa0",
+  "opis": "Pasy międzykondygnacyjne w ścianach zewnętrznych i rozwiązania równorzędne."
+ },
+ "par-235": {
+  "hash": "eac2229068bffc52757759bf0e1d415de38af3e7ecc87dce4185412f14f1974f",
+  "opis": "Pasy międzykondygnacyjne nad strefami PM o dużym obciążeniu ogniowym."
+ },
+ "par-236": {
+  "hash": "dab894e129ace97394efea93d64a4d8cfdb51dbb07374dffa2a55423ec603697",
+  "opis": "Pas międzykondygnacyjny przy stropie oddzielenia przeciwpożarowego."
+ },
+ "par-237": {
+  "hash": "9f3c4b6e930984f1a0862f0faf65c11b69cb90975e9976d018a42080bcd634f6",
+  "opis": "Mocowanie okładzin elewacyjnych tak, by nie odpadały w czasie pożaru."
+ },
+ "par-238": {
+  "hash": "c4e999f20624fed2b02ce0d946ca1d10d93b17b1926b32ad4c06f77201892a47",
+  "opis": "Strefa pożarowa: definicja, kondygnacje jako strefy, pomieszczenia z urządzeniami przeciwpożarowymi."
+ },
+ "par-239": {
+  "hash": "f0c5db23c61c521449d55e3c15c76693110b22c364dd5a0492e6c57b54288d80",
+  "opis": "Dopuszczalna powierzchnia strefy pożarowej ZL (tabela), części podziemne."
+ },
+ "par-240": {
+  "hash": "a23df97c06b4394c5d5e1213fc4c85aa7a9cdebd707828067b3bbeb6d00ba534",
+  "opis": "Dopuszczalna powierzchnia strefy pożarowej PM (tabela), części podziemne."
+ },
+ "par-241": {
+  "hash": "9aa3d8f81d89fea82d15762e2ab53e118aa34162933cd1b6794d7c0348a40fb0",
+  "opis": "Powiększanie strefy pożarowej PM przy tryskaczach i innych zabezpieczeniach."
+ },
+ "par-242": {
+  "hash": "e9b2287f319f5e4258cc540e90b1652b27cb048cb9c1f818330cf380add0544a",
+  "opis": "Dopuszczalna powierzchnia strefy pożarowej IN (tabela)."
+ },
+ "par-243": {
+  "hash": "73c1438fe2188e73a67271482dd7a9f7ae0cf4006537be87cb7139ee5579458b",
+  "opis": "Elementy oddzielenia przeciwpożarowego: klasy odporności (tabela), zamknięcia otworów, przedsionki."
+ },
+ "par-244": {
+  "hash": "a0dc601738ab42f5e301295adf07c39db71f87e2105b7a875487978a42577b7f",
+  "opis": "Kurtyna przeciwpożarowa dla sceny, oddymianie sceny."
+ },
+ "par-245": {
+  "hash": "1aed0725f1a1fdab5181fd5f224e3ebfe67c1d34f143b385530bd23204b081a0",
+  "opis": "Przepusty instalacyjne w elementach oddzielenia przeciwpożarowego."
+ },
+ "par-246": {
+  "hash": "17c839c83ad4e83e2eb60465cb6a322b5acf7faf317d86e1e9fc6e9435872a58",
+  "opis": "Ściana oddzielenia przeciwpożarowego: fundament, wysunięcie poza lico i ponad dach."
+ },
+ "par-247": {
+  "hash": "1478cbeb018c1bdf150205af5991a90d0e3d9b834b057759d4f29bc6ccf7916a",
+  "opis": "Ewakuacja: wymaganie ogólne, wyjścia ze strefy pożarowej, dojście do wyjścia."
+ },
+ "par-248": {
+  "hash": "f0d8f6b212414094946db2296a0f7b68b8bb5990ed80b97276a58d8cd5c9e039",
+  "opis": "Długość przejścia ewakuacyjnego w pomieszczeniu."
+ },
+ "par-249": {
+  "hash": "993cf389243af83c757010f1247ac90eb8f049b545dea851691f87c9db3a0445",
+  "opis": "Kiedy pomieszczenie ma mieć dwa wyjścia ewakuacyjne i ich rozmieszczenie."
+ },
+ "par-250": {
+  "hash": "1629671c588d63b6c1b64e1b760fcedaf657adffff3a16e41529ab4e5e29d6ed",
+  "opis": "Szerokość wyjść ewakuacyjnych zależna od liczby osób, kierunek otwierania drzwi."
+ },
+ "par-251": {
+  "hash": "7ebc81822cea72693ea22974db07f2b404fd78d95f8ceb0cdf970a6852d915ad",
+  "opis": "Drzwi wieloskrzydłowe i wahadłowe na drogach ewakuacyjnych, zakaz drzwi obrotowych."
+ },
+ "par-252": {
+  "hash": "ae17243c487321aa9df30e579fc683cdfbf76e47da32af995377a836e962d712",
+  "opis": "Miejsca oczekiwania na ewakuację dla osób niezdolnych do samodzielnej ewakuacji: rodzaje i warunki."
+ },
+ "par-253": {
+  "hash": "5f11431199003ed9891c71cc7c4c72c1c32e588392eb79b6b94ae57f426524da",
+  "opis": "Dźwig ewakuacyjny dla osób niezdolnych do samodzielnej ewakuacji."
+ },
+ "par-254": {
+  "hash": "a67c7f1fe3b2721a6656bc5940661c4e582f064695a623800a57a5ac34ba1dfc",
+  "opis": "Obudowa dróg ewakuacyjnych: klasy odporności ogniowej, wyjątki."
+ },
+ "par-255": {
+  "hash": "ece2d1e33fe7e112808bb4f517e57dd3fb4fc5744fede189a37476f8492ff806",
+  "opis": "Szerokość i wysokość poziomych dróg ewakuacyjnych."
+ },
+ "par-256": {
+  "hash": "09c919da49d32269a3074b6e98015f4b24fe417d872bdd842c9f1c368e16a17c",
+  "opis": "Podział korytarzy ewakuacyjnych na odcinki do 50 m."
+ },
+ "par-257": {
+  "hash": "0bbccb8cff919235771bc1a06414f8e2e580fdcea9342e0e4fa9cb99bd1174e4",
+  "opis": "Zakazy i wymagania na drogach ewakuacyjnych (schody wachlarzowe, różnice poziomów)."
+ },
+ "par-258": {
+  "hash": "dbf90668ff4d992b55be982e0f65faa270412900b3dbe85d6b89974484873b6b",
+  "opis": "Drogi ewakuacyjne dla osób niezdolnych do ewakuacji: dojście do miejsca oczekiwania najwyżej 20 m, nawierzchnia, mijanki."
+ },
+ "par-259": {
+  "hash": "3083e539678e9dc694046f24c4dce9c0574cc251ce69b1d244cfe1876f56aa5b",
+  "opis": "Kiedy klatka schodowa ewakuacyjna ma być obudowana, zamykana drzwiami i oddymiana (w zależności od strefy i wysokości)."
+ },
+ "par-260": {
+  "hash": "e2b0208e8fc21f9e80d3af6c5e2f67fe238ff3fac93492a67eab1e47a53eaeb1",
+  "opis": "Klatki schodowe w budynkach wysokich i wysokościowych: dwie klatki, przedsionki, ochrona przed zadymieniem."
+ },
+ "par-261": {
+  "hash": "c4c35520011f16fd36ad5099ad703ea4db2ab448da4eb7c64c2e466df40a8b8b",
+  "opis": "Ochrona przed zadymieniem dróg ewakuacyjnych w budynkach W i WW, pasaże, dziedzińce."
+ },
+ "par-262": {
+  "hash": "03b0c774ecd0ee34dcb048a816640077f35a552ff54a6d0c3a14d6b749241142",
+  "opis": "Wyłączenie wymagań ewakuacyjnych dla schodów wewnętrznych w mieszkaniach i domach jednorodzinnych."
+ },
+ "par-263": {
+  "hash": "ac8846f79d4e0d12032dd5b958d7882f261fad15cbb258b5b29c8ea5e5339e81",
+  "opis": "Obudowa klatek schodowych, materiały biegów, spoczników i pochylni ewakuacyjnych."
+ },
+ "par-264": {
+  "hash": "5c9bba6192ea1bcb237aa557eee42af8527730c26199df989dd017b76d796109",
+  "opis": "Oddzielenie piwnicy od reszty budynku i od klatki schodowej."
+ },
+ "par-265": {
+  "hash": "6dd9ec29f1a08142c31bb43aefd3ad71049cbf6334b9176ed20f45a63a065181",
+  "opis": "Zamknięcia przeciwpożarowe wejść na strych i do komórek lokatorskich z drogi ewakuacyjnej."
+ },
+ "par-266": {
+  "hash": "b4187622579336665ff386abbb93d255f57d8b0d800207dc298e3ea6ddda40dd",
+  "opis": "Schody i pochylnie ruchome a ewakuacja."
+ },
+ "par-267": {
+  "hash": "842fd5a72aad50841e84c4ff0cbfb8f6848f224efdf557090ef36fbdb6847a1b",
+  "opis": "Dźwig dla ekip ratowniczych w budynkach powyżej 25 m."
+ },
+ "par-268": {
+  "hash": "1fc0f097dc39f1b0d6dc588055c473007355d44bb28a1238199f1fe68b654049",
+  "opis": "Dojście ewakuacyjne: sposób mierzenia, wyjścia równorzędne, dopuszczalne długości (tabela)."
+ },
+ "par-269": {
+  "hash": "b79de9f783a1492763a03c955b1587cf640c348231186cb07e0ec0535fd9f17b",
+  "opis": "Drabiny ewakuacyjne w budynkach PM."
+ },
+ "par-270": {
+  "hash": "232191865a2692889623c86dfe8e0a26ef83b3d591de622fbad5355d8620ecd9",
+  "opis": "Materiały wykończeniowe w strefach ZL i na drogach ewakuacyjnych."
+ },
+ "par-271": {
+  "hash": "6d31647a87b4205c148e67261b282a11bc31438190ba4c059fba9d59fbd2171c",
+  "opis": "Podłogi podniesione: materiały, kable."
+ },
+ "par-272": {
+  "hash": "391ef92c5e0dc384e406fc9188322dcd9ee0ca0d35fe81eadf816a3c07f197fe",
+  "opis": "Zakaz łatwo zapalnych i silnie dymiących materiałów w salach dla ponad 50 osób i w strefach ZL II."
+ },
+ "par-273": {
+  "hash": "21ffa2bafe1a7b2a459fcfe7f36305c297c4c5515209b3c602437acd6a751045",
+  "opis": "Sale z miejscami siedzącymi w rzędach: szerokość przejść, liczba miejsc w rzędzie."
+ },
+ "par-274": {
+  "hash": "a49281a4ff901f57595f521d3a297ba26703a6ecc4c88021d28ea85807d06a4f",
+  "opis": "Sufity podwieszone: materiały, podział przestrzeni nad sufitem na sektory."
+ },
+ "par-275": {
+  "hash": "9b888815f3ecb95b458efe1e6e9d3e4321549c6074a44cdaf0a6ad592c17c510",
+  "opis": "Okładziny w łazienkach i saunach z urządzeniami grzewczymi."
+ },
+ "par-276": {
+  "hash": "46154391593e739c32ac45b587db24b2f0a517d692fc2b45b2f6fddeb1cbb127",
+  "opis": "Ochrona palnych elementów wystroju przy gorących przewodach (powyżej 140 °C)."
+ },
+ "par-277": {
+  "hash": "962e31f48083c466364a36d2ae13c0bf89c2b8e3d7d18a9c13ea0e40b890722e",
+  "opis": "Paleniska i piece: podłoże, odległości od materiałów palnych."
+ },
+ "par-278": {
+  "hash": "54c3324c6bb764c5935a04a196d92ab634d8296ba9500dc1acd40e70af62f5b3",
+  "opis": "Przewody spalinowe i dymowe: materiały, obudowy, odległości."
+ },
+ "par-279": {
+  "hash": "500585a8ba432ef90b490088cd3f427b227fcd27f4d62c9432ca0591f852b9d3",
+  "opis": "Przewody wentylacyjne: materiały, izolacja."
+ },
+ "par-280": {
+  "hash": "a9009ec4d29e8a7014a9e5cba9bc05050c45930a69dc6ed53561f9523f345490",
+  "opis": "Instalacje wentylacji mechanicznej i klimatyzacji: ochrona przed przenoszeniem pożaru, klapy, nagrzewnice."
+ },
+ "par-281": {
+  "hash": "e158a0f2ea90dbea77237506aa3db4f47fb271a1bf5d3c780e0e1e0516caf12d",
+  "opis": "Wentylacja w pomieszczeniach zagrożonych wybuchem."
+ },
+ "par-282": {
+  "hash": "c659e59457e958b683ba604c6f47550e2989a194ca8abeee25e75a0cb158a51a",
+  "opis": "Wentylacja oddymiająca: przewody, klapy odcinające, sterowanie."
+ },
+ "par-283": {
+  "hash": "c590a5f82427922896ab09ba6a50652d7ee46ab6f05b127cd0fccd5ce6482beb",
+  "opis": "Odległości między budynkami ze względów pożarowych (tabela), wpływ otworów i klas ścian."
+ },
+ "par-284": {
+  "hash": "5165143c572a925c338a2045ee3cbfb3bec9345f728d85785eff7a61cbdc85cb",
+  "opis": "Odległość ściany budynku od granicy z niezabudowaną działką ze względów pożarowych."
+ },
+ "par-285": {
+  "hash": "4af4afa94484aad36e07de218b04234a64935f24bfbdb87b520af12e86a60e5b",
+  "opis": "Odległości między budynkami na jednej działce i wyjątki, zbiorniki oleju."
+ },
+ "par-286": {
+  "hash": "da94bf3ef4263e7d79915c567bf6d02d81323b4ad1b38bc941f9c08ae37f26a8",
+  "opis": "Garaże: zakres przepisów pożarowych, garaże otwarte jednokondygnacyjne."
+ },
+ "par-287": {
+  "hash": "abfff77b0683e7453ec560a9843055691f2f18428276c71d44269c04ad8a1a49",
+  "opis": "Garaż w budynku jako odrębna strefa pożarowa, klasa odporności."
+ },
+ "par-288": {
+  "hash": "77568f5f85be09537f48f68ee99ce3e61174ca5bb0d1b61e54f01a53fb0b8c2c",
+  "opis": "Usytuowanie garaży ze względów pożarowych."
+ },
+ "par-289": {
+  "hash": "27f998266539b04b32248d9a0fa12c56abf328d88123e9c62f323c96103ae89d",
+  "opis": "Powierzchnia strefy pożarowej garażu zamkniętego (5000 m²) i jej powiększanie o 100 %."
+ },
+ "par-290": {
+  "hash": "b669017f97aa244e0d04a6917ae75080fdfd0d8f3b6c9346fca234c6b6a9d0a7",
+  "opis": "Ewakuacja z garaży: wyjścia, długości przejść."
+ },
+ "par-291": {
+  "hash": "73897401a878024719c3b70faab1923b5031bb644fbccb416b2f54692c5b5836",
+  "opis": "Odległości bram garaży od okien i krawędzi budynków ZL."
+ },
+ "par-292": {
+  "hash": "483a8a400883a9632b326f84aa22ae14f7b9bf05857e92b00817397b1c0f9de4",
+  "opis": "Przedsionek przeciwpożarowy przy połączeniu garażu z budynkiem."
+ },
+ "par-293": {
+  "hash": "929f133f632bede84148acc42bb2b2f171e594d53f5cbf4d163705c3d57d9a30",
+  "opis": "Komórki lokatorskie do 4 m² w strefie garażu w budynku wielorodzinnym: odporność ogniowa."
+ },
+ "par-294": {
+  "hash": "49184151085048bf2c25a0f441c40ac87ed39410f13c7a962a91671066807449",
+  "opis": "Zakazy w garażach: studzienki, instalacje gazowe."
+ },
+ "par-295": {
+  "hash": "150943f0a9c666a6497af3bb74fdf168db95f20d2a78cbd0f7aa4e09c9b90faf",
+  "opis": "Materiały podłóg, ścian i stropów pomieszczeń z paleniskami w budynkach IN."
+ },
+ "par-296": {
+  "hash": "aeb7db41a9c36e555a33b7c376f7703596ea684f464dfcefb2adc347634cfabd",
+  "opis": "Warunki ewakuacji z budynków IN."
+ },
+ "par-297": {
+  "hash": "1c19c2f3071b96dd5de48647e5118625d81151babb195662dbfb37660d47a2e3",
+  "opis": "Część mieszkalna i gospodarcza w jednym budynku: odrębne wejścia, ściana REI 60."
+ },
+ "par-298": {
+  "hash": "f510933c3d437ec03fe7cbed431304d4a6f186306b0c0ec621211d21a842911a",
+  "opis": "Budynki tymczasowe: klasa odporności pożarowej, odległości."
+ },
+ "par-299": {
+  "hash": "7c668b954d877f7a9d5725d17523af99fe4e682d3482bc524334e77f501a6b9f",
+  "opis": "Budynki tymczasowe na cele widowiskowe i zgromadzenia."
+ },
+ "par-300": {
+  "hash": "982f8bfdde0702d67b50ab1402011e251a74b6d307f1c1564e6939cd51d162bd",
+  "opis": "Obiekty z obudową pneumatyczną jako tymczasowe budynki PM."
+ },
+ "par-301": {
+  "hash": "02a1d81448915fe03bf02e5dfe6a1b6c0d8e75b84d4f69601dbbf599693959c6",
+  "opis": "Obiekty pneumatyczne na cele widowiskowe, wystawowe i sportowe: warunki pożarowe."
+ },
+ "par-302": {
+  "hash": "8c63486df7780bf14930d913b1b8be5db3f3aa901b947187a465f19337156468",
+  "opis": "Tymczasowe budynki namiotowe na cele widowiskowe."
+ },
+ "par-303": {
+  "hash": "72f9bb58e0507b7f9e2f12c4975c5e134c8f5da507f87018a7e2f78a35f02aa8",
+  "opis": "Instalacja fotowoltaiczna: prowadzenie przewodów na zewnątrz i wewnątrz budynku."
+ },
+ "par-304": {
+  "hash": "19e3d098d9d77af8ac075ded41106bbcd122b768dabc49afd6d05f97364a51b8",
+  "opis": "Wyłącznik awaryjny PV dla ekip ratowniczych."
+ },
+ "par-305": {
+  "hash": "69e92a76536f74b5a6ea3a0afaffdb6631d16aba4d62a986760c6039b4c2b7e4",
+  "opis": "Falownik i rozdzielnica instalacji fotowoltaicznej: miejsce montażu, ochrona."
+ },
+ "par-306": {
+  "hash": "038b8240d7e69c5644136d9afd209c2b665b6ec63508122feae95530d78b45e1",
+  "opis": "Panele fotowoltaiczne na dachu: ograniczanie rozprzestrzeniania pożaru, odstępy."
+ },
+ "par-307": {
+  "hash": "0eb07b295953be50edf30cd2326c52e432430c3044bdc63385a35e6450b0ec6d",
+  "opis": "Panele fotowoltaiczne na ścianach zewnętrznych: warunki pożarowe."
+ },
+ "par-308": {
+  "hash": "2f76c0ec0d1b476a4ba57ff7d673cc958e658580fc05c0b6e7b3cf24692888b7",
+  "opis": "Fotowoltaika zintegrowana z budynkiem (elewacja, dach), także powyżej 25 m."
+ },
+ "par-309": {
+  "hash": "07102608d141812074c0eb4571e8e1712578a394516a3659d22e26537a3112d8",
+  "opis": "Mikroinstalacja balkonowa PV w mieszkaniu budynku wielorodzinnego: warunki montażu."
+ },
+ "par-310": {
+  "hash": "67c1c2256d1587fabaa121a00a5d57373ed1a4423294518b098dffcad850a2ad",
+  "opis": "Oznakowanie budynku z instalacją PV, instalacje PV poza budynkiem."
+ },
+ "par-311": {
+  "hash": "d7705f319de280bf9423fe922f92d62dfb5a99e26bbd4460e631ec763d52d3b2",
+  "opis": "Magazyn energii BESS powyżej 2 kWh: definicja, montaż w budynku i na zewnątrz, systemy zarządzania."
+ },
+ "par-312": {
+  "hash": "313774a7a740177313612da87fbd1279985bd2477ee01483ac11fe91d7627fd6",
+  "opis": "Wyłącznik awaryjny magazynu energii BESS dla ekip ratowniczych."
+ },
+ "par-313": {
+  "hash": "ae93dd4be0ab3340e053f6c8dd36d1455a3d9382dd3f9549c4e04b7855d8ae15",
+  "opis": "Dopuszczalna pojemność akumulatorów BESS w strefie pożarowej, wydzielenie pomieszczenia."
+ },
+ "par-314": {
+  "hash": "c00f1d472283cd049748a24b2830c75c3bdc16bf6cf108e9c9e959761cbde27b",
+  "opis": "Wentylacja pomieszczeń z akumulatorami BESS."
+ },
+ "par-315": {
+  "hash": "d717274f7cccb344134283d0a376ddbcd3af631fc3e0977f70889ebe5b7d51b2",
+  "opis": "Pomieszczenia BESS z wydzielaniem gazów: ochrona przed wybuchem."
+ },
+ "par-316": {
+  "hash": "e1250c06c6684f8ff9cb5349094f4490a057fea6c7d7890b6b2c74ba0dd873d2",
+  "opis": "Pomieszczenia BESS powyżej 60 kWh: dodatkowe zabezpieczenia."
+ },
+ "par-317": {
+  "hash": "5b4e286d4991c80ac48c4b64e7b30f51ab81e6b99530fda711a62ed0c447cf52",
+  "opis": "Warunki montażu BESS wewnątrz budynku zależnie od pojemności (czujki dymu i czadu, wydzielenie), montaż na zewnątrz."
+ },
+ "par-318": {
+  "hash": "e457c085121c42e85579343e27075089d67cc28659e50a07a932d9ed958f3b63",
+  "opis": "Magazyn energii w mieszkaniu i na balkonie budynku wielorodzinnego: do 11 kWh i 3,7 kW, sposób montażu."
+ },
+ "par-319": {
+  "hash": "0083d7211435c4fa79380531dd2605370472a82595f2adf14c88cd4a42b76523",
+  "opis": "Wyłączenie części wymagań dla magazynów BESS z akumulatorami z elektrolitem wodnym i przepływowymi."
+ },
+ "par-320": {
+  "hash": "9beb0595d5abe7e0c3cd00d62968095e4063e03c2e78504412bef5057ecc05a8",
+  "opis": "Daszek lub podcień nad wejściem głównym i wyjściem ewakuacyjnym, ochrona przed spadającymi elementami."
+ },
+ "par-321": {
+  "hash": "7dafc42d487ac7bb1469f9de77f7372c7faf0fdbfbb68522b32161bc2cf41586",
+  "opis": "Tablice, reklamy, daszki, balkony i markizy nad chodnikiem: wysokość, wysunięcie."
+ },
+ "par-322": {
+  "hash": "a1d1f390144a2b15972204aac273a4ada092bc974959b897d37d87988f71f3e5",
+  "opis": "Wpusty, pokrywy i kratki w chodnikach i przejściach, wycieraczki przy wejściach."
+ },
+ "par-323": {
+  "hash": "45b4e407953e0b53bdfa6c423e198f6947866d96cb5d8824670929d30eb599fd",
+  "opis": "Oznakowanie i bezpieczeństwo przezroczystych przegród i szklanych drzwi."
+ },
+ "par-324": {
+  "hash": "11cd73227fa1a7254054819e4be7dfbd934a914589d0776f1cfee1df4d6a7397",
+  "opis": "Balustrady przy schodach i pochylniach powyżej 0,5 m, wyjątki dla domów jednorodzinnych, poręcze w budynkach użyteczności publicznej."
+ },
+ "par-325": {
+  "hash": "bd429734ed0d0097bcd345aacfe2c628b7ad43554a14ff30d8c6c1e5e0126508",
+  "opis": "Schody, pochylnie, pomosty i galerie komunikacji ogólnej nie mogą być podatne na drgania."
+ },
+ "par-326": {
+  "hash": "73d00eb786b403d1ba94d72f3f92eea29c0fcee5a7f9c5fa552851355929d728",
+  "opis": "Balustrady: wysokość i prześwity (tabela), zabezpieczenie przed wspinaniem dzieci."
+ },
+ "par-327": {
+  "hash": "53622efa71758907fcfc5eb623445f36d305f79abc13f18452e96031137c6394",
+  "opis": "Okna otwierane do wewnątrz powyżej drugiej kondygnacji i nad chodnikami, wyjątki."
+ },
+ "par-328": {
+  "hash": "2cf9dfd22205b47fd56b3606aed60b60c1f37e61153c8b0dd97cbde44989da4c",
+  "opis": "Kraty i okiennice: otwieranie od wewnątrz jako droga ucieczki."
+ },
+ "par-329": {
+  "hash": "e4f123719e7ffef72c22ef589499025b5a970e99e0f90d790fff91db1273b0d8",
+  "opis": "Wysokość podokiennika: 0,85 m poniżej 25 m, 1,1 m powyżej; wyjątki."
+ },
+ "par-330": {
+  "hash": "11e11da4e0ebbcb4b3c5e3d4ab222861e3ff650b66c9024cfd591af707bdf014",
+  "opis": "Grzejniki: ochrona przed poparzeniem, temperatura powierzchni."
+ },
+ "par-331": {
+  "hash": "3a2f8f13d606c82a7084549a52db3c55fc85bf71f60c7926c9722348cd767048",
+  "opis": "Ograniczenia balkonów, loggii i portfenetrów na kondygnacjach powyżej 12 m i 25 m."
+ },
+ "par-332": {
+  "hash": "44e657297f0b16ca6581260cdc5d9f502cec5d512e084d4361b287de7d3d5ceb",
+  "opis": "Szkło bezpieczne w przeszkleniach narażonych na uderzenie, okładziny szklane budynków W i WW."
+ },
+ "par-333": {
+  "hash": "c1ee34fbadda6a59d1d3559bde919c9e1268f1accf5368461f7c277ddd81bd5c",
+  "opis": "Nawierzchnie nieśliskie, posadzki antyelektrostatyczne, karbowane pochylnie samochodowe."
+ },
+ "par-334": {
+  "hash": "4ededa58fc9b50eb2d40a7d204972fda97806ffd05c93de84b04ee178fda3447",
+  "opis": "Sygnalizowanie zmian poziomu podłogi w budynkach użyteczności publicznej, produkcyjnych i magazynowych."
+ },
+ "par-335": {
+  "hash": "ccaeafc614aa96000117a91691e56a5d3b89a607fbe01babdbe47a69113cf963",
+  "opis": "Tablice o dopuszczalnym obciążeniu stropów w budynkach produkcyjnych i magazynowych."
+ },
+ "par-336": {
+  "hash": "b07d9c500bafeac8813bc57cd5361ab15b41451263f79cfa12aa92c4bb259128",
+  "opis": "Wyjście na dach: obowiązek, rodzaje dla domów jednorodzinnych i budynków wysokich."
+ },
+ "par-337": {
+  "hash": "61c3fcb6237cdc68c866758e326d070591b27b0285827afe829cdb923f9dd15d",
+  "opis": "Higiena i zdrowie: wymaganie ogólne wobec budynku i materiałów."
+ },
+ "par-338": {
+  "hash": "6ed8cab3791b5a8cecf66283e3bdcf39bee004d9073bf5a363212042184d639d",
+  "opis": "Dopuszczalne stężenia czynników szkodliwych w powietrzu pomieszczeń."
+ },
+ "par-339": {
+  "hash": "f0add2346e00f21002aa0b3f1d4f740d64b0e66ab48abb0463726de9b675b8d3",
+  "opis": "Oczyszczanie powietrza wywiewanego ze szkodliwymi substancjami."
+ },
+ "par-340": {
+  "hash": "f23564968887076af374e9bba1efed54a381438737a33349010f69835630e221",
+  "opis": "Zakaz materiałów emitujących związki szkodliwe lub zapachowe."
+ },
+ "par-341": {
+  "hash": "49b74e5b4414cf6b0339113a44f99868cfc3625317e026dce344193f2ad82304",
+  "opis": "Materiały zgodne z przepisami o czynnikach szkodliwych, ochrona przed radonem."
+ },
+ "par-342": {
+  "hash": "5792dfa3b7f0e46415d5da6448aaa5894ee8831aea94977f4ef344e95e762eec",
+  "opis": "Zakaz sytuowania budynków z pobytem ludzi w strefach przekroczonego pola elektromagnetycznego."
+ },
+ "par-343": {
+  "hash": "2885655c0de0443fdf0eea32e7340c6c9c5be51186e1bd3cc325769a3ed06912",
+  "opis": "Ochrona budynku przed wodą i wilgocią: wymaganie ogólne."
+ },
+ "par-344": {
+  "hash": "a6810e13049558464b17eadddbed6e370430bc29d8190cd1bb85a0d2d8d5faf4",
+  "opis": "Ochrona przed wodą gruntową, spływ wody od budynku."
+ },
+ "par-345": {
+  "hash": "be111f1c17bcdc1c924ed158ae00d2eb25b5a58fdb5d7a4c1b0a860f17ccc886",
+  "opis": "Izolacja przeciwwilgociowa ścian piwnic i cokołów."
+ },
+ "par-346": {
+  "hash": "256438900da614cf2d20d43cc635270f2e091f17e85fff5a0ceb52cfa5b810ff",
+  "opis": "Szczelność przegród zewnętrznych na wodę opadową."
+ },
+ "par-347": {
+  "hash": "819aaff7dfdd48dfe20121d22005f1b5c0a1582c186ec7a46c4b6a6079be24a3",
+  "opis": "Spadki dachów i tarasów, odwodnienie wewnętrzne, rynny."
+ },
+ "par-348": {
+  "hash": "737dbbddacbab5d87af20874b10d4f00081a6c44e6d7e83d29386745c8a7154c",
+  "opis": "Posadzki balkonów, loggii i tarasów: nienasiąkliwe, mrozoodporne, nieśliskie."
+ },
+ "par-349": {
+  "hash": "7b4868700ed0ac0c23b325566927764210f0fae1c2ff06d395d3740f4ed426d6",
+  "opis": "Kondensacja pary wodnej w przegrodach zewnętrznych."
+ },
+ "par-350": {
+  "hash": "e4eb0e0dcd60abac65f7f74efb2aa46102a991eaa0901319c12d6272c50b4589",
+  "opis": "Ochrona przed zagrzybieniem i korozją biologiczną."
+ },
+ "par-351": {
+  "hash": "85327d07e02d0df8fca2c2ea20543fc9ad89bec9f97328f106c104fec4a84c86",
+  "opis": "Ochrona przed hałasem: wymagania ogólne, pomieszczenia chronione, budynki mieszkalne."
+ },
+ "par-352": {
+  "hash": "59ecf2165f2a75a403c9ec0c2840243c933455f0464957effeafdb92dc5ce545",
+  "opis": "Budynki z działalnością uciążliwą akustycznie: ochrona otoczenia."
+ },
+ "par-353": {
+  "hash": "810a5fcd303e369df96bf142b8d138502f47fe20de0d429544b0f7188c701a0a",
+  "opis": "Sytuowanie budynków chronionych przed hałasem zewnętrznym."
+ },
+ "par-354": {
+  "hash": "3111bd821c0cf7d5eeb190eefb47b64affbb15c38bc379333b26949530f23bd3",
+  "opis": "Izolacyjność akustyczna przegród i instalacji w budynkach mieszkalnych i użyteczności publicznej."
+ },
+ "par-355": {
+  "hash": "ee3a11644a1089c29409e73982b0d706e9f2348894325a1ea92de08530b48a04",
+  "opis": "Pomieszczenia techniczne uciążliwe akustycznie (szyby, maszynownie), izolacja drgań urządzeń."
+ },
+ "par-356": {
+  "hash": "670e009eb31b673a788effbccc289e9a11372aed9d1567617c7bbb37ffaabb56",
+  "opis": "Oszczędność energii: wymagania minimalne (wskaźnik EP, izolacyjność przegród, tabela), budynki o niemal zerowym zużyciu energii."
+ },
+ "par-357": {
+  "hash": "b52e41d3e9a484662e39c2da48f8b14f1364d72fb5b08aa9be1bfa87007349b7",
+  "opis": "Wzór na wskaźnik EP i jego wartości cząstkowe dla ogrzewania, chłodzenia i oświetlenia (tabele), budynki wielofunkcyjne."
+ },
+ "par-358": {
+  "hash": "faab55fb195dab9db5479e61946c289484d711767a0a31cd58d6061bf48bb425",
+  "opis": "Odnawialne źródła energii: panele słoneczne na budynkach niemieszkalnych powyżej 250 m² (od 31.12.2026) i mieszkalnych (od 31.12.2029)."
+ },
+ "par-359": {
+  "hash": "5aac640f072d14175b989a8df795cf1b208642fea444ebf0e7e548c0fd8945fb",
+  "opis": "Zakres działu o użytkowaniu budynków mieszkalnych."
+ },
+ "par-360": {
+  "hash": "ade20d7cd20e96b1a1c758257078f357486a8c5cf5d2b9263a848a24e18e36a6",
+  "opis": "Słowniczek działu o użytkowaniu: bieżąca konserwacja, dokumenty bezpiecznego użytkowania i inne."
+ },
+ "par-361": {
+  "hash": "24ff1bdf96e22e536cf7732929a21627fc72700c82f9c36e1dc2418020ca29e4",
+  "opis": "Wymagania ogólne użytkowania budynku i lokalu mieszkalnego."
+ },
+ "par-362": {
+  "hash": "89e4864f951452393c672dd27029c1118d5ea1c803464c58060f94113264c3c9",
+  "opis": "Urządzenia i reklamy na budynku mieszkalnym: niezagrażające użytkownikom."
+ },
+ "par-363": {
+  "hash": "206cd5da8d133cee3f04a4f45cc87f86626104c6a9fa80b9680b8c7398cf7aec",
+  "opis": "Zakazy przy użytkowaniu budynku mieszkalnego (zastawianie części wspólnych i dróg ewakuacyjnych i inne)."
+ },
+ "par-364": {
+  "hash": "f7e5ba8708e7815029fe0326756adcd71534190cd557fd3faa003a81ee457413",
+  "opis": "Pomieszczenia techniczne niedostępne dla osób nieuprawnionych."
+ },
+ "par-365": {
+  "hash": "9945f1b011aee1a05d050ac083039ab1120453b1d9ed8d3b9b6c470c5842bb0f",
+  "opis": "Użytkowanie i naprawy instalacji zgodnie z dokumentami i wymaganiami."
+ },
+ "par-366": {
+  "hash": "505603551f5963d2cb6c79cb50b8befb02cbfa85574d5012a51068c6dd1fc17b",
+  "opis": "Sprawność instalacji i urządzeń, usuwanie usterek."
+ },
+ "par-367": {
+  "hash": "e175b65571989d7b147e538ca02347ea6b132016fd8800a12460753ac7c1f499",
+  "opis": "Utrzymanie wentylacji, klimatyzacji i przewodów kominowych."
+ },
+ "par-368": {
+  "hash": "2de6d1d3635665c5cc52161b90a537afa3e98e641294bad7bdb89ea8688220bc",
+  "opis": "Utrzymanie autonomicznych czujek dymu i tlenku węgla."
+ },
+ "par-369": {
+  "hash": "d077668a24a7e135f18eec847f49f8547210641e19153e5a4c6a05dc945ebb4b",
+  "opis": "Utrzymanie instalacji wodociągowej zimnej i ciepłej wody."
+ },
+ "par-370": {
+  "hash": "daa496e06bc85b888aa58e56956087ea548d7bb6433838d14f98df7a5e328d98",
+  "opis": "Utrzymanie instalacji kanalizacyjnej."
+ },
+ "par-371": {
+  "hash": "12a25055f55023c4cf4e2f696218f8f89d2f70c6fac818df6e95f6151b8fe9a7",
+  "opis": "Utrzymanie zsypów i pomieszczeń zsypowych."
+ },
+ "par-372": {
+  "hash": "d7a6289130ca3f68b8b71e66f55f898e88b9d491c82a42c23ec391d5f03e2ff6",
+  "opis": "Utrzymanie centralnego ogrzewania, temperatury w lokalach."
+ },
+ "par-373": {
+  "hash": "0aac2cc23926e83c55c83dcd5ca86bd4443cab32542c675db16d18e5099be6d4",
+  "opis": "Utrzymanie instalacji gazowej, próby szczelności."
+ },
+ "par-374": {
+  "hash": "f95dd543a3b1cf967c2a4f53919db4d2f2052a4b4f738efd97f797b7880adbc8",
+  "opis": "Ponowna próba szczelności, gdy instalacji nie napełniono gazem w ciągu 6 miesięcy."
+ },
+ "par-375": {
+  "hash": "47bde625030f97e794ea72c1b0841bdd7c1f1fbd3cc4f2b478d7d8cb55c0dfdd",
+  "opis": "Zakaz użytkowania instalacji gazowej powodującego wydzielanie tlenku węgla."
+ },
+ "par-376": {
+  "hash": "51cc492b7a9046040984b3ac22c375eb083aa70f662b62cfb5fcfdcc204782da",
+  "opis": "Kontrola instalacji gazowej razem z kontrolą przewodów kominowych."
+ },
+ "par-377": {
+  "hash": "633acedfb0fb760193ae95ef971d9f121ad54374902d96e0dcef0a232aa4893a",
+  "opis": "Sprawdzanie instalacji LPG zasilanych z butli."
+ },
+ "par-378": {
+  "hash": "58d86c9e7f29c0fc5d0e01d7bb2c9df37192f7aa435ccfbc9472684edba5062f",
+  "opis": "Przewody elastyczne do urządzeń gazowych LPG."
+ },
+ "par-379": {
+  "hash": "78dbd8f27adcf3f134009aee9a0fe4002ce214bea6ffa7fe31dba352462ae6fc",
+  "opis": "Sprawdzanie szczelności po wymianie butli w baterii LPG."
+ },
+ "par-380": {
+  "hash": "37d2a71c17ed8c915ae83838a71097e4508af55cbc9ddbf8e22f4b5273f7bfe7",
+  "opis": "Warunki użytkowania instalacji LPG zasilanej ze zbiornika."
+ },
+ "par-381": {
+  "hash": "f6bfa385db7aaa6e33bf7f186cc96791ef52c3f0bea1c34bfa853ee5948cd853",
+  "opis": "Utrzymanie instalacji elektrycznej."
+ },
+ "par-382": {
+  "hash": "b16115a8b125c3cc68d3e732322893e40f85bf01398a04bd9cf9400ed88e0b99",
+  "opis": "Kiedy instalacji elektrycznej w budynku mieszkalnym nie wolno użytkować."
+ },
+ "par-383": {
+  "hash": "cb40e6341a6feaddf5a03d7527607c240de2baf30866648bdd05d1cea9a2aa21",
+  "opis": "Odłączenie instalacji elektrycznej w mieszkaniu przy stwierdzeniu zagrożenia."
+ },
+ "par-384": {
+  "hash": "7d95b921670269f6017e0fb353909d347e0ffbef4594b2d82c1b48dc8083364e",
+  "opis": "Utrzymanie instalacji piorunochronnej."
+ },
+ "par-385": {
+  "hash": "2519f51c268aee3d947968ad975ce69ec764d2bf181d21436cbb7b9d6711768b",
+  "opis": "Utrzymanie instalacji telekomunikacyjnej."
+ },
+ "par-386": {
+  "hash": "13b36f848d612acfc00dc6eef3d996cb55654b5f4c7c2b39e159a154c524d5df",
+  "opis": "Remont i bieżąca konserwacja budynku mieszkalnego: wymagania ogólne."
+ },
+ "par-387": {
+  "hash": "bdc2f6e001b1e5f227e1478e8d3981de7b811a2cf1874e7f8e30e3b2d8d35fba",
+  "opis": "Remont w lokalu mieszkalnym a funkcjonowanie instalacji w budynku."
+ },
+ "par-388": {
+  "hash": "9ca960ddea10b86a927109416ddc0ea9d32f0aac4932c4475e6c89b7ca1c0d8f",
+  "opis": "Bieżąca konserwacja budynku i urządzeń na działce."
+ },
+ "par-389": {
+  "hash": "d9da792d46595193e60b79720aedf83310c44c9543d741776b5b92779f7492ba",
+  "opis": "Zakres bieżącej konserwacji."
+ },
+ "par-390": {
+  "hash": "1152136dbfd0c1b95bd9aeb72e0ac726495559e3adcd767fc7275b37b43a6db1",
+  "opis": "Kontrola okresowa budynku mieszkalnego: zapoznanie z dokumentacją użytkowania."
+ },
+ "par-391": {
+  "hash": "6ccf5de5c626d5f4d017a49cca3f1d840587e95239dcfd8158625d67f857af9a",
+  "opis": "Zakres kontroli okresowej z art. 62 Prawa budowlanego."
+ },
+ "par-392": {
+  "hash": "7a1f3290e91268c37c13dbe7f9840cc1ec91cb38223bb2c65f826ca55b070637",
+  "opis": "Realizacja zaleceń pokontrolnych z art. 62a Prawa budowlanego."
+ },
+ "par-393": {
+  "hash": "16a9702a4ddf98b607364f25d8109ebe8357b2b53744827893724693b00e6181",
+  "opis": "Przepis przejściowy: przepisy o mieszkaniach dla osób niepełnosprawnych (dział III rozdział 8) nie dotyczą budynków z pozwoleniem lub zgłoszeniem sprzed wejścia w życie."
+ },
+ "par-394": {
+  "hash": "a9878a90b0b55f918ab7a4869ae7d5d62b5526f86bf9b45c2d7e4ea1776129eb",
+  "opis": "Przepis przejściowy: inwestycje rozpoczęte (wnioski, pozwolenia) według dotychczasowych przepisów, możliwość stosowania nowych."
+ },
+ "par-395": {
+  "hash": "c4115c735cdb18815ea1fd64b9a533f84398cdd12ccacd0d332100425c8d7fb8",
+  "opis": "Wejście w życie: dzień po ogłoszeniu, § 358 ust. 2 i 4 od 31.12.2026, ust. 3 od 31.12.2029."
+ },
+ "sekcja:dzial-i": {
+  "hash": "8a11c7a4c19d24738319d48945625e6cf2040d02828295b31f681858ae02ef0b",
+  "opis": "Zakres rozporządzenia, definicje, podział budynków według wysokości, sposób mierzenia wymiarów i odległości."
+ },
+ "sekcja:dzial-ii-rozdzial-1": {
+  "hash": "1d77ec3df3be0e11c21d74fcfd5d0e187070e22b71732fbf75cbca10552b07aa",
+  "opis": "Odległości budynku od granicy działki i innych obiektów, ochrona przed uciążliwościami i przesłanianiem."
+ },
+ "sekcja:dzial-ii-rozdzial-2": {
+  "hash": "daf00b394c426b67ad457231febfeabafa27b47e6471f283200ffb63d05d90c6",
+  "opis": "Dojścia i dojazdy do działki i budynku, dostępność dojścia dla osób ze szczególnymi potrzebami."
+ },
+ "sekcja:dzial-ii-rozdzial-3": {
+  "hash": "3c61f44073b412383c5d16003d7108a559263268de8f81ee34fb6acc6f383aa6",
+  "opis": "Stanowiska postojowe (w tym dla osób niepełnosprawnych): liczba, wymiary, odległości."
+ },
+ "sekcja:dzial-ii-rozdzial-4": {
+  "hash": "dbf16b87b07dbe4ce6def2a7cf81baad103cb0d25a0fbe923c7af01dafaafa73",
+  "opis": "Miejsca na pojemniki na odpady: rodzaje, odległości, dojście."
+ },
+ "sekcja:dzial-ii-rozdzial-5": {
+  "hash": "9b69735e8c91ccd4992dd5774db1b8da39c64d5ba54dd60e2f2f626e70149752",
+  "opis": "Woda, ścieki i wody opadowe na działce budowlanej."
+ },
+ "sekcja:dzial-ii-rozdzial-6": {
+  "hash": "5aac818c115ba710d97b9a15abc9cd8248123012186266cbf0af0399278b3e18",
+  "opis": "Studnie z wodą do picia: odległości i wykonanie."
+ },
+ "sekcja:dzial-ii-rozdzial-7": {
+  "hash": "d4d5fe364924a30b59fae9c6edde3371a06b9aaa17134dba4ed384b837e01b77",
+  "opis": "Szamba, przydomowe oczyszczalnie i osadniki: szczelność i odległości."
+ },
+ "sekcja:dzial-ii-rozdzial-8": {
+  "hash": "e93cd785f4ea182085f2a6cd886976475c1177ce144771216786f50cd48edf24",
+  "opis": "Powierzchnia biologicznie czynna, place zabaw, boiska i miejsca rekreacji."
+ },
+ "sekcja:dzial-ii-rozdzial-9": {
+  "hash": "9820f5ae4ec8684d974d2bb8426236d2f866208924711cbb8810db867c4f786a",
+  "opis": "Ogrodzenia, bramy i furtki."
+ },
+ "sekcja:dzial-iii-rozdzial-1": {
+  "hash": "6ad11524bde366ce6cc3707d737c3d959f8b45266958c7bad9dc0046b3ea5ba5",
+  "opis": "Podstawowe wyposażenie budynków (woda, ścieki, ogrzewanie, gaz, prąd, dźwigi, telekomunikacja), lokale użytkowe."
+ },
+ "sekcja:dzial-iii-rozdzial-2": {
+  "hash": "d5c8ff7a33a62a1cf49ac12d9c2eb4cf70e0d52b3835caeb689407dda34896c3",
+  "opis": "Oświetlenie dzienne i sztuczne oraz nasłonecznienie pomieszczeń."
+ },
+ "sekcja:dzial-iii-rozdzial-3": {
+  "hash": "b9d88cd07c32e63a241757e2c0352cd6d7a74bdcf1ec188770e42cac0cfe4ff4",
+  "opis": "Wejścia do budynków i lokali: dostępność, drzwi, progi, ochrona przed opadami, oświetlenie."
+ },
+ "sekcja:dzial-iii-rozdzial-4": {
+  "hash": "745ed4dcd12212dd29f84898945296dae96f37d4bdc90434eff65643bc51388e",
+  "opis": "Schody i pochylnie: wymiary, nachylenie, pochylnie dla osób ze szczególnymi potrzebami."
+ },
+ "sekcja:dzial-iii-rozdzial-5": {
+  "hash": "cb64f16c94c46b6a27c226afed38d78ee06cfd67a2a0dae0892a4766a9d602c7",
+  "opis": "Wysokość pomieszczeń, pomieszczenia poniżej terenu, korytarze i drzwi wewnętrzne."
+ },
+ "sekcja:dzial-iii-rozdzial-6": {
+  "hash": "41350122ecc491a79061def005722a340eaa064fd4b67017d191371e6a15d7e6",
+  "opis": "Łazienki, ustępy, natryski, ustępy ogólnodostępne i publiczne, toalety dla osób niepełnosprawnych, pomieszczenia do przewijania dzieci."
+ },
+ "sekcja:dzial-iii-rozdzial-7": {
+  "hash": "dba2b25fac47c22a6eef9ae0feb5a2d5c8f68e43b165c450d811d6b10889ffa1",
+  "opis": "Wymagania dla mieszkań w budynkach wielorodzinnych: powierzchnia, wyposażenie, oświetlenie, przedpokój, balkony."
+ },
+ "sekcja:dzial-iii-rozdzial-8": {
+  "hash": "3e57d8c69922b8aaee3fb619f33e9647b7ed2f606796517f33ac35ca6ec5b0ab",
+  "opis": "Mieszkania dostępne dla osób niepełnosprawnych: minimalny udział i dodatkowe wymagania."
+ },
+ "sekcja:dzial-iii-rozdzial-9": {
+  "hash": "8f9c521e63331e2ca719c0673c8aac73cc3e946ff80c5c73dee82dbfd30edf7f",
+  "opis": "Pomieszczenia techniczne i gospodarcze, miejsca na rowery i wózki."
+ },
+ "sekcja:dzial-iii-rozdzial-10": {
+  "hash": "8f0ca529bd966eac3ce710701a460c73fafbc3185e9cae22cfbdb5c561e72ee7",
+  "opis": "Dojścia, przejścia, drabiny i klamry do urządzeń technicznych."
+ },
+ "sekcja:dzial-iii-rozdzial-11": {
+  "hash": "511582221d4cb8d531da9b08aadfc66a3783dc2d226286121db3a45d979b6c2d",
+  "opis": "Garaże: pochylnie, drogi manewrowe, dojścia, izolacja, posadzki, wentylacja."
+ },
+ "sekcja:dzial-iii-rozdzial-12": {
+  "hash": "f3eb039dcfbe8a98ad49abe372971c703912a36fdde6b349199a20b32235d28e",
+  "opis": "Pomieszczenia do chowu i hodowli zwierząt."
+ },
+ "sekcja:dzial-iv-rozdzial-1": {
+  "hash": "5f16b62cf84ed53fe6f7a1e025181903e51161830677a3249f07fb2a6b1033e4",
+  "opis": "Instalacje zimnej i ciepłej wody: ciśnienie, wodomierze, cyrkulacja, dezynfekcja."
+ },
+ "sekcja:dzial-iv-rozdzial-2": {
+  "hash": "5dc6babe3f015a0e8d78e4833bc52131a6bb71576bcbf9405ecba29922692e93",
+  "opis": "Kanalizacja: piony, wentylacja, ochrona przed cofką, wody opadowe."
+ },
+ "sekcja:dzial-iv-rozdzial-3": {
+  "hash": "f9386fbeff99dd084961edfa51f00be026e33d2a6fc27e0d6e407cc5dd5e2882",
+  "opis": "Zsypy na odpady w budynkach."
+ },
+ "sekcja:dzial-iv-rozdzial-4": {
+  "hash": "f50e3a2458e39ab4be413fb0993c5a5b3af43e932265d19805cdfb163780aade",
+  "opis": "Ogrzewanie: instalacje wodne i powietrzne, kotłownie, olej opałowy, pompy ciepła."
+ },
+ "sekcja:dzial-iv-rozdzial-5": {
+  "hash": "10209f54e8296703743052dc86bb64daa88e62bd8942e3d6dd1100b8d0d9fa5c",
+  "opis": "Przewody kominowe: wymiary, wyloty ponad dach, przyłączanie urządzeń, czyszczenie."
+ },
+ "sekcja:dzial-iv-rozdzial-6": {
+  "hash": "06f49236da0a84f2b4a046f7fa1bba560059ad94745f669ad6b8298408e2362b",
+  "opis": "Wentylacja i klimatyzacja: ilość powietrza, odzysk ciepła, czerpnie, wyrzutnie, nawiew."
+ },
+ "sekcja:dzial-iv-rozdzial-7": {
+  "hash": "4e5aeedd1025152f5ae561a635299b984d88c3f5a975456b92f547e8a1a52f71",
+  "opis": "Instalacje gazowe: kurki, przewody, gazomierze, urządzenia gazowe, kotłownie, LPG."
+ },
+ "sekcja:dzial-iv-rozdzial-8": {
+  "hash": "d995fa5594250155c0dc403600348be8eb7301b40bb695f3e33ba04cd8939874",
+  "opis": "Instalacja elektryczna: oświetlenie awaryjne, zabezpieczenia, wyłącznik pożarowy, liczniki, obwody w mieszkaniach."
+ },
+ "sekcja:dzial-iv-rozdzial-9": {
+  "hash": "4643a57443e795ac7969b785e95a456906f3a1f45c57c2a0e41661f90e4367f1",
+  "opis": "Instalacja telekomunikacyjna i światłowodowa w budynkach."
+ },
+ "sekcja:dzial-iv-rozdzial-10": {
+  "hash": "9a052381510b9217dfeb38f6876345ad07252df364e5a49f9a3a6023098a3d58",
+  "opis": "Dźwigi: liczba, dostępność dla osób niepełnosprawnych, szyby i maszynownie."
+ },
+ "sekcja:dzial-v": {
+  "hash": "e8ca0f30797c67a42da37d79bcb8054390d5e79b98eb69e167fd8c8b74755464",
+  "opis": "Nośność i stateczność konstrukcji, tereny górnicze."
+ },
+ "sekcja:dzial-vi-rozdzial-1": {
+  "hash": "a14f02f5dc3a54bddd9a1a3cf6f8487d34edeee6df39e92fae55906faf4a6ecd",
+  "opis": "Zasady ogólne bezpieczeństwa pożarowego, kategorie ZL, PM i IN, oznaczenia NRO i SRO."
+ },
+ "sekcja:dzial-vi-rozdzial-2": {
+  "hash": "36e71af7011667d23ea3a6deb95439e71281a0363b3386a21154f2778d01d9ce",
+  "opis": "Klasy odporności pożarowej budynków i odporności ogniowej elementów, pasy międzykondygnacyjne, elewacje."
+ },
+ "sekcja:dzial-vi-rozdzial-3": {
+  "hash": "947a5c262d367f14eb52fb01559eaa7322a465d5aebf7ea59f6d9224166ce84f",
+  "opis": "Strefy pożarowe: dopuszczalne powierzchnie, ściany i zamknięcia przeciwpożarowe, przepusty."
+ },
+ "sekcja:dzial-vi-rozdzial-4": {
+  "hash": "83ccd83fdb1069efbc304a059290d38346d9a800ac690fc4095d2383ec3d0d9b",
+  "opis": "Ewakuacja: wyjścia, drogi i klatki schodowe ewakuacyjne, miejsca oczekiwania i dźwigi dla osób niezdolnych do samodzielnej ewakuacji."
+ },
+ "sekcja:dzial-vi-rozdzial-5": {
+  "hash": "9fac192abd91593456c834b20315a1c082014d83695cfb651c1de098e61e1188",
+  "opis": "Materiały wykończeniowe wnętrz i wyposażenia stałego, sale dla wielu osób, sufity podwieszone."
+ },
+ "sekcja:dzial-vi-rozdzial-6": {
+  "hash": "0d1fab0f8a09d4dd8bb58e7312be5fa876ae394091eb9eea307bfd9e5738964e",
+  "opis": "Paleniska, przewody spalinowe i wentylacyjne, wentylacja oddymiająca."
+ },
+ "sekcja:dzial-vi-rozdzial-7": {
+  "hash": "d0d8afef840ddc550e48b0feea3ad261bc68bd6ca889c272ac2c2abc1a121627",
+  "opis": "Odległości między budynkami i od granicy działki ze względów pożarowych."
+ },
+ "sekcja:dzial-vi-rozdzial-8": {
+  "hash": "06b3c0560f5c36b5c22ce78fce8d8281711b6e15aa5cb6914fab1278619c7cee",
+  "opis": "Garaże: strefy pożarowe, ewakuacja, połączenia z budynkiem."
+ },
+ "sekcja:dzial-vi-rozdzial-9": {
+  "hash": "47c1ca47b2fc981d07215cd27d201d645081d3c2487f9c33b07e6a9b89caf9f4",
+  "opis": "Budynki inwentarskie: materiały, ewakuacja, część mieszkalna i gospodarcza."
+ },
+ "sekcja:dzial-vi-rozdzial-10": {
+  "hash": "98139b88a0d655ec1e6ba663d058c806c6569a4e32243ac31baa6e38ee97ecb3",
+  "opis": "Budynki tymczasowe, namioty i obiekty pneumatyczne."
+ },
+ "sekcja:dzial-vi-rozdzial-11": {
+  "hash": "cd70a80d3fc1793ea25a3f1efbd52f3701a06f12fc744ddf957343712ff976b1",
+  "opis": "Fotowoltaika: przewody, wyłącznik awaryjny, falowniki, panele na dachu i ścianach, mikroinstalacje balkonowe."
+ },
+ "sekcja:dzial-vi-rozdzial-12": {
+  "hash": "0935ce9e37b8d75f02f144c6e21f79ede7cb5d8384fa0a1c7841a1267203b4b7",
+  "opis": "Magazyny energii BESS: pojemność, pomieszczenia, wentylacja, magazyny w mieszkaniach."
+ },
+ "sekcja:dzial-vii": {
+  "hash": "3f9336df3ba4b2f2af8a67c7b6c1a20cf9f1acfb676e1eb756300156c1e06832",
+  "opis": "Bezpieczeństwo użytkowania: daszki, balustrady, okna, przeszklenia, nawierzchnie, wyjścia na dach."
+ },
+ "sekcja:dzial-viii-rozdzial-1": {
+  "hash": "5b4492bade971943bda82064b41f4716f8766bd6695b6a4c53b7cca391d573e4",
+  "opis": "Wymaganie ogólne higieny i zdrowia."
+ },
+ "sekcja:dzial-viii-rozdzial-2": {
+  "hash": "fbb1b24f39fde58faaec8931a608c0ae3506e9e1fd5e4caa57e1953d52a82746",
+  "opis": "Czystość powietrza w pomieszczeniach, emisje z materiałów."
+ },
+ "sekcja:dzial-viii-rozdzial-3": {
+  "hash": "37ecf1630fec5e9debfe050b260216a39cf3585d637a5c8b593e227c22860e3e",
+  "opis": "Radon, promieniowanie jonizujące i pola elektromagnetyczne."
+ },
+ "sekcja:dzial-viii-rozdzial-4": {
+  "hash": "fd5d05e64b41a80a2fd61b041e8bdd0b1842ab334c736a8ad702b68b85fc877f",
+  "opis": "Ochrona przed wodą, wilgocią, kondensacją i grzybem."
+ },
+ "sekcja:dzial-ix": {
+  "hash": "537103c746459239645a0ed0280606a8abefff32c094d6ac3969aade7ac6cca2",
+  "opis": "Ochrona przed hałasem i drganiami: sytuowanie, izolacyjność akustyczna, urządzenia techniczne."
+ },
+ "sekcja:dzial-x": {
+  "hash": "ea813b87abb2fb9330551820f846427f5044c19205a97769509c70d2e851e1da",
+  "opis": "Charakterystyka energetyczna: wskaźnik EP, izolacyjność cieplna przegród."
+ },
+ "sekcja:dzial-xi": {
+  "hash": "13eca2af7a4f7573928f6c07468ae70c1c11d340fc9b50bdfa3d2eb8ece4e119",
+  "opis": "Obowiązek instalacji wykorzystujących energię słoneczną."
+ },
+ "sekcja:dzial-xii-rozdzial-1": {
+  "hash": "014f6089a99a74597588559b90f087501d8d073c4b8019819d3ea057bdffa182",
+  "opis": "Zakres i definicje działu o użytkowaniu budynków mieszkalnych."
+ },
+ "sekcja:dzial-xii-rozdzial-2": {
+  "hash": "f3a0ce4252670731d475887eee2a50fdf4fca19739b7196a152d4d23795ba5ec",
+  "opis": "Ogólne zasady i zakazy przy użytkowaniu budynku i mieszkania."
+ },
+ "sekcja:dzial-xii-rozdzial-3": {
+  "hash": "b47c01aeeb70ed1cee9d24b3aa640b0ba6054b617823ec148ae11156437f0e92",
+  "opis": "Ogólne zasady użytkowania instalacji i urządzeń, czujki dymu i czadu."
+ },
+ "sekcja:dzial-xii-rozdzial-4": {
+  "hash": "237c0efd605469a8de586827ba36b821a9144b750947d24da343a683bb2a8fd5",
+  "opis": "Utrzymanie poszczególnych instalacji: woda, kanalizacja, ogrzewanie, gaz, LPG, prąd, telekomunikacja."
+ },
+ "sekcja:dzial-xii-rozdzial-5": {
+  "hash": "a089f636099df0e31e639630455794bd1988b463bed6c541e95b594e16e563d3",
+  "opis": "Remonty i bieżąca konserwacja budynku mieszkalnego."
+ },
+ "sekcja:dzial-xii-rozdzial-6": {
+  "hash": "abbe58534185b5b345da8c50f30d38925336306a9f725513dc5df5fec3aa89c9",
+  "opis": "Kontrole okresowe budynku mieszkalnego."
+ },
+ "sekcja:dzial-xiii": {
+  "hash": "7dbd3c8c8b25544d13463d2a96b9fbaa85adb41b55399de80423d1900191cf52",
+  "opis": "Przepisy przejściowe i wejście w życie."
+ },
+ "sekcja:dzial-ii": {
+  "hash": "6e8476e29d157d9bd502561c643caf78847687e518de0ec0226ca5359c43ba61",
+  "opis": "Zagospodarowanie działki: usytuowanie budynku, dojazdy, parkingi, odpady, woda i ścieki, studnie, szamba, zieleń, place zabaw, ogrodzenia."
+ },
+ "sekcja:dzial-iii": {
+  "hash": "832d46c1dd15f36b9e54814f15a1884c068a093e8c64aaf9247143b3f177901c",
+  "opis": "Budynki i pomieszczenia: oświetlenie, wejścia, schody i pochylnie, wysokości, łazienki i toalety, mieszkania (w tym dostępne), garaże."
+ },
+ "sekcja:dzial-iv": {
+  "hash": "ebd7aa3f7ed3725fa1967c879955cd36424bbb9a6b4269bbe199d4e640f9dc48",
+  "opis": "Instalacje: woda, kanalizacja, ogrzewanie, kominy, wentylacja, gaz, elektryczność, telekomunikacja, dźwigi."
+ },
+ "sekcja:dzial-vi": {
+  "hash": "373bb04c49bd3f1405ad10f7226bcf513b82bdd91d759b531cbe01340ac77c81",
+  "opis": "Bezpieczeństwo pożarowe: odporność, strefy, ewakuacja, materiały, odległości, garaże, fotowoltaika, magazyny energii."
+ },
+ "sekcja:dzial-viii": {
+  "hash": "d8636e6bb1b24dc9ef6bd8e35d7e9339307290d253edeafc760b9c08e72ab136",
+  "opis": "Higiena i zdrowie: powietrze, promieniowanie, wilgoć i grzyb."
+ },
+ "sekcja:dzial-xii": {
+  "hash": "a5e25a9e97899392d699fb3002b33996bbd07fdc9399e99d0965d1b45a3605e1",
+  "opis": "Użytkowanie budynków mieszkalnych: zakazy, utrzymanie instalacji, konserwacja, kontrole okresowe."
+ }
+}
