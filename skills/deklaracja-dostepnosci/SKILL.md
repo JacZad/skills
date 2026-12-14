@@ -4,7 +4,7 @@ description: Tworzy, przegląda i sprawdza deklarację dostępności strony inte
 license: MIT (scripts/), CC-BY-SA-4.0 (pozostałe pliki); zob. LICENSE.txt
 compatibility: Działa także w czacie bez uruchamiania kodu. Opcjonalnie Python 3.10+; kontrola nie ma zależności, generator wymaga Jinja2, a dla danych YAML także PyYAML (uv instaluje je sam).
 metadata:
-  version: "0.1.2"
+  version: "0.2.0"
 ---
 
 # Deklaracja dostępności
@@ -67,8 +67,9 @@ Bez `uv` zapisz dane jako JSON o tych samych kluczach co w przykładzie YAML (da
    - dostępność architektoniczna siedziby (z adresem), tłumacz języka migowego online; pytaj według [listy pytań](references/architektura-komunikacja.md);
    - niestandardowe skróty klawiszowe, aplikacje mobilne, wyniki oceny nadmiernych kosztów.
 2. Ustal stan zgodności i przypisz każdy problem do jednej grupy: niezgodność, treści nieobjęte przepisami, nadmierne koszty. Uzasadnij wybór użytkownikowi.
-3. Skopiuj [dane przykładowe](assets/dane-przyklad.yaml) do katalogu roboczego użytkownika i zastąp **wszystkie** wartości. Dane z przykładu są fikcyjne.
-4. Wygeneruj i sprawdź według sekcji „Środowisko” (ścieżki do skryptów względem katalogu tego skilla), np.:
+3. Do każdej niezgodności dobierz obejście albo alternatywny dostęp (pole `alternatywa`) według [warunków](references/warunki.md) (sekcja „Obejścia i alternatywny dostęp”). Zaproponuj je użytkownikowi i wpisz tylko te, które ktoś sprawdził na stronie lub w aplikacji. Nie ma obejścia: powiedz to i zostaw pole puste.
+4. Skopiuj [dane przykładowe](assets/dane-przyklad.yaml) do katalogu roboczego użytkownika i zastąp **wszystkie** wartości. Dane z przykładu są fikcyjne.
+5. Wygeneruj i sprawdź według sekcji „Środowisko” (ścieżki do skryptów względem katalogu tego skilla), np.:
 
    ```bash
    uv run scripts/generuj.py dane.yaml -o deklaracja.html
@@ -76,7 +77,7 @@ Bez `uv` zapisz dane jako JSON o tych samych kluczach co w przykładzie YAML (da
    ```
 
    Domyślnie powstaje fragment HTML do wklejenia w CMS. Cała strona: dodaj `--pelna-strona`.
-5. Oddaj wynik według sekcji „Format wyniku”.
+6. Oddaj wynik według sekcji „Format wyniku”.
 
 ## Tryb B: przegląd lub aktualizacja
 
@@ -90,7 +91,7 @@ Bez `uv` zapisz dane jako JSON o tych samych kluczach co w przykładzie YAML (da
 
 1. Poproś o źródło HTML (nie sam tekst, bo potrzebne są znaczniki i identyfikatory). Mając tylko tekst lub zrzut ekranu, oceń treść i zaznacz, że kodu nie sprawdzono.
 2. Jeśli możesz, zapisz HTML do pliku i uruchom `sprawdz_deklaracje.py`; inaczej sprawdź ręcznie.
-3. Treść sekcji o architekturze i komunikacji oceń według [listy pytań](references/architektura-komunikacja.md). Oceń ręcznie też to, czego skrypt nie widzi: czy stan pasuje do opisanych błędów, czy opisy wskazują element, miejsce, problem i alternatywę, czy wyłączenia mają właściwą podstawę z art. 3, czy opis architektury i tłumacza języka migowego jest konkretny, czy link do deklaracji jest dostępny z nawigacji.
+3. Treść sekcji o architekturze i komunikacji oceń według [listy pytań](references/architektura-komunikacja.md). Oceń ręcznie też to, czego skrypt nie widzi: czy stan pasuje do opisanych błędów, czy opisy wskazują element, miejsce, problem i obejście lub alternatywny dostęp (a obejście działa), czy wyłączenia mają właściwą podstawę z art. 3, czy opis architektury i tłumacza języka migowego jest konkretny, czy link do deklaracji jest dostępny z nawigacji.
 4. Zgłoś błędy z propozycją poprawki. Poprawioną deklarację generuj tylko na prośbę, trybem B.
 5. Na prośbę o poprawki w samym HTML popraw sam tylko formę, której brzmienie wynika z przepisów lub z kodu:
    - oświadczenie wstępne i zdanie o stanie: przywróć obowiązkowe brzmienie, zachowując nazwę podmiotu, zakres i stan;
@@ -114,6 +115,8 @@ Wejście: „Przygotuj deklarację dla strony naszej szkoły. Audytu nie mieliś
 Oczekiwane zachowanie: nie wpisuj stanu. Wyjaśnij, że stan musi wynikać z oceny, zaproponuj samoocenę z listą kontrolną Ministerstwa Cyfryzacji i zbierz pozostałe dane, oznaczając stan jako `UZUPEŁNIJ`.
 
 ## Przypadki brzegowe i typowe błędy
+
+- Obejście niesprawdzone albo ogólnikowe („skontaktuj się z nami”) przy każdym błędzie. Ogólny kontakt opisuje już sekcja o żądaniach; obejście ma mówić, jak dziś dotrzeć do tej konkretnej treści.
 
 - Błędy uniemożliwiające odczyt treści lub skorzystanie z usługi oznaczają „niezgodna”, nawet gdy większość wymagań jest spełniona.
 - Same wyłączenia lub nadmierne koszty też trafiają do „Niedostępne treści”; generator wymaga wtedy stanu `czesciowa`.

@@ -139,6 +139,14 @@ class Generator(unittest.TestCase):
         self.assertIsNone(html)
         self.assertTrue(any("31 marca" in x for x in b))
 
+    def test_brak_obejscia_daje_uwage(self):
+        def bez(d):
+            del d["niedostepne"]["niezgodnosci"][0]["alternatywa"]
+        html, b, uwagi = generuj(bez)
+        self.assertEqual(b, [])
+        self.assertTrue(any("brak obejścia" in u for u in uwagi), uwagi)
+        self.assertFalse(any("obejścia" in u for u in generuj()[2]))
+
     def test_pelna_wymaga_raportu_albo_potwierdzenia(self):
         def bez(d):
             pelna(d)

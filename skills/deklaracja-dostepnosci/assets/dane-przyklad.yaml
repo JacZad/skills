@@ -21,7 +21,7 @@ niedostepne:             # tylko dla czesciowa i niezgodna
   niezgodnosci:
     - opis: Pola formularza kontaktowego nie mają etykiet odczytywanych przez czytniki ekranu.
       adres: https://przyklad.gov.pl/kontakt   # opcjonalne
-      alternatywa: Możesz też napisać do nas e-mail lub zadzwonić.   # opcjonalne
+      alternatywa: Możesz też napisać do nas e-mail lub zadzwonić.   # zalecane: sprawdzone obejście lub alternatywny dostęp
   wylaczenia:
     - opis: Dokumenty opublikowane przed 23 września 2018 r., niepotrzebne do bieżących zadań, nie są dostępne cyfrowo.
       podstawa: art. 3 ust. 2 pkt 3

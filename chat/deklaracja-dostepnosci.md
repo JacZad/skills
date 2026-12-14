@@ -326,6 +326,38 @@ Dla niezgodności wskaż: element, adres podstrony, rodzaj błędu prostym języ
 Źle: „Brak zgodności z 1.3.1 i 4.1.2.”
 Dobrze: „Pola formularza kontaktowego nie mają etykiet odczytywanych przez czytnik ekranu. Możesz napisać do nas e-mail.”
 
+### Obejścia i alternatywny dostęp
+
+Osoba, która trafi na barierę, chce wiedzieć, jak mimo to dotrzeć do treści. Dlatego przy każdej niezgodności podaj obejście albo alternatywny dostęp, jeśli istnieje.
+
+Szukaj w tej kolejności:
+
+1. **Ta sama treść w innym miejscu serwisu:** lista zamiast mapy, opis w oknie szczegółów zamiast skróconej listy, wersja do druku, inny adres (np. wersja językowa pod własnym adresem).
+2. **Inny sposób obsługi strony:** klawisz zamiast myszy, obrót ekranu telefonu, szersze okno, powiększenie samego tekstu.
+3. **Ustawienia systemu, przeglądarki lub czytnika ekranu:** tryb wysokiego kontrastu, ręczna zmiana języka mowy, tryb czytania.
+4. **Kontakt w sprawie konkretnej treści:** podaj kanał i co dostanie osoba (np. „wyślemy plan zajęć e-mailem jako tekst”). Wpisz to tylko, gdy podmiot to potwierdził.
+
+Zasady:
+
+- Obejście musi działać. Sprawdź je na stronie (w przeglądarce albo ręcznie) albo zapytaj użytkownika, czy je sprawdził. Gdy działa tylko częściowo, napisz, czego nie załatwia.
+- Pisz w drugiej osobie, jako instrukcję: co zrobić i co się wtedy stanie. Bez nazw technicznych (`aria-`, `role`, kryteria WCAG).
+- Nie przerzucaj kosztu na osobę z niepełnosprawnością, gdy podmiot może podać prostszą drogę. „Poproś znajomego o przeczytanie” nie jest obejściem.
+- Ogólne „skontaktuj się z nami” przy każdym błędzie nie wystarcza: tę możliwość opisuje już sekcja o żądaniach (art. 18).
+- Gdy obejścia nie ma, nie wymyślaj go. Zostaw pole puste i powiedz to użytkownikowi.
+- Obejście nie zmienia oceny: błąd pozostaje niezgodnością.
+
+Przykłady:
+
+| Błąd | Obejście |
+| --- | --- |
+| Mapa wydarzeń bez opisu tekstowego | Te same wydarzenia z adresami są na liście pod mapą. |
+| Za mały kontrast przycisków | Włącz tryb wysokiego kontrastu w systemie, np. motywy kontrastu w Windows. Przyciski są wtedy wyraźne. |
+| Przy powiększeniu 200% znika przełącznik języka | Wersję angielską otworzysz pod adresem https://przyklad.pl/en. Na telefonie obróć ekran poziomo. |
+| Opis w obcym języku bez oznaczenia | Przełącz ręcznie język mowy w czytniku ekranu. |
+| Czytnik nie podaje, które zdjęcie galerii jest wybrane | Każda miniatura ma numer, np. „Zdjęcie 2”. Po naciśnięciu Enter pokazuje się zdjęcie o tym numerze. |
+
+Dla wyłączeń i nadmiernych kosztów też podaj alternatywny dostęp, jeśli istnieje (np. „Na prośbę wyślemy dokument w dostępnej wersji”); dopisz go w opisie elementu.
+
 ### Wyłączenia (art. 3 ust. 2)
 
 | Punkt | Element |

@@ -132,6 +132,9 @@ def reguly(d: dict, dzis: dt.date) -> tuple[list[str], list[str]]:
     for i, e in enumerate(niezg or []):
         if not e["adres"]:
             uwagi.append(f"niedostepne.niezgodnosci[{i}]: brak adresu podstrony z błędem")
+        if not e["alternatywa"]:
+            uwagi.append(f"niedostepne.niezgodnosci[{i}]: brak obejścia lub alternatywnego dostępu; "
+                         "sprawdź, czy istnieje, a jeśli nie, napisz w opisie, jak uzyskać tę treść inaczej")
 
     daty = d["daty"]
     for nazwa, data in daty.items():
