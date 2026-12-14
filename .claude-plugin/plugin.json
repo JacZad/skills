@@ -1,6 +1,6 @@
 {
   "name": "a11y",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Skille dostępności cyfrowej: deklaracja dostępności, nadmierne koszty, akty prawne, piktogramy dostępności.",
   "author": { "name": "Jacek Zadrożny" },
   "repository": "https://github.com/JacZad/skills",
